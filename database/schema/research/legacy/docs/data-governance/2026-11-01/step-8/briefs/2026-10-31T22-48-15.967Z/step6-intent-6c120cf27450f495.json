@@ -1,0 +1,881 @@
+{
+  "page_id": "step6-intent-6c120cf27450f495",
+  "brief_status": "BRIEF_BLOCKED",
+  "page_type": "GUIDE",
+  "query": "how to clean a dog harness",
+  "intent": "MAINTAIN_PRODUCT",
+  "title": "How to clean a dog harness",
+  "h1": "How to clean a dog harness",
+  "quick_answer": "Verified diagnostic inputs: Medium / River Rock Green (355) / New: care = [\"hand wash\",\"mild detergent\",\"air dry\"]; Medium / River Rock Green (355) / New: care = [\"hand wash\",\"mild detergent\",\"air dry\"]. Individual fit, performance and a final recommendation remain UNKNOWN. Complete source-reviewed teaching instructions remain unavailable.",
+  "quick_answer_claim_ids": [
+    "claim-85230e4b88c1418f4134",
+    "claim-82f846a3b22e304887f9"
+  ],
+  "selection_criteria": [],
+  "table_rows": [
+    {
+      "field": "model",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": "Front Range",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": "Web Master",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": "Front Range",
+      "product_b_value": "Web Master",
+      "difference": "VERIFIED_DIFFERENCE",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "variant_title",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": "Medium / River Rock Green (355) / New",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": "Medium / River Rock Green (355) / New",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": "Medium / River Rock Green (355) / New",
+      "product_b_value": "Medium / River Rock Green (355) / New",
+      "difference": "VERIFIED_EQUAL",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "care",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": [
+            "hand wash",
+            "mild detergent",
+            "air dry"
+          ],
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": [
+            "hand wash",
+            "mild detergent",
+            "air dry"
+          ],
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": [
+        "hand wash",
+        "mild detergent",
+        "air dry"
+      ],
+      "product_b_value": [
+        "hand wash",
+        "mild detergent",
+        "air dry"
+      ],
+      "difference": "VERIFIED_EQUAL",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "shell",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": "300D recycled polyester ripstop, nonfluorinated DWR and PU coating",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": "150D polyester ripstop, PU coating, 40% recycled content",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": "300D recycled polyester ripstop, nonfluorinated DWR and PU coating",
+      "product_b_value": "150D polyester ripstop, PU coating, 40% recycled content",
+      "difference": "VERIFIED_DIFFERENCE",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "padding",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": "PE foam",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": "closed-cell foam",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": "PE foam",
+      "product_b_value": "closed-cell foam",
+      "difference": "VERIFIED_DIFFERENCE",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "hardware_inspection_guidance",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": null,
+          "status": "NOT VERIFIED",
+          "source_ids": [],
+          "verified_at": null,
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": null,
+          "status": "NOT VERIFIED",
+          "source_ids": [],
+          "verified_at": null,
+          "unit": null
+        }
+      ],
+      "product_a_value": null,
+      "product_b_value": null,
+      "difference": "NOT VERIFIED",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "NOT VERIFIED"
+    },
+    {
+      "field": "drying_guidance",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": null,
+          "status": "NOT VERIFIED",
+          "source_ids": [],
+          "verified_at": null,
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": null,
+          "status": "NOT VERIFIED",
+          "source_ids": [],
+          "verified_at": null,
+          "unit": null
+        }
+      ],
+      "product_a_value": null,
+      "product_b_value": null,
+      "difference": "NOT VERIFIED",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "NOT VERIFIED"
+    }
+  ],
+  "key_differences": [],
+  "who_it_is_for": [],
+  "who_should_avoid": [
+    {
+      "description": "UNKNOWN: no source-reviewed reader exclusion or individual fit verdict supplied",
+      "claim_ids": [],
+      "status": "UNKNOWN"
+    }
+  ],
+  "alternatives": [],
+  "faq": [],
+  "internal_links": [
+    {
+      "target_page_id": "hub:demo-harnesses",
+      "target_status": "EXISTING_DEVELOPMENT_HUB_NOINDEX",
+      "relationship": "PARENT_CONTEXT",
+      "suggested_anchor": "Dog Harnesses",
+      "reason": "Contextual parent identified by existing manifest; no public link emitted",
+      "renderability": "PLANNED_PRIVATE_ONLY"
+    },
+    {
+      "target_page_id": "pilot-20261030-05",
+      "target_status": "HOLD_DATA",
+      "relationship": "ENTITY_REFERENCE",
+      "suggested_anchor": "ruffwear front range harness review",
+      "reason": "Consult exact Front Range model documentation for applicable care scope",
+      "renderability": "PLANNED_PRIVATE_ONLY"
+    }
+  ],
+  "source_notes": [
+    {
+      "source_id": "harness-source-front-json",
+      "source": "Ruffwear Front Range exact variant catalog",
+      "url": "https://ruffwear.com/products/front-range-everyday-dog-harness.js",
+      "supporting_fields": [
+        "model",
+        "variant_title"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    },
+    {
+      "source_id": "harness-source-front-page",
+      "source": "Ruffwear Front Range current product specifications and sizing",
+      "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+      "supporting_fields": [
+        "care",
+        "shell",
+        "padding"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    },
+    {
+      "source_id": "harness-source-web-json",
+      "source": "Ruffwear Web Master exact variant catalog",
+      "url": "https://ruffwear.com/products/web-master-harness.js",
+      "supporting_fields": [
+        "model",
+        "variant_title"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    },
+    {
+      "source_id": "harness-source-web-page",
+      "source": "Ruffwear Web Master current specifications and sizing",
+      "url": "https://ruffwear.com/products/web-master-harness",
+      "supporting_fields": [
+        "care",
+        "shell",
+        "padding"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    }
+  ],
+  "factual_warnings": [
+    "DIAGNOSTIC ONLY: candidate HOLD_DATA; not content approval",
+    "Do not claim hands-on testing or a ranked winner",
+    "Do not infer breed fit, comfort, safety or performance from design attributes",
+    "IMAGE RIGHTS UNRESOLVED: harness-20261030-front-range-30503-355m",
+    "AFFILIATE LINK NEEDED: harness-20261030-front-range-30503-355m",
+    "IMAGE RIGHTS UNRESOLVED: harness-20261030-web-master-30104-355m",
+    "AFFILIATE LINK NEEDED: harness-20261030-web-master-30104-355m",
+    "Stored model-specific attributes do not constitute complete guide instructions"
+  ],
+  "unknown_fields": [
+    {
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "field": "hardware_inspection_guidance",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "No verified source-backed value",
+      "decision_critical": false
+    },
+    {
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "field": "drying_guidance",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "No verified source-backed value",
+      "decision_critical": false
+    },
+    {
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "field": "hardware_inspection_guidance",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "No verified source-backed value",
+      "decision_critical": false
+    },
+    {
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "field": "drying_guidance",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "No verified source-backed value",
+      "decision_critical": false
+    },
+    {
+      "product_id": null,
+      "field": "care_instruction_scope_reviewed",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "hardware_inspection_guidance_sourced",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "drying_guidance_sourced",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "original_library_reconciliation",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    }
+  ],
+  "claims_allowed": [
+    {
+      "claim_id": "claim-8d938798016245fa503f",
+      "claim": "Medium / River Rock Green (355) / New: model = Front Range",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-json"
+      ],
+      "supporting_fields": [
+        "model"
+      ],
+      "observation_ids": [
+        "cmvuz5dhb0006lv485f6k04zb"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-9fa4da0414fc16bdeedf",
+      "claim": "Medium / River Rock Green (355) / New: variant_title = Medium / River Rock Green (355) / New",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-json"
+      ],
+      "supporting_fields": [
+        "variant_title"
+      ],
+      "observation_ids": [
+        "cmvuz5dhc0008lv48rlpqyel7"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-85230e4b88c1418f4134",
+      "claim": "Medium / River Rock Green (355) / New: care = [\"hand wash\",\"mild detergent\",\"air dry\"]",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "care"
+      ],
+      "observation_ids": [
+        "cmvuz5dhx001elv484p8n1nr1"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-e23baf605fa595c1a228",
+      "claim": "Medium / River Rock Green (355) / New: shell = 300D recycled polyester ripstop, nonfluorinated DWR and PU coating",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "shell"
+      ],
+      "observation_ids": [
+        "cmvuz5dhs0014lv485e76flhv"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-b421f1033ed6d41254f6",
+      "claim": "Medium / River Rock Green (355) / New: padding = PE foam",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "padding"
+      ],
+      "observation_ids": [
+        "cmvuz5dht0016lv48cutup9su"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-7101560e0a9183c81c61",
+      "claim": "Medium / River Rock Green (355) / New: model = Web Master",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-json"
+      ],
+      "supporting_fields": [
+        "model"
+      ],
+      "observation_ids": [
+        "cmvuz5did001ulv48dt3dk64q"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-68cfbdf7124c4576383b",
+      "claim": "Medium / River Rock Green (355) / New: variant_title = Medium / River Rock Green (355) / New",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-json"
+      ],
+      "supporting_fields": [
+        "variant_title"
+      ],
+      "observation_ids": [
+        "cmvuz5die001wlv48q14e66od"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-82f846a3b22e304887f9",
+      "claim": "Medium / River Rock Green (355) / New: care = [\"hand wash\",\"mild detergent\",\"air dry\"]",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "care"
+      ],
+      "observation_ids": [
+        "cmvuz5dix0032lv48skbs1lnb"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-d4087a6d1c955555af94",
+      "claim": "Medium / River Rock Green (355) / New: shell = 150D polyester ripstop, PU coating, 40% recycled content",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "shell"
+      ],
+      "observation_ids": [
+        "cmvuz5dis002slv485bea6ymz"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-9fd9d6427f84856e18a3",
+      "claim": "Medium / River Rock Green (355) / New: padding = closed-cell foam",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "padding"
+      ],
+      "observation_ids": [
+        "cmvuz5diu002ulv484et0tmts"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    }
+  ],
+  "claims_blocked": [
+    {
+      "claim": "hands-on tested",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "hands_on_test_evidence"
+      ],
+      "required_review_type": "Actual testing evidence and editorial review"
+    },
+    {
+      "claim": "most durable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comparative_durability_testing"
+      ],
+      "required_review_type": "Comparative test methodology review"
+    },
+    {
+      "claim": "safest",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comparative_safety_evidence"
+      ],
+      "required_review_type": "Qualified safety review"
+    },
+    {
+      "claim": "vet recommended",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "named_veterinary_endorsement"
+      ],
+      "required_review_type": "Named qualified veterinary review"
+    },
+    {
+      "claim": "prevents injury",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "injury_prevention_evidence"
+      ],
+      "required_review_type": "Qualified medical/safety review"
+    },
+    {
+      "claim": "best overall",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "approved_overall_ranking_method"
+      ],
+      "required_review_type": "Reviewed explicit overall framework"
+    },
+    {
+      "claim": "comfortable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comfort_testing_evidence"
+      ],
+      "required_review_type": "Source-backed scoped comfort evaluation"
+    },
+    {
+      "claim": "escape-proof",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "escape_resistance_evidence"
+      ],
+      "required_review_type": "Qualified design and evidence review"
+    },
+    {
+      "claim": "indestructible",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "destructive_testing_evidence"
+      ],
+      "required_review_type": "Source-backed durability review"
+    },
+    {
+      "claim": "waterproof",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "waterproof_performance_evidence"
+      ],
+      "required_review_type": "Scoped technical verification"
+    },
+    {
+      "claim": "machine washable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "machine_wash_instructions"
+      ],
+      "required_review_type": "Exact manufacturer care-instruction verification"
+    }
+  ],
+  "evidence_summary": {
+    "verified_fields": 10,
+    "unknown_fields": 8,
+    "conflicts": 0,
+    "last_verified": "2026-10-30T00:00:00.000Z",
+    "decision_critical_fields_missing": [
+      "care_instruction_scope_reviewed",
+      "hardware_inspection_guidance_sourced",
+      "drying_guidance_sourced",
+      "original_library_reconciliation"
+    ]
+  },
+  "schema_version": "brief-v1",
+  "generator_version": "verified-brief-1.0.0",
+  "generated_at": "2026-10-31T22:48:15.967Z",
+  "method_version": "manifest-v1 / buyer-pair-1.0.0 / brief-policy-1.0.0",
+  "template_family": "GUIDE_TEMPLATE",
+  "diagnostic": true,
+  "selection_criteria_status": "NOT_APPLICABLE",
+  "unique_value_modules": [
+    {
+      "module_id": "care-by-material-instruction-matrix",
+      "purpose": "Model-scoped care/drying and hardware checks, with no universal washing assumption",
+      "input_fields": [
+        "care",
+        "care_instruction_scope_reviewed",
+        "hardware_inspection_guidance_sourced",
+        "drying_guidance_sourced"
+      ],
+      "verified_inputs": [
+        "care"
+      ],
+      "missing_inputs": [
+        "care_instruction_scope_reviewed",
+        "hardware_inspection_guidance_sourced",
+        "drying_guidance_sourced"
+      ],
+      "status": "AVAILABLE_DIAGNOSTIC"
+    }
+  ],
+  "module_plan": [
+    {
+      "module": "Direct Answer",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Concept Definition",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Decision Steps",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Verified Criteria",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Mistakes to Avoid",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "When Product Choice Changes",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Related Product Categories",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Relevant Reviews/Comparisons",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "FAQ",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Sources",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "claim_ids": [
+        "claim-8d938798016245fa503f",
+        "claim-9fa4da0414fc16bdeedf",
+        "claim-85230e4b88c1418f4134",
+        "claim-e23baf605fa595c1a228",
+        "claim-b421f1033ed6d41254f6",
+        "claim-7101560e0a9183c81c61",
+        "claim-68cfbdf7124c4576383b",
+        "claim-82f846a3b22e304887f9",
+        "claim-d4087a6d1c955555af94",
+        "claim-9fd9d6427f84856e18a3"
+      ],
+      "reason": "Scoped evidence only; final prose and publication not generated"
+    },
+    {
+      "module": "Warnings",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "claim_ids": [
+        "claim-8d938798016245fa503f",
+        "claim-9fa4da0414fc16bdeedf",
+        "claim-85230e4b88c1418f4134",
+        "claim-e23baf605fa595c1a228",
+        "claim-b421f1033ed6d41254f6",
+        "claim-7101560e0a9183c81c61",
+        "claim-68cfbdf7124c4576383b",
+        "claim-82f846a3b22e304887f9",
+        "claim-d4087a6d1c955555af94",
+        "claim-9fd9d6427f84856e18a3"
+      ],
+      "reason": "Scoped evidence only; final prose and publication not generated"
+    }
+  ],
+  "next_evidence_needed": [
+    "care_instruction_scope_reviewed",
+    "hardware_inspection_guidance_sourced",
+    "drying_guidance_sourced",
+    "original_library_reconciliation",
+    "Exact model manufacturer care instructions",
+    "Sourced hardware inspection/replacement guidance",
+    "Review of material differences and warning scope",
+    "IMAGE RIGHTS UNRESOLVED: harness-20261030-front-range-30503-355m",
+    "IMAGE RIGHTS UNRESOLVED: harness-20261030-web-master-30104-355m"
+  ],
+  "qa_gates": {
+    "candidate_status_pass": "HOLD",
+    "intent_pass": "PASS",
+    "data_pass": "HOLD",
+    "source_pass": "HOLD",
+    "claim_provenance_pass": "PASS",
+    "unknown_handling_pass": "PASS",
+    "unique_value_pass": "PASS",
+    "duplicate_risk_pass": "HOLD",
+    "internal_graph_pass": "PASS"
+  },
+  "boilerplate_forecast": {
+    "risk": "MEDIUM",
+    "compared_with": [
+      "pilot-20261030-08",
+      "step6-intent-cf4eee299f3fa0da",
+      "step6-intent-4da355cc66ea5c1d",
+      "step6-intent-6085f1a744639c46",
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "duplicate_modules": [
+      "Direct Answer",
+      "Concept Definition",
+      "Decision Steps",
+      "Verified Criteria",
+      "Mistakes to Avoid",
+      "When Product Choice Changes",
+      "Related Product Categories",
+      "Relevant Reviews/Comparisons",
+      "FAQ",
+      "Sources",
+      "Warnings"
+    ],
+    "required_data_specific_modules": [
+      "care-by-material-instruction-matrix"
+    ],
+    "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+  },
+  "handoff": {
+    "content_generation_allowed": false,
+    "editorial_review_required": true,
+    "image_required": false,
+    "affiliate_link_required_for_cta": false,
+    "medical_review_required": false
+  },
+  "audit": {
+    "input_record_ids": [
+      "harness-20261030-front-range-30503-355m",
+      "harness-20261030-web-master-30104-355m",
+      "cmvuz5dhb0006lv485f6k04zb",
+      "cmvuz5dhc0008lv48rlpqyel7",
+      "cmvuz5dhx001elv484p8n1nr1",
+      "cmvuz5dhs0014lv485e76flhv",
+      "cmvuz5dht0016lv48cutup9su",
+      "cmvuz5did001ulv48dt3dk64q",
+      "cmvuz5die001wlv48q14e66od",
+      "cmvuz5dix0032lv48skbs1lnb",
+      "cmvuz5dis002slv485bea6ymz",
+      "cmvuz5diu002ulv484et0tmts"
+    ],
+    "source_ids": [
+      "harness-source-front-json",
+      "harness-source-front-page",
+      "harness-source-web-json",
+      "harness-source-web-page"
+    ],
+    "method_versions": [
+      "manifest-v1",
+      "1.0.0",
+      "1.0.0",
+      "1.0.0"
+    ],
+    "input_hash": "e7a06c38389b3a4870b64545119781f0405c4ae2ee39d9f33e1869085ca4d0d7",
+    "candidate_status": "HOLD_DATA",
+    "warnings": [
+      "DIAGNOSTIC ONLY: candidate HOLD_DATA; not content approval",
+      "Do not claim hands-on testing or a ranked winner",
+      "Do not infer breed fit, comfort, safety or performance from design attributes",
+      "IMAGE RIGHTS UNRESOLVED: harness-20261030-front-range-30503-355m",
+      "AFFILIATE LINK NEEDED: harness-20261030-front-range-30503-355m",
+      "IMAGE RIGHTS UNRESOLVED: harness-20261030-web-master-30104-355m",
+      "AFFILIATE LINK NEEDED: harness-20261030-web-master-30104-355m",
+      "Stored model-specific attributes do not constitute complete guide instructions"
+    ],
+    "manual_overrides": []
+  }
+}

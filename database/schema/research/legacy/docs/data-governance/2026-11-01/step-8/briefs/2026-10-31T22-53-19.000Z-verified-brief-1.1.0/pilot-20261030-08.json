@@ -1,0 +1,1053 @@
+{
+  "page_id": "pilot-20261030-08",
+  "brief_status": "BRIEF_BLOCKED",
+  "page_type": "GUIDE",
+  "query": "how to measure a dog for a harness",
+  "intent": "SIZE_PRODUCT",
+  "title": "How to measure a dog for a harness",
+  "h1": "How to measure a dog for a harness",
+  "quick_answer": "Verified diagnostic inputs: Medium / River Rock Green (355) / New: girth_min = 27 in; Medium / River Rock Green (355) / New: girth_max = 32 in; Medium / River Rock Green (355) / New: between_sizes_instruction = choose larger size; Medium / River Rock Green (355) / New: girth_min = 27 in; Medium / River Rock Green (355) / New: girth_max = 32 in; Medium / River Rock Green (355) / New: between_sizes_instruction = choose smaller size; Verified stored variant girth interval: 27–32 in; not a complete fit assessment; Verified stored variant girth interval: 27–32 in; not a complete fit assessment. Individual fit, performance and a final recommendation remain UNKNOWN. Complete source-reviewed teaching instructions remain unavailable.",
+  "quick_answer_claim_ids": [
+    "claim-1d96dc536241914fd8c5",
+    "claim-9479f15e798f0c52ba87",
+    "claim-c70161a3ff3231fb618f",
+    "claim-c356b191f67b8c12d569",
+    "claim-4e5f9bfec038ef5f1081",
+    "claim-11a510ac034cfc644511",
+    "claim-d50bf502729a155684d9",
+    "claim-1ee9c9b4adc4665dca16"
+  ],
+  "selection_criteria": [],
+  "table_rows": [
+    {
+      "field": "model",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": "Front Range",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": "Web Master",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": "Front Range",
+      "product_b_value": "Web Master",
+      "difference": "VERIFIED_DIFFERENCE",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "variant_title",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": "Medium / River Rock Green (355) / New",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": "Medium / River Rock Green (355) / New",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": "Medium / River Rock Green (355) / New",
+      "product_b_value": "Medium / River Rock Green (355) / New",
+      "difference": "VERIFIED_EQUAL",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "girth_min",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": 27,
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": "in"
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": 27,
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": "in"
+        }
+      ],
+      "product_a_value": 27,
+      "product_b_value": 27,
+      "difference": "VERIFIED_EQUAL",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "girth_max",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": 32,
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": "in"
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": 32,
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": "in"
+        }
+      ],
+      "product_a_value": 32,
+      "product_b_value": 32,
+      "difference": "VERIFIED_EQUAL",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "size_chart_in",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": [
+            [
+              "XXS",
+              13,
+              17
+            ],
+            [
+              "XS",
+              17,
+              22
+            ],
+            [
+              "S",
+              22,
+              27
+            ],
+            [
+              "M",
+              27,
+              32
+            ],
+            [
+              "L/XL",
+              32,
+              42
+            ]
+          ],
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": [
+            [
+              "XXS",
+              13,
+              17
+            ],
+            [
+              "XS",
+              17,
+              22
+            ],
+            [
+              "S",
+              22,
+              27
+            ],
+            [
+              "M",
+              27,
+              32
+            ],
+            [
+              "L/XL",
+              32,
+              42
+            ]
+          ],
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": [
+        [
+          "XXS",
+          13,
+          17
+        ],
+        [
+          "XS",
+          17,
+          22
+        ],
+        [
+          "S",
+          22,
+          27
+        ],
+        [
+          "M",
+          27,
+          32
+        ],
+        [
+          "L/XL",
+          32,
+          42
+        ]
+      ],
+      "product_b_value": [
+        [
+          "XXS",
+          13,
+          17
+        ],
+        [
+          "XS",
+          17,
+          22
+        ],
+        [
+          "S",
+          22,
+          27
+        ],
+        [
+          "M",
+          27,
+          32
+        ],
+        [
+          "L/XL",
+          32,
+          42
+        ]
+      ],
+      "difference": "VERIFIED_EQUAL",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "between_sizes_instruction",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": "choose larger size",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": "choose smaller size",
+          "status": "VERIFIED",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "unit": null
+        }
+      ],
+      "product_a_value": "choose larger size",
+      "product_b_value": "choose smaller size",
+      "difference": "VERIFIED_DIFFERENCE",
+      "decision_relevance": "Configuration or model-specific sizing instruction; not proof of performance or fit",
+      "verification_status": "VERIFIED"
+    },
+    {
+      "field": "measurement_instructions",
+      "cells": [
+        {
+          "product_id": "harness-20261030-front-range-30503-355m",
+          "value": null,
+          "status": "NOT VERIFIED",
+          "source_ids": [],
+          "verified_at": null,
+          "unit": null
+        },
+        {
+          "product_id": "harness-20261030-web-master-30104-355m",
+          "value": null,
+          "status": "NOT VERIFIED",
+          "source_ids": [],
+          "verified_at": null,
+          "unit": null
+        }
+      ],
+      "product_a_value": null,
+      "product_b_value": null,
+      "difference": "NOT VERIFIED",
+      "decision_relevance": "Scoped exact-variant source fact; no inferred superiority",
+      "verification_status": "NOT VERIFIED"
+    }
+  ],
+  "key_differences": [],
+  "who_it_is_for": [],
+  "who_should_avoid": [
+    {
+      "description": "This exact stored variant does not cover girth measurements outside its verified interval. Individual fit within the interval remains unverified.",
+      "claim_ids": [
+        "claim-d50bf502729a155684d9"
+      ],
+      "status": "DERIVED_VARIANT_LIMIT"
+    },
+    {
+      "description": "This exact stored variant does not cover girth measurements outside its verified interval. Individual fit within the interval remains unverified.",
+      "claim_ids": [
+        "claim-1ee9c9b4adc4665dca16"
+      ],
+      "status": "DERIVED_VARIANT_LIMIT"
+    }
+  ],
+  "alternatives": [],
+  "faq": [],
+  "internal_links": [
+    {
+      "target_page_id": "hub:demo-harnesses",
+      "target_status": "EXISTING_DEVELOPMENT_HUB_NOINDEX",
+      "relationship": "PARENT_CONTEXT",
+      "suggested_anchor": "Dog Harnesses",
+      "reason": "Contextual parent identified by existing manifest; no public link emitted",
+      "renderability": "PLANNED_PRIVATE_ONLY"
+    },
+    {
+      "target_page_id": "pilot-20261030-07",
+      "target_status": "HOLD_DATA",
+      "relationship": "NEXT_DECISION",
+      "suggested_anchor": "compare Front Range with Web Master",
+      "reason": "Apply measured size context to the actual two-variant decision",
+      "renderability": "PLANNED_PRIVATE_ONLY"
+    }
+  ],
+  "source_notes": [
+    {
+      "source_id": "harness-source-front-json",
+      "source": "Ruffwear Front Range exact variant catalog",
+      "url": "https://ruffwear.com/products/front-range-everyday-dog-harness.js",
+      "supporting_fields": [
+        "model",
+        "variant_title"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    },
+    {
+      "source_id": "harness-source-front-page",
+      "source": "Ruffwear Front Range current product specifications and sizing",
+      "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+      "supporting_fields": [
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "between_sizes_instruction"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    },
+    {
+      "source_id": "harness-source-web-json",
+      "source": "Ruffwear Web Master exact variant catalog",
+      "url": "https://ruffwear.com/products/web-master-harness.js",
+      "supporting_fields": [
+        "model",
+        "variant_title"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    },
+    {
+      "source_id": "harness-source-web-page",
+      "source": "Ruffwear Web Master current specifications and sizing",
+      "url": "https://ruffwear.com/products/web-master-harness",
+      "supporting_fields": [
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "between_sizes_instruction"
+      ],
+      "source_priority": 1,
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+    }
+  ],
+  "factual_warnings": [
+    "DIAGNOSTIC ONLY: candidate HOLD_DATA; not content approval",
+    "Do not claim hands-on testing or a ranked winner",
+    "Do not infer breed fit, comfort, safety or performance from design attributes",
+    "Stored model-specific attributes do not constitute complete guide instructions"
+  ],
+  "unknown_fields": [
+    {
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "field": "measurement_instructions",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "No verified source-backed value",
+      "decision_critical": false
+    },
+    {
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "field": "measurement_instructions",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "No verified source-backed value",
+      "decision_critical": false
+    },
+    {
+      "product_id": null,
+      "field": "manufacturer_measurement_instructions_reviewed",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "measurement_landmarks_verified",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "between_size_guidance_scoped",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "original_library_reconciliation",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    }
+  ],
+  "claims_allowed": [
+    {
+      "claim_id": "claim-8d938798016245fa503f",
+      "claim": "Medium / River Rock Green (355) / New: model = Front Range",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-json"
+      ],
+      "supporting_fields": [
+        "model"
+      ],
+      "observation_ids": [
+        "cmvuz5dhb0006lv485f6k04zb"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-9fa4da0414fc16bdeedf",
+      "claim": "Medium / River Rock Green (355) / New: variant_title = Medium / River Rock Green (355) / New",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-json"
+      ],
+      "supporting_fields": [
+        "variant_title"
+      ],
+      "observation_ids": [
+        "cmvuz5dhc0008lv48rlpqyel7"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-1d96dc536241914fd8c5",
+      "claim": "Medium / River Rock Green (355) / New: girth_min = 27 in",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "girth_min"
+      ],
+      "observation_ids": [
+        "cmvuz5dhk000mlv48yeleppjn"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-9479f15e798f0c52ba87",
+      "claim": "Medium / River Rock Green (355) / New: girth_max = 32 in",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "girth_max"
+      ],
+      "observation_ids": [
+        "cmvuz5dhl000olv481kxbqcw9"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-9f33c710475bfb1566d8",
+      "claim": "Medium / River Rock Green (355) / New: size_chart_in = [[\"XXS\",13,17],[\"XS\",17,22],[\"S\",22,27],[\"M\",27,32],[\"L/XL\",32,42]]",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "size_chart_in"
+      ],
+      "observation_ids": [
+        "cmvuz5dhz001ilv48fwmhj4xd"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-c70161a3ff3231fb618f",
+      "claim": "Medium / River Rock Green (355) / New: between_sizes_instruction = choose larger size",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "between_sizes_instruction"
+      ],
+      "observation_ids": [
+        "cmvuz5di1001klv48is002n8w"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-7101560e0a9183c81c61",
+      "claim": "Medium / River Rock Green (355) / New: model = Web Master",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-json"
+      ],
+      "supporting_fields": [
+        "model"
+      ],
+      "observation_ids": [
+        "cmvuz5did001ulv48dt3dk64q"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-68cfbdf7124c4576383b",
+      "claim": "Medium / River Rock Green (355) / New: variant_title = Medium / River Rock Green (355) / New",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-json"
+      ],
+      "supporting_fields": [
+        "variant_title"
+      ],
+      "observation_ids": [
+        "cmvuz5die001wlv48q14e66od"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-c356b191f67b8c12d569",
+      "claim": "Medium / River Rock Green (355) / New: girth_min = 27 in",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "girth_min"
+      ],
+      "observation_ids": [
+        "cmvuz5dik002alv48wq3x6204"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-4e5f9bfec038ef5f1081",
+      "claim": "Medium / River Rock Green (355) / New: girth_max = 32 in",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "girth_max"
+      ],
+      "observation_ids": [
+        "cmvuz5dil002clv486n8gikmc"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-06e897d74e93f906c436",
+      "claim": "Medium / River Rock Green (355) / New: size_chart_in = [[\"XXS\",13,17],[\"XS\",17,22],[\"S\",22,27],[\"M\",27,32],[\"L/XL\",32,42]]",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "size_chart_in"
+      ],
+      "observation_ids": [
+        "cmvuz5diz0036lv4878a8zi5t"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-11a510ac034cfc644511",
+      "claim": "Medium / River Rock Green (355) / New: between_sizes_instruction = choose smaller size",
+      "claim_type": "FACT",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "between_sizes_instruction"
+      ],
+      "observation_ids": [
+        "cmvuz5dj00038lv48grifrv6w"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "EXACT_STORED_FIELD"
+    },
+    {
+      "claim_id": "claim-d50bf502729a155684d9",
+      "claim": "Verified stored variant girth interval: 27–32 in; not a complete fit assessment",
+      "claim_type": "DERIVED",
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "supporting_fields": [
+        "girth_min",
+        "girth_max"
+      ],
+      "observation_ids": [
+        "cmvuz5dhk000mlv48yeleppjn",
+        "cmvuz5dhl000olv481kxbqcw9"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "NUMERIC_GIRTH_INTERVAL"
+    },
+    {
+      "claim_id": "claim-1ee9c9b4adc4665dca16",
+      "claim": "Verified stored variant girth interval: 27–32 in; not a complete fit assessment",
+      "claim_type": "DERIVED",
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "supporting_fields": [
+        "girth_min",
+        "girth_max"
+      ],
+      "observation_ids": [
+        "cmvuz5dik002alv48wq3x6204",
+        "cmvuz5dil002clv486n8gikmc"
+      ],
+      "verified_at": "2026-10-30T00:00:00.000Z",
+      "rule": "NUMERIC_GIRTH_INTERVAL"
+    }
+  ],
+  "claims_blocked": [
+    {
+      "claim": "hands-on tested",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "hands_on_test_evidence"
+      ],
+      "required_review_type": "Actual testing evidence and editorial review"
+    },
+    {
+      "claim": "most durable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comparative_durability_testing"
+      ],
+      "required_review_type": "Comparative test methodology review"
+    },
+    {
+      "claim": "safest",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comparative_safety_evidence"
+      ],
+      "required_review_type": "Qualified safety review"
+    },
+    {
+      "claim": "vet recommended",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "named_veterinary_endorsement"
+      ],
+      "required_review_type": "Named qualified veterinary review"
+    },
+    {
+      "claim": "prevents injury",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "injury_prevention_evidence"
+      ],
+      "required_review_type": "Qualified medical/safety review"
+    },
+    {
+      "claim": "best overall",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "approved_overall_ranking_method"
+      ],
+      "required_review_type": "Reviewed explicit overall framework"
+    },
+    {
+      "claim": "comfortable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comfort_testing_evidence"
+      ],
+      "required_review_type": "Source-backed scoped comfort evaluation"
+    },
+    {
+      "claim": "escape-proof",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "escape_resistance_evidence"
+      ],
+      "required_review_type": "Qualified design and evidence review"
+    },
+    {
+      "claim": "indestructible",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "destructive_testing_evidence"
+      ],
+      "required_review_type": "Source-backed durability review"
+    },
+    {
+      "claim": "waterproof",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "waterproof_performance_evidence"
+      ],
+      "required_review_type": "Scoped technical verification"
+    },
+    {
+      "claim": "machine washable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "machine_wash_instructions"
+      ],
+      "required_review_type": "Exact manufacturer care-instruction verification"
+    }
+  ],
+  "evidence_summary": {
+    "verified_fields": 12,
+    "unknown_fields": 6,
+    "conflicts": 0,
+    "last_verified": "2026-10-30T00:00:00.000Z",
+    "decision_critical_fields_missing": [
+      "manufacturer_measurement_instructions_reviewed",
+      "measurement_landmarks_verified",
+      "between_size_guidance_scoped",
+      "original_library_reconciliation"
+    ]
+  },
+  "schema_version": "brief-v1",
+  "generator_version": "verified-brief-1.1.0",
+  "generated_at": "2026-10-31T22:53:19.000Z",
+  "method_version": "manifest-v1 / buyer-pair-1.0.0 / brief-policy-1.0.0",
+  "template_family": "GUIDE_TEMPLATE",
+  "diagnostic": true,
+  "best_for_readiness": null,
+  "selection_criteria_status": "NOT_APPLICABLE",
+  "unique_value_modules": [
+    {
+      "module_id": "measurement-to-variant-checklist",
+      "purpose": "Chest measurement location, explicit units and chart interpretation with boundary uncertainty; no breed-fit inference",
+      "input_fields": [
+        "manufacturer_measurement_instructions_reviewed",
+        "measurement_landmarks_verified",
+        "between_size_guidance_scoped",
+        "size_chart_in"
+      ],
+      "verified_inputs": [
+        "size_chart_in"
+      ],
+      "missing_inputs": [
+        "manufacturer_measurement_instructions_reviewed",
+        "measurement_landmarks_verified",
+        "between_size_guidance_scoped"
+      ],
+      "status": "AVAILABLE_DIAGNOSTIC"
+    }
+  ],
+  "module_plan": [
+    {
+      "module": "Direct Answer",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Concept Definition",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Decision Steps",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Verified Criteria",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Mistakes to Avoid",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "When Product Choice Changes",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Related Product Categories",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Relevant Reviews/Comparisons",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "FAQ",
+      "status": "BLOCKED",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Sources",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "claim_ids": [
+        "claim-8d938798016245fa503f",
+        "claim-9fa4da0414fc16bdeedf",
+        "claim-1d96dc536241914fd8c5",
+        "claim-9479f15e798f0c52ba87",
+        "claim-9f33c710475bfb1566d8",
+        "claim-c70161a3ff3231fb618f",
+        "claim-7101560e0a9183c81c61",
+        "claim-68cfbdf7124c4576383b",
+        "claim-c356b191f67b8c12d569",
+        "claim-4e5f9bfec038ef5f1081",
+        "claim-06e897d74e93f906c436",
+        "claim-11a510ac034cfc644511",
+        "claim-d50bf502729a155684d9",
+        "claim-1ee9c9b4adc4665dca16"
+      ],
+      "reason": "Scoped evidence only; final prose and publication not generated"
+    },
+    {
+      "module": "Warnings",
+      "status": "AVAILABLE_DIAGNOSTIC",
+      "claim_ids": [
+        "claim-8d938798016245fa503f",
+        "claim-9fa4da0414fc16bdeedf",
+        "claim-1d96dc536241914fd8c5",
+        "claim-9479f15e798f0c52ba87",
+        "claim-9f33c710475bfb1566d8",
+        "claim-c70161a3ff3231fb618f",
+        "claim-7101560e0a9183c81c61",
+        "claim-68cfbdf7124c4576383b",
+        "claim-c356b191f67b8c12d569",
+        "claim-4e5f9bfec038ef5f1081",
+        "claim-06e897d74e93f906c436",
+        "claim-11a510ac034cfc644511",
+        "claim-d50bf502729a155684d9",
+        "claim-1ee9c9b4adc4665dca16"
+      ],
+      "reason": "Scoped evidence only; final prose and publication not generated"
+    }
+  ],
+  "next_evidence_needed": [
+    "manufacturer_measurement_instructions_reviewed",
+    "measurement_landmarks_verified",
+    "between_size_guidance_scoped",
+    "original_library_reconciliation",
+    "Authoritative measurement instructions with actual measurement location",
+    "Model-specific chart and between-size instructions",
+    "Editor review of units/boundaries and explanation"
+  ],
+  "qa_gates": {
+    "candidate_status_pass": "HOLD",
+    "intent_pass": "PASS",
+    "data_pass": "HOLD",
+    "source_pass": "HOLD",
+    "claim_provenance_pass": "PASS",
+    "unknown_handling_pass": "PASS",
+    "unique_value_pass": "PASS",
+    "duplicate_risk_pass": "HOLD",
+    "internal_graph_pass": "PASS"
+  },
+  "boilerplate_forecast": {
+    "risk": "MEDIUM",
+    "compared_with": [
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "step6-intent-4da355cc66ea5c1d",
+      "step6-intent-6085f1a744639c46",
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "duplicate_modules": [
+      "Direct Answer",
+      "Concept Definition",
+      "Decision Steps",
+      "Verified Criteria",
+      "Mistakes to Avoid",
+      "When Product Choice Changes",
+      "Related Product Categories",
+      "Relevant Reviews/Comparisons",
+      "FAQ",
+      "Sources",
+      "Warnings"
+    ],
+    "required_data_specific_modules": [
+      "measurement-to-variant-checklist"
+    ],
+    "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+  },
+  "handoff": {
+    "content_generation_allowed": false,
+    "editorial_review_required": true,
+    "image_required": false,
+    "affiliate_link_required_for_cta": false,
+    "medical_review_required": false
+  },
+  "audit": {
+    "input_record_ids": [
+      "pilot-20261030-08",
+      "harness-20261030-front-range-30503-355m",
+      "harness-20261030-web-master-30104-355m",
+      "cmvuz5dhb0006lv485f6k04zb",
+      "cmvuz5dhc0008lv48rlpqyel7",
+      "cmvuz5dhk000mlv48yeleppjn",
+      "cmvuz5dhl000olv481kxbqcw9",
+      "cmvuz5dhz001ilv48fwmhj4xd",
+      "cmvuz5di1001klv48is002n8w",
+      "cmvuz5did001ulv48dt3dk64q",
+      "cmvuz5die001wlv48q14e66od",
+      "cmvuz5dik002alv48wq3x6204",
+      "cmvuz5dil002clv486n8gikmc",
+      "cmvuz5diz0036lv4878a8zi5t",
+      "cmvuz5dj00038lv48grifrv6w",
+      "rel7-competitor-9ec29d671bd25334",
+      "rel7-alternative-9ec29d671bd25334",
+      "core5-front-attachment@1.0.0",
+      "core5-pulling-requirements@1.0.0",
+      "core5-variant-girth@1.0.0"
+    ],
+    "source_ids": [
+      "harness-source-front-json",
+      "harness-source-front-page",
+      "harness-source-web-json",
+      "harness-source-web-page"
+    ],
+    "method_versions": [
+      "manifest-v1",
+      "core5-front-attachment@1.0.0@1.0.0",
+      "core5-pulling-requirements@1.0.0@1.0.0",
+      "core5-variant-girth@1.0.0@1.0.0"
+    ],
+    "input_hash": "e0daf489a8e211f82e35d101d4562ef5db938d3c345a47efd2bcb19fb84a8d0c",
+    "candidate_status": "HOLD_DATA",
+    "warnings": [
+      "DIAGNOSTIC ONLY: candidate HOLD_DATA; not content approval",
+      "Do not claim hands-on testing or a ranked winner",
+      "Do not infer breed fit, comfort, safety or performance from design attributes",
+      "Stored model-specific attributes do not constitute complete guide instructions"
+    ],
+    "manual_overrides": []
+  }
+}

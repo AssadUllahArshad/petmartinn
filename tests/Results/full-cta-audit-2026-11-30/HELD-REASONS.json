@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Catit Cabrio Carrier",
+    "id": "master-product-catit-cabrio-carrier",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-catit-pixi-mio",
+        "name": "Catit PIXI Mio"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-cabrio-carrier"
+  },
+  {
+    "name": "Catit Creamy Bisque North America",
+    "id": "master-product-catit-creamy-bisque-north-america",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-catit-creamy-broth-north-america",
+        "name": "Catit Creamy Broth North America"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-creamy-bisque-north-america"
+  },
+  {
+    "name": "Catit Creamy Broth North America",
+    "id": "master-product-catit-creamy-broth-north-america",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-catit-creamy-bisque-north-america",
+        "name": "Catit Creamy Bisque North America"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-creamy-broth-north-america"
+  },
+  {
+    "name": "Catit Fluffy Bed",
+    "id": "master-product-catit-fluffy-bed",
+    "reasons": [
+      "URL text names a different brand; confirm the exact product"
+    ],
+    "sharedAsinWith": [],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-fluffy-bed"
+  },
+  {
+    "name": "Catit PIXI Mio",
+    "id": "master-product-catit-pixi-mio",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-catit-cabrio-carrier",
+        "name": "Catit Cabrio Carrier"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-pixi-mio"
+  },
+  {
+    "name": "Catit Vesper Minou",
+    "id": "master-product-catit-vesper-minou",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-catit-vesper-treehouse",
+        "name": "Catit Vesper Treehouse"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-vesper-minou"
+  },
+  {
+    "name": "Catit Vesper Treehouse",
+    "id": "master-product-catit-vesper-treehouse",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-catit-vesper-minou",
+        "name": "Catit Vesper Minou"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-vesper-treehouse"
+  },
+  {
+    "name": "Muttluks Original All-Weather Muttluks",
+    "id": "phase3b-product-all-weather",
+    "reasons": [
+      "Amazon destination is not an exact product or supported short link"
+    ],
+    "sharedAsinWith": [],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=phase3b-product-all-weather"
+  },
+  {
+    "name": "PureBites Freeze Dried Chicken Breast Cat Treats",
+    "id": "phase2-product-purebites-chicken-cat",
+    "reasons": [
+      "Amazon destination is not an exact product or supported short link"
+    ],
+    "sharedAsinWith": [],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=phase2-product-purebites-chicken-cat"
+  },
+  {
+    "name": "Ruffwear Dirtbag Dog Car Seat Cover",
+    "id": "master-product-ruffwear-dirtbag-dog-car-seat-cover",
+    "reasons": [
+      "URL text names a different brand; confirm the exact product"
+    ],
+    "sharedAsinWith": [],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-ruffwear-dirtbag-dog-car-seat-cover"
+  },
+  {
+    "name": "Ruffwear Kibble Kaddie Dog Food Carrier",
+    "id": "master-product-ruffwear-kibble-kaddie-dog-food-carrier",
+    "reasons": [
+      "URL text names a different brand; confirm the exact product"
+    ],
+    "sharedAsinWith": [],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-ruffwear-kibble-kaddie-dog-food-carrier"
+  },
+  {
+    "name": "Ruffwear Switchbak\u2122 Multi-Function Dog Leash",
+    "id": "walking-b2-product-switch-leash",
+    "reasons": [
+      "Amazon destination is not an exact product or supported short link"
+    ],
+    "sharedAsinWith": [],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=walking-b2-product-switch-leash"
+  },
+  {
+    "name": "Web Master\u2122 Dog Harness with Handle \u2014 Medium, River Rock Green, New",
+    "id": "harness-20261030-web-master-30104-355m",
+    "reasons": [
+      "URL text names a different brand; confirm the exact product"
+    ],
+    "sharedAsinWith": [],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=harness-20261030-web-master-30104-355m"
+  },
+  {
+    "name": "Zuke\u2019s Mini Naturals Chicken Recipe",
+    "id": "master-product-zuke-s-mini-naturals-chicken-recipe",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-zuke-s-mini-naturals-salmon-recipe",
+        "name": "Zuke\u2019s Mini Naturals Salmon Recipe"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-zuke-s-mini-naturals-chicken-recipe"
+  },
+  {
+    "name": "Zuke\u2019s Mini Naturals Salmon Recipe",
+    "id": "master-product-zuke-s-mini-naturals-salmon-recipe",
+    "reasons": [
+      "ASIN is shared by different catalog products; confirm model and variant"
+    ],
+    "sharedAsinWith": [
+      {
+        "id": "master-product-zuke-s-mini-naturals-chicken-recipe",
+        "name": "Zuke\u2019s Mini Naturals Chicken Recipe"
+      }
+    ],
+    "adminUrl": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-zuke-s-mini-naturals-salmon-recipe"
+  }
+]

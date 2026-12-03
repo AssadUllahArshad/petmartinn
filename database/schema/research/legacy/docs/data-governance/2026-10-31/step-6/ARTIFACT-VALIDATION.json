@@ -1,0 +1,115 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-10-31T15:18:16.367Z",
+  "candidate_ids_unique": 10,
+  "canonical_owners_unique": 10,
+  "provisional_slugs_unique": 10,
+  "pilot_groups_preserved": 6,
+  "expansion_within_maximum": 4,
+  "edges": 25,
+  "inbound_coverage": "10/10",
+  "orphans": 0,
+  "csv_json_full_field_equivalence": true,
+  "source_hashes_preserved": true,
+  "all_candidates_hold_data": true,
+  "eligible_for_brief": 0,
+  "public_consumers": [],
+  "required_outputs": 9,
+  "relative_report_links_checked": 20,
+  "artifact_hashes": [
+    {
+      "file": "COMPARISON-INPUTS.json",
+      "sha256": "8382b6b63944a54cc1d99b33943ec49c92db406174e855b422257da8ab308db8"
+    },
+    {
+      "file": "CSV-VALIDATION.json",
+      "sha256": "c290ca145b89fd16ad1cbacc63f98967ee3c2e0b3814efa2b86898b14bb25be3"
+    },
+    {
+      "file": "DUPLICATION.json",
+      "sha256": "343d09ba0aadde662b62b802cdb46c065b02a0cdf44f95e63127ad516a4ef991"
+    },
+    {
+      "file": "EXECUTED-CHECKS.json",
+      "sha256": "58ffab0e03bfdb6f864d6f27ca243141a98efbeef56bd99d056b8243d7aa2cc9"
+    },
+    {
+      "file": "EXISTING-CORPUS.json",
+      "sha256": "7b8f661b731d37dfabd97c2517102571dc6768de5f13d0890454085bba37f560"
+    },
+    {
+      "file": "EXPANSION-REVIEW.json",
+      "sha256": "68568527a7c5150a7cde78ef4129a8eeb72992954f522dadbc8a24748808400f"
+    },
+    {
+      "file": "FACT-INPUTS.json",
+      "sha256": "f72253c1404cb0475890a9867bd9c4a4dd1960f4456bbcbf08cc930d981901f1"
+    },
+    {
+      "file": "HUB-AUDIT.json",
+      "sha256": "da3a429db6ab110900e1301fd6aa511bae0bcb24eff0441db39e3247ac2a7495"
+    },
+    {
+      "file": "LINK-EDGES.json",
+      "sha256": "bab031aff569897ae74a83f3ae5b8824bfcc63a61ece722049be34911119426b"
+    },
+    {
+      "file": "PRESERVATION.json",
+      "sha256": "41b71539644ba4237891058e7da988465700f7b0c3142b7f9e9dbc80519a388a"
+    },
+    {
+      "file": "PRODUCT-PAGE-MAP.json",
+      "sha256": "3950bc6e157bf339d5881d2947d9d74da8117e08aa62105bceb39f0ba38ba104"
+    },
+    {
+      "file": "RUN.json",
+      "sha256": "bf4b53c4cfe636579cd51f76f9c8090d79e7bb583f1522d10d630a9cb3913271"
+    },
+    {
+      "file": "SOURCE-HASHES.json",
+      "sha256": "9d971b85a9f6c766bac3e0b749d389d266532aed140fec9e7f446b2af34f4955"
+    },
+    {
+      "file": "SUMMARY.json",
+      "sha256": "de7770ab6a20db7da53ccd934a371ffd9c0e4a632b030ebbe1dbc4418a021791"
+    }
+  ],
+  "report_hashes": [
+    {
+      "file": "STEP-6-PAGE-MANIFEST.csv",
+      "sha256": "065e899decf3575f569ca27db3104935d22053422c9d018758ef5f04e761c8bb"
+    },
+    {
+      "file": "STEP-6-PAGE-MANIFEST.json",
+      "sha256": "6d4f1335a3cef7c46157ecb301f96bb65f659f4765ca73b9cb81ec8a34188b68"
+    },
+    {
+      "file": "STEP-6-DECISION-GRAPH.md",
+      "sha256": "f12c0044b2419663cb5acc8af3a1b415ad65d798a38fde5c895c7cf4d6395c70"
+    },
+    {
+      "file": "STEP-6-PAGE-ELIGIBILITY.md",
+      "sha256": "3729e4043d4432478b7ea14f7fc33219734f62c60b855683a81c6e7cbe496241"
+    },
+    {
+      "file": "STEP-6-PILOT-MANIFEST.md",
+      "sha256": "2fc21be20b520ee62addf5f08a329431cc369d856435ad20e21df1769e44bdf6"
+    },
+    {
+      "file": "STEP-6-EXPANSION-CANDIDATES.md",
+      "sha256": "286825ad575754548dfbe4488d6293e5a27070c123a86cf4bbe813ca1fcc0dc4"
+    },
+    {
+      "file": "STEP-6-DUPLICATION-RECONCILIATION.md",
+      "sha256": "92557bbdbf16e3cbf8547c726453e797fd015b81005ecd11b2346eee16ea3bbc"
+    },
+    {
+      "file": "STEP-6-INTERNAL-LINK-GRAPH.md",
+      "sha256": "e947dd1b950eb6dd0f598b43dd3d10cc8ad2a4fd20cd83eda9c4040a0f2235a1"
+    },
+    {
+      "file": "STEP-6-VALIDATION.md",
+      "sha256": "c26c548559b5d95ec865034607258a5b623f64fa9abda8f26363a4f165eb32e6"
+    }
+  ]
+}

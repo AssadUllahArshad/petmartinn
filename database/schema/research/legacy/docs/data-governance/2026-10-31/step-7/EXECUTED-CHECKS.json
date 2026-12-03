@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-10-31T16:20:21.169Z",
+  "scope": "Existing isolated localhost:55433 validation database; unavailable original production database was not recovered or mutated",
+  "commands": [
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "status": "PASS",
+      "log_sha256": "c9565f06c1497347321221846589449884a560affae00560385eff29a5e85d17",
+      "passed": 138
+    },
+    {
+      "command": "npm run test:db",
+      "status": "PASS",
+      "log_sha256": "9422bcf1759b3ff7f9edc8ced26e6fbed599fe8018f287ff4fa99aa3a1e14a93",
+      "passed": 27
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "log_sha256": "a68f792a89517bcde111f664e454c40022074cd531f2cad232d53ae47f93de1c"
+    }
+  ],
+  "csv": "PASS: 50 rows × 23 columns",
+  "archive_hash": "PASS",
+  "reproducibility": "PASS: current canonical inputs rebuild identical immutable run",
+  "actual_demos_rejected": 8,
+  "preservation": "PASS",
+  "public_consumers": [],
+  "publication": false,
+  "deployment": false,
+  "step8_started": false
+}

@@ -1,0 +1,194 @@
+{
+  "date": "2026-10-30",
+  "summary": {
+    "date": "2026-10-30",
+    "pagesEvaluated": 3,
+    "indexReady": 0,
+    "editorialReview": 3,
+    "blockedBySource": 0,
+    "blockedByImage": 3,
+    "blockerCountsOverlapPrimaryDecision": true,
+    "merged": 0,
+    "doNotCreate": 0,
+    "verifiedExactVariants": 2,
+    "affiliateLinksNeededInSelectedBatch": 2,
+    "existingFiveProductDestinationBacklogRemaining": 5,
+    "productionIntegrationBlockers": 3,
+    "productionIntegrationStatus": "PRODUCTION INTEGRATION PENDING",
+    "originalDatabaseTouched": false,
+    "published": 0,
+    "deployed": false
+  },
+  "pages": [
+    {
+      "id": "harness-draft-20261030-05",
+      "manifestId": "pilot-20261030-05",
+      "path": "/reviews/ruffwear-front-range-harness",
+      "keyword": "ruffwear front range harness review",
+      "intent": "Commercial investigation: single-model editorial review",
+      "finalDecision": "EDITORIAL REVIEW",
+      "publicLaunchState": "BLOCKED - IMAGE",
+      "imageStatus": "IMAGE REQUIRED",
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "gates": {
+        "factual_pass": "PENDING HUMAN SIGNOFF - first-party fields checked; unknown/testing claims omitted",
+        "duplicate_pass": "PENDING - no duplicate type/slug in isolated Content; full original-library check pending",
+        "value_pass": "PASS IN DRAFT - normalized exact-variant comparison and original conditional decision analysis",
+        "intent_pass": "PENDING TARGET-MARKET REVIEW - actual tool samples support separate jobs; provider locale not exposed",
+        "source_pass": "PASS FOR ASSERTED DESIGN FACTS - named current first-party sources; unknowns excluded",
+        "freshness_pass": "PASS AT 2026-10-30 - source check dated; no price/rating/stock offer asserted",
+        "comparison_pass": "PASS FOR DOCUMENTED DESIGN COMPARISON - no overall performance winner",
+        "schema_pass": "PENDING RELEASE AUDIT - Article/BreadcrumbList planned, no fabricated offers/ratings; named author absent"
+      },
+      "approvalAuditCreated": false,
+      "formalIndexReady": false,
+      "runtimeBlockers": [
+        "Production review must be ready to publish before indexing",
+        "All eight evidence-backed page eligibility gates must pass",
+        "Link a substantive published authored article",
+        "All declared products must be published, real and referenced by this article",
+        "Not enough real published products for this page family",
+        "Publish a qualified parent before indexing the child",
+        "A current named quality audit must pass every required gate"
+      ],
+      "valueSources": [
+        "COMPARATIVE",
+        "ORIGINAL",
+        "SELECTION"
+      ],
+      "sourceIds": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json",
+        "harness-source-guarantee",
+        "harness-source-rights",
+        "harness-source-front-adjust"
+      ],
+      "productsIncluded": [
+        "30503-355M",
+        "30104-355M"
+      ],
+      "productsExcluded": [
+        "Ruffwear Flagline - exact page variant not verified",
+        "Ruffwear Hi & Light - exact page variant not verified",
+        "Kurgo Enhanced Strength Tru-Fit - car restraint use case; not interchangeable with walking designs"
+      ],
+      "authorAssignment": "REQUIRED",
+      "distinctJob": "Single-model suitability and limits"
+    },
+    {
+      "id": "harness-draft-20261030-06",
+      "manifestId": "pilot-20261030-06",
+      "path": "/reviews/ruffwear-web-master-harness",
+      "keyword": "ruffwear web master harness review",
+      "intent": "Commercial investigation: single-model editorial review",
+      "finalDecision": "EDITORIAL REVIEW",
+      "publicLaunchState": "BLOCKED - IMAGE",
+      "imageStatus": "IMAGE REQUIRED",
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "gates": {
+        "factual_pass": "PENDING HUMAN SIGNOFF - first-party fields checked; unknown/testing claims omitted",
+        "duplicate_pass": "PENDING - no duplicate type/slug in isolated Content; full original-library check pending",
+        "value_pass": "PASS IN DRAFT - normalized exact-variant comparison and original conditional decision analysis",
+        "intent_pass": "PENDING TARGET-MARKET REVIEW - actual tool samples support separate jobs; provider locale not exposed",
+        "source_pass": "PASS FOR ASSERTED DESIGN FACTS - named current first-party sources; unknowns excluded",
+        "freshness_pass": "PASS AT 2026-10-30 - source check dated; no price/rating/stock offer asserted",
+        "comparison_pass": "PASS FOR DOCUMENTED DESIGN COMPARISON - no overall performance winner",
+        "schema_pass": "PENDING RELEASE AUDIT - Article/BreadcrumbList planned, no fabricated offers/ratings; named author absent"
+      },
+      "approvalAuditCreated": false,
+      "formalIndexReady": false,
+      "runtimeBlockers": [
+        "Production review must be ready to publish before indexing",
+        "All eight evidence-backed page eligibility gates must pass",
+        "Link a substantive published authored article",
+        "All declared products must be published, real and referenced by this article",
+        "Not enough real published products for this page family",
+        "Publish a qualified parent before indexing the child",
+        "A current named quality audit must pass every required gate"
+      ],
+      "valueSources": [
+        "COMPARATIVE",
+        "ORIGINAL",
+        "SELECTION"
+      ],
+      "sourceIds": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json",
+        "harness-source-guarantee",
+        "harness-source-rights"
+      ],
+      "productsIncluded": [
+        "30104-355M",
+        "30503-355M"
+      ],
+      "productsExcluded": [
+        "Ruffwear Flagline - exact page variant not verified",
+        "Ruffwear Hi & Light - exact page variant not verified",
+        "Kurgo Enhanced Strength Tru-Fit - car restraint use case; not interchangeable with walking designs"
+      ],
+      "authorAssignment": "REQUIRED",
+      "distinctJob": "Single-model suitability and limits"
+    },
+    {
+      "id": "harness-draft-20261030-07",
+      "manifestId": "pilot-20261030-07",
+      "path": "/compare/ruffwear-front-range-vs-web-master",
+      "keyword": "ruffwear front range vs web master",
+      "intent": "Commercial investigation: named two-model choice",
+      "finalDecision": "EDITORIAL REVIEW",
+      "publicLaunchState": "BLOCKED - IMAGE",
+      "imageStatus": "IMAGE REQUIRED",
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "gates": {
+        "factual_pass": "PENDING HUMAN SIGNOFF - first-party fields checked; unknown/testing claims omitted",
+        "duplicate_pass": "PENDING - no duplicate type/slug in isolated Content; full original-library check pending",
+        "value_pass": "PASS IN DRAFT - normalized exact-variant comparison and original conditional decision analysis",
+        "intent_pass": "PENDING TARGET-MARKET REVIEW - actual tool samples support separate jobs; provider locale not exposed",
+        "source_pass": "PASS FOR ASSERTED DESIGN FACTS - named current first-party sources; unknowns excluded",
+        "freshness_pass": "PASS AT 2026-10-30 - source check dated; no price/rating/stock offer asserted",
+        "comparison_pass": "PASS FOR DOCUMENTED DESIGN COMPARISON - no overall performance winner",
+        "schema_pass": "PENDING RELEASE AUDIT - Article/BreadcrumbList planned, no fabricated offers/ratings; named author absent"
+      },
+      "approvalAuditCreated": false,
+      "formalIndexReady": false,
+      "runtimeBlockers": [
+        "Production review must be ready to publish before indexing",
+        "All eight evidence-backed page eligibility gates must pass",
+        "Link a substantive published authored article",
+        "All declared products must be published, real and referenced by this article",
+        "Not enough real published products for this page family",
+        "Publish a qualified parent before indexing the child",
+        "A current named quality audit must pass every required gate"
+      ],
+      "valueSources": [
+        "COMPARATIVE",
+        "ORIGINAL",
+        "SELECTION"
+      ],
+      "sourceIds": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json",
+        "harness-source-guarantee",
+        "harness-source-rights",
+        "harness-source-front-adjust"
+      ],
+      "productsIncluded": [
+        "30503-355M",
+        "30104-355M"
+      ],
+      "productsExcluded": [
+        "Ruffwear Flagline - exact page variant not verified",
+        "Ruffwear Hi & Light - exact page variant not verified",
+        "Kurgo Enhanced Strength Tru-Fit - car restraint use case; not interchangeable with walking designs"
+      ],
+      "authorAssignment": "REQUIRED",
+      "distinctJob": "Choose between two named current designs; conditional answer"
+    }
+  ]
+}

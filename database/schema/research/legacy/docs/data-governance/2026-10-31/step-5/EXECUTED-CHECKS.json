@@ -1,0 +1,32 @@
+{
+  "recorded_at": "2026-10-31T14:59:34.368Z",
+  "scope": "Existing isolated localhost:55433 validation database; loopback-only production smoke server localhost:3015 stopped after checks",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "status": "PASS",
+      "log_sha256": "abd49e72e671bb6a80551e2f53e421f7bec1237351a43f945deb3f163f65c315",
+      "unit_passed": 122
+    },
+    {
+      "command": "npm run test:db",
+      "status": "PASS",
+      "log_sha256": "81baab1419429accd5356780c958c4efaf391cd84810502e3e0f6ed86325e7bf",
+      "database_passed": 23
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "log_sha256": "cbcd36b0107fd9f7e2a767a4c2223f1a164f44839f6d3594ead8bba96323c498"
+    }
+  ],
+  "admin_smoke_passed": 10,
+  "preservation": "PASS",
+  "original_database_available": false,
+  "remote_deployment": false
+}

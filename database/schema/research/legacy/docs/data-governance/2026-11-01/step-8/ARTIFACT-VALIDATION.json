@@ -1,0 +1,147 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-10-31T22:55:48.153Z",
+  "manifest_candidates": 10,
+  "pilot_records": 6,
+  "strict_brief_contracts": 10,
+  "all_briefs_blocked": true,
+  "content_generation_allowed": 0,
+  "allowed_claim_instances": 160,
+  "blocked_claim_instances": 110,
+  "unknown_fields": 72,
+  "null_unverified_cells": 28,
+  "planned_links_only": 25,
+  "best_for_rankings": 0,
+  "demo_products": 0,
+  "public_consumers": [],
+  "generator_source_hashes_verified": 4,
+  "current_immutable_hash_matches": true,
+  "current_per_page_files": 10,
+  "retained_history_runs": 4,
+  "required_reports": 9,
+  "relative_report_links_checked": 20,
+  "artifact_hashes": [
+    {
+      "file": "EXECUTED-CHECKS.json",
+      "sha256": "38958a83b24967f198a05fac6f77e9c3cd90667bdaa536f700d6d01fadc6a940"
+    },
+    {
+      "file": "INPUTS.json",
+      "sha256": "e3b8db9f2040838d5f847e93c0ca7029712ac47dde12aeaee860418e5d47d543"
+    },
+    {
+      "file": "PRESERVATION.json",
+      "sha256": "bd9b10a0f8abcea15ad8ff3c0c2b8d091da09e51a2c1844dc0d7624a3b165816"
+    },
+    {
+      "file": "QA.json",
+      "sha256": "22cc90b187942ee56e0c487318ab6f9ddd4d68246876ddd58e05af15ed16a6b1"
+    },
+    {
+      "file": "RUN.json",
+      "sha256": "446c07cf1cab30f75cf1a0227d1ae8e588202214db1e41a5cb7ef77bfb2152fc"
+    },
+    {
+      "file": "SUMMARY.json",
+      "sha256": "fa77d6b3d46d7ce610e76968af25844c2d0cec3abd8424312e3dfded9bef55a4"
+    }
+  ],
+  "report_hashes": [
+    {
+      "file": "STEP-8-BRIEF-CONTRACT.md",
+      "sha256": "ab8b18d0f4b4afa7d1f6846a8ead217d574b58ea3649e2f8c9c45d8c12a390e8"
+    },
+    {
+      "file": "STEP-8-BRIEF-GENERATOR.md",
+      "sha256": "174d02abe0290fac2943b986676b1ac97b58bce8aad7f14b7d2944af96dd4602"
+    },
+    {
+      "file": "STEP-8-CLAIM-PROVENANCE.md",
+      "sha256": "3cac8b3ca4e290b09742f5bc65924ecf64a1ffca28a808f936d1943a71e20d94"
+    },
+    {
+      "file": "STEP-8-UNKNOWN-DATA-RULES.md",
+      "sha256": "00d8ea26581f0f68a330bf792f71462f664f58529c4eb686bfc37092e34377de"
+    },
+    {
+      "file": "STEP-8-P0-DIAGNOSTIC-BRIEFS.md",
+      "sha256": "f62a23a4e349017604728c58487bb4d5ce52ed94e15d5278c4e84f8803a76a6b"
+    },
+    {
+      "file": "STEP-8-BRIEF-QUALITY-AUDIT.md",
+      "sha256": "6ad8c66eff14dd567c433079f43fdf36fd861c420c44a35b2124f002e134cb38"
+    },
+    {
+      "file": "STEP-8-BRIEF-STATUS-SUMMARY.md",
+      "sha256": "720e2a0e490851b4adbb432e22382e332d0fafc63e93df48174993669189e257"
+    },
+    {
+      "file": "STEP-8-BRIEFS.json",
+      "sha256": "c35a80b98b1984711401b9b2d87e94b6d3bc7df4e6c2fd11802c1662ece10c44"
+    },
+    {
+      "file": "STEP-8-VALIDATION.md",
+      "sha256": "11bc075a5bf73dbc71d0d9fc4bb62ccf1524625ac5610cd21f8889ea5ca88e53"
+    }
+  ],
+  "per_page_hashes": [
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-05.json",
+      "sha256": "4b11cbfa294b53a02c6deb04be53758f704c4061b0b054111b3ba9f955cfbde8"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-06.json",
+      "sha256": "3b4a99b3c276b8d089f5a785cdb7cb6b78ceb431a41bc91182cce7aeb806481e"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-07.json",
+      "sha256": "18a620ce5276e71c34a41c041b578555d0ee61d0f18780d65185a40838a1131f"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-08.json",
+      "sha256": "23908eda9ae44d88373842868ee839e0bd7c1e9f70e49c4762e663afeb736c88"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-6c120cf27450f495.json",
+      "sha256": "5a14534fa9a6495b793180771a9030a5d3b2c03bc51218dc92e86ce6d1f5f29c"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-cf4eee299f3fa0da.json",
+      "sha256": "5017e724eea3ae2725b5fb2243e5dffe1dee4135304e0e8fab7fef71f8f2e475"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-03.json",
+      "sha256": "4eaadedbf578387673d268c185e4069bd17907b006a5af2f3a952d591ad60396"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-4da355cc66ea5c1d.json",
+      "sha256": "0f6b0a2366e9527ac9a1cdb8975683db5e7d0a9bc9aeba1a56023a55000ebb5a"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-6085f1a744639c46.json",
+      "sha256": "11b0098675de947d4733ef81373c7ff47206e43d3504981306ee8d1b482129c1"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-6bdcc04808d5c3cf.json",
+      "sha256": "8e89fc1c2193fb60cd7a671479763029a8e879a7cf30b76fa5feb7c2088d5e76"
+    }
+  ],
+  "history_hashes": [
+    {
+      "file": "history/2026-10-31T22-48-15.967Z-v1.0.0.json",
+      "sha256": "8c78152081dc4528d80c4e1eb1acd39751df23e93b11c4b8473181df8c71ffd0"
+    },
+    {
+      "file": "history/2026-10-31T22-49-23.000Z-v1.0.0.json",
+      "sha256": "c51861591a8b930b8722bbcccd529b5701cdddc0ea4452aae2d570121be310fc"
+    },
+    {
+      "file": "history/2026-10-31T22-51-08.000Z-v1.0.0.json",
+      "sha256": "30410310c1f6224bb30a9a064d976894a88ec1910bae0ccfe7b3f3a7c8183cd5"
+    },
+    {
+      "file": "history/2026-10-31T22-53-19.000Z-verified-brief-1.1.0.json",
+      "sha256": "100ac33d16a048c507d7774d98731f9f17ce643c67eb0d6f2961b318125c1ac0"
+    }
+  ]
+}

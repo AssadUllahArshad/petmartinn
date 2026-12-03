@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "width": 375,
+      "visible": true,
+      "untruncated": true,
+      "font_px": 16,
+      "disclosure_before_cta": true,
+      "horizontal_overflow": false,
+      "text": "View at Merchant",
+      "rel": "sponsored nofollow noopener",
+      "keyboard_focus": true,
+      "visible_focus": true,
+      "status": "PASS",
+      "fixture_scope": "Private synthetic markup only; no real disclosure approval"
+    },
+    {
+      "width": 768,
+      "visible": true,
+      "untruncated": true,
+      "font_px": 16,
+      "disclosure_before_cta": true,
+      "horizontal_overflow": false,
+      "text": "View at Merchant",
+      "rel": "sponsored nofollow noopener",
+      "keyboard_focus": true,
+      "visible_focus": true,
+      "status": "PASS",
+      "fixture_scope": "Private synthetic markup only; no real disclosure approval"
+    }
+  ]
+}

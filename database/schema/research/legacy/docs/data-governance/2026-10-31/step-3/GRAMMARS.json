@@ -1,0 +1,746 @@
+[
+  {
+    "grammar_id": "A",
+    "pattern": "Best [PRODUCT] for [USE CASE]",
+    "primary_intent": "SELECTION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "USE_CASES"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified non-demo products",
+      "shared verified comparison fields",
+      "relevant source-backed criteria",
+      "explicit requirements, weights, hard disqualifiers and method version",
+      "distinct user job"
+    ],
+    "why_variable_changes_answer": "Eligibility, exclusion and criteria depend on the observed job",
+    "page_family_candidate": "BEST_FOR",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE",
+      "CALCULATED"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 38,
+    "measured_keyword_count": 19,
+    "observed_planning_keywords": 19,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "B",
+    "pattern": "[PRODUCT A] vs [PRODUCT B]",
+    "primary_intent": "COMPARISON",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "COMPARISON_CANDIDATES"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "two qualified same-job products or types",
+      "buyer substitution evidence",
+      "shared verified attributes",
+      "meaningful source-backed differences",
+      "editorial interpretation"
+    ],
+    "why_variable_changes_answer": "Real buyer substitutes with meaningful verified differences",
+    "page_family_candidate": "COMPARISON",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 3,
+    "measured_keyword_count": 0,
+    "observed_planning_keywords": 3,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "C",
+    "pattern": "[EXACT PRODUCT] review",
+    "primary_intent": "PRODUCT_REVIEW",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "EXACT_PRODUCT"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "verified exact identity",
+      "decision-critical specs",
+      "sources",
+      "editorial interpretation"
+    ],
+    "why_variable_changes_answer": "An identified model/variant changes specs, fit and trade-offs",
+    "page_family_candidate": "PRODUCT_REVIEW",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "MEDIUM — exact specs alone are not a useful review",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "ORIGINAL",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "VALID",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 15,
+    "measured_keyword_count": 1,
+    "observed_planning_keywords": 14,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "D",
+    "pattern": "Best [PRODUCT] for [PET SIZE]",
+    "primary_intent": "SELECTION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "PET_SIZE"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified non-demo products",
+      "shared verified comparison fields",
+      "relevant source-backed criteria",
+      "explicit requirements, weights, hard disqualifiers and method version",
+      "distinct user job"
+    ],
+    "why_variable_changes_answer": "Verified fit or capacity changes eligibility",
+    "page_family_candidate": "BEST_FOR",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE",
+      "CALCULATED"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 38,
+    "measured_keyword_count": 22,
+    "observed_planning_keywords": 11,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "E",
+    "pattern": "Best [PRODUCT] for [LIFE STAGE]",
+    "primary_intent": "SELECTION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "LIFE_STAGE"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified non-demo products",
+      "shared verified comparison fields",
+      "relevant source-backed criteria",
+      "explicit requirements, weights, hard disqualifiers and method version",
+      "distinct user job"
+    ],
+    "why_variable_changes_answer": "Eligibility and instructions can depend on maturity; not a treatment claim",
+    "page_family_candidate": "BEST_FOR",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE",
+      "CALCULATED"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 45,
+    "measured_keyword_count": 36,
+    "observed_planning_keywords": 6,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "F",
+    "pattern": "Best [PRODUCT] with [FEATURE]",
+    "primary_intent": "SELECTION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "FEATURES"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified non-demo products",
+      "shared verified comparison fields",
+      "relevant source-backed criteria",
+      "explicit requirements, weights, hard disqualifiers and method version",
+      "distinct user job"
+    ],
+    "why_variable_changes_answer": "Verified feature presence can change the eligible set",
+    "page_family_candidate": "FEATURE_LANDING",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE",
+      "CALCULATED"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 36,
+    "measured_keyword_count": 29,
+    "observed_planning_keywords": 7,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "G",
+    "pattern": "Alternatives to [PRODUCT]",
+    "primary_intent": "COMMERCIAL_INVESTIGATION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "EXACT_PRODUCT"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "verified alternative relationship logic",
+      "nonempty verified product set",
+      "source-backed reasons to switch"
+    ],
+    "why_variable_changes_answer": "A substantiated reason to switch changes the substitution set",
+    "page_family_candidate": "ALTERNATIVES",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 2,
+    "measured_keyword_count": 1,
+    "observed_planning_keywords": 1,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "H",
+    "pattern": "Best [PRODUCT] for [ACTIVITY / ENVIRONMENT]",
+    "primary_intent": "SELECTION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "ACTIVITY_ENVIRONMENT"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified non-demo products",
+      "shared verified comparison fields",
+      "relevant source-backed criteria",
+      "explicit requirements, weights, hard disqualifiers and method version",
+      "distinct user job"
+    ],
+    "why_variable_changes_answer": "Environment changes required features, eligibility or exclusions",
+    "page_family_candidate": "BEST_FOR",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE",
+      "CALCULATED"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 28,
+    "measured_keyword_count": 5,
+    "observed_planning_keywords": 14,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "I",
+    "pattern": "[PRODUCT TYPE A] vs [PRODUCT TYPE B]",
+    "primary_intent": "COMPARISON",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "PRODUCT_TYPES"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "two qualified same-job products or types",
+      "buyer substitution evidence",
+      "shared verified attributes",
+      "meaningful source-backed differences",
+      "editorial interpretation"
+    ],
+    "why_variable_changes_answer": "Different design choices can change the answer to the same buyer job",
+    "page_family_candidate": "COMPARISON",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 45,
+    "measured_keyword_count": 0,
+    "observed_planning_keywords": 45,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "J",
+    "pattern": "How to choose [PRODUCT]",
+    "primary_intent": "INFORMATIONAL",
+    "commercial_stage": "DECISION_SUPPORT",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "SUPPORT_TOPICS"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "authoritative instructions or sources",
+      "specific user question",
+      "editorial/safety review where applicable"
+    ],
+    "why_variable_changes_answer": "Decision criteria guide selection without inventing product rankings",
+    "page_family_candidate": "GUIDE",
+    "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "ORIGINAL",
+      "INTERACTIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "VALID",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 29,
+    "measured_keyword_count": 0,
+    "observed_planning_keywords": 29,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "K",
+    "pattern": "How to size [PRODUCT]",
+    "primary_intent": "INFORMATIONAL",
+    "commercial_stage": "DECISION_SUPPORT",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "SUPPORT_TOPICS"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "authoritative instructions or sources",
+      "specific user question",
+      "editorial/safety review where applicable"
+    ],
+    "why_variable_changes_answer": "Body/space measurements and exact sizing instructions matter",
+    "page_family_candidate": "GUIDE",
+    "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "ORIGINAL",
+      "INTERACTIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "VALID",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 19,
+    "measured_keyword_count": 0,
+    "observed_planning_keywords": 19,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "L",
+    "pattern": "How to use [PRODUCT]",
+    "primary_intent": "CARE_GUIDE",
+    "commercial_stage": "DECISION_SUPPORT",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "SUPPORT_TOPICS"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "authoritative instructions or sources",
+      "specific user question",
+      "editorial/safety review where applicable"
+    ],
+    "why_variable_changes_answer": "Manufacturer instructions change safe handling and use",
+    "page_family_candidate": "GUIDE",
+    "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "ORIGINAL",
+      "INTERACTIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "VALID",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 11,
+    "measured_keyword_count": 2,
+    "observed_planning_keywords": 9,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "M",
+    "pattern": "Best [PRODUCT] under / within [BUDGET]",
+    "primary_intent": "SELECTION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "BUDGET_BANDS"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified products",
+      "current sourced price bands",
+      "price freshness policy"
+    ],
+    "why_variable_changes_answer": "Only trustworthy fresh price bands change eligibility",
+    "page_family_candidate": "BEST_FOR",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "HIGH — no token expansion",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "FRESH",
+      "SELECTION"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "HOLD",
+    "reason": "No observed normalized keyword instantiation; do not synthesize one. VALID_ONLY_WITH_FRESH_PRICE_DATA; inactive today",
+    "observed_keywords": 0,
+    "measured_keyword_count": 0,
+    "observed_planning_keywords": 0,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "N",
+    "pattern": "Best [PRODUCT] compatible with [TARGET]",
+    "primary_intent": "COMPATIBILITY",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "COMPATIBILITY_TARGETS"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "verified compatibility targets and constraints",
+      "current authoritative requirements",
+      "verified compatible product set"
+    ],
+    "why_variable_changes_answer": "Verified dimensions, model or current requirements change eligibility",
+    "page_family_candidate": "COMPATIBILITY",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE",
+      "CALCULATED"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 3,
+    "measured_keyword_count": 0,
+    "observed_planning_keywords": 2,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "O",
+    "pattern": "Best [PRODUCT] for [BREED]",
+    "primary_intent": "SELECTION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "BREED"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "source-backed breed-specific morphology or requirements",
+      "verified product fit/eligibility fields",
+      "qualified safety review where needed"
+    ],
+    "why_variable_changes_answer": "Only evidenced morphology or requirements justify a distinct answer",
+    "page_family_candidate": "BEST_FOR",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "HIGH — no token expansion",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 3,
+    "measured_keyword_count": 1,
+    "observed_planning_keywords": 2,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "P",
+    "pattern": "[BRAND] [PRODUCT CATEGORY]",
+    "primary_intent": "TRANSACTION_ADJACENT",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "BRAND"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified products in the same brand/category",
+      "observed brand/category user job",
+      "genuine selection/navigation value"
+    ],
+    "why_variable_changes_answer": "Multiple real products and genuine category navigation intent are required",
+    "page_family_candidate": "BRAND_CATEGORY",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "HIGH — no token expansion",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 9,
+    "measured_keyword_count": 8,
+    "observed_planning_keywords": 1,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "Q",
+    "pattern": "Is [PRODUCT] good/safe/suitable for [USE CASE]",
+    "primary_intent": "INFORMATIONAL",
+    "commercial_stage": "DECISION_SUPPORT",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "USE_CASES"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "authoritative instructions or sources",
+      "specific user question",
+      "editorial/safety review where applicable"
+    ],
+    "why_variable_changes_answer": "A sourced suitability answer may require safety or medical review",
+    "page_family_candidate": "GUIDE",
+    "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "ORIGINAL",
+      "INTERACTIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 4,
+    "measured_keyword_count": 4,
+    "observed_planning_keywords": 0,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "R",
+    "pattern": "[PRODUCT] for [PROBLEM]",
+    "primary_intent": "COMMERCIAL_INVESTIGATION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "PROBLEMS"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified non-demo products",
+      "shared verified comparison fields",
+      "relevant source-backed criteria",
+      "explicit requirements, weights, hard disqualifiers and method version",
+      "distinct user job"
+    ],
+    "why_variable_changes_answer": "A real product-decision problem may alter exclusions; treatment topics are blocked",
+    "page_family_candidate": "BEST_FOR",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 18,
+    "measured_keyword_count": 14,
+    "observed_planning_keywords": 4,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "S",
+    "pattern": "[PRODUCT CATEGORY] selection",
+    "primary_intent": "COMMERCIAL_INVESTIGATION",
+    "commercial_stage": "EVALUATION",
+    "required_variables": [
+      "CORE_ENTITIES"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "multiple verified non-demo products",
+      "shared verified comparison fields",
+      "relevant source-backed criteria",
+      "explicit requirements, weights, hard disqualifiers and method version",
+      "distinct user job"
+    ],
+    "why_variable_changes_answer": "An observed category selection job; not every taxonomy row needs a page",
+    "page_family_candidate": "CATEGORY_HUB",
+    "monetization_fit": "Potential merchant referrals; no earnings forecast",
+    "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "CONDITIONAL",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 212,
+    "measured_keyword_count": 128,
+    "observed_planning_keywords": 76,
+    "current_data_status": "HOLD_DATA"
+  },
+  {
+    "grammar_id": "T",
+    "pattern": "How to maintain / inspect [PRODUCT]",
+    "primary_intent": "CARE_GUIDE",
+    "commercial_stage": "DECISION_SUPPORT",
+    "required_variables": [
+      "CORE_ENTITIES",
+      "SUPPORT_TOPICS"
+    ],
+    "optional_variables": [
+      "SOURCE_BACKED_SCOPE"
+    ],
+    "required_data": [
+      "authoritative instructions or sources",
+      "specific user question",
+      "editorial/safety review where applicable"
+    ],
+    "why_variable_changes_answer": "Cleaning, inspection and replacement instructions differ by construction",
+    "page_family_candidate": "GUIDE",
+    "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+    "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+    "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+    "doorway_risk": "CONTROLLED — observed evidence only",
+    "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+    "unique_value_potential": [
+      "ORIGINAL",
+      "INTERACTIVE"
+    ],
+    "business_value": "Requires editorial assessment; no traffic or revenue invented",
+    "status": "VALID",
+    "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+    "observed_keywords": 36,
+    "measured_keyword_count": 0,
+    "observed_planning_keywords": 36,
+    "current_data_status": "BOUNDED_SOURCE_INPUTS_PRESENT"
+  }
+]

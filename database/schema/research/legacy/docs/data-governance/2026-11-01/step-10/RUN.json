@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-11-01T00:09:38.000Z",
+  "method_version": "contextual-links-1.0.1",
+  "result_hash": "e5ebd3f0eb5a197446fb1589c15937ee63f32558c62b976362b9e1a744d8b5c8",
+  "history_file": "docs/data-governance/2026-11-01/step-10/history/2026-11-01T00-09-38.000Z-contextual-links-1.0.1.json",
+  "fixture_directory": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1",
+  "source_step9_hash": "d18d7d95da11d8a9e318bb2c1164168d4e73bdbf7f244e8c06721836d8d61858",
+  "code_hashes": [
+    {
+      "file": "lib/internal-link-planning/model.ts",
+      "sha256": "3ca5e7147a8ea73b87d5a4ca64c9edc56676a7af391a014f1c92a9068564f7c9"
+    },
+    {
+      "file": "lib/internal-link-planning/engine.ts",
+      "sha256": "2c611ea4bda6bcb0df1f7a04c62985e10d8bf3240fe18ca22f1b2b7162498507"
+    },
+    {
+      "file": "lib/internal-link-planning/service.ts",
+      "sha256": "230148fd6ea74fdd5daf26e3f836d12820a721f837c8fbab9754f795443b18f4"
+    },
+    {
+      "file": "scripts/prepare-contextual-links.ts",
+      "sha256": "27b4fe079b04c71dbf798fd552e754c9a69e626e8b7795ba52133476f5259554"
+    }
+  ],
+  "database_writes": 0,
+  "new_public_routes": 0
+}

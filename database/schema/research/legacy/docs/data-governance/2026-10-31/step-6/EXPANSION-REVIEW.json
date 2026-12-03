@@ -1,0 +1,690 @@
+[
+  {
+    "group_id": "intent-c1c291b7fd5def01",
+    "query": "best dog leash",
+    "page_family": "CATEGORY_HUB",
+    "selected": false,
+    "scope": null,
+    "reason": "High cannibalization; retain original research, no candidate"
+  },
+  {
+    "group_id": "intent-fe3e5bb5a1053c86",
+    "query": "dog plush toys",
+    "page_family": "CATEGORY_HUB",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-cc9e45dae7775ffd",
+    "query": "plush toys for dog",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-b1dc941eb08fb92c",
+    "query": "dog plush toy",
+    "page_family": "CATEGORY_HUB",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-ac34b75b36fe6db8",
+    "query": "dog is human reviews",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-55996979bbb9fecb",
+    "query": "adult dog food",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-f75d0b82c95feb5d",
+    "query": "best dry dog food for small dogs",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-79f0383c846cf7a4",
+    "query": "canned puppy food",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-a6567060e8df3752",
+    "query": "dog food small",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-2e89ab62463cec7f",
+    "query": "eukanuba adult small breed dry dog food",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-589758ccfe0523e4",
+    "query": "puppy food small breed",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-3e500383796db3c2",
+    "query": "top rated puppy food for small breeds",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-9bc23c7ad7eea4a4",
+    "query": "best large breed puppy food",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-28e2feb74f9eafad",
+    "query": "jinx chicken freeze-dried dry dog food topper",
+    "page_family": "FEATURE_LANDING",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-5ea5550ff42e49d0",
+    "query": "long lasting chews for dogs",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-6112aa018804adc9",
+    "query": "small dog harness",
+    "page_family": "BEST_FOR",
+    "selected": true,
+    "scope": "EXPANSION",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-82f92c9b87d3400c",
+    "query": "interactive toys for dogs",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-dca1ffa313b56ff5",
+    "query": "bed dog elevated",
+    "page_family": "FEATURE_LANDING",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-dafc291a7d9d67bd",
+    "query": "outdoor dog bed",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "High cannibalization; retain original research, no candidate"
+  },
+  {
+    "group_id": "intent-b518040269e664ff",
+    "query": "furhaven full support orthopedic sofa dog bed",
+    "page_family": "FEATURE_LANDING",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-51f61eaf6c58e3d3",
+    "query": "furhaven orthopedic plush suede sofa dog bed",
+    "page_family": "FEATURE_LANDING",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-e1aa978f6232e71b",
+    "query": "pet gear travel lite tri fold ramp",
+    "page_family": "CATEGORY_HUB",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-cf4eee299f3fa0da",
+    "query": "front clip vs back clip harness",
+    "page_family": "GUIDE",
+    "selected": true,
+    "scope": "PILOT",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-5e2e39c6d14ff87f",
+    "query": "how to measure a dog for a harness",
+    "page_family": "GUIDE",
+    "selected": true,
+    "scope": "PILOT",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-6c120cf27450f495",
+    "query": "how to clean a dog harness",
+    "page_family": "GUIDE",
+    "selected": true,
+    "scope": "PILOT",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-c7990dc58529503c",
+    "query": "rope vs standard dog leash",
+    "page_family": "COMPARISON",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-4da355cc66ea5c1d",
+    "query": "how to choose a dog leash",
+    "page_family": "GUIDE",
+    "selected": true,
+    "scope": "EXPANSION",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-c7fc2a1e6c7474e0",
+    "query": "how to measure a dog for a collar",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-6ae663084d857bc5",
+    "query": "how to clean a dog collar",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-a7ea94c368c94d0a",
+    "query": "how to inspect a dog car harness",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-a7a18b5eb3f39115",
+    "query": "hammock vs bench dog seat covers",
+    "page_family": "COMPARISON",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-df201a472e1ee7ba",
+    "query": "how to clean a dog car seat cover",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-6085f1a744639c46",
+    "query": "how to measure dog paws",
+    "page_family": "GUIDE",
+    "selected": true,
+    "scope": "EXPANSION",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-38d65645f8f80fb6",
+    "query": "how to clean and dry dog boots",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-fef59de2f02fdc77",
+    "query": "orthopedic dog beds large dogs",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-f4abc54436d76bed",
+    "query": "how to measure a dog for a bed",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-2c347875f14dc206",
+    "query": "how to clean an orthopedic dog bed",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-c1f71c5282360542",
+    "query": "calming dog beds for dogs that curl up",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-73e88acfec5c5505",
+    "query": "how to choose a calming dog bed size",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-3787e96178f09c14",
+    "query": "how to wash a donut dog bed",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-cbcedcdbc571e906",
+    "query": "elevated vs gel cooling dog beds",
+    "page_family": "COMPARISON",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-02db42d088c46049",
+    "query": "how to choose a cooling dog bed",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-f714334e84d154a3",
+    "query": "how to clean an elevated dog bed",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-581e973e100858d0",
+    "query": "how to measure a dog for a crate",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-1a4cc4fdf739c0d0",
+    "query": "how to clean a dog crate",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-d518cbb5d670e858",
+    "query": "how to choose a dog blanket size",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-532c8f33402d1c8b",
+    "query": "how to remove hair from dog blankets",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-0720a0fef08aa256",
+    "query": "how to measure a dog for clothing",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-4a98a3296876ada1",
+    "query": "how to wash dog clothing",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-9b41b7b2933bc316",
+    "query": "how to clean dog puzzle toys",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-790b9ffb145d7e4b",
+    "query": "dog fetch toys water play",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-c8faa2155a0c1d4e",
+    "query": "how to choose a dog fetch ball size",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-8cbe92e2ac3a159e",
+    "query": "slicker vs pin dog brushes",
+    "page_family": "COMPARISON",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-d2eb8c9e622e102c",
+    "query": "how to clean dog grooming brushes",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-fea5d745408c9c5a",
+    "query": "dog nail grinders vs clippers",
+    "page_family": "COMPARISON",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-db58769ecab85d0a",
+    "query": "how to choose a dog nail grinder",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-03dcf03c3417e299",
+    "query": "how to choose a dog shampoo",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Nutrition, safety or specialist scope outside this first decision graph"
+  },
+  {
+    "group_id": "intent-3ef6cb1a8e2b5391",
+    "query": "how to choose a cat bed size",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-fa979cf1efa60878",
+    "query": "how to clean a cat bed",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-f3e436b50f8a7249",
+    "query": "cat trees large cats",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-26199c41e4685e10",
+    "query": "cat carriers car trips",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-4b79c32a59abae9a",
+    "query": "how to measure a cat for a carrier",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-78bb9696730f43a8",
+    "query": "cat window perches narrow windows",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Merged intent; no separate candidate"
+  },
+  {
+    "group_id": "intent-87f218fbecab8c15",
+    "query": "large cat litter boxes",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-c710a9edc9b030ae",
+    "query": "how to choose a catnip toy size",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-3492fb142699e1f7",
+    "query": "cat water fountains for multi cat homes",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-a234ff5a61d06645",
+    "query": "how to choose cat nail clippers",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-c5ff71be883f20f6",
+    "query": "how to choose a dog slow feeder size",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-9b7bd69302defcc2",
+    "query": "ruffwear front range harness review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": true,
+    "scope": "PILOT",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-5ac7dc97882c79e4",
+    "query": "ruffwear web master dog harness with handle review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": true,
+    "scope": "PILOT",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-5c1d4dfa3f018a87",
+    "query": "chuckit! ultra ball 2 pack, small review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-afc75f9425d1cf6c",
+    "query": "midwest homes for pets icrate review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-c2396bde866fb0c8",
+    "query": "catit pixi drinking fountain review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-5300237b910e8a93",
+    "query": "petlibro granary automatic cat feeder for two cats review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-a81df4f499bee650",
+    "query": "ruffwear front range vs web master",
+    "page_family": "COMPARISON",
+    "selected": true,
+    "scope": "PILOT",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  },
+  {
+    "group_id": "intent-153029652a38bcbc",
+    "query": "orthopedic dog beds for senior dogs",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-766197254d22d6eb",
+    "query": "how to measure a doorway for a dog gate",
+    "page_family": "GUIDE",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-353caec7693f0161",
+    "query": "odor-control cat litter",
+    "page_family": "BEST_FOR",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-1f78c3a8747125c7",
+    "query": "kong classic review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-c7443bd438dc0ee4",
+    "query": "woof pupsicle review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-f7982c23447bd710",
+    "query": "whisker litter-robot 4 review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-f4e3375d0a5edee9",
+    "query": "petsafe scoopfree smartspin review",
+    "page_family": "PRODUCT_REVIEW",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-5cefed1d6ce58a5e",
+    "query": "kong classic vs woof pupsicle",
+    "page_family": "COMPARISON",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-9d204ee2ea9dbfe2",
+    "query": "litter robot 4 vs petsafe smartspin",
+    "page_family": "COMPARISON",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-9ea0160aa5fcf2a0",
+    "query": "litter robot 4 alternatives",
+    "page_family": "ALTERNATIVES",
+    "selected": false,
+    "scope": null,
+    "reason": "Outside the limited connected first/second-tier graph; no verified exact candidate set or sufficient independent decision data"
+  },
+  {
+    "group_id": "intent-6bdcc04808d5c3cf",
+    "query": "how to keep dog socks on",
+    "page_family": "GUIDE",
+    "selected": true,
+    "scope": "EXPANSION",
+    "reason": "Bounded connected pilot/next-tier job with explicit source and data plan"
+  }
+]

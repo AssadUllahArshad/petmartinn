@@ -1,0 +1,404 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": true,
+    "comparisons": [
+      {
+        "page_id": "pilot-20261030-06",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": 0.773936170212766,
+        "identical_table": false,
+        "identical_explanations": [
+          "not_ideal",
+          "sizing"
+        ],
+        "identical_faq": true,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": true,
+    "comparisons": [
+      {
+        "page_id": "pilot-20261030-05",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": 0.773936170212766,
+        "identical_table": false,
+        "identical_explanations": [
+          "not_ideal",
+          "sizing"
+        ],
+        "identical_faq": true,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "status": "REVIEW_CONTEXT_REQUIRED",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": true,
+    "comparisons": [],
+    "remedy": "Retain source-backed unique modules; original-body/decision-value review still required.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": true,
+    "comparisons": [
+      {
+        "page_id": "step6-intent-6c120cf27450f495",
+        "shared_heading_ratio": 0.8,
+        "module_text_five_word_overlap": 0.55,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-cf4eee299f3fa0da",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": 0.580952380952381,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-4da355cc66ea5c1d",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6085f1a744639c46",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6bdcc04808d5c3cf",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": true,
+    "comparisons": [
+      {
+        "page_id": "pilot-20261030-08",
+        "shared_heading_ratio": 0.8,
+        "module_text_five_word_overlap": 0.55,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-cf4eee299f3fa0da",
+        "shared_heading_ratio": 0.8,
+        "module_text_five_word_overlap": 0.49523809523809526,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-4da355cc66ea5c1d",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6085f1a744639c46",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6bdcc04808d5c3cf",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": true,
+    "comparisons": [
+      {
+        "page_id": "pilot-20261030-08",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": 0.580952380952381,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6c120cf27450f495",
+        "shared_heading_ratio": 0.8,
+        "module_text_five_word_overlap": 0.49523809523809526,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-4da355cc66ea5c1d",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6085f1a744639c46",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6bdcc04808d5c3cf",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": false,
+    "comparisons": [],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": false,
+    "comparisons": [
+      {
+        "page_id": "pilot-20261030-08",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6c120cf27450f495",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-cf4eee299f3fa0da",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6085f1a744639c46",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6bdcc04808d5c3cf",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": false,
+    "comparisons": [
+      {
+        "page_id": "pilot-20261030-08",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6c120cf27450f495",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-cf4eee299f3fa0da",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-4da355cc66ea5c1d",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6bdcc04808d5c3cf",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "status": "HIGH_REPETITION_RISK",
+    "heuristic_threshold": 0.4,
+    "google_rule": false,
+    "visible_unique_value": false,
+    "comparisons": [
+      {
+        "page_id": "pilot-20261030-08",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6c120cf27450f495",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-cf4eee299f3fa0da",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-4da355cc66ea5c1d",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      },
+      {
+        "page_id": "step6-intent-6085f1a744639c46",
+        "shared_heading_ratio": 1,
+        "module_text_five_word_overlap": null,
+        "identical_table": false,
+        "identical_explanations": [],
+        "identical_faq": false,
+        "identical_conclusion": false
+      }
+    ],
+    "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+    "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+  }
+]

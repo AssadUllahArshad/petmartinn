@@ -1,0 +1,1635 @@
+{
+  "schemas": {
+    "candidate": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "page_id": {
+          "type": "string"
+        },
+        "page_type": {
+          "type": "string",
+          "enum": [
+            "CATEGORY_HUB",
+            "BEST_FOR",
+            "PRODUCT_REVIEW",
+            "COMPARISON",
+            "ALTERNATIVES",
+            "GUIDE",
+            "COMPATIBILITY",
+            "FEATURE_LANDING",
+            "BRAND_CATEGORY",
+            "NOINDEX_UTILITY"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DISCOVERED",
+            "VALIDATED_INTENT",
+            "HOLD_DATA",
+            "HOLD_REVIEW",
+            "HOLD_SOURCE",
+            "HOLD_IMAGE",
+            "HOLD_DUPLICATE",
+            "READY_FOR_BRIEF",
+            "DO_NOT_CREATE",
+            "MERGE",
+            "CANONICAL_ONLY",
+            "NOINDEX_UTILITY"
+          ]
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "P0",
+            "P1",
+            "P2",
+            "BACKLOG",
+            "REJECTED"
+          ]
+        },
+        "primary_query": {
+          "type": "string",
+          "minLength": 1
+        },
+        "secondary_queries": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "intent_group_id": {
+          "type": "string"
+        },
+        "intent": {
+          "type": "string"
+        },
+        "user_job": {
+          "type": "string"
+        },
+        "species": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "product_family": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "entity_a": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "entity_b": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "use_case_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "feature_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "brand_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parent_page_id": {
+          "type": "string"
+        },
+        "provisional_slug": {
+          "type": "string",
+          "pattern": "^\\/[a-z0-9]+(?:[/-][a-z0-9]+)*$"
+        },
+        "canonical_owner": {
+          "type": "string"
+        },
+        "canonical_intent_owner": {
+          "type": "string"
+        },
+        "provisional_canonical_query": {
+          "type": "string"
+        },
+        "preferred_page_family": {
+          "type": "string",
+          "enum": [
+            "CATEGORY_HUB",
+            "BEST_FOR",
+            "PRODUCT_REVIEW",
+            "COMPARISON",
+            "ALTERNATIVES",
+            "GUIDE",
+            "COMPATIBILITY",
+            "FEATURE_LANDING",
+            "BRAND_CATEGORY",
+            "NOINDEX_UTILITY"
+          ]
+        },
+        "index_recommendation": {
+          "type": "string",
+          "enum": [
+            "CONDITIONAL_FUTURE_INDEX",
+            "NOINDEX_UTILITY",
+            "DO_NOT_INDEX"
+          ]
+        },
+        "required_data": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "available_data": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "missing_critical_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "missing_optional_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "data_readiness": {
+          "type": "string",
+          "enum": [
+            "DATA_READY",
+            "HOLD_DATA",
+            "BLOCKED"
+          ]
+        },
+        "unique_value_types": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "CALCULATED",
+              "SELECTION",
+              "COMPARATIVE",
+              "FRESH",
+              "ORIGINAL",
+              "INTERACTIVE"
+            ]
+          }
+        },
+        "unique_modules": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "module_id": {
+                "type": "string"
+              },
+              "purpose": {
+                "type": "string"
+              },
+              "input_fields": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "available_inputs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "missing_inputs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "required": [
+              "module_id",
+              "purpose",
+              "input_fields",
+              "available_inputs",
+              "missing_inputs"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "template_family": {
+          "type": "string"
+        },
+        "template_version": {
+          "type": "string"
+        },
+        "source_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_coverage": {
+          "type": "object",
+          "properties": {
+            "available_source_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "available_observation_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "missing_requirements": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "provenance_artifact": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "available_source_ids",
+            "available_observation_ids",
+            "missing_requirements",
+            "provenance_artifact"
+          ],
+          "additionalProperties": false
+        },
+        "internal_link_parents": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "internal_link_children": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "sibling_candidates": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "comparison_candidates": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "schema_candidate_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "visible_content_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "quality_gate_state": {
+          "type": "object",
+          "properties": {
+            "intent_valid": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "data_sufficient": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "entity_distinct": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "serp_supported": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "unique_value_possible": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "duplicate_pass": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "source_coverage_pass": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "freshness_pass": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "medical_review_required": {
+              "type": "boolean"
+            },
+            "comparison_qualified": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "image_required": {
+              "type": "boolean"
+            },
+            "image_rights_pass": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "editorial_review_pass": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "eligible_for_brief": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "intent_valid",
+            "data_sufficient",
+            "entity_distinct",
+            "serp_supported",
+            "unique_value_possible",
+            "duplicate_pass",
+            "source_coverage_pass",
+            "freshness_pass",
+            "medical_review_required",
+            "comparison_qualified",
+            "image_required",
+            "image_rights_pass",
+            "editorial_review_pass",
+            "eligible_for_brief"
+          ],
+          "additionalProperties": false
+        },
+        "hold_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "image_requirement": {
+          "type": "string",
+          "enum": [
+            "IMAGE_REQUIRED",
+            "IMAGE_OPTIONAL",
+            "NO_PRODUCT_IMAGE_REQUIRED"
+          ]
+        },
+        "image_status": {
+          "type": "string"
+        },
+        "affiliate_status": {
+          "type": "string",
+          "enum": [
+            "AFFILIATE_ACTIVE",
+            "AFFILIATE_LINK_NEEDED",
+            "NO_AFFILIATE_REQUIRED"
+          ]
+        },
+        "duplicate_risk": {
+          "type": "string",
+          "enum": [
+            "LOW_RISK",
+            "MEDIUM_RISK",
+            "HIGH_RISK"
+          ]
+        },
+        "medical_review_required": {
+          "type": "boolean"
+        },
+        "reconciliation": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "REUSE_EXISTING",
+                "REWORK_EXISTING",
+                "MERGE_INTO_EXISTING",
+                "NEW_CANDIDATE",
+                "DO_NOT_CREATE"
+              ]
+            },
+            "existing_manifest_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "existing_content_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "existing_url": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "research_references": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "decision": {
+              "type": "string",
+              "enum": [
+                "SEPARATE",
+                "MERGE",
+                "CANONICAL_ONLY",
+                "NOINDEX_UTILITY",
+                "HOLD"
+              ]
+            },
+            "rationale": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "action",
+            "existing_manifest_id",
+            "existing_content_id",
+            "existing_url",
+            "research_references",
+            "decision",
+            "rationale"
+          ],
+          "additionalProperties": false
+        },
+        "value_forecast": {
+          "type": "object",
+          "properties": {
+            "why_exist": {
+              "type": "string"
+            },
+            "question": {
+              "type": "string"
+            },
+            "distinct_data": {
+              "type": "string"
+            },
+            "next_decision": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "why_exist",
+            "question",
+            "distinct_data",
+            "next_decision"
+          ],
+          "additionalProperties": false
+        },
+        "best_for": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "minimum_verified_products": {
+                  "type": "integer",
+                  "exclusiveMinimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "currently_verified_products": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "currently_eligible_products": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "minimum_required_fields": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "field_coverage": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "use_case_method_status": {
+                  "type": "string"
+                },
+                "eligibility_method_status": {
+                  "type": "string"
+                },
+                "comparison_data_status": {
+                  "type": "string"
+                },
+                "meaningful_differentiation_pass": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "conflict_pass": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "trigger": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "minimum_basis": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "minimum_verified_products",
+                "currently_verified_products",
+                "currently_eligible_products",
+                "minimum_required_fields",
+                "field_coverage",
+                "use_case_method_status",
+                "eligibility_method_status",
+                "comparison_data_status",
+                "meaningful_differentiation_pass",
+                "conflict_pass",
+                "trigger",
+                "minimum_basis"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "guide_plan": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "concept": {
+                  "type": "string"
+                },
+                "supports": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "reduces_repetition": {
+                  "type": "string"
+                },
+                "distinct_intent": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "concept",
+                "supports",
+                "reduces_repetition",
+                "distinct_intent"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "PILOT",
+            "EXPANSION"
+          ]
+        },
+        "method_version": {
+          "type": "string",
+          "const": "manifest-v1"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "public_route_created": {
+          "type": "boolean",
+          "const": false
+        },
+        "schema_rendered": {
+          "type": "boolean",
+          "const": false
+        }
+      },
+      "required": [
+        "page_id",
+        "page_type",
+        "status",
+        "priority",
+        "primary_query",
+        "secondary_queries",
+        "intent_group_id",
+        "intent",
+        "user_job",
+        "species",
+        "product_family",
+        "entity_a",
+        "entity_b",
+        "use_case_id",
+        "feature_id",
+        "brand_id",
+        "parent_page_id",
+        "provisional_slug",
+        "canonical_owner",
+        "canonical_intent_owner",
+        "provisional_canonical_query",
+        "preferred_page_family",
+        "index_recommendation",
+        "required_data",
+        "available_data",
+        "missing_critical_fields",
+        "missing_optional_fields",
+        "data_readiness",
+        "unique_value_types",
+        "unique_modules",
+        "template_family",
+        "template_version",
+        "source_requirements",
+        "source_coverage",
+        "internal_link_parents",
+        "internal_link_children",
+        "sibling_candidates",
+        "comparison_candidates",
+        "schema_candidate_types",
+        "visible_content_requirements",
+        "quality_gate_state",
+        "hold_reasons",
+        "image_requirement",
+        "image_status",
+        "affiliate_status",
+        "duplicate_risk",
+        "medical_review_required",
+        "reconciliation",
+        "value_forecast",
+        "best_for",
+        "guide_plan",
+        "scope",
+        "method_version",
+        "created_at",
+        "updated_at",
+        "public_route_created",
+        "schema_rendered"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "from_page_id": {
+          "type": "string"
+        },
+        "to_page_id": {
+          "type": "string"
+        },
+        "relationship_type": {
+          "type": "string",
+          "enum": [
+            "PARENT",
+            "CHILD",
+            "SIBLING",
+            "ENTITY_REFERENCE",
+            "NEXT_DECISION",
+            "ALTERNATIVE",
+            "SUPPORTING_GUIDE",
+            "METHODOLOGY"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 12
+        },
+        "anchor_type": {
+          "type": "string",
+          "enum": [
+            "DESCRIPTIVE_TOPIC",
+            "ENTITY_NAME",
+            "TASK_DESCRIPTION",
+            "METHOD_REFERENCE"
+          ]
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "P0",
+            "P1",
+            "P2"
+          ]
+        },
+        "render_when_live": {
+          "type": "boolean",
+          "const": true
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PLANNED",
+            "AVAILABLE_PRIVATE",
+            "LIVE",
+            "BLOCKED",
+            "NOT_REQUIRED"
+          ]
+        },
+        "activation_requirements": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "from_page_id",
+        "to_page_id",
+        "relationship_type",
+        "reason",
+        "anchor_type",
+        "priority",
+        "render_when_live",
+        "status",
+        "activation_requirements"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "configs": [
+    {
+      "query": "ruffwear front range harness review",
+      "slug": "/reviews/ruffwear-front-range-harness",
+      "family": "PRODUCT_REVIEW",
+      "parent": "hub:demo-harnesses",
+      "scope": "PILOT",
+      "priority": "P0",
+      "entity": "harness-20261030-front-range-30503-355m",
+      "manifest": "pilot-20261030-05",
+      "module": "front-range-variant-fit-tradeoffs",
+      "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+      "required": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed"
+      ],
+      "optional": [
+        "handle",
+        "weight_range"
+      ],
+      "sources": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "next": "Measure dog girth, then compare documented Web Master differences",
+      "productFamily": "DOG_HARNESS"
+    },
+    {
+      "query": "ruffwear web master dog harness with handle review",
+      "slug": "/reviews/ruffwear-web-master-harness",
+      "family": "PRODUCT_REVIEW",
+      "parent": "hub:demo-harnesses",
+      "scope": "PILOT",
+      "priority": "P0",
+      "entity": "harness-20261030-web-master-30104-355m",
+      "manifest": "pilot-20261030-06",
+      "module": "web-master-handle-variant-fit",
+      "purpose": "Verified handle, exact Medium variant dimensions and manufacturer between-size instruction; no lift/safety claim",
+      "required": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "handle",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed"
+      ],
+      "optional": [
+        "weight_range"
+      ],
+      "sources": [
+        "Manufacturer identity and documented handle",
+        "Current variant sizing and care instructions",
+        "Sourced handling limits; editorial review without inferred lifting capability"
+      ],
+      "job": "Evaluate this exact Web Master design and verified handle for the reader's walking job",
+      "next": "Check measurements and compare Front Range attachment/fit differences",
+      "productFamily": "DOG_HARNESS"
+    },
+    {
+      "query": "ruffwear front range vs web master",
+      "slug": "/compare/ruffwear-front-range-vs-web-master",
+      "family": "COMPARISON",
+      "parent": "hub:demo-harnesses",
+      "scope": "PILOT",
+      "priority": "P0",
+      "entity": "harness-20261030-front-range-30503-355m",
+      "other": "harness-20261030-web-master-30104-355m",
+      "manifest": "pilot-20261030-07",
+      "module": "current-variant-difference-grid",
+      "purpose": "Source-backed shared dimensions and attachment differences with unknown cells visibly NOT VERIFIED",
+      "required": [
+        "both_exact_entities",
+        "shared_attributes_verified",
+        "meaningful_differences_verified",
+        "who_should_choose_each_reviewed",
+        "comparison_limitations_reviewed"
+      ],
+      "optional": [
+        "front_range_handle"
+      ],
+      "sources": [
+        "Both exact manufacturer identities",
+        "Current normalized shared attributes and sourced differences",
+        "Reviewed same-job tradeoffs and substitution limits"
+      ],
+      "job": "Choose between the two exact harness variants for a documented walking job",
+      "next": "Read the relevant exact review or measure before selecting a size",
+      "productFamily": "DOG_HARNESS"
+    },
+    {
+      "query": "how to measure a dog for a harness",
+      "slug": "/guides/how-to-measure-a-dog-for-a-harness",
+      "family": "GUIDE",
+      "parent": "hub:demo-harnesses",
+      "scope": "PILOT",
+      "priority": "P0",
+      "manifest": "pilot-20261030-08",
+      "module": "measurement-to-variant-checklist",
+      "purpose": "Chest measurement location, explicit units and chart interpretation with boundary uncertainty; no breed-fit inference",
+      "required": [
+        "manufacturer_measurement_instructions_reviewed",
+        "measurement_landmarks_verified",
+        "between_size_guidance_scoped",
+        "size_chart_in"
+      ],
+      "optional": [
+        "original_measurement_diagram"
+      ],
+      "sources": [
+        "Authoritative measurement instructions with actual measurement location",
+        "Model-specific chart and between-size instructions",
+        "Editor review of units/boundaries and explanation"
+      ],
+      "job": "Learn to measure and interpret a manufacturer chart before choosing size",
+      "next": "Apply measurements to the exact review/comparison, without assuming a breed fit",
+      "productFamily": "DOG_HARNESS",
+      "concept": "Measure girth at the specified landmark and consult that exact model's size chart"
+    },
+    {
+      "query": "how to clean a dog harness",
+      "slug": "/guides/how-to-clean-a-dog-harness",
+      "family": "GUIDE",
+      "parent": "hub:demo-harnesses",
+      "scope": "PILOT",
+      "priority": "P0",
+      "module": "care-by-material-instruction-matrix",
+      "purpose": "Model-scoped care/drying and hardware checks, with no universal washing assumption",
+      "required": [
+        "care",
+        "care_instruction_scope_reviewed",
+        "hardware_inspection_guidance_sourced",
+        "drying_guidance_sourced"
+      ],
+      "optional": [
+        "original_care_diagram"
+      ],
+      "sources": [
+        "Exact model manufacturer care instructions",
+        "Sourced hardware inspection/replacement guidance",
+        "Review of material differences and warning scope"
+      ],
+      "job": "Clean equipment according to its actual manufacturer instructions",
+      "next": "Consult the exact review for model instructions; reassess equipment condition",
+      "productFamily": "DOG_HARNESS",
+      "concept": "Separate permitted cleaning, drying and inspection instructions by actual model/material"
+    },
+    {
+      "query": "front clip vs back clip harness",
+      "slug": "/guides/front-clip-vs-back-clip-harness",
+      "family": "GUIDE",
+      "parent": "hub:demo-harnesses",
+      "scope": "PILOT",
+      "priority": "P0",
+      "module": "coexisting-attachment-design-map",
+      "purpose": "Explain front/back attachment mechanics and coexisting points, not mutually exclusive product rankings",
+      "required": [
+        "front_attachment_available",
+        "leash_attachment_points",
+        "attachment_definitions_sourced",
+        "mechanics_limits_reviewed",
+        "walking_use_scope_reviewed"
+      ],
+      "optional": [
+        "original_attachment_diagram"
+      ],
+      "sources": [
+        "Manufacturer attachment diagrams and instructions",
+        "Reliable educational source on configuration and use limits",
+        "Editorial review separating design facts from untested effectiveness/safety"
+      ],
+      "job": "Understand attachment design before choosing or using a harness",
+      "next": "Compare source-backed configurations in the two review candidates",
+      "productFamily": "DOG_HARNESS",
+      "concept": "Front and back attachment positions may coexist on one product; design is not proof of pulling effectiveness"
+    },
+    {
+      "query": "small dog harness",
+      "slug": "/best/dog-harnesses/small-dogs",
+      "family": "BEST_FOR",
+      "parent": "hub:demo-harnesses",
+      "scope": "EXPANSION",
+      "priority": "P1",
+      "manifest": "pilot-20261030-03",
+      "module": "measured-small-body-fit-eligibility",
+      "purpose": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+      "required": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified"
+      ],
+      "optional": [
+        "weight_range"
+      ],
+      "sources": [
+        "Exact variant sizing/manual sources for a sufficient verified candidate set",
+        "Sourced bulk/fit exclusions",
+        "Explicit owner-reviewed measurable method; no performance or breed inference"
+      ],
+      "job": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+      "next": "Measure first and inspect exact product reviews when sufficient candidates are verified",
+      "productFamily": "DOG_HARNESS"
+    },
+    {
+      "query": "how to choose a dog leash",
+      "slug": "/guides/how-to-choose-a-dog-leash",
+      "family": "GUIDE",
+      "parent": "hub:demo-leashes",
+      "scope": "EXPANSION",
+      "priority": "P1",
+      "module": "leash-length-hardware-use-checklist",
+      "purpose": "Length, hardware compatibility and handling conditions; no borrowed harness spec requirements",
+      "required": [
+        "leash_use_context_reviewed",
+        "length_options_sourced",
+        "hardware_compatibility_sourced",
+        "handling_limits_sourced"
+      ],
+      "optional": [
+        "verified_leash_examples"
+      ],
+      "sources": [
+        "Manufacturer leash length and hardware instructions",
+        "Authoritative handling/compatibility guidance",
+        "Source-reviewed limits without strength or safety guarantees"
+      ],
+      "job": "Learn which leash dimensions and connections suit a specified walking setup",
+      "next": "Return to the existing leash hub; product-specific links require future verified entities",
+      "productFamily": "DOG_LEASH",
+      "concept": "Select length, hardware and handling setup from actual use constraints"
+    },
+    {
+      "query": "how to measure dog paws",
+      "slug": "/guides/how-to-measure-dog-paws",
+      "family": "GUIDE",
+      "parent": "hub:demo-paws",
+      "scope": "EXPANSION",
+      "priority": "P2",
+      "module": "loaded-paw-measurement-protocol",
+      "purpose": "Brand-specific length/width measurement and chart interpretation; no harness girth reuse",
+      "required": [
+        "paw_measurement_protocol_sourced",
+        "paw_width_length_landmarks_sourced",
+        "brand_chart_scope_reviewed",
+        "between_size_rules_reviewed"
+      ],
+      "optional": [
+        "original_paw_diagram"
+      ],
+      "sources": [
+        "Manufacturer paw-product measurement instructions",
+        "Exact length/width chart scope",
+        "Editorial review of weight-bearing measurement and model-specific limits"
+      ],
+      "job": "Learn the measurements needed by a paw-product size chart",
+      "next": "Use the paw-protection hub; any product advice waits for exact verified paw products",
+      "productFamily": "PAW_PROTECTION",
+      "concept": "Measure paws according to the selected manufacturer's length/width procedure"
+    },
+    {
+      "query": "how to keep dog socks on",
+      "slug": "/guides/how-to-keep-dog-socks-on",
+      "family": "GUIDE",
+      "parent": "hub:demo-paws",
+      "scope": "EXPANSION",
+      "priority": "P2",
+      "module": "sock-fit-retention-troubleshooting",
+      "purpose": "Sizing and manufacturer-approved retention checks; no invented medical, traction or injury-prevention claims",
+      "required": [
+        "sock_fit_instructions_sourced",
+        "retention_methods_sourced",
+        "supervision_limits_sourced",
+        "removal_warning_scope_reviewed"
+      ],
+      "optional": [
+        "verified_sock_examples"
+      ],
+      "sources": [
+        "Exact sock manufacturer fit/retention instructions",
+        "Source-backed supervision and removal limitations",
+        "Qualified review if any medical/skin concern is later introduced"
+      ],
+      "job": "Resolve sock retention through sourced fit and use instructions",
+      "next": "Measure paws first; consult the paw hub without implying a verified sock shortlist",
+      "productFamily": "PAW_PROTECTION",
+      "concept": "Check size and allowed retention steps before adding unapproved improvised fasteners"
+    }
+  ],
+  "front": "harness-20261030-front-range-30503-355m",
+  "web": "harness-20261030-web-master-30104-355m",
+  "harness": "hub:demo-harnesses",
+  "leashes": "hub:demo-leashes",
+  "paws": "hub:demo-paws",
+  "edgeTemplates": [
+    {
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": 0,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": 1,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": 2,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": 3,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": 4,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": 5,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": 6,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-leashes",
+      "to_page_id": 7,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-paws",
+      "to_page_id": 8,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": "hub:demo-paws",
+      "to_page_id": 9,
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "anchor_type": "DESCRIPTIVE_TOPIC",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 0,
+      "to_page_id": 2,
+      "relationship_type": "NEXT_DECISION",
+      "reason": "Move from one exact variant to the source-backed two-product choice",
+      "anchor_type": "ENTITY_NAME",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 0,
+      "to_page_id": 3,
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 0,
+      "to_page_id": 4,
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Separate model-specific care explanation from the product decision",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 1,
+      "to_page_id": 2,
+      "relationship_type": "NEXT_DECISION",
+      "reason": "Move from one exact variant to the source-backed two-product choice",
+      "anchor_type": "ENTITY_NAME",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 1,
+      "to_page_id": 3,
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 1,
+      "to_page_id": 4,
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Separate model-specific care explanation from the product decision",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 2,
+      "to_page_id": 0,
+      "relationship_type": "ENTITY_REFERENCE",
+      "reason": "Read the Front Range exact entity context before a model-specific decision",
+      "anchor_type": "ENTITY_NAME",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 2,
+      "to_page_id": 1,
+      "relationship_type": "ENTITY_REFERENCE",
+      "reason": "Read the Web Master exact entity context before a model-specific decision",
+      "anchor_type": "ENTITY_NAME",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 2,
+      "to_page_id": 5,
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Explain coexisting attachment positions without claiming effectiveness",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 3,
+      "to_page_id": 2,
+      "relationship_type": "NEXT_DECISION",
+      "reason": "Apply measured size context to the actual two-variant decision",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 4,
+      "to_page_id": 0,
+      "relationship_type": "ENTITY_REFERENCE",
+      "reason": "Consult exact Front Range model documentation for applicable care scope",
+      "anchor_type": "ENTITY_NAME",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 5,
+      "to_page_id": 2,
+      "relationship_type": "NEXT_DECISION",
+      "reason": "Apply configuration definitions to documented real variant differences",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 6,
+      "to_page_id": 3,
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "A future small-fit choice depends on actual measurements, never breed",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 8,
+      "to_page_id": 9,
+      "relationship_type": "NEXT_DECISION",
+      "reason": "After measurement, inspect the distinct sourced sock-retention task",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    },
+    {
+      "from_page_id": 9,
+      "to_page_id": 8,
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Resolve dimensions before attempting retention measures",
+      "anchor_type": "TASK_DESCRIPTION",
+      "priority": "P0",
+      "render_when_live": true,
+      "status": "PLANNED",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically"
+      ]
+    }
+  ],
+  "desiredHubs": [
+    [
+      "Dogs",
+      "/dogs"
+    ],
+    [
+      "Cats",
+      "/cats"
+    ],
+    [
+      "Dog Harnesses",
+      "/dogs/harnesses"
+    ],
+    [
+      "Dog Beds",
+      "/dogs/beds"
+    ],
+    [
+      "Dog Treats",
+      "/dogs/treats"
+    ],
+    [
+      "Cat Litter",
+      "/cats/litter"
+    ],
+    [
+      "Dog Leashes",
+      "/dogs/leashes"
+    ],
+    [
+      "Dog Paw Protection",
+      "/dogs/paw-protection"
+    ]
+  ],
+  "bestForTemplate": {
+    "minimum_verified_products": 3,
+    "currently_verified_products": 2,
+    "currently_eligible_products": 0,
+    "minimum_required_fields": [
+      "small_fit_requirements_defined",
+      "eligible_distinct_product_set",
+      "variant_size_ranges_verified",
+      "bulk_dimensions_verified",
+      "fit_exclusions_verified",
+      "approved_use_case_method",
+      "meaningful_differentiation_verified"
+    ],
+    "field_coverage": null,
+    "use_case_method_status": "NOT_DEFINED_FOR_SMALL_FIT",
+    "eligibility_method_status": "FEATURE_ONLY_PENDING_REVIEW_NOT_SMALL_FIT",
+    "comparison_data_status": "PAIR_INPUTS_ONLY_NOT_SMALL_PRODUCT_SET",
+    "meaningful_differentiation_pass": null,
+    "conflict_pass": null,
+    "trigger": [
+      "At least three genuinely different eligible exact products under a reviewed small-fit definition",
+      "Measured size/bulk/compatibility requirements defined and 100% critical field coverage",
+      "Approved use-case and eligibility methods; no critical source conflicts",
+      "Meaningful small-fit differentiation and current shared comparison attributes",
+      "Source, freshness, duplicate, localized SERP and editorial gates pass"
+    ],
+    "minimum_basis": "Provisional editorial minimum for this multi-product measured-small-fit selection only; requires method review. Not a global product minimum, and the two Medium variants are not verified small-dog candidates."
+  },
+  "sourcePaths": [
+    "docs/data-governance/2026-10-31/step-4/INTENT-MATRIX.json",
+    "docs/data-governance/2026-10-31/step-4/PILOT.json",
+    "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json",
+    "docs/data-governance/2026-10-31/step-5/SUMMARY.json",
+    "docs/data-governance/2026-10-31/step-5/BEST-FOR.json"
+  ],
+  "summaryConstants": {
+    "expansionMaximum": 20,
+    "remainingBlockerCategoriesForStep7": 5,
+    "briefsHistoricalReported": 348,
+    "allOriginalBriefBodiesAvailable": false,
+    "originalDatabaseAvailable": false,
+    "rankedUSLocaleConfirmed": false,
+    "publicUrlsCreated": 0,
+    "newArticles": 0,
+    "publicLinksRendered": 0,
+    "publicSchemaRendered": 0
+  }
+}

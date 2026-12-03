@@ -1,0 +1,771 @@
+[
+  {
+    "query": "ruffwear front range vs web master",
+    "kind": "EXACT_PRODUCT",
+    "status": "QUALIFIED_PAIR",
+    "same_category_job": "Verified harness identity/category; overlapping walking choice, not identical capabilities",
+    "buyer_substitution_likelihood": "Observed comparison framing; editorial qualification, not conversion data",
+    "query_evidence": [
+      "https://pawandpassport.com/outdoor-adventure/ruffwear-front-range-vs-web-master",
+      "https://leashloam.com/compare/ruffwear-front-range-vs-web-master",
+      "https://barkinggoods.com/reviews/accessories/ruffwear-front-range-harness/",
+      "https://cdn.abicart.com/shop/7500/art27/162404627-e36a16-Ruffwear-Product-Comparisons-Harnesses__1_.pdf",
+      "https://spots.com/reviews/best-dog-harness/",
+      "https://rwcanada.reamaze.com/kb/dog-harnesses-f860ac49983c5226/choosing-the-right-harness-f5f334dde84b339d",
+      "https://houndandfield.com/harnesses-leashes-collars/ruffwear-web-master-harness-review",
+      "https://fidohikes.com/gear/best-dog-harness-for-hiking/",
+      "https://picksfordogs.com/categories/walking-harnesses",
+      "https://ruffwear.reamaze.com/kb/dog-harnesses/choosing-the-right-harness"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 2,
+      "COMPARISON": 2,
+      "ENTITY_PAGE": 2,
+      "MIXED": 4
+    },
+    "meaningful_differences": [
+      "leash_attachment_points"
+    ],
+    "shared_attributes_available": [
+      "brand",
+      "exact_product_name",
+      "model",
+      "variant_title",
+      "sku",
+      "manufacturer_variant_id",
+      "color",
+      "size",
+      "condition",
+      "species",
+      "product_type",
+      "merchant_url",
+      "girth_min",
+      "girth_max",
+      "adjustment_points",
+      "leash_attachment_points",
+      "front_attachment_available",
+      "front_attachment",
+      "back_attachment",
+      "reflective_trim",
+      "light_attachment_loop",
+      "shell",
+      "padding",
+      "lining",
+      "webbing_material",
+      "buckles",
+      "care",
+      "manufacturer_positioning",
+      "size_chart_in",
+      "between_sizes_instruction",
+      "warranty_scope"
+    ],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "kong classic vs woof pupsicle",
+    "kind": "EXACT_PRODUCT",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "Observed comparison framing; editorial qualification, not conversion data",
+    "query_evidence": [
+      "https://dogsmeetsbaby.com/reviews/woof-pupsicle-vs-kong/",
+      "https://goldenbondrescue.org/resource-enrichment/",
+      "https://www.critteradvocacy.org/interactive-dog-toys/",
+      "https://mywoof.com/products/pupsicle",
+      "https://doggyrankiq.com/pupsicle/",
+      "https://device.report/m/3ce5f5d4d6d81f8a8655e79da9c67061350e7eadbca047a286ff78ef331fd6bb.pdf",
+      "https://www.zooplus.ie/pictures/product/KONG%20Recommended%20Sizing.pdf",
+      "https://vetpharmaperu.com/wp-content/uploads/2021/10/1.1.-Catalogo-KONG-subcategoria-CAUCHO.pdf",
+      "https://support.mywoof.com/en-US/articles/woof-toys-99480",
+      "https://www.kingdukes.com/collections/best-sellers/products/woof-pupsicle-dog-treat-toy"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 1,
+      "COMPARISON": 1,
+      "MIXED": 7,
+      "PRODUCT_PAGE": 1
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "litter robot 4 vs petsafe smartspin",
+    "kind": "EXACT_PRODUCT",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "Observed comparison framing; editorial qualification, not conversion data",
+    "query_evidence": [
+      "https://meowbay.com/litter-robot-4-vs-petsafe-scoopfree-smartspin/",
+      "https://catbasket.uk/buying-guides/best-automatic-litter-box-uk.html",
+      "https://www.husdjursprylar.se/sjalvrengorande-kattlada/",
+      "https://www.catfooddispensersreviews.com/litter-robot-4-vs-smartspin-comparison/",
+      "https://hipettech.com/best-self-cleaning-litter-boxes/",
+      "https://smartpetindex.com/compare/litter-robot-4-vs-petsafe-scoopfree-smartspin/",
+      "https://www.thepetbench.com/articles/best-cat-litter-box/",
+      "https://nortonmediaenterprise.com/pets/best-self-cleaning-litter-boxes/",
+      "https://bestproductfit.com/automatic-litter-boxes/petsafe-smartspin-vs-litter-robot-4",
+      "https://tailspecs.com/how-self-cleaning-litter-boxes-work"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 2,
+      "COMPARISON": 4,
+      "MIXED": 4
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "front clip vs back clip harness",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "Observed comparison framing; editorial qualification, not conversion data",
+    "query_evidence": [
+      "https://www.edmontonhumanesociety.com/wp-content/uploads/2024/05/2023-canine-collar-harness-selection-EHS-Resource2.pdf",
+      "https://www.edmontonhumanesociety.com/wp-content/uploads/2024/05/2023-canine-harness-selection-EHS-Resources.pdf",
+      "https://fitmypet.co.uk/dogs/guides/harness-types/front-clip-or-back-clip-harness/",
+      "https://www.gentlewuff.com/guides/front-clip-vs-back-clip-harness",
+      "https://vth.upei.ca/wp-content/uploads/2023/05/Behaviour-Tips_Harnesses_final-2022.pdf",
+      "https://caninegeardigest.com/articles/front-clip-vs-back-clip-harness/",
+      "https://dogbreedguide.org/articles/front-clip-vs-back-clip-harness/",
+      "https://www.spoilthepaw.com/comparisons/front-clip-vs-back-clip-harness",
+      "https://fitmypet.co.uk/dogs/guides/harness-types/",
+      "https://wooftested.com/blog/no-pull-harness-front-clip-vs-back-clip-vs-head-halter/"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 5,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 4
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": true,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "solid foam vs egg crate dog beds",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.invirox.com/blogs/dog-training-solutions/orthopedic-vs-memory-foam-dog-bed",
+      "https://whatdogslike.com/dog-bed-materials-guide/",
+      "https://pawholt.com/blog/best-orthopedic-dog-beds/",
+      "https://www.dogorthopedic.com/beds/how-often-replace-dog-bed",
+      "https://meowhowl.net/articles/best-dog-beds-for-large-breeds/",
+      "https://greyandgentle.com/orthopedic-dog-beds/egg-crate-vs-memory-foam",
+      "https://pawproof.org/best-orthopedic-dog-beds-2026/",
+      "https://snoutsmart.com/beds/",
+      "https://houndandfield.com/beds-crates-home/best-dog-beds-for-senior-dogs",
+      "https://whatdogslike.com/best-orthopedic-dog-beds/"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 2,
+      "COMPARISON": 2,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 5
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": true,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "dog seat belt vs car harness",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.petmd.com/dog/care/dog-car-safety-do-you-need-dog-car-seat-dog-seat-belt-barrier-or-carrier",
+      "https://www.childcarseats.org.uk/docs/carrying-pets-safely.pdf",
+      "https://www.dogsplanet.uk/blogs/dogs-planet-journal/dog-car-harness-vs-seat-belt-uk",
+      "https://www.thecarconnection.com/tips/safety/1087573_choosing-the-best-car-dog-harness-and-seat-belt-the-car-connection",
+      "https://www.petmd.com/dog/care/dog-car-seats-and-seat-belts-can-they-keep-your-pup-safe",
+      "https://www.webvet.com/best-dog-seat-belts/",
+      "https://whatdogslike.com/dog-seat-belt-car-harness-guide/",
+      "https://www.petsmart.com/learning-center/dog-care/dog-seat-belts",
+      "https://houndandfield.com/travel-car-field/dog-car-seat-vs-harness",
+      "https://techinfo.honda.com/rjanisis/pubs/om/IS9292/IS9292O00022A.pdf"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 2,
+      "COMPARISON": 2,
+      "MIXED": 6
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "floor standing vs wall mounted cat trees",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://honeyandpaw.com/blogs/care-guides/cat-tree-buying-guide",
+      "https://www.petful.com/pet-products/cat-trees-compared/",
+      "https://petcarestore.ca/blogs/pet-care-guides/cat-tree-vs-cat-tower-vs-cat-condo",
+      "https://climbingkitties.com/cat-trees",
+      "https://www.wayfair.com/sca/ideas-and-advice/guides/cat-tree-buying-guide-T517",
+      "https://worthyva.com/guides/best-cat-trees",
+      "https://snuglane.com/guides/cat-tree-size-guide-by-cat-weight",
+      "https://petcarestore.ca/blogs/pet-care-guides/cat-tree-buying-guide-small-apartments-canada",
+      "https://www.zhixiaoyi.com/how-to-choose-a-cat-tree-for-small-apartments/",
+      "https://ashdeco.com/blogs/buying-guides/best-cat-tree-for-apartments-vertical-space"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 2,
+      "HOW_TO_GUIDE": 2,
+      "MIXED": 6
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "rope vs standard dog leash",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.sfspca.org/resource/collars-and-leashes/",
+      "https://www.allpetsolutions.co.uk/blogs/pet-advice/how-to-choose-the-right-dog-lead",
+      "https://collarcreek.com/leashes-collars/leash-buying-guide",
+      "https://news.orvis.com/dogs/long-vs-short-dog-leashes-choose",
+      "https://www.sfspca.org/wp-content/uploads/2023/02/dog-collars-and-leashes_0.pdf",
+      "https://wilderndog.com/blog/climbing-rope-leash-vs-standard-dog-leash",
+      "https://supertails.com/blogs/pet-parenting/flat-leash-vs-rope-leash-which-is-better-for-your-dog",
+      "https://www.mypetguid.com/dogs/gear/how-to-choose-a-dog-leash",
+      "https://www.rudisrudel.com/en/blogs/news/rope-dog-leash-material-comfort-dogs",
+      "https://greendog.pet/blogs/green-dog-news/rope-dog-lead-guide"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 2,
+      "HOW_TO_GUIDE": 2,
+      "MIXED": 6
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "bag in bin vs decanted pet food storage",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "INSUFFICIENT_DATA",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.fda.gov/animal-veterinary/animal-health-literacy/proper-storage-pet-food-treats",
+      "https://www.petfoodinstitute.org/how-to-handle-and-store-pet-food/",
+      "https://www.petfoodinstitute.org/wp-content/uploads/2024/05/SafeFoodHandling.pdf",
+      "https://www.petfoodinstitute.org/wp-content/uploads/2024/05/PFI-SafeFoodHandling-InfoGFX-1.pdf",
+      "https://www.petfoodinstitute.org/wp-content/uploads/2020-SafeFoodHandling_FINAL.pdf",
+      "https://www.getpetcheck.com/care/how-to-store-dry-pet-food",
+      "https://www.getpetcheck.com/buying-guides/dry-food-storage-containers",
+      "https://www.getpetcheck.com/care/should-dog-food-stay-in-original-bag",
+      "https://thelitshelf.com/articles/dog-food-bag-in-bin-or-pour-it-in",
+      "https://www.gapfa.org/files/download/GAPFA_Global_Pet_Food_Safety_Guidance_2018.pdf"
+    ],
+    "shared_result_types": {
+      "HOW_TO_GUIDE": 2,
+      "MIXED": 8
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": true
+  },
+  {
+    "query": "flat vs martingale dog collars",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345489/",
+      "https://vcahospitals.com/know-your-pet/collar-and-harness-options-for-dogs",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345489",
+      "https://www.edmontonhumanesociety.com/wp-content/uploads/2024/05/2023-canine-collar-harness-selection-EHS-Resource2.pdf",
+      "https://www.dogsnsw.org.au/media/7115/obedience-instructors-manual-2023-v5-revision-1-as-at-091123-002.pdf",
+      "https://www.nehumanesociety.org/for-pet-owners/behavior-help/collars-and-harnesses.pdf",
+      "https://www.mdpi.com/2076-2615/15/15/2162/pdf?version=1753177189",
+      "https://dogsafer.com/resources/flat-vs-martingale-dog-collar",
+      "https://apnews.ca/how-tight-should-a-collar-be-on-a-dog/",
+      "https://www.gooddog.com/health-hub/collars-harnesses-leashes"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 1,
+      "ENTITY_PAGE": 3,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 5
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "treat dispensing vs monitoring only pet cameras",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "INSUFFICIENT_DATA",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.smartpetguide.net/guides/pet-camera-buying-guide/",
+      "https://www.choice.com.au/outdoor/pets/products/buying-guides/pet-cameras",
+      "https://www.mirabellagenio.com.au/wp-content/uploads/2023/07/I005006-Treat-dispenser-user-manual-V2.0-21.3.2023.pdf",
+      "https://petcube.com/support/bites-2/user-guide/",
+      "https://www.sciencebuddies.org/cdn/Files/20349/8/Elec_p106-Procedure.pdf",
+      "https://petcube.com/en-ca/support/bites-2-lite/user-guide/",
+      "https://www.choice.com.au/outdoor/pets/products/articles/pet-camera-reviews",
+      "https://petcube.com/support/bites-2-lite/user-guide/",
+      "https://petstandings.com/blog/pet-camera-buying-guide-2026",
+      "https://petcube.com/en-it/support/bites-2/user-guide/"
+    ],
+    "shared_result_types": {
+      "MIXED": 8,
+      "PRODUCT_PAGE": 2
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "hammock vs bench dog seat covers",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.caranddriver.com/car-accessories/g60031018/best-dog-car-seat-covers-tested/",
+      "https://realbuyerexperiences.com/best-dog-car-seat-covers/",
+      "https://mypetexperts.com/best-dog-car-seat-covers/",
+      "https://truemotionauto.com/accessories/pet-seat-covers-and-hammocks/",
+      "https://animalsmatter.com/blogs/guides/how-to-choose-a-dog-car-seat-cover",
+      "https://www.stridepaw.com/blog/car-seat-cover-dog-bench-vs-hammock-works-best/",
+      "https://nilosi.com/dog-hammock-vs-seat-cover/",
+      "https://thegoodpetly.com/articles/hammock-vs-bench-dog-seat-cover",
+      "https://www.pettrackerlab.com/best/best-dog-car-seat-cover/",
+      "https://dogridetips.com/dog-hammock-vs-seat-cover/"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 4,
+      "COMPARISON": 4,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 1
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "dog socks vs dog boots",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.smalldoorvet.com/learning-center/wellness/does-my-dog-need-to-wear-boots/",
+      "https://petcaregearadvice.com/product-comparisons/dog-boots-vs-dog-socks-for-senior-dogs/",
+      "https://ruffwear.reamaze.com/kb/dog-boots/boot-irritation",
+      "https://pawprovince.com/guide/accessories-to-protect-dog-paws/",
+      "https://petcue.co/dog-care/dog-paw-protection-shoes-socks-boots/",
+      "https://greyandgentle.com/dog-traction/socks-vs-boots",
+      "https://vitalvet.org/blogs/news/paw-problems-part-1-of-4-paw-pad-injuries-cracked-pads-paw-licking",
+      "https://www.webvet.com/hot-pavement-and-dog-paws/",
+      "https://animalrehabklinik.com.au/wp-content/uploads/2024/06/VP_INT_Arthritis-Guide_E-Book_Edit_v3-1.pdf",
+      "https://creaturelandstore.com/blogs/read/does-your-dog-really-need-shoes-a-singapore-guide-to-paw-protection"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 2,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 7
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "donut vs bolster dog beds",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "INSUFFICIENT_DATA",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://animalsmatter.com/blogs/guides/donut-dog-beds",
+      "https://bestfriendsbysheridogbedreviews.com/dog-bed-types/",
+      "https://olddogmobility.com/orthopedic-bedding/low-profile-bolstered-beds-senior-dogs/",
+      "https://www.rosenberryrooms.com/best-donut-dog-beds/",
+      "https://petcareshed.com.au/blogs/pet-supplies/best-donut-or-bolster-dog-bed-australia",
+      "https://www.petstock.com.au/blog/articles/how-to-choose-the-perfect-dog-bed",
+      "https://cdn.reddingo.nz/media/catalog/category/RedDingo-Dog-DonutBed-Fact-Sheet.pdf",
+      "https://dogfurnitureguide.com/bolster-dog-bed/",
+      "https://www.criterion-uk.com/blogs/dog-beds/donut-dog-beds-benefits-sizes-cleaning-diy",
+      "https://everydaypetgear.com/bolster-dog-bed-guide/"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 3,
+      "ECOMMERCE_CATEGORY": 1,
+      "ENTITY_PAGE": 1,
+      "HOW_TO_GUIDE": 2,
+      "MIXED": 3
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "elevated vs gel cooling dog beds",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "INSUFFICIENT_DATA",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.nbcnews.com/select/shopping/best-cooling-dog-beds-rcna168150",
+      "https://pawtoro.com/best-cooling-dog-beds/",
+      "https://www.thebrickfantastic.com/best-cooling-dog-beds-for-summer/",
+      "https://www.petz.uk/best-cooling-dog-bed/",
+      "https://paws-tales.com/health-wellbeing/best-cooling-bed-for-dogs-review",
+      "https://paws-tales.com/health-wellbeing/cooling-dog-beds-review-guide",
+      "https://petprooflab.com/home-beds/dog-cooling-mats",
+      "https://poochopolis.com/guides/best-cooling-dog-beds",
+      "https://www.thepetbench.com/articles/best-cooling-dog-beds/",
+      "https://hamok.co.za/dog-bed-buying-guide/"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 6,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 3
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "wire vs plastic dog crates",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/dog-crates-when-use-them-and-how-pick-one",
+      "https://vcahospitals.com/know-your-pet/training-your-dog",
+      "https://www.mypetguid.com/dogs/gear/wire-vs-plastic-vs-soft-dog-crates",
+      "https://caninegeardigest.com/articles/wire-vs-plastic-vs-soft-sided-crate/",
+      "https://southamptonanimalshelter.com/wp-content/uploads/2025/01/CrateTraining_Handout_v1.pdf",
+      "https://www.carecredit.com/well-u/pet-care/how-to-choose-dog-crate/",
+      "https://filetransfer.nashville.gov/portals/0/sitecontent/Health/PDFs/Animal/AdoptionResources/CrateTrainingResources.pdf",
+      "https://www.vetmed.ucdavis.edu/sites/g/files/dgvnsk491/files/inline-files/Crate_Training_Your_Puppy.pdf",
+      "https://collarchart.com/crate/wire-vs-plastic-dog-crate",
+      "https://wooftested.com/blog/wire-vs-plastic-vs-soft-dog-crate/"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 3,
+      "HOW_TO_GUIDE": 2,
+      "MIXED": 5
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "fleece vs waterproof dog blankets",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "INSUFFICIENT_DATA",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.petmd.com/dog/general-health/blanket-safety-for-pets",
+      "https://www.chewy.com/education/dog/general/winter-blankets-dogs-cats",
+      "https://www.tractorsupply.com/a/dog-blankets-for-cold-weather",
+      "https://everydaypetgear.com/dog-blanket-guide/",
+      "https://www.petful.com/pet-products/best-dog-blankets/",
+      "https://www.mdc-berlin.de/system/files/document/cjc%202026.02.04.pdf",
+      "https://www.livehappypet.com/blog/dog-blanket",
+      "https://www.rover.com/blog/reviews/dog-blankets/",
+      "https://www.vetstreet.com/home-and-cleaning/home-decor/best-waterproof-dog-blankets",
+      "https://www.nonstopdogwear.com/blogs/our-blogs/which-dog-fleece"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 3,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 6
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "dog fleece vs waterproof jackets",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://ruffwear.reamaze.com/kb/product/choosing-the-right-jacket",
+      "https://www.mdc-berlin.de/system/files/document/cjc%202026.02.04.pdf",
+      "https://www.flyingirishgreyhounds.org/wp-content/uploads/2020/03/GREYHOUND-CARE-GUIDE.pdf",
+      "https://www.washingtonpost.com/home/2026/01/27/dog-coats-winter-warmth//",
+      "https://ruffwear.com/pages/choosing-the-right-dog-jacket",
+      "https://ruffwear.com.au/pages/choosing-the-right-dog-jacket/",
+      "https://www.nonstopdogwear.com/blogs/our-blogs/which-dog-fleece",
+      "https://www.fungopets.com/blogs/explore/softshell-vs-fleece-vs-waterproof",
+      "https://ruffwear.co.uk/pages/choosing-the-right-dog-jacket",
+      "https://nilosi.com/dog-jacket-linings-explained/"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 1,
+      "COMPARISON": 3,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 5
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "rubber vs nylon dog chew toys",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.aspca.org/about-us/aspca-policy-and-position-statements/position-statement-dog-chewstreats",
+      "https://caninegeardigest.com/articles/rubber-vs-nylon-chew-toys-which-is-safer/",
+      "https://www.sdhumane.org/resources/pdf/dog-toys-and-how-to-use-them.pdf",
+      "https://vetmed.tamu.edu/news/pet-talk/how-to-chews-the-best-dog-chew-toys/",
+      "https://www.petmate.com/blogs/petmate-academy/dog-chew-toys",
+      "https://spca.org/file/Choosing-the-Right-Dog-Toys.pdf",
+      "https://www.webvet.com/safe-dog-chew-toys/",
+      "https://www.smalldoorvet.com/learning-center/wellness/best-dog-toys/",
+      "https://staroftexasvet.com/a-dog-owners-guide-to-choosing-safe-chew-toys/",
+      "https://getdogverdict.com/rubber-vs-nylon-dog-chews/"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 1,
+      "COMPARISON": 2,
+      "HOW_TO_GUIDE": 2,
+      "MIXED": 5
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "dog puzzle boards vs treat dispensers",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://vmc.vet.osu.edu/sites/default/files/documents/behavioral-med-puzzle-toys-2024.pdf",
+      "https://indoorpet.osu.edu/sites/default/files/imce/IndoorPet_EnrichmentForDogs.pdf",
+      "https://caninegeardigest.com/articles/puzzle-feeders-and-food-dispensing-games/",
+      "https://www.akc.org/expert-advice/health/brain-games-dogs-can-puzzle-solution/",
+      "https://www.petz.uk/best-interactive-dog-toy/",
+      "https://www.webvet.com/dog-puzzle-toys/",
+      "https://www.tlcvetelpaso.com/storage/app/media/PuppyResources/IndoorPet_EnrichmentForDogs.pdf",
+      "https://www.preventivevet.com/dogs/the-best-interactive-toys-and-food-puzzles-for-your-dog",
+      "https://doghood.com/blog/puzzle-balls-vs-flat-boards-dog-enrichment/",
+      "https://bestfriends.org/pet-care-resources/using-food-puzzles-dogs-cats-and-other-pets"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 3,
+      "COMPARISON": 1,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 5
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "dog fetch balls vs flying discs",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://images.akc.org/pdf/fetch-judge-guide.pdf",
+      "https://argus.dog/library/exercise-play/fetch",
+      "https://www.pdsa.org.uk/what-we-do/blog/how-to-choose-a-safe-ball-for-your-dog",
+      "https://dakotaveterinarycenter.com/wp-content/uploads/2020/10/dog-behavior-training-play-and-exercise.pdf",
+      "https://www.webmd.com/pets/dogs/teaching-your-dog-to-play-fetch",
+      "https://hssaz.org/wp-content/uploads/2020/05/10-Dog-Toys-and-How-to-use-them.pdf",
+      "https://ezydogste.com/blog/dog-frisbee-vs-ball-choose-right-fetch-toy",
+      "https://www.brindlepets.ca/collections/fetch-toys",
+      "https://www.wvc-ut.gov/DocumentCenter/View/15975/Dog-Toys-and-Play-Tips",
+      "https://patents.google.com/patent/US20040259460A1/en"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 1,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 8
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "slicker vs pin dog brushes",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://watchmarks.com/grooming/guides/slicker-vs-pin-brush",
+      "https://breedfits.com/guides/dog-brush-by-coat-type/",
+      "https://dogsafer.com/resources/slicker-vs-pin-brush-dogs",
+      "https://www.petsmart.com/learning-center/dog-care/the-art-of-grooming-your-dog/A0134.html",
+      "https://images.akc.org/pdf/public_education/grooming_tools.pdf",
+      "https://www.akc.org/expert-advice/health/types-dog-brushes-shedding/",
+      "https://www.mypetguid.com/dogs/grooming/how-to-choose-a-dog-brush",
+      "https://www.chewy.com/education/dog/grooming/less-shedding-yes-please-your-guide-to-the-best-dog-brushes-to-groom-your-pet",
+      "https://images.akc.org/pdf/public_education/Grooming.pdf",
+      "https://www.minellipets.com/blogs/news/pin-brush-vs-slicker-brush"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 1,
+      "COMPARISON": 4,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 4
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "dog nail grinders vs clippers",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.consumerreports.org/home-garden/pets/best-dog-nail-clippers-and-grinders-a9964782160",
+      "https://www.mypetguid.com/dogs/grooming/dog-nail-clippers-vs-grinder",
+      "https://pawpry.com/guides/dog-nail-clippers-vs-grinder/",
+      "https://watchmarks.com/grooming/guides/nail-grinder-vs-nail-clipper",
+      "https://www.petmd.com/dog/general-health/how-to-trim-dog-nails",
+      "https://dogsafer.com/resources/dog-nail-clippers-vs-grinders",
+      "https://www.giddypets.co.uk/compare/nail-clippers-vs-grinder",
+      "https://s3.amazonaws.com/assets.prod.vetlearn.com/22/5ade00b79711e087120050568d3693/file/CareGuide_TrimmingYourDog%27sNails.pdf",
+      "https://caninegeardigest.com/articles/nail-clippers-vs-dremel-for-dogs/",
+      "https://kvcare.org/wp-content/uploads/sites/75/2021/06/TrimmingDogsNails_Presto.pdf"
+    ],
+    "shared_result_types": {
+      "BEST_LIST": 1,
+      "COMPARISON": 6,
+      "HOW_TO_GUIDE": 1,
+      "MIXED": 2
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "harness vs collar",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.care.com/c/harness-vs-collar-for-your-dog/",
+      "https://caninelongevityreview.com/articles/harness-or-collar-for-everyday-walks-which-suits-a-dog-better/",
+      "https://www.petful.com/pet-products/dog-harness-vs-collar/",
+      "https://www.petsafe.com/blog/dog-harness-vs-collar/",
+      "https://news.orvis.com/dogs/dog-collars-vs-harnesses",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12345489",
+      "https://www.banfield.com/Bblog/bwell/2022/Collar-vs-harness-which-one-is-right-for-your-dog",
+      "https://fitmypet.co.uk/dogs/guides/harness-types/harness-or-collar-which-is-better/",
+      "https://www.petsstation.com.sg/blogs/news/dog-harness-vs-collar",
+      "https://pawproof.org/harness-vs-collar-for-dogs/"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 7,
+      "ENTITY_PAGE": 2,
+      "MIXED": 1
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": false
+  },
+  {
+    "query": "wet vs dry dog food",
+    "kind": "PRODUCT_TYPE_OR_FEATURE",
+    "status": "CONDITIONAL_PAIR",
+    "same_category_job": "REQUIRES_EVIDENCE",
+    "buyer_substitution_likelihood": "UNKNOWN",
+    "query_evidence": [
+      "https://www.whole-dog-journal.com/food/wet-food-vs-dry-food-for-dogs-which-is-better/",
+      "https://www.choice.com.au/outdoor/pets/products/articles/wet-vs-dry-dog-food-and-cat-food",
+      "https://www.ukpetfood.org/static/6f82ff1c-7ee4-4d3c-8f6a7b0f3b3f0c41/UK-Pet-Food-Fact-Sheet-dietary-formats-DogsCats.pdf",
+      "https://www.purinainstitute.com/centresquare/understanding-pet-food/what-is-the-difference-between-dry-semi-moist-and-wet-pet-foods",
+      "https://www.petmd.com/dog/nutrition/dry-dog-food-vs-wet-dog-food-which-better",
+      "https://www.purina.com/articles/dog/health/nutrition/dry-vs-wet-dog-food",
+      "https://metzpetz.net/wp-content/uploads/2024/12/Nutrition-General-Feeding-Guidelines-for-Dogs.pdf",
+      "https://www.ukpetfood.org/asset/38784F75-5984-406C-B1E97176DC653892/",
+      "https://www.petcircle.com.au/discover/wet-dog-food-vs-dry-dog-food",
+      "https://www.purina.com/articles/dog/feeding/guides/should-i-feed-my-dog-wet-dog-food"
+    ],
+    "shared_result_types": {
+      "COMPARISON": 2,
+      "MIXED": 7,
+      "PRODUCT_PAGE": 1
+    },
+    "meaningful_differences": [],
+    "shared_attributes_available": [],
+    "feature_pair_not_exclusive": false,
+    "notes": "Qualification concerns research intent only; no product ranking, performance claim or comparison page created",
+    "professional_review_required": true
+  }
+]

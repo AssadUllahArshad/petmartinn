@@ -1,0 +1,7648 @@
+[
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": null,
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": true,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "q=dog",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "q=dog",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "q=dog+food",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "q=dog+food",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "q=dog%20food",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/search?q=dog+food",
+      "canonical_target": null,
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "q=dog+food",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "q=dog&q=cat",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:q"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "q=dog&q=dog",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/search?q=dog",
+      "canonical_target": null,
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "q=dog",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "species=dogs",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "species=cats",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "species=horse",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_CATEGORY"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "sort=price-low-high",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "SORT_STATE",
+      "normalized_query": "sort=price-low-high",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "sort=unknown",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SORT"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=1",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/search",
+      "canonical_target": null,
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=2",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": null,
+      "normalized_query": "page=2",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=999",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "page=999",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "EMPTY_OUT_OF_RANGE_PAGE"
+      ],
+      "page": 999
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=0",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=-1",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=2.5",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=0002",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/search?page=2",
+      "canonical_target": null,
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "page=2",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "utm_source=test",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "ref=test&q=dog",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "q=dog",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "brand=ruffwear",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "brand=ruffwear",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:brand"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "min=0",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "min=0",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:min"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "min=",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/search",
+      "canonical_target": null,
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "unsupported=yes",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:unsupported"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "q%5B%5D=dog",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:q[]"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "q=%22%3E%3Cscript%3E",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "q=%22%3E%3Cscript%3E",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "species=dogs&category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES",
+        "INVALID_CATEGORY"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "page=2&species=dogs",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "page=2",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "utm_source=test&page=2",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "page=2",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/search",
+      "a=1&a=2",
+      {
+        "kind": "SEARCH",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:a"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews",
+      "facet_classification": null,
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": true,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "q=dog",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "q=dog+food",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "q=dog%20food",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "q=dog&q=cat",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:q"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "q=dog&q=dog",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "species=dogs",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews?species=dogs",
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "species=dogs",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "species=cats",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews?species=cats",
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "species=cats",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "species=horse",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews?category=%2Fdogs%2Fharnesses",
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "category=%2Fdogs%2Fharnesses",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "sort=price-low-high",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews",
+      "facet_classification": "SORT_STATE",
+      "normalized_query": "sort=price-low-high",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "sort=unknown",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SORT"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=1",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/reviews",
+      "canonical_target": "/reviews",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=2",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews?page=2",
+      "facet_classification": null,
+      "normalized_query": "page=2",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=999",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "page=999",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "EMPTY_OUT_OF_RANGE_PAGE"
+      ],
+      "page": 999
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=0",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=-1",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=2.5",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=0002",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/reviews?page=2",
+      "canonical_target": "/reviews?page=2",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "page=2",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "utm_source=test",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "ref=test&q=dog",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "brand=ruffwear",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "brand=ruffwear",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:brand"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "min=0",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "min=0",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:min"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "min=",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/reviews",
+      "canonical_target": "/reviews",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "unsupported=yes",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:unsupported"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "q%5B%5D=dog",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:q[]"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "q=%22%3E%3Cscript%3E",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "species=dogs&category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/reviews?category=%2Fdogs%2Fharnesses&species=dogs",
+      "canonical_target": "/reviews?category=%2Fdogs%2Fharnesses&species=dogs",
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "category=%2Fdogs%2Fharnesses&species=dogs",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "page=2&species=dogs",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews?page=2&species=dogs",
+      "facet_classification": "USER_FILTER_ONLY",
+      "normalized_query": "page=2&species=dogs",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "utm_source=test&page=2",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/reviews?page=2",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "page=2",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 2
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/reviews",
+      "a=1&a=2",
+      {
+        "kind": "ARCHIVE",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:a"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/dogs/harnesses",
+      "facet_classification": null,
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": true,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "q=dog",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "q=dog+food",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "q=dog%20food",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "q=dog&q=cat",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:q"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "q=dog&q=dog",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "species=dogs",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "species=cats",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "species=horse",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_CATEGORY"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "sort=price-low-high",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/dogs/harnesses",
+      "facet_classification": "SORT_STATE",
+      "normalized_query": "sort=price-low-high",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "sort=unknown",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SORT"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=1",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=2",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=999",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=0",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=-1",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=2.5",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=0002",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "utm_source=test",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/dogs/harnesses",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "ref=test&q=dog",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "brand=ruffwear",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "brand=ruffwear",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:brand"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "min=0",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "min=0",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:min"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "min=",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/dogs/harnesses",
+      "canonical_target": "/dogs/harnesses",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "unsupported=yes",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:unsupported"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "q%5B%5D=dog",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:q[]"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "q=%22%3E%3Cscript%3E",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "species=dogs&category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES",
+        "INVALID_CATEGORY"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "page=2&species=dogs",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE",
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "utm_source=test&page=2",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/dogs/harnesses",
+      "a=1&a=2",
+      {
+        "kind": "TOPIC",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:a"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/about",
+      "facet_classification": null,
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": true,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "q=dog",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "q=dog+food",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "q=dog%20food",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "q=dog&q=cat",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:q"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "q=dog&q=dog",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "species=dogs",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "species=cats",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "species=horse",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_CATEGORY"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "sort=price-low-high",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/about",
+      "facet_classification": "SORT_STATE",
+      "normalized_query": "sort=price-low-high",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "sort=unknown",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SORT"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=1",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=2",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=999",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=0",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=-1",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=2.5",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=0002",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "utm_source=test",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 200,
+      "redirect_target": null,
+      "canonical_target": "/about",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "ref=test&q=dog",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "brand=ruffwear",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "brand=ruffwear",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:brand"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "min=0",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "min=0",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_PUBLIC_FILTER:min"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "min=",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 301,
+      "redirect_target": "/about",
+      "canonical_target": "/about",
+      "facet_classification": "DUPLICATE_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "Query states require explicit page-level index approval; no facet landing is activated"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "unsupported=yes",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:unsupported"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "q%5B%5D=dog",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "UNSUPPORTED_QUERY_KEY:q[]"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "q=%22%3E%3Cscript%3E",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "QUERY_NOT_IMPLEMENTED_ON_ROUTE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "species=dogs&category=%2Fdogs%2Fharnesses",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_SPECIES",
+        "INVALID_CATEGORY"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "page=2&species=dogs",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE",
+        "INVALID_SPECIES"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "utm_source=test&page=2",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": true,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "INVALID_PAGE"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "queryState",
+    "args": [
+      "/about",
+      "a=1&a=2",
+      {
+        "kind": "OTHER",
+        "total": 40
+      }
+    ],
+    "expected": {
+      "status": 404,
+      "redirect_target": null,
+      "canonical_target": null,
+      "facet_classification": "INVALID_STATE",
+      "normalized_query": "",
+      "tracking_preserved": false,
+      "index_allowed": false,
+      "robots": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap": false,
+      "reasons": [
+        "CONFLICTING_DUPLICATE_PARAMETER:a"
+      ],
+      "page": 1
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      null
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      ""
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      " "
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      "0"
+    ],
+    "expected": 0,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      "0.1"
+    ],
+    "expected": 0.1,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      "-1"
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      "1e3"
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      "10000001"
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "optionalNumber",
+    "args": [
+      "Infinity"
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": true,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": []
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": false,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": false,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "public_status_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": false,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": false,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "canonical_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": false,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": false,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "index_intent_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": false,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": false,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "intent_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "data_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": false,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": false,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "value_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": false,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": false,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "duplication_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": false,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "template_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": true,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": true,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "crawl_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "indexEligibility",
+    "args": [
+      {
+        "public": true,
+        "status": 200,
+        "preferred_canonical": true,
+        "index_intent_approved": true,
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "template_pass": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": false,
+        "is_demo": false,
+        "page_type": "GUIDE",
+        "image_ready": true,
+        "medical_review_required": false,
+        "medical_review_pass": false,
+        "affiliate_active": false,
+        "schema_available": false
+      }
+    ],
+    "expected": {
+      "INDEX_ELIGIBLE": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": true,
+        "value_pass": true,
+        "duplication_pass": true,
+        "canonical_pass": true,
+        "public_status_pass": true,
+        "index_intent_pass": true,
+        "template_pass": true,
+        "schema_not_required": true,
+        "crawl_pass": true,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "hold_reasons": [
+        "editorial_approval_pass"
+      ]
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": false,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "PREFERRED_PAGE",
+      "index_intent": "INDEX",
+      "canonical_target": "/example",
+      "redirect_target": null,
+      "robots_meta": "index,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": true,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 200,
+      "facet_classification": null
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": true,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "PRIVATE_CANDIDATE",
+      "index_intent": "PRIVATE",
+      "canonical_target": null,
+      "redirect_target": null,
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "NOT_APPLICABLE",
+      "sitemap_included": false,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 404,
+      "facet_classification": null
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": false,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": "/moved",
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "PREFERRED_PAGE",
+      "index_intent": "REDIRECT",
+      "canonical_target": null,
+      "redirect_target": "/moved",
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": false,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 301,
+      "facet_classification": null
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 404,
+        "private": false,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "PREFERRED_PAGE",
+      "index_intent": "DO_NOT_CREATE",
+      "canonical_target": null,
+      "redirect_target": null,
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": false,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 404,
+      "facet_classification": null
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": false,
+        "is_demo": false,
+        "utility": true,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "PREFERRED_PAGE",
+      "index_intent": "UTILITY_ONLY",
+      "canonical_target": "/example",
+      "redirect_target": null,
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": false,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 200,
+      "facet_classification": null
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example?sort=newest",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": false,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example?sort=newest",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "QUERY_STATE",
+      "index_intent": "NOINDEX",
+      "canonical_target": "/example",
+      "redirect_target": null,
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": false,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 200,
+      "facet_classification": "SORT_STATE"
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example?brand=sample",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": false,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example?brand=sample",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "QUERY_STATE",
+      "index_intent": "DO_NOT_CREATE",
+      "canonical_target": null,
+      "redirect_target": null,
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": false,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 404,
+      "facet_classification": "INVALID_STATE"
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example?utm_source=test",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": false,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": true,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example?utm_source=test",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "QUERY_STATE",
+      "index_intent": "NOINDEX",
+      "canonical_target": "/example",
+      "redirect_target": null,
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": false,
+      "reason": [
+        "Explicit verified gates"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 200,
+      "facet_classification": "DUPLICATE_STATE"
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "controlledState",
+    "args": [
+      {
+        "url": "/example",
+        "page_id": "synthetic",
+        "page_type": "GUIDE",
+        "status": 200,
+        "private": false,
+        "is_demo": false,
+        "utility": false,
+        "canonical": "/example",
+        "redirect_target": null,
+        "index": {
+          "public": true,
+          "status": 200,
+          "preferred_canonical": true,
+          "index_intent_approved": true,
+          "intent_pass": true,
+          "data_pass": false,
+          "value_pass": true,
+          "duplication_pass": true,
+          "template_pass": true,
+          "crawl_pass": true,
+          "editorial_approval_pass": true,
+          "is_demo": false,
+          "page_type": "GUIDE",
+          "image_ready": true,
+          "medical_review_required": false,
+          "medical_review_pass": false,
+          "affiliate_active": false,
+          "schema_available": false
+        }
+      }
+    ],
+    "expected": {
+      "url": "/example",
+      "page_id": "synthetic",
+      "page_type": "GUIDE",
+      "state_type": "PREFERRED_PAGE",
+      "index_intent": "NOINDEX",
+      "canonical_target": "/example",
+      "redirect_target": null,
+      "robots_meta": "noindex,follow",
+      "crawl_policy": "ALLOW",
+      "sitemap_included": false,
+      "reason": [
+        "data_pass"
+      ],
+      "review_status": "POLICY_EVALUATION_ONLY",
+      "method_version": "url-governance-1.0.0",
+      "http_status": 200,
+      "facet_classification": null
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": true,
+        "empty": false,
+        "sort": false,
+        "duplicate": false,
+        "approval_record_id": "synthetic-reviewed",
+        "approved_path": "/approved",
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": true,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "SEO_LANDING",
+      "INDEX_ELIGIBLE": true,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": false,
+        "empty": false,
+        "sort": false,
+        "duplicate": false,
+        "approval_record_id": "synthetic-reviewed",
+        "approved_path": "/approved",
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": true,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "INVALID_STATE",
+      "INDEX_ELIGIBLE": false,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": true,
+        "empty": true,
+        "sort": false,
+        "duplicate": false,
+        "approval_record_id": "synthetic-reviewed",
+        "approved_path": "/approved",
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": true,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "EMPTY_STATE",
+      "INDEX_ELIGIBLE": false,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": true,
+        "empty": false,
+        "sort": true,
+        "duplicate": false,
+        "approval_record_id": "synthetic-reviewed",
+        "approved_path": "/approved",
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": true,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "SORT_STATE",
+      "INDEX_ELIGIBLE": false,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": true,
+        "empty": false,
+        "sort": false,
+        "duplicate": true,
+        "approval_record_id": "synthetic-reviewed",
+        "approved_path": "/approved",
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": true,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "DUPLICATE_STATE",
+      "INDEX_ELIGIBLE": false,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": true,
+        "empty": false,
+        "sort": false,
+        "duplicate": false,
+        "approval_record_id": null,
+        "approved_path": "/approved",
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": true,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "USER_FILTER_ONLY",
+      "INDEX_ELIGIBLE": false,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": true,
+        "empty": false,
+        "sort": false,
+        "duplicate": false,
+        "approval_record_id": "synthetic-reviewed",
+        "approved_path": null,
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": true,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "USER_FILTER_ONLY",
+      "INDEX_ELIGIBLE": false,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "facetEligibility",
+    "args": [
+      {
+        "supported": true,
+        "empty": false,
+        "sort": false,
+        "duplicate": false,
+        "approval_record_id": "synthetic-reviewed",
+        "approved_path": "/approved",
+        "gates": {
+          "search_demand": true,
+          "distinct_intent": true,
+          "different_answer": true,
+          "inventory_difference": true,
+          "verified_data": null,
+          "unique_value": true,
+          "low_duplication": true,
+          "canonical_intent": true,
+          "maintainable": true
+        }
+      }
+    ],
+    "expected": {
+      "classification": "USER_FILTER_ONLY",
+      "INDEX_ELIGIBLE": false,
+      "automatic_route_created": false,
+      "sitemap_included": false
+    },
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "meaningfulLastmod",
+    "args": [
+      [
+        null,
+        "invalid",
+        "2026-10-01T00:00:00Z",
+        "2026-11-01T00:00:00Z",
+        "2027-01-01T00:00:00Z"
+      ],
+      "2026-11-28T12:00:00.000Z"
+    ],
+    "expected": "2026-11-01T00:00:00Z",
+    "error": false
+  },
+  {
+    "group": "url",
+    "function": "prepareSitemapPlan",
+    "args": [
+      [
+        {
+          "url": "/guide",
+          "page_type": "GUIDE",
+          "eligibility": {
+            "public": true,
+            "status": 200,
+            "index_eligible": true,
+            "noindex": false,
+            "canonical_self": true,
+            "redirect": false,
+            "private": false,
+            "is_demo": false,
+            "state_type": "PREFERRED_PAGE"
+          }
+        },
+        {
+          "url": "/guide",
+          "page_type": "GUIDE",
+          "eligibility": {
+            "public": true,
+            "status": 200,
+            "index_eligible": true,
+            "noindex": false,
+            "canonical_self": true,
+            "redirect": false,
+            "private": false,
+            "is_demo": false,
+            "state_type": "PREFERRED_PAGE"
+          }
+        },
+        {
+          "url": "/review",
+          "page_type": "PRODUCT_REVIEW",
+          "eligibility": {
+            "public": true,
+            "status": 200,
+            "index_eligible": true,
+            "noindex": false,
+            "canonical_self": true,
+            "redirect": false,
+            "private": false,
+            "is_demo": false,
+            "state_type": "PREFERRED_PAGE"
+          }
+        },
+        {
+          "url": "/private",
+          "page_type": "GUIDE",
+          "eligibility": {
+            "public": true,
+            "status": 200,
+            "index_eligible": true,
+            "noindex": false,
+            "canonical_self": true,
+            "redirect": false,
+            "private": true,
+            "is_demo": false,
+            "state_type": "PREFERRED_PAGE"
+          }
+        }
+      ]
+    ],
+    "expected": {
+      "families": [
+        {
+          "family": "guides",
+          "path": "/sitemap-guides.xml",
+          "urls": [
+            "/guide"
+          ]
+        },
+        {
+          "family": "reviews",
+          "path": "/sitemap-reviews.xml",
+          "urls": [
+            "/review"
+          ]
+        }
+      ],
+      "index_needed": true,
+      "index_entries": [
+        "/sitemap-guides.xml",
+        "/sitemap-reviews.xml"
+      ],
+      "public_files_created": false,
+      "activation_requires_explicit_approval": true
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "ELIGIBLE",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": true,
+      "fields_included": [
+        "name"
+      ],
+      "fields_blocked": [],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Synthetic verified product"
+      }
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": false,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": false,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": true,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": true,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Mismatch",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": true,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "VISIBLE_VALUE_MISMATCH"
+          ],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:VISIBLE_VALUE_MISMATCH"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Mismatch",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": true,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "SOURCE_SUPPORT_MISSING"
+          ],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:SOURCE_SUPPORT_MISSING"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": null,
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": true,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "EMPTY_VALUE",
+            "VISIBLE_VALUE_MISMATCH",
+            "SOURCE_SUPPORT_MISSING"
+          ],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:EMPTY_VALUE,VISIBLE_VALUE_MISMATCH,SOURCE_SUPPORT_MISSING"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": true,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "SOURCE_SUPPORT_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:SOURCE_SUPPORT_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "other",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "ENTITY_MISMATCH"
+          ],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:ENTITY_MISMATCH"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": true
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": true,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "SOURCE_CONFLICT"
+          ],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:SOURCE_CONFLICT"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          },
+          {
+            "field": "price",
+            "value": 4,
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "PARTIAL",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": true,
+      "schema_eligible": true,
+      "fields_included": [
+        "name"
+      ],
+      "fields_blocked": [
+        "price"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        },
+        {
+          "field": "price",
+          "result": "FAIL",
+          "reason": [
+            "FIELD_NOT_ALLOWED",
+            "FORBIDDEN_CLAIM",
+            "VISIBLE_VALUE_MISMATCH",
+            "SOURCE_SUPPORT_MISSING"
+          ],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "price:FIELD_NOT_ALLOWED,FORBIDDEN_CLAIM,VISIBLE_VALUE_MISMATCH,SOURCE_SUPPORT_MISSING"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Synthetic verified product"
+      }
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Product",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": [
+          {
+            "field": "name",
+            "value": "Synthetic verified product",
+            "visible_value": "Synthetic verified product",
+            "verified_value": "Synthetic verified product",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false
+          },
+          {
+            "field": "image",
+            "value": "https://example.test/img",
+            "visible_value": "https://example.test/img",
+            "verified_value": "https://example.test/img",
+            "visible": true,
+            "metadata": false,
+            "source_ids": [
+              "synthetic-source"
+            ],
+            "entity_id": "synthetic",
+            "conflict": false,
+            "rights_permitted": false
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "PARTIAL",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": true,
+      "fields_included": [
+        "name"
+      ],
+      "fields_blocked": [
+        "image"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        },
+        {
+          "field": "image",
+          "result": "FAIL",
+          "reason": [
+            "IMAGE_RIGHTS_OR_RENDER_MISSING"
+          ],
+          "source_ids": [
+            "synthetic-source"
+          ]
+        }
+      ],
+      "reason": [
+        "image:IMAGE_RIGHTS_OR_RENDER_MISSING"
+      ],
+      "source_ids": [
+        "synthetic-source"
+      ],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Synthetic verified product"
+      }
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Review",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "FAQPage",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Article",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Article",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "headline"
+      ],
+      "field_checks": [
+        {
+          "field": "headline",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:headline",
+        "headline:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "WebPage",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "WebPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "BreadcrumbList",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "REQUIRED_FIELD_MISSING:itemListElement",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemListElement:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "AggregateRating",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "schemaEligibility",
+    "args": [
+      {
+        "page_id": "synthetic",
+        "schema_type": "Offer",
+        "entity_id": "synthetic",
+        "public": true,
+        "approved": true,
+        "blocked": false,
+        "is_demo": false,
+        "as_of": "2026-11-28T12:00:00.000Z",
+        "fields": []
+      }
+    ],
+    "expected": {
+      "page_id": "synthetic",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": true,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-28T12:00:00.000Z",
+      "value": null
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "forbiddenSchemaClaim",
+    "args": [
+      {
+        "@type": "Product",
+        "name": "x"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "legacySchemaSafe",
+    "args": [
+      {
+        "@type": "Product",
+        "name": "x"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "forbiddenSchemaClaim",
+    "args": [
+      {
+        "@type": "Offer"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "legacySchemaSafe",
+    "args": [
+      {
+        "@type": "Offer"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "forbiddenSchemaClaim",
+    "args": [
+      {
+        "@type": "https://schema.org/AggregateRating"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "legacySchemaSafe",
+    "args": [
+      {
+        "@type": "https://schema.org/AggregateRating"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "forbiddenSchemaClaim",
+    "args": [
+      {
+        "offers": []
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "legacySchemaSafe",
+    "args": [
+      {
+        "offers": []
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "forbiddenSchemaClaim",
+    "args": [
+      {
+        "@type": "Article",
+        "headline": "x"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "legacySchemaSafe",
+    "args": [
+      {
+        "@type": "Article",
+        "headline": "x"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "forbiddenSchemaClaim",
+    "args": [
+      {
+        "@graph": [
+          {
+            "@type": "Rating"
+          }
+        ]
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "legacySchemaSafe",
+    "args": [
+      {
+        "@graph": [
+          {
+            "@type": "Rating"
+          }
+        ]
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "forbiddenSchemaClaim",
+    "args": [
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "legacySchemaSafe",
+    "args": [
+      null
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "Synthetic approved disclosure",
+        "status": "DISCLOSURE_APPROVED",
+        "owner_approval_required": false,
+        "approval_id": "synthetic-proof",
+        "owner_id": "synthetic-owner",
+        "approved_at": "2026-11-28T12:00:00.000Z",
+        "scope": "GLOBAL_AND_CTA"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "Synthetic approved disclosure",
+        "status": "DISCLOSURE_REVIEW_REQUIRED",
+        "owner_approval_required": false,
+        "approval_id": "synthetic-proof",
+        "owner_id": "synthetic-owner",
+        "approved_at": "2026-11-28T12:00:00.000Z",
+        "scope": "GLOBAL_AND_CTA"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "",
+        "status": "DISCLOSURE_APPROVED",
+        "owner_approval_required": false,
+        "approval_id": "synthetic-proof",
+        "owner_id": "synthetic-owner",
+        "approved_at": "2026-11-28T12:00:00.000Z",
+        "scope": "GLOBAL_AND_CTA"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "Synthetic approved disclosure",
+        "status": "DISCLOSURE_APPROVED",
+        "owner_approval_required": false,
+        "approval_id": null,
+        "owner_id": "synthetic-owner",
+        "approved_at": "2026-11-28T12:00:00.000Z",
+        "scope": "GLOBAL_AND_CTA"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "Synthetic approved disclosure",
+        "status": "DISCLOSURE_APPROVED",
+        "owner_approval_required": false,
+        "approval_id": "synthetic-proof",
+        "owner_id": null,
+        "approved_at": "2026-11-28T12:00:00.000Z",
+        "scope": "GLOBAL_AND_CTA"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "Synthetic approved disclosure",
+        "status": "DISCLOSURE_APPROVED",
+        "owner_approval_required": false,
+        "approval_id": "synthetic-proof",
+        "owner_id": "synthetic-owner",
+        "approved_at": null,
+        "scope": "GLOBAL_AND_CTA"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "Synthetic approved disclosure",
+        "status": "DISCLOSURE_APPROVED",
+        "owner_approval_required": false,
+        "approval_id": "synthetic-proof",
+        "owner_id": "synthetic-owner",
+        "approved_at": "2026-11-28T12:00:00.000Z",
+        "scope": "NONE"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "approvedDisclosure",
+    "args": [
+      {
+        "text": "Synthetic approved disclosure",
+        "status": "DISCLOSURE_APPROVED",
+        "owner_approval_required": true,
+        "approval_id": "synthetic-proof",
+        "owner_id": "synthetic-owner",
+        "approved_at": "2026-11-28T12:00:00.000Z",
+        "scope": "GLOBAL_AND_CTA"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": true,
+          "public_allowed": true,
+          "is_demo": false,
+          "active_destinations": [
+            "https://merchant.example.test/item?tag=byte%2Fexact"
+          ],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_READY",
+      "commercial_module": "COMMERCIAL_MODULE_READY",
+      "gates": {
+        "entity_verified": true,
+        "relationship_valid": true,
+        "claim_provenance_pass": true,
+        "affiliate_destination_pass": true,
+        "disclosure_pass": true,
+        "paid_link_pass": true,
+        "public_state_pass": true
+      },
+      "reason": [],
+      "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+      "text": "View product",
+      "affiliate_state": "READY"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": null,
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": true,
+          "public_allowed": true,
+          "is_demo": false,
+          "active_destinations": [
+            "https://merchant.example.test/item?tag=byte%2Fexact"
+          ],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": true,
+        "relationship_valid": true,
+        "claim_provenance_pass": true,
+        "affiliate_destination_pass": false,
+        "disclosure_pass": true,
+        "paid_link_pass": true,
+        "public_state_pass": true
+      },
+      "reason": [
+        "affiliate_destination_pass"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "AFFILIATE LINK NEEDED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": "javascript:alert(1)",
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": true,
+          "public_allowed": true,
+          "is_demo": false,
+          "active_destinations": [
+            "https://merchant.example.test/item?tag=byte%2Fexact"
+          ],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": true,
+        "relationship_valid": true,
+        "claim_provenance_pass": true,
+        "affiliate_destination_pass": false,
+        "disclosure_pass": true,
+        "paid_link_pass": true,
+        "public_state_pass": true
+      },
+      "reason": [
+        "affiliate_destination_pass"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "REVIEW_REQUIRED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "other",
+        "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": true,
+          "public_allowed": true,
+          "is_demo": false,
+          "active_destinations": [
+            "https://merchant.example.test/item?tag=byte%2Fexact"
+          ],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": false,
+        "relationship_valid": true,
+        "claim_provenance_pass": true,
+        "affiliate_destination_pass": true,
+        "disclosure_pass": true,
+        "paid_link_pass": true,
+        "public_state_pass": true
+      },
+      "reason": [
+        "entity_verified"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "REVIEW_REQUIRED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": true,
+          "public_allowed": true,
+          "is_demo": false,
+          "active_destinations": [
+            "https://merchant.example.test/item?tag=byte%2Fexact"
+          ],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": true,
+        "relationship_valid": true,
+        "claim_provenance_pass": true,
+        "affiliate_destination_pass": true,
+        "disclosure_pass": true,
+        "paid_link_pass": false,
+        "public_state_pass": true
+      },
+      "reason": [
+        "paid_link_pass"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "REVIEW_REQUIRED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+        "context": null,
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": false,
+        "relationship_valid": false,
+        "claim_provenance_pass": false,
+        "affiliate_destination_pass": false,
+        "disclosure_pass": false,
+        "paid_link_pass": true,
+        "public_state_pass": false
+      },
+      "reason": [
+        "entity_verified",
+        "relationship_valid",
+        "claim_provenance_pass",
+        "affiliate_destination_pass",
+        "disclosure_pass",
+        "public_state_pass"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "REVIEW_REQUIRED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": true,
+          "public_allowed": true,
+          "is_demo": true,
+          "active_destinations": [
+            "https://merchant.example.test/item?tag=byte%2Fexact"
+          ],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": true,
+        "relationship_valid": true,
+        "claim_provenance_pass": true,
+        "affiliate_destination_pass": true,
+        "disclosure_pass": true,
+        "paid_link_pass": true,
+        "public_state_pass": false
+      },
+      "reason": [
+        "public_state_pass"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "REVIEW_REQUIRED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": false,
+          "public_allowed": true,
+          "is_demo": false,
+          "active_destinations": [
+            "https://merchant.example.test/item?tag=byte%2Fexact"
+          ],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": true,
+        "relationship_valid": true,
+        "claim_provenance_pass": false,
+        "affiliate_destination_pass": true,
+        "disclosure_pass": true,
+        "paid_link_pass": true,
+        "public_state_pass": true
+      },
+      "reason": [
+        "claim_provenance_pass"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "REVIEW_REQUIRED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "ctaEligibility",
+    "args": [
+      {
+        "product_id": "synthetic",
+        "expected_product_id": "synthetic",
+        "destination": "https://merchant.example.test/item?tag=byte%2Fexact",
+        "context": {
+          "product_id": "synthetic",
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": true,
+          "public_allowed": true,
+          "is_demo": false,
+          "active_destinations": [],
+          "disclosure": {
+            "text": "Synthetic approved disclosure",
+            "status": "DISCLOSURE_APPROVED",
+            "owner_approval_required": false,
+            "approval_id": "synthetic-proof",
+            "owner_id": "synthetic-owner",
+            "approved_at": "2026-11-28T12:00:00.000Z",
+            "scope": "GLOBAL_AND_CTA"
+          }
+        },
+        "rel": "sponsored nofollow",
+        "merchant": "Example",
+        "text": "View product"
+      }
+    ],
+    "expected": {
+      "status": "CTA_BLOCKED",
+      "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+      "gates": {
+        "entity_verified": true,
+        "relationship_valid": true,
+        "claim_provenance_pass": true,
+        "affiliate_destination_pass": false,
+        "disclosure_pass": true,
+        "paid_link_pass": true,
+        "public_state_pass": true
+      },
+      "reason": [
+        "affiliate_destination_pass"
+      ],
+      "destination": null,
+      "text": "View product",
+      "affiliate_state": "REVIEW_REQUIRED"
+    },
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Buy now",
+      "Amazon"
+    ],
+    "expected": "Check Current Price on Amazon",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Buy now",
+      "Example"
+    ],
+    "expected": "View at Merchant",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Best deal",
+      "Amazon"
+    ],
+    "expected": "Check Current Price on Amazon",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Best deal",
+      "Example"
+    ],
+    "expected": "View at Merchant",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Lowest price $3",
+      "Amazon"
+    ],
+    "expected": "Check Current Price on Amazon",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Lowest price $3",
+      "Example"
+    ],
+    "expected": "View at Merchant",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Click here",
+      "Amazon"
+    ],
+    "expected": "Check Current Price on Amazon",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "Click here",
+      "Example"
+    ],
+    "expected": "View at Merchant",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "View exact item",
+      "Amazon"
+    ],
+    "expected": "View exact item",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "View exact item",
+      "Example"
+    ],
+    "expected": "View exact item",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "",
+      "Amazon"
+    ],
+    "expected": "Check Current Price on Amazon",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "factualCta",
+    "args": [
+      "",
+      "Example"
+    ],
+    "expected": "View at Merchant",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": true,
+        "claim_pass": true,
+        "disclosure_pass": true,
+        "affiliate_link_safety_pass": true,
+        "schema_safe": true,
+        "image_required": true,
+        "image_safe": true,
+        "editorial_approval": true,
+        "monetized": true
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": false,
+        "claim_pass": true,
+        "disclosure_pass": true,
+        "affiliate_link_safety_pass": true,
+        "schema_safe": true,
+        "image_required": true,
+        "image_safe": true,
+        "editorial_approval": true,
+        "monetized": true
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": true,
+        "claim_pass": false,
+        "disclosure_pass": true,
+        "affiliate_link_safety_pass": true,
+        "schema_safe": true,
+        "image_required": true,
+        "image_safe": true,
+        "editorial_approval": true,
+        "monetized": true
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": true,
+        "claim_pass": true,
+        "disclosure_pass": false,
+        "affiliate_link_safety_pass": true,
+        "schema_safe": true,
+        "image_required": true,
+        "image_safe": true,
+        "editorial_approval": true,
+        "monetized": true
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": true,
+        "claim_pass": true,
+        "disclosure_pass": true,
+        "affiliate_link_safety_pass": false,
+        "schema_safe": true,
+        "image_required": true,
+        "image_safe": true,
+        "editorial_approval": true,
+        "monetized": true
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": true,
+        "claim_pass": true,
+        "disclosure_pass": true,
+        "affiliate_link_safety_pass": true,
+        "schema_safe": false,
+        "image_required": true,
+        "image_safe": true,
+        "editorial_approval": true,
+        "monetized": true
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": true,
+        "claim_pass": true,
+        "disclosure_pass": true,
+        "affiliate_link_safety_pass": true,
+        "schema_safe": true,
+        "image_required": true,
+        "image_safe": false,
+        "editorial_approval": true,
+        "monetized": true
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "publicationSafety",
+    "args": [
+      {
+        "content_pass": true,
+        "claim_pass": true,
+        "disclosure_pass": true,
+        "affiliate_link_safety_pass": true,
+        "schema_safe": true,
+        "image_required": true,
+        "image_safe": true,
+        "editorial_approval": false,
+        "monetized": true
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "classifyOutbound",
+    "args": [
+      "/go/product",
+      "SOURCE_CITATION",
+      []
+    ],
+    "expected": "AFFILIATE_PAID",
+    "error": false
+  },
+  {
+    "group": "link",
+    "function": "qualifiedLinkRel",
+    "args": [
+      {
+        "url": "/go/product",
+        "rel": "ugc noreferrer invalid"
+      },
+      []
+    ],
+    "expected": "ugc noreferrer sponsored nofollow noopener",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "classifyOutbound",
+    "args": [
+      "#section",
+      "SOURCE_CITATION",
+      []
+    ],
+    "expected": "INTERNAL",
+    "error": false
+  },
+  {
+    "group": "link",
+    "function": "qualifiedLinkRel",
+    "args": [
+      {
+        "url": "#section",
+        "rel": "ugc noreferrer invalid"
+      },
+      []
+    ],
+    "expected": "ugc noreferrer",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "classifyOutbound",
+    "args": [
+      "/guide",
+      "SOURCE_CITATION",
+      []
+    ],
+    "expected": "INTERNAL",
+    "error": false
+  },
+  {
+    "group": "link",
+    "function": "qualifiedLinkRel",
+    "args": [
+      {
+        "url": "/guide",
+        "rel": "ugc noreferrer invalid"
+      },
+      []
+    ],
+    "expected": "ugc noreferrer",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "classifyOutbound",
+    "args": [
+      "https://amzn.to/abc",
+      "SOURCE_CITATION",
+      []
+    ],
+    "expected": "AFFILIATE_PAID",
+    "error": false
+  },
+  {
+    "group": "link",
+    "function": "qualifiedLinkRel",
+    "args": [
+      {
+        "url": "https://amzn.to/abc",
+        "rel": "ugc noreferrer invalid"
+      },
+      []
+    ],
+    "expected": "ugc noreferrer sponsored nofollow noopener",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "classifyOutbound",
+    "args": [
+      "https://www.amazon.com/dp/X?tag=synthetic",
+      "SOURCE_CITATION",
+      []
+    ],
+    "expected": "AFFILIATE_PAID",
+    "error": false
+  },
+  {
+    "group": "link",
+    "function": "qualifiedLinkRel",
+    "args": [
+      {
+        "url": "https://www.amazon.com/dp/X?tag=synthetic",
+        "rel": "ugc noreferrer invalid"
+      },
+      []
+    ],
+    "expected": "ugc noreferrer sponsored nofollow noopener",
+    "error": false
+  },
+  {
+    "group": "schema",
+    "function": "classifyOutbound",
+    "args": [
+      "https://manufacturer.example.test/",
+      "SOURCE_CITATION",
+      []
+    ],
+    "expected": "SOURCE_CITATION",
+    "error": false
+  },
+  {
+    "group": "link",
+    "function": "qualifiedLinkRel",
+    "args": [
+      {
+        "url": "https://manufacturer.example.test/",
+        "rel": "ugc noreferrer invalid"
+      },
+      []
+    ],
+    "expected": "ugc noreferrer",
+    "error": false
+  }
+]

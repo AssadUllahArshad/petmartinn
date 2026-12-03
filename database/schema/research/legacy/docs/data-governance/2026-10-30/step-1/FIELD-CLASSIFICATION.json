@@ -1,0 +1,1481 @@
+{
+  "scope": "All Prisma Product/Content scalar/container fields plus every observed JSON leaf/list path in the available database. List indices collapse to []; schema relation handles are not additional data fields. New/unclassified JSON keys default to operational quarantine. Counts are field paths, not populated cells or claims.",
+  "counts": {
+    "D. AUDIT / OPERATIONAL DATA": 133,
+    "A. SOURCE-BACKED FACT": 32,
+    "C. EDITORIAL JUDGMENT": 38,
+    "B. TRANSPARENT DERIVED VALUE": 5
+  },
+  "fields": [
+    {
+      "field": "Product.research",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": "Flexible JSON mixes identity copies, source notes, editorial copy and workflow. Container is operational; observed leaves classified below.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.research.affiliateStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.batch",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.candidateId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.handle",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.image.alt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.image.photographedSize",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.image.url",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.image.usageStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.image.variant_ids[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.jsonUrl",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.productId",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.productUrl",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.title",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.variant.apiAvailable",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.variant.id",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.variant.sku",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.exactVariant.variant.title",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imageStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.alt",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.altText",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.photographedSize",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.rightsSource",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.sourceId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.url",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.usageStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.variant_ids[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.imagery.verificationStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.lastVerified",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.reviewMethod",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.sourceUrls[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.stockEvidence.catalogAvailable",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.stockEvidence.genericPageColorLabels",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.stockEvidence.resolution",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.stockEvidence.scope",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.amazonAsin",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.availability",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.handle",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.independent_test_results",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.lift_load_rating",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.package_contents",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.price",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.pulling_reduction",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.rating",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.reviewCount",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.selected_size_photographed",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.unknown.warranty_duration",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.research.verificationStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.id",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.title",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.slug",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.sku",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.brandId",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.valueNotes",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.specifications",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": "Unstructured factual prose can include commentary; resolve source-backed ProductSpec instead. Historical value is not a verified fact merely by field name.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.priceTier",
+      "class": "B. TRANSPARENT DERIVED VALUE",
+      "scope": "Prisma scalar/container",
+      "violation": "No stored derivation/method or date requirement; retain as legacy editorial/derived debt, not a computed verified price band.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.popularitySignal",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": "Free text could imply popularity/sales without measured source; not proof of sales or conversion.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.commercialIntent",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.keywordDemand",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": "Free text is not sourced keyword volume/KD; normalized observations own metrics.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.productPriority",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.editorialSummary",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.ourTake",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.keywords",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.ratingVerified",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": "Boolean alone lacks source/time; public projection requires fresh sourced rating or permitted live Amazon data.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.shortDescription",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.description",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.features",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": "Legacy fact strings lack field-level source binding; preserve but do not promote to verified attributes.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.pros",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.cons",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.bestFor",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.notIdealFor",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.mainImage",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.imageAlt",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.price",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.oldPrice",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.currency",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.rating",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.reviewCount",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.badge",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.featured",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.status",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.source",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonTitleManaged",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonAsin",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonMarketplace",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonProductUrl",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonAffiliateUrl",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": "Cache/import metadata can compete with affiliateUrl; base routing owner is Product.affiliateUrl, published article override only. Never auto-rewrite.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonCategory",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonCommissionRate",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.estimatedCommissionPerSale",
+      "class": "B. TRANSPARENT DERIVED VALUE",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonCommissionSource",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonLastSyncAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonExpiresAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonSyncStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonAvailability",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonBrandName",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonOpportunityScore",
+      "class": "B. TRANSPARENT DERIVED VALUE",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonManagedFields",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.amazonManagedFields[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.affiliateClicks",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.outboundCtr",
+      "class": "B. TRANSPARENT DERIVED VALUE",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.observedConversionRate",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.observedEarnings",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.earningsPerClick",
+      "class": "B. TRANSPARENT DERIVED VALUE",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.performanceSource",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.performanceMeasuredAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.performanceWindowStart",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.performanceWindowEnd",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.merchant",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.affiliateUrl",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.buttonText",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.openNewTab",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.trackClicks",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.affiliateDisclosure",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.isDemo",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.publishedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.createdAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.updatedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.seo",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Product.seo.noindex",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Product.aeo",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.production",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.production.affiliateStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.authorAssignment",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.batch",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.blockers[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.blockingStatuses[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.clearanceAssessedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.clearanceEvidence",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.contentComplete",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.contentIndexStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.editorApproval",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.editorialApprovedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.imageRights",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.imageStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.integration",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.intentEvidence",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.intent_pass",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.localReadinessAssessedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.localReadinessEvidence",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.local_duplicate_pass",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.originalLibraryDuplicateStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.originalResearchContentId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.productionStatus",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.production_duplicate_check_status",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.sourceReviewConfirmedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.status",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.production.usaIntentConfirmed",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.id",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.clusterId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.reviewMethod",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.type",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.title",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.slug",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.species",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.excerpt",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.image",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.imageAlt",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.blocks",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": "Editorial prose can quote facts and claims; prose is not canonical attribute storage. Verify factual assertions separately.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.blocks[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.blocks[].items[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.blocks[].label",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.blocks[].productId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.blocks[].rows[][]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.blocks[].text",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.blocks[].type",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": "Flexible container mixes opinion with testing/source evidence; leaf classifications govern.",
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.specialized.affiliateDisclosure",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.conditionalSiblingPaths[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.linkActivationRule",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.optional",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.parentManifestId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.parentPath",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.requiredIncoming",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.requiredOutgoing",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.siblingIds[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.topicPath",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.quickVerdict",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.specialized.researchMethod",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.seo.canonical",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.cpc",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.description",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.h1",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.keywordDifficulty",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.nofollow",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.noindex",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.primaryKeyword",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.schemaTypes[]",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.searchIntent",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.searchVolume",
+      "class": "A. SOURCE-BACKED FACT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.secondaryKeywords[]",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.targetCountry",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.seo.title",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.aeo",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.aeo.directAnswer",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.aeo.lastVerified",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.aeo.takeaways[]",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Observed JSON leaf/list path",
+      "violation": null,
+      "rule": "Unrecognized future JSON keys are operational/quarantined until explicitly classified; containers cannot establish factual verification."
+    },
+    {
+      "field": "Content.tags",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.authorId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.reviewerId",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.reviewedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.emergencyWarning",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.disclaimer",
+      "class": "C. EDITORIAL JUDGMENT",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.status",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.publishedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.createdAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    },
+    {
+      "field": "Content.updatedAt",
+      "class": "D. AUDIT / OPERATIONAL DATA",
+      "scope": "Prisma scalar/container",
+      "violation": null,
+      "rule": "Classification is semantic ownership, not a claim this stored value has been verified."
+    }
+  ],
+  "knownMixedFieldViolations": {
+    "Product.specifications": "Unstructured factual prose can include commentary; resolve source-backed ProductSpec instead. Historical value is not a verified fact merely by field name.",
+    "Product.features": "Legacy fact strings lack field-level source binding; preserve but do not promote to verified attributes.",
+    "Product.priceTier": "No stored derivation/method or date requirement; retain as legacy editorial/derived debt, not a computed verified price band.",
+    "Product.popularitySignal": "Free text could imply popularity/sales without measured source; not proof of sales or conversion.",
+    "Product.keywordDemand": "Free text is not sourced keyword volume/KD; normalized observations own metrics.",
+    "Product.ratingVerified": "Boolean alone lacks source/time; public projection requires fresh sourced rating or permitted live Amazon data.",
+    "Product.research": "Flexible JSON mixes identity copies, source notes, editorial copy and workflow. Container is operational; observed leaves classified below.",
+    "Content.blocks": "Editorial prose can quote facts and claims; prose is not canonical attribute storage. Verify factual assertions separately.",
+    "Content.specialized": "Flexible container mixes opinion with testing/source evidence; leaf classifications govern.",
+    "Product.amazonAffiliateUrl": "Cache/import metadata can compete with affiliateUrl; base routing owner is Product.affiliateUrl, published article override only. Never auto-rewrite.",
+    "Product.research.discoveryAward": "Existing projection expects a sourced award observation; editorial awards and manufacturer facts must not be conflated.",
+    "Product.research.shortSpecialty": "Existing projection requires a specialty observation even though ordinary suitability prose is editorial. Keep this implementation debt visible."
+  }
+}

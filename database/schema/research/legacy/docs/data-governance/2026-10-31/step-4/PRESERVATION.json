@@ -1,0 +1,245 @@
+{
+  "scope": "Existing isolated validation DB and all available baseline files; not the unavailable original library",
+  "applicationTablesChecked": 36,
+  "originalRowsPreserved": 2259,
+  "tableChecks": {
+    "AdminUser": {
+      "before": 1,
+      "after": 1,
+      "originalRowsPreserved": 1,
+      "added": 0
+    },
+    "AffiliateClick": {
+      "before": 120,
+      "after": 144,
+      "originalRowsPreserved": 120,
+      "added": 24
+    },
+    "AmazonExclusion": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "AmazonImportRule": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "AmazonLog": {
+      "before": 70,
+      "after": 78,
+      "originalRowsPreserved": 70,
+      "added": 8
+    },
+    "AmazonSearchBatch": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "AuditLog": {
+      "before": 1769,
+      "after": 1965,
+      "originalRowsPreserved": 1769,
+      "added": 196
+    },
+    "Author": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "Brand": {
+      "before": 5,
+      "after": 5,
+      "originalRowsPreserved": 5,
+      "added": 0
+    },
+    "Category": {
+      "before": 15,
+      "after": 15,
+      "originalRowsPreserved": 15,
+      "added": 0
+    },
+    "ClusterCategory": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ClusterProduct": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "Content": {
+      "before": 18,
+      "after": 18,
+      "originalRowsPreserved": 18,
+      "added": 0
+    },
+    "ContentAudit": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ContentCategory": {
+      "before": 3,
+      "after": 3,
+      "originalRowsPreserved": 3,
+      "added": 0
+    },
+    "ContentCluster": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ContentProduct": {
+      "before": 7,
+      "after": 7,
+      "originalRowsPreserved": 7,
+      "added": 0
+    },
+    "EditorialRecord": {
+      "before": 3,
+      "after": 3,
+      "originalRowsPreserved": 3,
+      "added": 0
+    },
+    "EvidenceSource": {
+      "before": 7,
+      "after": 7,
+      "originalRowsPreserved": 7,
+      "added": 0
+    },
+    "FAQItem": {
+      "before": 9,
+      "after": 9,
+      "originalRowsPreserved": 9,
+      "added": 0
+    },
+    "Media": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "NavigationItem": {
+      "before": 50,
+      "after": 50,
+      "originalRowsPreserved": 50,
+      "added": 0
+    },
+    "PageManifest": {
+      "before": 50,
+      "after": 50,
+      "originalRowsPreserved": 50,
+      "added": 0
+    },
+    "PageMetric": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "Product": {
+      "before": 10,
+      "after": 10,
+      "originalRowsPreserved": 10,
+      "added": 0
+    },
+    "ProductCategory": {
+      "before": 10,
+      "after": 10,
+      "originalRowsPreserved": 10,
+      "added": 0
+    },
+    "ProductEvidenceRelation": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ProductImage": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ProductRelation": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ProductSpec": {
+      "before": 66,
+      "after": 66,
+      "originalRowsPreserved": 66,
+      "added": 0
+    },
+    "ProductUseCaseScore": {
+      "before": 2,
+      "after": 2,
+      "originalRowsPreserved": 2,
+      "added": 0
+    },
+    "RateLimit": {
+      "before": 1,
+      "after": 1,
+      "originalRowsPreserved": 1,
+      "added": 0
+    },
+    "RelatedContent": {
+      "before": 6,
+      "after": 6,
+      "originalRowsPreserved": 6,
+      "added": 0
+    },
+    "SiteSetting": {
+      "before": 1,
+      "after": 1,
+      "originalRowsPreserved": 1,
+      "added": 0
+    },
+    "SourceReference": {
+      "before": 20,
+      "after": 20,
+      "originalRowsPreserved": 20,
+      "added": 0
+    },
+    "UseCase": {
+      "before": 16,
+      "after": 16,
+      "originalRowsPreserved": 16,
+      "added": 0
+    }
+  },
+  "baselineFilesChecked": 485,
+  "baselineFilesByteIdentical": 485,
+  "baselineFilesChanged": 0,
+  "allStep1Step2Step3ExternalReportsPreserved": true,
+  "originalAffiliateDestinationsUnchanged": true,
+  "originalClicksPreserved": 120,
+  "originalClickRowsUnchanged": true,
+  "allContentRowsUnchanged": 18,
+  "publishedContentUnchanged": 9,
+  "pageManifestRowsUnchanged": 50,
+  "productSpecsUnchanged": 66,
+  "sourcesUnchanged": 7,
+  "productScoresUnchanged": 2,
+  "migrationChecksumsVerified": 9,
+  "newMigrations": 0,
+  "publicationChanges": 0,
+  "indexabilityChanges": 0,
+  "sitemapExpansion": 0,
+  "publicRouteChanges": 0,
+  "researchLoss": 0,
+  "deploymentPerformed": false,
+  "step5Started": false
+}

@@ -1,0 +1,360 @@
+[
+  {
+    "page_id": "site:home",
+    "page_type": "CATEGORY_HUB",
+    "title": "Home",
+    "path": "/",
+    "status": "PUBLIC_LIVE",
+    "public_page": true,
+    "blocked": false,
+    "candidate": false,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": 200,
+    "redirect_to": null,
+    "parent_id": null,
+    "entity_ids": [],
+    "product_family": null,
+    "user_job": "Find actual relevant editorial decisions within this existing topic",
+    "created_from": [
+      "Category/path inventory",
+      "CURRENT-SITE-CRAWL.json#/"
+    ]
+  },
+  {
+    "page_id": "hub:demo-dogs",
+    "page_type": "CATEGORY_HUB",
+    "title": "Dogs",
+    "path": "/dogs",
+    "status": "PUBLIC_LIVE",
+    "public_page": true,
+    "blocked": false,
+    "candidate": false,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": 200,
+    "redirect_to": null,
+    "parent_id": "site:home",
+    "entity_ids": [],
+    "product_family": null,
+    "user_job": "Find actual relevant editorial decisions within this existing topic",
+    "created_from": [
+      "Category/path inventory",
+      "CURRENT-SITE-CRAWL.json#/dogs"
+    ]
+  },
+  {
+    "page_id": "hub:demo-harnesses",
+    "page_type": "CATEGORY_HUB",
+    "title": "Harnesses",
+    "path": "/dogs/harnesses",
+    "status": "PUBLIC_LIVE",
+    "public_page": true,
+    "blocked": false,
+    "candidate": false,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": 200,
+    "redirect_to": null,
+    "parent_id": "hub:demo-dogs",
+    "entity_ids": [],
+    "product_family": null,
+    "user_job": "Find actual relevant editorial decisions within this existing topic",
+    "created_from": [
+      "Category/path inventory",
+      "CURRENT-SITE-CRAWL.json#/dogs/harnesses"
+    ]
+  },
+  {
+    "page_id": "hub:demo-leashes",
+    "page_type": "CATEGORY_HUB",
+    "title": "Leashes",
+    "path": "/dogs/leashes",
+    "status": "PUBLIC_LIVE",
+    "public_page": true,
+    "blocked": false,
+    "candidate": false,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": 200,
+    "redirect_to": null,
+    "parent_id": "hub:demo-dogs",
+    "entity_ids": [],
+    "product_family": null,
+    "user_job": "Find actual relevant editorial decisions within this existing topic",
+    "created_from": [
+      "Category/path inventory",
+      "CURRENT-SITE-CRAWL.json#/dogs/leashes"
+    ]
+  },
+  {
+    "page_id": "hub:demo-paws",
+    "page_type": "CATEGORY_HUB",
+    "title": "Paw protection",
+    "path": "/dogs/paw-protection",
+    "status": "PUBLIC_LIVE",
+    "public_page": true,
+    "blocked": false,
+    "candidate": false,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": 200,
+    "redirect_to": null,
+    "parent_id": "hub:demo-dogs",
+    "entity_ids": [],
+    "product_family": null,
+    "user_job": "Find actual relevant editorial decisions within this existing topic",
+    "created_from": [
+      "Category/path inventory",
+      "CURRENT-SITE-CRAWL.json#/dogs/paw-protection"
+    ]
+  },
+  {
+    "page_id": "pilot-20261030-05",
+    "page_type": "PRODUCT_REVIEW",
+    "title": "ruffwear front range harness review",
+    "path": "/reviews/ruffwear-front-range-harness",
+    "status": "PRIVATE_PARTIAL",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-harnesses",
+    "entity_ids": [
+      "harness-20261030-front-range-30503-355m"
+    ],
+    "product_family": "DOG_HARNESS",
+    "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-05",
+      "STEP-9-PREVIEWS#pilot-20261030-05"
+    ]
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "page_type": "PRODUCT_REVIEW",
+    "title": "ruffwear web master dog harness with handle review",
+    "path": "/reviews/ruffwear-web-master-harness",
+    "status": "PRIVATE_PARTIAL",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-harnesses",
+    "entity_ids": [
+      "harness-20261030-web-master-30104-355m"
+    ],
+    "product_family": "DOG_HARNESS",
+    "user_job": "Evaluate this exact Web Master design and verified handle for the reader's walking job",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-06",
+      "STEP-9-PREVIEWS#pilot-20261030-06"
+    ]
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "page_type": "COMPARISON",
+    "title": "ruffwear front range vs web master",
+    "path": "/compare/ruffwear-front-range-vs-web-master",
+    "status": "PRIVATE_PARTIAL",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-harnesses",
+    "entity_ids": [
+      "harness-20261030-front-range-30503-355m",
+      "harness-20261030-web-master-30104-355m"
+    ],
+    "product_family": "DOG_HARNESS",
+    "user_job": "Choose between the two exact harness variants for a documented walking job",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+      "STEP-9-PREVIEWS#pilot-20261030-07"
+    ]
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "page_type": "GUIDE",
+    "title": "how to measure a dog for a harness",
+    "path": "/guides/how-to-measure-a-dog-for-a-harness",
+    "status": "PRIVATE_PARTIAL",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-harnesses",
+    "entity_ids": [],
+    "product_family": "DOG_HARNESS",
+    "user_job": "Learn to measure and interpret a manufacturer chart before choosing size",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+      "STEP-9-PREVIEWS#pilot-20261030-08"
+    ]
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "page_type": "GUIDE",
+    "title": "how to clean a dog harness",
+    "path": "/guides/how-to-clean-a-dog-harness",
+    "status": "PRIVATE_PARTIAL",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-harnesses",
+    "entity_ids": [],
+    "product_family": "DOG_HARNESS",
+    "user_job": "Clean equipment according to its actual manufacturer instructions",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+      "STEP-9-PREVIEWS#step6-intent-6c120cf27450f495"
+    ]
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "page_type": "GUIDE",
+    "title": "front clip vs back clip harness",
+    "path": "/guides/front-clip-vs-back-clip-harness",
+    "status": "PRIVATE_PARTIAL",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-harnesses",
+    "entity_ids": [],
+    "product_family": "DOG_HARNESS",
+    "user_job": "Understand attachment design before choosing or using a harness",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+      "STEP-9-PREVIEWS#step6-intent-cf4eee299f3fa0da"
+    ]
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "page_type": "BEST_FOR",
+    "title": "small dog harness",
+    "path": "/best/dog-harnesses/small-dogs",
+    "status": "PRIVATE_BLOCKED",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-harnesses",
+    "entity_ids": [],
+    "product_family": "DOG_HARNESS",
+    "user_job": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-03",
+      "STEP-9-PREVIEWS#pilot-20261030-03"
+    ]
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "page_type": "GUIDE",
+    "title": "how to choose a dog leash",
+    "path": "/guides/how-to-choose-a-dog-leash",
+    "status": "PRIVATE_BLOCKED",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-leashes",
+    "entity_ids": [],
+    "product_family": "DOG_LEASH",
+    "user_job": "Learn which leash dimensions and connections suit a specified walking setup",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#step6-intent-4da355cc66ea5c1d",
+      "STEP-9-PREVIEWS#step6-intent-4da355cc66ea5c1d"
+    ]
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "page_type": "GUIDE",
+    "title": "how to measure dog paws",
+    "path": "/guides/how-to-measure-dog-paws",
+    "status": "PRIVATE_BLOCKED",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-paws",
+    "entity_ids": [],
+    "product_family": "PAW_PROTECTION",
+    "user_job": "Learn the measurements needed by a paw-product size chart",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#step6-intent-6085f1a744639c46",
+      "STEP-9-PREVIEWS#step6-intent-6085f1a744639c46"
+    ]
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "page_type": "GUIDE",
+    "title": "how to keep dog socks on",
+    "path": "/guides/how-to-keep-dog-socks-on",
+    "status": "PRIVATE_BLOCKED",
+    "public_page": false,
+    "candidate": true,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "hub:demo-paws",
+    "entity_ids": [],
+    "product_family": "PAW_PROTECTION",
+    "user_job": "Resolve sock retention through sourced fit and use instructions",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#step6-intent-6bdcc04808d5c3cf",
+      "STEP-9-PREVIEWS#step6-intent-6bdcc04808d5c3cf"
+    ]
+  },
+  {
+    "page_id": "methodology-private-p27",
+    "page_type": "METHODOLOGY",
+    "title": "how we evaluate pet products",
+    "path": "/how-we-review-products",
+    "status": "PRIVATE_BLOCKED",
+    "public_page": false,
+    "candidate": false,
+    "blocked": true,
+    "is_demo": false,
+    "noindex": true,
+    "http_status": null,
+    "redirect_to": null,
+    "parent_id": "site:home",
+    "entity_ids": [],
+    "product_family": null,
+    "user_job": "Understand evidence collection and comparison limits",
+    "created_from": [
+      "Existing private P2.7 methodology Content owner"
+    ]
+  }
+]

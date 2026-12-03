@@ -1,0 +1,937 @@
+{
+  "scope": "Step 1 Product/Content field-path ownership retained, plus canonical Step 2 logical field ownership; containers are operational, not evidence that a leaf is verified",
+  "legacy": [
+    {
+      "field": "Product.research",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.affiliateStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.batch",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.candidateId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.exactVariant.handle",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.image.alt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.exactVariant.image.photographedSize",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.exactVariant.image.url",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.exactVariant.image.usageStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.exactVariant.image.variant_ids[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.exactVariant.jsonUrl",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.productId",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.productUrl",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.title",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.variant.apiAvailable",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.variant.id",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.variant.sku",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.exactVariant.variant.title",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.imageStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.imagery.alt",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.research.imagery.altText",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.research.imagery.photographedSize",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.imagery.rightsSource",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.imagery.sourceId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.imagery.url",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.imagery.usageStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.imagery.variant_ids[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.imagery.verificationStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.lastVerified",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.reviewMethod",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.sourceUrls[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.stockEvidence.catalogAvailable",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.stockEvidence.genericPageColorLabels",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.research.stockEvidence.resolution",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.stockEvidence.scope",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.amazonAsin",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.availability",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.handle",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.independent_test_results",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.lift_load_rating",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.package_contents",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.price",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.pulling_reduction",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.rating",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.reviewCount",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.selected_size_photographed",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.unknown.warranty_duration",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.research.verificationStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.id",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.title",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.slug",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.sku",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.brandId",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.valueNotes",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.specifications",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.priceTier",
+      "class": "DERIVED_VALUE"
+    },
+    {
+      "field": "Product.popularitySignal",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.commercialIntent",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.keywordDemand",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.productPriority",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.editorialSummary",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.ourTake",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.keywords",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.ratingVerified",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.shortDescription",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.description",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.features",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.pros",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.cons",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.bestFor",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.notIdealFor",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.mainImage",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.imageAlt",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.price",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.oldPrice",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.currency",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.rating",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.reviewCount",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.badge",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.featured",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.status",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.source",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonTitleManaged",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonAsin",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.amazonMarketplace",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.amazonProductUrl",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.amazonAffiliateUrl",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonCategory",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.amazonCommissionRate",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.estimatedCommissionPerSale",
+      "class": "DERIVED_VALUE"
+    },
+    {
+      "field": "Product.amazonCommissionSource",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonLastSyncAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonExpiresAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonSyncStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonAvailability",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.amazonBrandName",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.amazonOpportunityScore",
+      "class": "DERIVED_VALUE"
+    },
+    {
+      "field": "Product.amazonManagedFields",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.amazonManagedFields[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.affiliateClicks",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.outboundCtr",
+      "class": "DERIVED_VALUE"
+    },
+    {
+      "field": "Product.observedConversionRate",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.observedEarnings",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Product.earningsPerClick",
+      "class": "DERIVED_VALUE"
+    },
+    {
+      "field": "Product.performanceSource",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.performanceMeasuredAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.performanceWindowStart",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.performanceWindowEnd",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.merchant",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.affiliateUrl",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.buttonText",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.openNewTab",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.trackClicks",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.affiliateDisclosure",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Product.isDemo",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.publishedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.createdAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.updatedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.seo",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.seo.noindex",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Product.aeo",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.affiliateStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.authorAssignment",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.batch",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.blockers[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.blockingStatuses[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.clearanceAssessedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.clearanceEvidence",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.contentComplete",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.contentIndexStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.editorApproval",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.editorialApprovedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.imageRights",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.imageStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.integration",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.intentEvidence",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.intent_pass",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.localReadinessAssessedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.localReadinessEvidence",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.local_duplicate_pass",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.originalLibraryDuplicateStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.originalResearchContentId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.productionStatus",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.production_duplicate_check_status",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.sourceReviewConfirmedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.status",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.production.usaIntentConfirmed",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.id",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.clusterId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.reviewMethod",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.type",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.title",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.slug",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.species",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Content.excerpt",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.image",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.imageAlt",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.blocks",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.blocks[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.blocks[].items[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.blocks[].label",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.blocks[].productId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.blocks[].rows[][]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.blocks[].text",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.blocks[].type",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.affiliateDisclosure",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.conditionalSiblingPaths[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.linkActivationRule",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.optional",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.parentManifestId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.parentPath",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.requiredIncoming",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.requiredOutgoing",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.siblingIds[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.internalLinkPlan.topicPath",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.specialized.quickVerdict",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.specialized.researchMethod",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.seo",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.seo.canonical",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.seo.cpc",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Content.seo.description",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.seo.h1",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.seo.keywordDifficulty",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Content.seo.nofollow",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.seo.noindex",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.seo.primaryKeyword",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.seo.schemaTypes[]",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.seo.searchIntent",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.seo.searchVolume",
+      "class": "SOURCE_BACKED_FACT"
+    },
+    {
+      "field": "Content.seo.secondaryKeywords[]",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.seo.targetCountry",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.seo.title",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.aeo",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.aeo.directAnswer",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.aeo.lastVerified",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.aeo.takeaways[]",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.tags",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.authorId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.reviewerId",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.reviewedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.emergencyWarning",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.disclaimer",
+      "class": "EDITORIAL_JUDGMENT"
+    },
+    {
+      "field": "Content.status",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.publishedAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.createdAt",
+      "class": "AUDIT_OPERATIONAL"
+    },
+    {
+      "field": "Content.updatedAt",
+      "class": "AUDIT_OPERATIONAL"
+    }
+  ],
+  "foundation": {
+    "product_name": "SOURCE_BACKED_FACT",
+    "brand_name": "SOURCE_BACKED_FACT",
+    "model_name": "SOURCE_BACKED_FACT",
+    "variant_name": "SOURCE_BACKED_FACT",
+    "manufacturer": "SOURCE_BACKED_FACT",
+    "species": "SOURCE_BACKED_FACT",
+    "category": "SOURCE_BACKED_FACT",
+    "subcategory": "SOURCE_BACKED_FACT",
+    "product_type": "SOURCE_BACKED_FACT",
+    "life_stage": "SOURCE_BACKED_FACT",
+    "asin": "SOURCE_BACKED_FACT",
+    "gtin": "SOURCE_BACKED_FACT",
+    "upc": "SOURCE_BACKED_FACT",
+    "ean": "SOURCE_BACKED_FACT",
+    "manufacturer_claim": "SOURCE_BACKED_FACT",
+    "spec_value": "SOURCE_BACKED_FACT",
+    "normal_product_url": "SOURCE_BACKED_FACT",
+    "unit": "SOURCE_BACKED_FACT",
+    "dimensions": "SOURCE_BACKED_FACT",
+    "ingredients": "SOURCE_BACKED_FACT",
+    "size_options": "SOURCE_BACKED_FACT",
+    "girth_min": "SOURCE_BACKED_FACT",
+    "girth_max": "SOURCE_BACKED_FACT",
+    "manufacturer_stated_use": "SOURCE_BACKED_FACT",
+    "size_coverage": "DERIVED_VALUE",
+    "evidence_coverage": "DERIVED_VALUE",
+    "freshness_state": "DERIVED_VALUE",
+    "use_case_eligibility": "DERIVED_VALUE",
+    "use_case_score": "DERIVED_VALUE",
+    "comparison_completeness": "DERIVED_VALUE",
+    "product_readiness": "DERIVED_VALUE",
+    "quick_verdict": "EDITORIAL_JUDGMENT",
+    "pros": "EDITORIAL_JUDGMENT",
+    "cons": "EDITORIAL_JUDGMENT",
+    "best_for": "EDITORIAL_JUDGMENT",
+    "not_ideal_for": "EDITORIAL_JUDGMENT",
+    "primary_specialty": "EDITORIAL_JUDGMENT",
+    "who_should_buy": "EDITORIAL_JUDGMENT",
+    "who_should_skip": "EDITORIAL_JUDGMENT",
+    "product_id": "AUDIT_OPERATIONAL",
+    "product_status": "AUDIT_OPERATIONAL",
+    "verification_status": "AUDIT_OPERATIONAL",
+    "source_id": "AUDIT_OPERATIONAL",
+    "verified_at": "AUDIT_OPERATIONAL",
+    "retrieved_at": "AUDIT_OPERATIONAL",
+    "confidence": "AUDIT_OPERATIONAL",
+    "conflict_status": "AUDIT_OPERATIONAL",
+    "rights_status": "AUDIT_OPERATIONAL",
+    "method_version": "AUDIT_OPERATIONAL",
+    "editorial_status": "AUDIT_OPERATIONAL",
+    "affiliate_status": "AUDIT_OPERATIONAL",
+    "affiliate_url": "AUDIT_OPERATIONAL",
+    "cta_text": "AUDIT_OPERATIONAL",
+    "last_checked": "AUDIT_OPERATIONAL",
+    "value_state": "AUDIT_OPERATIONAL",
+    "state_reason": "AUDIT_OPERATIONAL",
+    "media_id": "AUDIT_OPERATIONAL",
+    "image_source": "AUDIT_OPERATIONAL",
+    "exact_model_variant": "AUDIT_OPERATIONAL",
+    "alt_text": "AUDIT_OPERATIONAL",
+    "resolution": "AUDIT_OPERATIONAL",
+    "resolved_by": "AUDIT_OPERATIONAL",
+    "resolved_at": "AUDIT_OPERATIONAL",
+    "spec_key": "AUDIT_OPERATIONAL",
+    "value_type": "AUDIT_OPERATIONAL",
+    "source_url": "AUDIT_OPERATIONAL",
+    "source_type": "AUDIT_OPERATIONAL",
+    "publisher": "AUDIT_OPERATIONAL",
+    "source_status": "AUDIT_OPERATIONAL",
+    "stale_after": "AUDIT_OPERATIONAL",
+    "product_spec_id": "AUDIT_OPERATIONAL",
+    "leash_attachment_points": "SOURCE_BACKED_FACT",
+    "adjustment_points": "SOURCE_BACKED_FACT",
+    "care": "SOURCE_BACKED_FACT",
+    "weight_range": "SOURCE_BACKED_FACT",
+    "handle": "SOURCE_BACKED_FACT",
+    "padding": "SOURCE_BACKED_FACT",
+    "reflective_trim": "SOURCE_BACKED_FACT",
+    "washability": "SOURCE_BACKED_FACT",
+    "closure": "SOURCE_BACKED_FACT",
+    "manufacturer_positioning": "SOURCE_BACKED_FACT",
+    "bed_style": "SOURCE_BACKED_FACT",
+    "thickness": "SOURCE_BACKED_FACT",
+    "material": "SOURCE_BACKED_FACT",
+    "foam": "SOURCE_BACKED_FACT",
+    "removable_cover": "SOURCE_BACKED_FACT",
+    "waterproof_liner": "SOURCE_BACKED_FACT",
+    "feeding_form": "SOURCE_BACKED_FACT",
+    "feeding_guidance": "SOURCE_BACKED_FACT",
+    "package_size": "SOURCE_BACKED_FACT",
+    "official_calories": "SOURCE_BACKED_FACT",
+    "texture": "SOURCE_BACKED_FACT",
+    "clumping": "SOURCE_BACKED_FACT",
+    "disposal_guidance": "SOURCE_BACKED_FACT",
+    "scent": "SOURCE_BACKED_FACT",
+    "manufacturer_dust_claim": "SOURCE_BACKED_FACT",
+    "manufacturer_multi_cat_claim": "SOURCE_BACKED_FACT"
+  },
+  "metadataRule": "Product.research.truth and new lifecycle/state/resolution/reference/rights/approval leaves are AUDIT_OPERATIONAL. Claim payload is discriminated by FACT/DERIVED/EDITORIAL; the discriminator/provenance is AUDIT_OPERATIONAL. All four category-profile observation values are SOURCE_BACKED_FACT."
+}

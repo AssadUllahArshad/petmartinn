@@ -1,0 +1,54 @@
+{
+  "status": "PRIVATE_SPECIFICATION",
+  "proposed_normal_route": "/how-we-review-products",
+  "publicly_published": false,
+  "indexable": false,
+  "owner_approval": false,
+  "article_body": null,
+  "required_sections": [
+    {
+      "heading": "Research basis and source priority",
+      "requirements": [
+        "Use actual manufacturer/technical documentation before distributor/retailer sources as implemented in lib/truth/policy.ts.",
+        "Explain what a source can and cannot establish; retain exact model/variant and conflicting evidence."
+      ]
+    },
+    {
+      "heading": "Editorial Research versus Hands-on Tested",
+      "requirements": [
+        "Documentary research describes sources, not ownership or use.",
+        "Hands-on Tested requires genuine test records, author, date, method and limitations; never imply unperformed testing."
+      ]
+    },
+    {
+      "heading": "How comparisons and recommendations work",
+      "requirements": [
+        "Match exact category and reader job, compare standardized verified attributes.",
+        "Unknown fields stay blank/unknown; no fake score or commission-led public verdict.",
+        "State exclusions and reasons without absolute fit, escape, crash or medical promises."
+      ]
+    },
+    {
+      "heading": "Affiliate relationship",
+      "requirements": [
+        "Identify actual merchant relationship and disclose near recommendations.",
+        "Affiliate click is not conversion or sale; preserve owner-supplied destination bytes.",
+        "Confirm Amazon participation before claiming Associate status."
+      ]
+    },
+    {
+      "heading": "Verification, updates and corrections",
+      "requirements": [
+        "Display real verification/update dates, source links and accountable editor.",
+        "Define the actual recheck and corrections process with owner approval; do not claim staff or review schedules that do not exist."
+      ]
+    }
+  ],
+  "release_dependencies": [
+    "Real owner/editor approval and identity",
+    "Evidence of actual process, source policy and correction contact",
+    "Editorial review of disclosures",
+    "Independent useful complete page",
+    "Explicit later publishing authorization"
+  ]
+}

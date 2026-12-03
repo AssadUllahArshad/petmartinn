@@ -1,0 +1,62 @@
+[
+  {
+    "evaluation_id": "core5-result-core5-front-attachment-harness-20261030-front-range-30503-355m",
+    "method_id": "core5-front-attachment@1.0.0",
+    "version": "1.0.0",
+    "input_hash": "9efea1e990580db1526b8089c9b09ca9b9118c8102f9dec393e89a726fc11019",
+    "result_hash": "aa8dcbce04fa6680d9164cfb5a139d64e1be10a913f090be769f9f7b5cdab908",
+    "status": "REPRODUCIBLE",
+    "historical_only": true,
+    "current_recommendation": false
+  },
+  {
+    "evaluation_id": "core5-result-core5-front-attachment-harness-20261030-web-master-30104-355m",
+    "method_id": "core5-front-attachment@1.0.0",
+    "version": "1.0.0",
+    "input_hash": "4b1ae14e809cad9dc0fa4674445e34dda69e78c51642d99d339b4c4a5c3cce41",
+    "result_hash": "eb1adc39c4891bceaa6a82447afd455ef7a84595f65c0d67654ea656b3cb0d01",
+    "status": "REPRODUCIBLE",
+    "historical_only": true,
+    "current_recommendation": false
+  },
+  {
+    "evaluation_id": "core5-result-core5-pulling-requirements-harness-20261030-front-range-30503-355m",
+    "method_id": "core5-pulling-requirements@1.0.0",
+    "version": "1.0.0",
+    "input_hash": "8da6f0fd91925ea5454715a2ba896e97505cb7a2a6efd3e137c78f40cb960526",
+    "result_hash": "7fd5dc917042f4c915dd4f47cca63e1c051a8bac2df89629a3f51ee18ca588c2",
+    "status": "REPRODUCIBLE",
+    "historical_only": true,
+    "current_recommendation": false
+  },
+  {
+    "evaluation_id": "core5-result-core5-pulling-requirements-harness-20261030-web-master-30104-355m",
+    "method_id": "core5-pulling-requirements@1.0.0",
+    "version": "1.0.0",
+    "input_hash": "5705eb02d464f388970413e518ff0f4729c16f85cdf850ea2b95af2241391bad",
+    "result_hash": "bf87d2f246db99a645ad396c1806dcaf8d71294ea20d89e3df2f1934e870e5e3",
+    "status": "REPRODUCIBLE",
+    "historical_only": true,
+    "current_recommendation": false
+  },
+  {
+    "evaluation_id": "core5-result-core5-variant-girth-harness-20261030-front-range-30503-355m",
+    "method_id": "core5-variant-girth@1.0.0",
+    "version": "1.0.0",
+    "input_hash": "25a988798aed4e1c657fc5aaacee67aaacd6079ad9dc847c97a0781caf8e9bbd",
+    "result_hash": "b7517c5ffef5f297c8737ad526d0db4c715635c3c90780738553e760e5c2ced9",
+    "status": "REPRODUCIBLE",
+    "historical_only": true,
+    "current_recommendation": false
+  },
+  {
+    "evaluation_id": "core5-result-core5-variant-girth-harness-20261030-web-master-30104-355m",
+    "method_id": "core5-variant-girth@1.0.0",
+    "version": "1.0.0",
+    "input_hash": "c5992593632b81d7734bc8b553339cd306c53f8c15064fdcfd1e0d9f2d095428",
+    "result_hash": "b1d1e8ac5fca8f08e46895af0ba1fd9c7e11513b532c5e3475ae66976aa04234",
+    "status": "REPRODUCIBLE",
+    "historical_only": true,
+    "current_recommendation": false
+  }
+]

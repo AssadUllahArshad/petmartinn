@@ -1,0 +1,10 @@
+{
+  "pilot_version": "pilot-gate-1.0.0",
+  "reviewed_at": "2026-11-01T14:16:51.618Z",
+  "history_file": "docs/data-governance/2026-11-01/step-14/history/2026-11-01T14-16-51-618Z-pilot-gate-1.0.0-3ce679a1c6b5.json",
+  "snapshot_sha256": "3ce679a1c6b504b13b2da0f0274c003106de7ed0335be4ded334137f606eb0f2",
+  "source_qa_file": "docs/data-governance/2026-11-01/step-13/history/2026-11-01T14-01-50-392Z-preindex-qa-1.0.1-66bb66bce168.json",
+  "source_qa_sha256": "66bb66bce1685949c3a6906213e32166ded3b4b4d2fa20810e47c4aa24623db3",
+  "decision": "NO_GO",
+  "public_actions_authorized": false
+}

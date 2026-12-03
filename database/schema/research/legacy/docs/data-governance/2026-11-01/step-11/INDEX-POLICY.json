@@ -1,0 +1,1249 @@
+{
+  "sitemapPlan": {
+    "families": [],
+    "index_needed": false,
+    "index_entries": [],
+    "public_files_created": false,
+    "activation_requires_explicit_approval": true
+  },
+  "proofs": [
+    {
+      "page_id": "pilot-20261030-05",
+      "state": {
+        "url": "/reviews/ruffwear-front-range-harness",
+        "page_id": "pilot-20261030-05",
+        "page_type": "PRODUCT_REVIEW",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass",
+          "image_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": false,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "state": {
+        "url": "/reviews/ruffwear-web-master-harness",
+        "page_id": "pilot-20261030-06",
+        "page_type": "PRODUCT_REVIEW",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass",
+          "image_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": false,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "state": {
+        "url": "/compare/ruffwear-front-range-vs-web-master",
+        "page_id": "pilot-20261030-07",
+        "page_type": "COMPARISON",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "REVIEW_CONTEXT_REQUIRED"
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "state": {
+        "url": "/guides/how-to-measure-a-dog-for-a-harness",
+        "page_id": "pilot-20261030-08",
+        "page_type": "GUIDE",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "state": {
+        "url": "/guides/how-to-clean-a-dog-harness",
+        "page_id": "step6-intent-6c120cf27450f495",
+        "page_type": "GUIDE",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "state": {
+        "url": "/guides/front-clip-vs-back-clip-harness",
+        "page_id": "step6-intent-cf4eee299f3fa0da",
+        "page_type": "GUIDE",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "state": {
+        "url": "/best/dog-harnesses/small-dogs",
+        "page_id": "pilot-20261030-03",
+        "page_type": "BEST_FOR",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "state": {
+        "url": "/guides/how-to-choose-a-dog-leash",
+        "page_id": "step6-intent-4da355cc66ea5c1d",
+        "page_type": "GUIDE",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "state": {
+        "url": "/guides/how-to-measure-dog-paws",
+        "page_id": "step6-intent-6085f1a744639c46",
+        "page_type": "GUIDE",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "state": {
+        "url": "/guides/how-to-keep-dog-socks-on",
+        "page_id": "step6-intent-6bdcc04808d5c3cf",
+        "page_type": "GUIDE",
+        "state_type": "PRIVATE_CANDIDATE",
+        "index_intent": "PRIVATE",
+        "canonical_target": null,
+        "redirect_target": null,
+        "robots_meta": "noindex,follow",
+        "crawl_policy": "NOT_APPLICABLE",
+        "sitemap_included": false,
+        "reason": [
+          "No public route activation",
+          "Brief BRIEF_BLOCKED",
+          "data_pass",
+          "duplication_pass",
+          "canonical_pass",
+          "public_status_pass",
+          "index_intent_pass",
+          "template_pass",
+          "crawl_pass",
+          "editorial_approval_pass"
+        ],
+        "review_status": "HOLD",
+        "method_version": "url-governance-1.0.0",
+        "http_status": 404,
+        "facet_classification": null
+      },
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP_INCLUDED": false,
+      "PUBLIC_INTERNAL_LINKS": false,
+      "MONETIZATION_READY": false,
+      "gates": {
+        "intent_pass": true,
+        "data_pass": false,
+        "value_pass": true,
+        "duplication_pass": null,
+        "canonical_pass": false,
+        "public_status_pass": false,
+        "index_intent_pass": false,
+        "template_pass": false,
+        "schema_not_required": true,
+        "crawl_pass": false,
+        "editorial_approval_pass": false,
+        "image_pass": true,
+        "medical_review_pass": true
+      },
+      "repetition": "HIGH_REPETITION_RISK"
+    }
+  ],
+  "canonicalOwners": [
+    {
+      "intent": "Find the right harness for your daily walks",
+      "preferred_owner": "demo-guide",
+      "alternate": "/buying-guides/choosing-an-everyday-dog-harness",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Small ways to make your everyday walk better",
+      "preferred_owner": "demo-blog",
+      "alternate": "/blog/a-better-everyday-walk",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Hypoallergenic dogs: editorial planning guide",
+      "preferred_owner": "cmvu83z7x000glvjf95vqy3yx",
+      "alternate": "/dog-breeds/hypoallergenic-dogs",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Newfoundland dog breed profile",
+      "preferred_owner": "cmvu83z7z000hlvjf9of31clu",
+      "alternate": "/dog-breeds/newfoundland-dog",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Persian cat breed profile",
+      "preferred_owner": "cmvu83z81000ilvjf0yrigke5",
+      "alternate": "/cat-breeds/persian-cat",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Hypoallergenic cats: editorial planning guide",
+      "preferred_owner": "cmvu83z82000jlvjfekj9zz6g",
+      "alternate": "/cat-breeds/hypoallergenic-cats",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Kennel cough: veterinary review required",
+      "preferred_owner": "cmvu83z84000klvjfw0iqqj5e",
+      "alternate": "/pet-health/dogs/kennel-cough",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "About Petsmartinn",
+      "preferred_owner": "cmvu83z86000llvjfduxv7qx1",
+      "alternate": "/about",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Contact",
+      "preferred_owner": "cmvu83z88000mlvjfp1y9anrj",
+      "alternate": "/contact",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Privacy policy",
+      "preferred_owner": "cmvu83z8c000olvjfnjfrvs67",
+      "alternate": "/privacy-policy",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Terms and conditions",
+      "preferred_owner": "cmvu83z8e000plvjf2wlqxjg9",
+      "alternate": "/terms",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Editorial policy",
+      "preferred_owner": "cmvu83z8g000qlvjf5x8xqda7",
+      "alternate": "/editorial-policy",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Medical review policy",
+      "preferred_owner": "cmvu83z8i000rlvjfy4xzgf7r",
+      "alternate": "/medical-review-policy",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "Affiliate disclosure",
+      "preferred_owner": "cmvu83z8a000nlvjfhlsm2jdd",
+      "alternate": "/affiliate-disclosure",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRESERVE_EXISTING_OWNER_AND_META",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "How Petsmartinn researches and compares products",
+      "preferred_owner": "methodology-private-p27",
+      "alternate": "/how-we-review-products",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "ruffwear front range harness review",
+      "preferred_owner": "pilot-20261030-05",
+      "alternate": "/reviews/ruffwear-front-range-harness",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "ruffwear web master harness review",
+      "preferred_owner": "pilot-20261030-06",
+      "alternate": "/reviews/ruffwear-web-master-harness",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "ruffwear front range vs web master",
+      "preferred_owner": "pilot-20261030-07",
+      "alternate": "/compare/ruffwear-front-range-vs-web-master",
+      "relationship": "EXISTING_CONTENT_OWNER",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Route existence is not index approval; original publication/canonical fields remain unchanged"
+    },
+    {
+      "intent": "ruffwear front range harness review",
+      "preferred_owner": "pilot-20261030-05",
+      "alternate": "/reviews/ruffwear-front-range-harness",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "ruffwear web master dog harness with handle review",
+      "preferred_owner": "pilot-20261030-06",
+      "alternate": "/reviews/ruffwear-web-master-harness",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "ruffwear front range vs web master",
+      "preferred_owner": "pilot-20261030-07",
+      "alternate": "/compare/ruffwear-front-range-vs-web-master",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "how to measure a dog for a harness",
+      "preferred_owner": "pilot-20261030-08",
+      "alternate": "/guides/how-to-measure-a-dog-for-a-harness",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "how to clean a dog harness",
+      "preferred_owner": "step6-intent-6c120cf27450f495",
+      "alternate": "/guides/how-to-clean-a-dog-harness",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "front clip vs back clip harness",
+      "preferred_owner": "step6-intent-cf4eee299f3fa0da",
+      "alternate": "/guides/front-clip-vs-back-clip-harness",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "small dog harness",
+      "preferred_owner": "pilot-20261030-03",
+      "alternate": "/best/dog-harnesses/small-dogs",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "how to choose a dog leash",
+      "preferred_owner": "step6-intent-4da355cc66ea5c1d",
+      "alternate": "/guides/how-to-choose-a-dog-leash",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "how to measure dog paws",
+      "preferred_owner": "step6-intent-6085f1a744639c46",
+      "alternate": "/guides/how-to-measure-dog-paws",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "how to keep dog socks on",
+      "preferred_owner": "step6-intent-6bdcc04808d5c3cf",
+      "alternate": "/guides/how-to-keep-dog-socks-on",
+      "relationship": "PRIVATE_MANIFEST_RECONCILIATION",
+      "action": "PRIVATE_NO_PUBLIC_CANONICAL",
+      "reason": "Provisional path only; no public canonical URL is emitted"
+    },
+    {
+      "intent": "dog plush toys",
+      "preferred_owner": "dog plush toys",
+      "alternate": "plush dog toys | dog plush toys",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "plush toys for dog",
+      "preferred_owner": "plush toys for dog",
+      "alternate": "plush toys for dog | plush toys for dogs",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "dog plush toy",
+      "preferred_owner": "dog plush toy",
+      "alternate": "plush dog toy | dog plush toy",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "puppy food small breed",
+      "preferred_owner": "puppy food small breed",
+      "alternate": "puppy food small breed | small breed puppy food",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "orthopedic dog beds large dogs",
+      "preferred_owner": "orthopedic dog beds large dogs",
+      "alternate": "orthopedic dog beds large dogs | orthopedic dog beds for large dogs",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "cat trees large cats",
+      "preferred_owner": "cat trees large cats",
+      "alternate": "cat trees large cats | cat trees for large cats",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "cat carriers car trips",
+      "preferred_owner": "cat carriers car trips",
+      "alternate": "cat carriers car trips | cat carriers for car trips",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "cat window perches narrow windows",
+      "preferred_owner": "cat window perches narrow windows",
+      "alternate": "cat window perches narrow windows | cat window perches for narrow windows",
+      "relationship": "LEXICAL_SAME_INTENT",
+      "action": "MERGE_RESEARCH_ONLY_NO_NEW_ROUTE",
+      "reason": "One intent owner; alternate query strings are not invented URLs"
+    },
+    {
+      "intent": "Legacy route /shop",
+      "preferred_owner": "/best",
+      "alternate": "/shop",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /shop-all",
+      "preferred_owner": "/best",
+      "alternate": "/shop-all",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /products",
+      "preferred_owner": "/best",
+      "alternate": "/products",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /catalog",
+      "preferred_owner": "/best",
+      "alternate": "/catalog",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /dog-harnesses",
+      "preferred_owner": "/dogs/harnesses",
+      "alternate": "/dog-harnesses",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /dog-leashes",
+      "preferred_owner": "/dogs/leashes",
+      "alternate": "/dog-leashes",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /dog-collars",
+      "preferred_owner": "/dogs/collars",
+      "alternate": "/dog-collars",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /dog-beds",
+      "preferred_owner": "/dogs/beds",
+      "alternate": "/dog-beds",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /dogs/travel",
+      "preferred_owner": "/dogs/car-safety",
+      "alternate": "/dogs/travel",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    },
+    {
+      "intent": "Legacy route /cats/travel",
+      "preferred_owner": "/cats/travel-safety",
+      "alternate": "/cats/travel",
+      "relationship": "PERMANENT_LEGACY_MOVE",
+      "action": "PRESERVE_301",
+      "reason": "Working exact existing mapping; do not substitute canonical for redirect"
+    }
+  ],
+  "legacyReview": [
+    {
+      "review_id": "legacy11-1",
+      "source": "/",
+      "target": "/buying-guides/choosing-an-everyday-dog-harness",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    },
+    {
+      "review_id": "legacy11-2",
+      "source": "/",
+      "target": "/blog/a-better-everyday-walk",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    },
+    {
+      "review_id": "legacy11-3",
+      "source": "/dogs",
+      "target": "/buying-guides/choosing-an-everyday-dog-harness",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    },
+    {
+      "review_id": "legacy11-4",
+      "source": "/dogs",
+      "target": "/blog/a-better-everyday-walk",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    },
+    {
+      "review_id": "legacy11-5",
+      "source": "/dogs/harnesses",
+      "target": "/buying-guides/choosing-an-everyday-dog-harness",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    },
+    {
+      "review_id": "legacy11-6",
+      "source": "/blog",
+      "target": "/blog/a-better-everyday-walk",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    },
+    {
+      "review_id": "legacy11-7",
+      "source": "/buying-guides",
+      "target": "/buying-guides/choosing-an-everyday-dog-harness",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    },
+    {
+      "review_id": "legacy11-8",
+      "source": "/brands/trail-and-tail",
+      "target": "/buying-guides/choosing-an-everyday-dog-harness",
+      "classification": "NEEDS_PRODUCTION_DB_REVIEW",
+      "potential_actions": [
+        "UPDATE_TARGET_IF_VERIFIED_REPLACEMENT",
+        "REMOVE_LINK_IF_CONFIRMED_DEMO_ONLY"
+      ],
+      "approved_action": null,
+      "reason": "Local isolated noindex legacy CMS demo; unavailable original library prevents safe deletion/redirect decision",
+      "no_changes_applied": true
+    }
+  ],
+  "facetCases": [
+    {
+      "name": "unapproved user filter",
+      "decision": {
+        "classification": "USER_FILTER_ONLY",
+        "INDEX_ELIGIBLE": false,
+        "automatic_route_created": false,
+        "sitemap_included": false
+      }
+    },
+    {
+      "name": "same state ordering",
+      "decision": {
+        "classification": "DUPLICATE_STATE",
+        "INDEX_ELIGIBLE": false,
+        "automatic_route_created": false,
+        "sitemap_included": false
+      }
+    },
+    {
+      "name": "alternative sort",
+      "decision": {
+        "classification": "SORT_STATE",
+        "INDEX_ELIGIBLE": false,
+        "automatic_route_created": false,
+        "sitemap_included": false
+      }
+    },
+    {
+      "name": "empty selection",
+      "decision": {
+        "classification": "EMPTY_STATE",
+        "INDEX_ELIGIBLE": false,
+        "automatic_route_created": false,
+        "sitemap_included": false
+      }
+    },
+    {
+      "name": "unsupported filter",
+      "decision": {
+        "classification": "INVALID_STATE",
+        "INDEX_ELIGIBLE": false,
+        "automatic_route_created": false,
+        "sitemap_included": false
+      }
+    }
+  ],
+  "repetition": [
+    {
+      "page_id": "pilot-20261030-05",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "status": "HOLD",
+      "future_intent_action": "NO_INDEX_UNTIL_METHOD_AND_PRODUCT_SET_READY",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "status": "HOLD",
+      "future_intent_action": "KEEP_DISTINCT_ROLE_PROVISIONAL; SOURCE/UNIQUE_VALUE/ORIGINAL_BODY_REVIEW",
+      "topic_ownership_may_help": true,
+      "merge_decision": "UNRESOLVED; no cosmetic fix or canonical-to-hide-weak-content",
+      "index_separation_resolved": false
+    }
+  ],
+  "segments": [
+    {
+      "family": "products",
+      "approved_urls": [],
+      "public_file_created": false,
+      "sitemap_index_needed": false
+    },
+    {
+      "family": "reviews",
+      "approved_urls": [],
+      "public_file_created": false,
+      "sitemap_index_needed": false
+    },
+    {
+      "family": "best-for",
+      "approved_urls": [],
+      "public_file_created": false,
+      "sitemap_index_needed": false
+    },
+    {
+      "family": "comparisons",
+      "approved_urls": [],
+      "public_file_created": false,
+      "sitemap_index_needed": false
+    },
+    {
+      "family": "guides",
+      "approved_urls": [],
+      "public_file_created": false,
+      "sitemap_index_needed": false
+    },
+    {
+      "family": "categories",
+      "approved_urls": [],
+      "public_file_created": false,
+      "sitemap_index_needed": false
+    },
+    {
+      "family": "editorial",
+      "approved_urls": [],
+      "public_file_created": false,
+      "sitemap_index_needed": false
+    }
+  ],
+  "approvedFacetLandings": [],
+  "locationApprovals": [],
+  "budgetBandDictionary": [],
+  "parameterSourceInventory": {
+    "PUBLIC_SEARCH": [
+      "q",
+      "page"
+    ],
+    "PUBLIC_ARCHIVES": [
+      "page",
+      "species"
+    ],
+    "RETIRED_HUB_STORE_KEYS": [
+      "min",
+      "max",
+      "minPrice",
+      "maxPrice",
+      "price",
+      "rating",
+      "sort",
+      "brand",
+      "featured"
+    ],
+    "PROTECTED_ADMIN_AND_AMAZON": "Existing authenticated filters remain outside public URL governance",
+    "AFFILIATE_GO": "Exact owner destination and tracking parameters bypass normalization"
+  },
+  "existingDatabaseCounts": {
+    "content": 18,
+    "manifests": 50,
+    "setting_records": 1
+  },
+  "segmentMapping": [
+    {
+      "page_id": "pilot-20261030-05",
+      "family": "reviews"
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "family": "reviews"
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "family": "comparisons"
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "family": "guides"
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "family": "guides"
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "family": "guides"
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "family": "best-for"
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "family": "guides"
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "family": "guides"
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "family": "guides"
+    }
+  ],
+  "as_of": "2026-11-01T01:12:47.101Z",
+  "method_version": "url-governance-1.0.0"
+}

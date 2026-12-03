@@ -1,0 +1,581 @@
+{
+  "product_ids": [
+    "harness-20261030-front-range-30503-355m",
+    "harness-20261030-web-master-30104-355m"
+  ],
+  "as_of": "2026-10-31T15:10:16.189Z",
+  "columns": [
+    {
+      "field": "adjustment_points",
+      "a": {
+        "value": 4,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": 4,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "availability",
+      "a": {
+        "value": null,
+        "label": "NOT VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T19:38:27.046Z"
+      },
+      "b": {
+        "value": null,
+        "label": "NOT VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T19:38:27.061Z"
+      }
+    },
+    {
+      "field": "back_attachment",
+      "a": {
+        "value": "anodized 6061-T6 aluminum V-ring",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "anodized 6061-T6 aluminum V-ring",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "between_sizes_instruction",
+      "a": {
+        "value": "choose larger size",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "choose smaller size",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "brand",
+      "a": {
+        "value": "Ruffwear",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "Ruffwear",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "buckles",
+      "a": {
+        "value": "ITW Nexus Airloc",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "ITW Nexus Airloc",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "care",
+      "a": {
+        "value": [
+          "hand wash",
+          "mild detergent",
+          "air dry"
+        ],
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": [
+          "hand wash",
+          "mild detergent",
+          "air dry"
+        ],
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "color",
+      "a": {
+        "value": "River Rock Green (355)",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "River Rock Green (355)",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "condition",
+      "a": {
+        "value": "New",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "New",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "exact_product_name",
+      "a": {
+        "value": "Front Range® Harness",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "Web Master™ Dog Harness with Handle",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "front_attachment",
+      "a": {
+        "value": "nylon webbing with TPU tube",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "nylon webbing in molded TPU",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "front_attachment_available",
+      "a": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "girth_max",
+      "a": {
+        "value": 32,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": 32,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "girth_min",
+      "a": {
+        "value": 27,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": 27,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "handle",
+      "a": {
+        "value": null,
+        "label": "NOT VERIFIED",
+        "source_id": null,
+        "verified_at": null
+      },
+      "b": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "leash_attachment_points",
+      "a": {
+        "value": 2,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": 3,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "light_attachment_loop",
+      "a": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "lining",
+      "a": {
+        "value": "polyester knit mesh",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "polyester knit mesh",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "manufacturer_positioning",
+      "a": {
+        "value": "everyday walking; chest attachment for redirecting pulling dogs",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "handle-assisted navigation of technical terrain; chest attachment for redirecting pulling dogs",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "manufacturer_variant_id",
+      "a": {
+        "value": "41207349608531",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "42352466067539",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "merchant_url",
+      "a": {
+        "value": "https://ruffwear.com/products/front-range-everyday-dog-harness?variant=41207349608531",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "https://ruffwear.com/products/web-master-harness?variant=42352466067539",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "model",
+      "a": {
+        "value": "Front Range",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "Web Master",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "neck_buckle",
+      "a": {
+        "value": null,
+        "label": "NOT VERIFIED",
+        "source_id": null,
+        "verified_at": null
+      },
+      "b": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "padding",
+      "a": {
+        "value": "PE foam",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "closed-cell foam",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "product_type",
+      "a": {
+        "value": "DOG_HARNESS",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T19:38:27.045Z"
+      },
+      "b": {
+        "value": "DOG_HARNESS",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T19:38:27.059Z"
+      }
+    },
+    {
+      "field": "reflective_trim",
+      "a": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": true,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "shell",
+      "a": {
+        "value": "300D recycled polyester ripstop, nonfluorinated DWR and PU coating",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "150D polyester ripstop, PU coating, 40% recycled content",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "size",
+      "a": {
+        "value": "Medium",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "Medium",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "size_chart_in",
+      "a": {
+        "value": [
+          [
+            "XXS",
+            13,
+            17
+          ],
+          [
+            "XS",
+            17,
+            22
+          ],
+          [
+            "S",
+            22,
+            27
+          ],
+          [
+            "M",
+            27,
+            32
+          ],
+          [
+            "L/XL",
+            32,
+            42
+          ]
+        ],
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": [
+          [
+            "XXS",
+            13,
+            17
+          ],
+          [
+            "XS",
+            17,
+            22
+          ],
+          [
+            "S",
+            22,
+            27
+          ],
+          [
+            "M",
+            27,
+            32
+          ],
+          [
+            "L/XL",
+            32,
+            42
+          ]
+        ],
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "sku",
+      "a": {
+        "value": "30503-355M",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "30104-355M",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "species",
+      "a": {
+        "value": "DOG",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T19:38:27.039Z"
+      },
+      "b": {
+        "value": "DOG",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T19:38:27.058Z"
+      }
+    },
+    {
+      "field": "variant_title",
+      "a": {
+        "value": "Medium / River Rock Green (355) / New",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "Medium / River Rock Green (355) / New",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-json",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "warranty_scope",
+      "a": {
+        "value": "Material/manufacturing defects; approved US claims use an e-Gift Card at replacement value; normal wear and chewing excluded; authorized-dealer/direct purchases required",
+        "label": "VERIFIED",
+        "source_id": "harness-source-guarantee",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "Material/manufacturing defects; approved US claims use an e-Gift Card at replacement value; normal wear and chewing excluded; authorized-dealer/direct purchases required",
+        "label": "VERIFIED",
+        "source_id": "harness-source-guarantee",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "webbing_material",
+      "a": {
+        "value": "polyester (30% recycled)",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "polypropylene",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    }
+  ],
+  "publication_ready": false,
+  "ranking": []
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "step15-source-front",
+    "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+    "sourceType": "MANUFACTURER",
+    "observed_at": "2026-11-01T14:45:38.369643Z",
+    "http_status": 200,
+    "sha256": "69726e547cff175b2faf87d57f1d1b806bef667622eac029f9ed7dadb13c81cc",
+    "raw_private_path": "/private/tmp/pets-core-step15-20261101/front-manufacturer.html",
+    "verification": {
+      "girth_landmark": true,
+      "care_air_dry": true,
+      "attachment_positions": true
+    },
+    "excerpts": [
+      "Measurement is around the widest part of the rib cage.",
+      "Hand wash",
+      "Mild detergent",
+      "Air dry"
+    ],
+    "scope": "Model-page instructions only, joined to existing preserved variant identity; no offers, availability, ratings, image permission or performance claims acquired",
+    "model_match": true,
+    "verification_mechanism": "Manufacturer H1 model and pre-review factual section; no customer reviews, prices or availability used"
+  },
+  {
+    "id": "step15-source-web",
+    "url": "https://ruffwear.com/products/web-master-harness",
+    "sourceType": "MANUFACTURER",
+    "observed_at": "2026-11-01T14:45:46.882039Z",
+    "http_status": 200,
+    "sha256": "4e64da782dccb026aa80cc9532f07b390d801c5fe5432bc1f733e93a18bd5aa2",
+    "raw_private_path": "/private/tmp/pets-core-step15-20261101/web-manufacturer.html",
+    "verification": {
+      "girth_landmark": true,
+      "care_air_dry": true,
+      "attachment_positions": true,
+      "between_smaller": true
+    },
+    "excerpts": [
+      "Measurement is around the widest part of the rib cage.",
+      "Hand wash",
+      "Mild detergent",
+      "Air dry"
+    ],
+    "scope": "Model-page instructions only, joined to existing preserved variant identity; no offers, availability, ratings, image permission or performance claims acquired",
+    "model_match": true,
+    "verification_mechanism": "Manufacturer H1 model and pre-review factual section; no customer reviews, prices or availability used"
+  },
+  {
+    "id": "step15-source-measure",
+    "url": "https://ruffwear.com/blogs/explored/the-size-is-right-how-to-measure-for-your-dogs-gear",
+    "sourceType": "MANUFACTURER",
+    "observed_at": "2026-11-01T14:55:42.056984Z",
+    "http_status": 200,
+    "sha256": "9ca3a231f621b1ad15c17eca4c4b573b66bab89cb5e6d7224e4d75f7668701fd",
+    "raw_private_path": "/private/tmp/pets-core-step15-20261101/measure-manufacturer.html",
+    "model_match": true,
+    "verification": {
+      "measurement_method": true,
+      "growing_puppy_larger": true
+    },
+    "excerpts": [],
+    "scope": "Manufacturer generic measuring method, not a universal between-size rule"
+  },
+  {
+    "id": "step15-source-repair",
+    "url": "https://ruffwear.reamaze.com/kb/warranty/replacement-parts-and-buckles",
+    "sourceType": "MANUFACTURER",
+    "observed_at": "2026-11-01T14:55:46.682783Z",
+    "http_status": 200,
+    "sha256": "60955e30a4e939616d3a3532ddfc16d8add07bceb42cb58dc613c65653ac6509",
+    "raw_private_path": "/private/tmp/pets-core-step15-20261101/repair-manufacturer.html",
+    "model_match": true,
+    "verification": {
+      "manufacturer_repair_route": true
+    },
+    "excerpts": [],
+    "scope": "Manufacturer assistance request route, not inspection/retirement criteria or a repair promise"
+  }
+]

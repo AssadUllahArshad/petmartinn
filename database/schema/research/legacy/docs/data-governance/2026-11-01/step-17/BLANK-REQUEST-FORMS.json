@@ -1,0 +1,393 @@
+[
+  {
+    "action_id": "production-library",
+    "candidate_ids": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-03",
+      "step6-intent-4da355cc66ea5c1d",
+      "step6-intent-6085f1a744639c46",
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "evidence_type": "PRODUCTION_EXPORT",
+    "required_input": "Supply/review actual original content/owner/slug/publication/canonical state; local exports do not replace production confirmation",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "9f6971de922813845c070404702720545b3f7a8029f7e54dad29ff8fa6eb5675"
+  },
+  {
+    "action_id": "repetition-shared",
+    "candidate_ids": [
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "step6-intent-6085f1a744639c46",
+      "step6-intent-6bdcc04808d5c3cf",
+      "step6-intent-4da355cc66ea5c1d",
+      "pilot-20261030-03",
+      "pilot-20261030-07"
+    ],
+    "evidence_type": "EDITOR_DECISION",
+    "required_input": "Substantively redistribute deep teaching to the existing topic owners and review all nine original repetition cases. Supply reviewed module/body diffs and duplicate-intent decisions.",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "d2c856340c64f212ee43d69de195e056e589ea80d520ef409567f9bc3a83515c"
+  },
+  {
+    "action_id": "editor-nonpriority",
+    "candidate_ids": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "step6-intent-6085f1a744639c46",
+      "step6-intent-6bdcc04808d5c3cf",
+      "step6-intent-4da355cc66ea5c1d",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "EDITOR_DECISION",
+    "required_input": "Review the six remaining candidate-specific briefs/bodies and scope, claims and tradeoffs after sources and duplicate roles are ready; P2/Best-for remain deferred.",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "d2ae9c7f72d0ad9f0a94bf3b819262b0895205d986f6a9466679dbe53e422989"
+  },
+  {
+    "action_id": "editor-pilot-20261030-07",
+    "candidate_ids": [
+      "pilot-20261030-07"
+    ],
+    "evidence_type": "EDITOR_DECISION",
+    "required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "6336608295aaad167fbe0819c663b70b024d62ccc05265e68c726ca92c89f8da"
+  },
+  {
+    "action_id": "editor-pilot-20261030-08",
+    "candidate_ids": [
+      "pilot-20261030-08"
+    ],
+    "evidence_type": "EDITOR_DECISION",
+    "required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "17f5c9ab4119fefd5333a4a4f15cb8ac360ecdb9f9b16d1eadaf1394e1947f24"
+  },
+  {
+    "action_id": "editor-step6-intent-6c120cf27450f495",
+    "candidate_ids": [
+      "step6-intent-6c120cf27450f495"
+    ],
+    "evidence_type": "EDITOR_DECISION",
+    "required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "16f940dc8af3a5bd119ee3f34c12667717b304a90c4134f2b467ef54ef898c60"
+  },
+  {
+    "action_id": "editor-step6-intent-cf4eee299f3fa0da",
+    "candidate_ids": [
+      "step6-intent-cf4eee299f3fa0da"
+    ],
+    "evidence_type": "EDITOR_DECISION",
+    "required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "4cb9f8f0c5f49385891987d372e3e3cc9f4181774a53600ab1bf1bd8fca9e6b2"
+  },
+  {
+    "action_id": "owner-disclosure-1",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "OWNER_APPROVAL",
+    "required_input": "Does the owner confirm actual current Amazon Associates participation and applicable account/marketplaces?",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "3aca9e5648a8821b5005756bbfe76a71ff7732e8b7556872c01d40d3c77666e5"
+  },
+  {
+    "action_id": "owner-disclosure-2",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "OWNER_APPROVAL",
+    "required_input": "What exact factually accurate disclosure wording does the owner approve for current real merchant relationships?",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "b2772df6ce7f53f670a2fe57f9f79928d7a26f2e1d84f876b84354c151c7a182"
+  },
+  {
+    "action_id": "owner-disclosure-3",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "OWNER_APPROVAL",
+    "required_input": "Which global/page-level/near-CTA placement and scope does the owner approve?",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "fab7f9315aec5518d5a5d0655616f70c3bfff129fb30dc8fc0022c357b57803d"
+  },
+  {
+    "action_id": "owner-disclosure-4",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "OWNER_APPROVAL",
+    "required_input": "Which merchant relationships and exact supplied destinations are currently active and verified?",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "cf1a06e9fe9b4e6f08f01772d648989ed525080440fdfa8baf86a6e0a50108cc"
+  },
+  {
+    "action_id": "destination-harness-20261030-front-range-30503-355m",
+    "candidate_ids": [
+      "pilot-20261030-05",
+      "pilot-20261030-07"
+    ],
+    "evidence_type": "AFFILIATE_DESTINATION",
+    "required_input": "Supply exact legitimate destination for harness-20261030-front-range-30503-355m; do not modify encoding or infer account activity",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "8eba8429eb2c9eb1c423e1b068aab7257e4441e994e40fb391393b89067dcd4a"
+  },
+  {
+    "action_id": "destination-harness-20261030-web-master-30104-355m",
+    "candidate_ids": [
+      "pilot-20261030-06",
+      "pilot-20261030-07"
+    ],
+    "evidence_type": "AFFILIATE_DESTINATION",
+    "required_input": "Supply exact legitimate destination for harness-20261030-web-master-30104-355m; do not modify encoding or infer account activity",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "1e819c6e9bf90feba26b3af106072faa1d96c78e48ae9a6d3fbbe0ad7d788740"
+  },
+  {
+    "action_id": "rights-harness-20261030-front-range-30503-355m",
+    "candidate_ids": [
+      "pilot-20261030-05"
+    ],
+    "evidence_type": "IMAGE_PERMISSION",
+    "required_input": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-front-range-30503-355m; known catalog URL is not a license",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "b79250c52dc10d80585e6996d343592eac145ce5dd9749f63d4116b8a2271bc9"
+  },
+  {
+    "action_id": "rights-harness-20261030-web-master-30104-355m",
+    "candidate_ids": [
+      "pilot-20261030-06"
+    ],
+    "evidence_type": "IMAGE_PERMISSION",
+    "required_input": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-web-master-30104-355m; known catalog URL is not a license",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "9cde92c3b2a3d0c007fd706de79bad04c5a72e0a1b8823d2ba67950578e8bd6a"
+  },
+  {
+    "action_id": "policy-AMAZON_ACCOUNT",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "POLICY_CONFIRMATION",
+    "required_input": "Confirm AMAZON_ACCOUNT under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "3a1551e211beb4b4d4025508b3d334b00b6553b46cdf8d0cf9e201681ce052fa"
+  },
+  {
+    "action_id": "policy-CONTENT_LICENSE",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "POLICY_CONFIRMATION",
+    "required_input": "Confirm CONTENT_LICENSE under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "8f0e9f804258b724defcb6d9b77655d853f97f136f5d28b066186c14e67f55f2"
+  },
+  {
+    "action_id": "policy-DISCLOSURE_COPY",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "POLICY_CONFIRMATION",
+    "required_input": "Confirm DISCLOSURE_COPY under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "dd4b03a70e85c15a68d6e3b99b4c2df4ae741b53b89362a3af0f7fd27ac1e660"
+  },
+  {
+    "action_id": "policy-LINK_AND_REPORTING",
+    "candidate_ids": [
+      "pilot-20261030-07",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "evidence_type": "POLICY_CONFIRMATION",
+    "required_input": "Confirm LINK_AND_REPORTING under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+    "submitted_by": null,
+    "submitter_role": null,
+    "submitted_at": null,
+    "evidence_location": null,
+    "decision": null,
+    "approval_text": null,
+    "supporting_files": [],
+    "verification_status": null,
+    "note": "BLANK REQUEST TEMPLATE ONLY; not received evidence. Action reference hash is not the review fingerprint. Prepare current scope with scripts/prepare-evidence-request.ts before a real submission.",
+    "action_reference_sha256": "864aecd04bc783350ed5071dd7a29a67ed759e8c89dba55ba11e510a516cf4de"
+  }
+]

@@ -1,0 +1,2 @@
+@extends('layouts.admin',['title'=>'Historical suitability replay'])
+@section('content')<h1>Historical suitability replay</h1><p>{{ $id }} · {{ $replay['status'] }}</p><p class="notice">Historical snapshot only. This is not a current recommendation.</p><a href="{{ route('admin.suitability') }}">Return to suitability decisions</a><pre class="truth-data">{{ json_encode($replay,JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE) }}</pre>@endsection

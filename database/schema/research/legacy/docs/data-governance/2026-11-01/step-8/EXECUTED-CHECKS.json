@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-10-31T22:55:48.135Z",
+  "scope": "Existing isolated localhost:55433 validation database; original production database unavailable",
+  "commands": [
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "status": "PASS",
+      "log_sha256": "83798f1f22e523c252b415d6cc421f877b50fc7a4161b30e328a35a051c2a98c",
+      "passed": 147
+    },
+    {
+      "command": "npm run test:db",
+      "status": "PASS",
+      "log_sha256": "b2d888a8322a116f07296a8d21cd6133880af981ec8983f7e699a9abca7e83e6",
+      "passed": 29
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "log_sha256": "baf9b63a69a2bb82804ee29b851199da3d91d45ad136ab4417952129c21def79"
+    }
+  ],
+  "provenance_and_table_validation": "PASS",
+  "candidate_and_source_hashes": "PASS",
+  "immutable_current_run_replay": "PASS",
+  "actual_demo_records_rejected": 8,
+  "public_consumers": [],
+  "preservation": "PASS",
+  "database_brief_writes": 0,
+  "content_generation_calls": 0,
+  "public_AI_calls": 0,
+  "publication": false,
+  "deployment": false,
+  "step9_started": false
+}

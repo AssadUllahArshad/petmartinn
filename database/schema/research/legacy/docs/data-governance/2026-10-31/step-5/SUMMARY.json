@@ -1,0 +1,49 @@
+{
+  "useCasesReviewed": 12,
+  "classifications": {
+    "DATA_INSUFFICIENT": 6,
+    "REQUIREMENTS_DEFINABLE": 1,
+    "TOO_SUBJECTIVE": 2,
+    "YMYL_REVIEW_REQUIRED": 3
+  },
+  "requirementRecords": 18,
+  "requirementTypes": {
+    "EVIDENCE_REQUIREMENT": 4,
+    "EXCLUSION": 7,
+    "HARD_REQUIREMENT": 5,
+    "PREFERENCE": 1,
+    "SOFT_REQUIREMENT": 1
+  },
+  "scoringMethodsCreated": 3,
+  "eligibilityOnlyMethods": 3,
+  "numericScoringMethods": 0,
+  "productsEvaluated": 2,
+  "attemptedEvaluations": 6,
+  "eligibility": {
+    "ELIGIBLE": 2,
+    "INSUFFICIENT_DATA": 4
+  },
+  "useCaseScoresGenerated": 0,
+  "confidence": {
+    "HIGH": 2,
+    "LOW": 4
+  },
+  "manualReviewCases": 6,
+  "bestForUseCasesDataReady": 0,
+  "bestForHoldData": 7,
+  "bestForHoldDefinition": 2,
+  "bestForHoldProfessionalReview": 3,
+  "pilotIntentsMapped": 6,
+  "pilotTotal": 6,
+  "currentComparisonInputsReady": 1,
+  "verifiedSharedComparisonFields": 31,
+  "actualRankedPositions": 0,
+  "actualAlternativeRelationships": 0,
+  "realMethodApprovalsCreated": 0,
+  "remainingBlockerCategoriesForStep6": 4,
+  "newPublicPages": 0,
+  "newPublicRankings": 0,
+  "newPublicAwards": 0,
+  "newArticleBodies": 0,
+  "newIndexFlags": 0
+}

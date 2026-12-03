@@ -1,0 +1,443 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-harnesses",
+        "relationship": "PARENT",
+        "anchor": "Harnesses",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [],
+    "comparison_links": [
+      {
+        "target_page_id": "pilot-20261030-07",
+        "relationship": "COMPARISON",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Move from one exact variant to the source-backed two-product choice",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "supporting_guides": [
+      {
+        "target_page_id": "pilot-20261030-08",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "our dog harness sizing guide",
+        "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      },
+      {
+        "target_page_id": "step6-intent-6c120cf27450f495",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "how to clean a dog harness",
+        "reason": "Separate model-specific care explanation from the product decision",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "methodology_links": [
+      {
+        "target_page_id": "methodology-private-p27",
+        "relationship": "METHODOLOGY",
+        "anchor": "how we evaluate pet products",
+        "reason": "Understand how the sourced product facts and limited comparison conclusions were researched; one contextual reference only",
+        "target_status": "PRIVATE_BLOCKED",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "blocked_links": [
+      {
+        "target_page_id": "pilot-20261030-06",
+        "relationship": "ALTERNATIVE",
+        "anchor": "ruffwear web master Harness Review",
+        "reason": "Proposed documented-handle substitute remains HOLD_DATA; no approved fit/handling or relationship review supports a recommendation",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "BLOCKED"
+      }
+    ],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-harnesses",
+        "relationship": "PARENT",
+        "anchor": "Harnesses",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [],
+    "comparison_links": [
+      {
+        "target_page_id": "pilot-20261030-07",
+        "relationship": "COMPARISON",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Move from one exact variant to the source-backed two-product choice",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "supporting_guides": [
+      {
+        "target_page_id": "pilot-20261030-08",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "our dog harness sizing guide",
+        "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      },
+      {
+        "target_page_id": "step6-intent-6c120cf27450f495",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "how to clean a dog harness",
+        "reason": "Separate model-specific care explanation from the product decision",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "methodology_links": [
+      {
+        "target_page_id": "methodology-private-p27",
+        "relationship": "METHODOLOGY",
+        "anchor": "how we evaluate pet products",
+        "reason": "Understand how the sourced product facts and limited comparison conclusions were researched; one contextual reference only",
+        "target_status": "PRIVATE_BLOCKED",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-harnesses",
+        "relationship": "PARENT",
+        "anchor": "Harnesses",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [
+      {
+        "target_page_id": "pilot-20261030-05",
+        "relationship": "ENTITY_REFERENCE",
+        "anchor": "ruffwear front range harness review",
+        "reason": "Read the Front Range exact entity context before a model-specific decision",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      },
+      {
+        "target_page_id": "pilot-20261030-06",
+        "relationship": "ENTITY_REFERENCE",
+        "anchor": "ruffwear web master Harness Review",
+        "reason": "Read the Web Master exact entity context before a model-specific decision",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "comparison_links": [],
+    "supporting_guides": [
+      {
+        "target_page_id": "step6-intent-cf4eee299f3fa0da",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "front clip vs back clip harness",
+        "reason": "Explain coexisting attachment positions without claiming effectiveness",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      },
+      {
+        "target_page_id": "pilot-20261030-08",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "our dog harness sizing guide",
+        "reason": "The exact two-variant choice requires actual dog measurements and scoped chart interpretation before choosing a size",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "methodology_links": [
+      {
+        "target_page_id": "methodology-private-p27",
+        "relationship": "METHODOLOGY",
+        "anchor": "how we evaluate pet products",
+        "reason": "Understand how the sourced product facts and limited comparison conclusions were researched; one contextual reference only",
+        "target_status": "PRIVATE_BLOCKED",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-harnesses",
+        "relationship": "PARENT",
+        "anchor": "Harnesses",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [
+      {
+        "target_page_id": "pilot-20261030-05",
+        "relationship": "ENTITY_REFERENCE",
+        "anchor": "ruffwear front range harness review",
+        "reason": "Apply the general measurement explanation to the exact sourced variant and its own sizing limits, which the guide explicitly references",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      },
+      {
+        "target_page_id": "pilot-20261030-06",
+        "relationship": "ENTITY_REFERENCE",
+        "anchor": "ruffwear web master Harness Review",
+        "reason": "Apply the general measurement explanation to the exact sourced variant and its own sizing limits, which the guide explicitly references",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "comparison_links": [
+      {
+        "target_page_id": "pilot-20261030-07",
+        "relationship": "NEXT_DECISION",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Apply measured size context to the actual two-variant decision",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "supporting_guides": [],
+    "methodology_links": [],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-harnesses",
+        "relationship": "PARENT",
+        "anchor": "Harnesses",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [
+      {
+        "target_page_id": "pilot-20261030-05",
+        "relationship": "ENTITY_REFERENCE",
+        "anchor": "ruffwear front range harness review",
+        "reason": "Consult exact Front Range model documentation for applicable care scope",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      },
+      {
+        "target_page_id": "pilot-20261030-06",
+        "relationship": "ENTITY_REFERENCE",
+        "anchor": "ruffwear web master Harness Review",
+        "reason": "Consult the exact Web Master source context for manufacturer care scope, rather than applying a generic wash instruction",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "comparison_links": [],
+    "supporting_guides": [],
+    "methodology_links": [],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-harnesses",
+        "relationship": "PARENT",
+        "anchor": "Harnesses",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [],
+    "comparison_links": [
+      {
+        "target_page_id": "pilot-20261030-07",
+        "relationship": "NEXT_DECISION",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Apply configuration definitions to documented real variant differences",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "supporting_guides": [],
+    "methodology_links": [],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-harnesses",
+        "relationship": "PARENT",
+        "anchor": "Harnesses",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [],
+    "comparison_links": [],
+    "supporting_guides": [
+      {
+        "target_page_id": "pilot-20261030-08",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "our dog harness sizing guide",
+        "reason": "A future small-fit choice depends on actual measurements, never breed",
+        "target_status": "PRIVATE_PARTIAL",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "methodology_links": [],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-leashes",
+        "relationship": "PARENT",
+        "anchor": "Leashes",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [],
+    "comparison_links": [],
+    "supporting_guides": [],
+    "methodology_links": [],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-paws",
+        "relationship": "PARENT",
+        "anchor": "Paw protection",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [],
+    "comparison_links": [
+      {
+        "target_page_id": "step6-intent-6bdcc04808d5c3cf",
+        "relationship": "NEXT_DECISION",
+        "anchor": "how to keep dog socks on",
+        "reason": "After measurement, inspect the distinct sourced sock-retention task",
+        "target_status": "PRIVATE_BLOCKED",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "supporting_guides": [],
+    "methodology_links": [],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "parent_links": [
+      {
+        "target_page_id": "hub:demo-paws",
+        "relationship": "PARENT",
+        "anchor": "Paw protection",
+        "reason": "Orient within the actual existing topic hub; this is context, not a forced sibling/keyword recommendation",
+        "target_status": "PUBLIC_LIVE",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "sibling_links": [],
+    "entity_links": [],
+    "comparison_links": [],
+    "supporting_guides": [
+      {
+        "target_page_id": "step6-intent-6085f1a744639c46",
+        "relationship": "SUPPORTING_GUIDE",
+        "anchor": "how to measure dog paws",
+        "reason": "Resolve dimensions before attempting retention measures",
+        "target_status": "PRIVATE_BLOCKED",
+        "render_state": "PLANNED_PRIVATE"
+      }
+    ],
+    "methodology_links": [],
+    "blocked_links": [],
+    "warnings": [
+      "PRIVATE_CANDIDATE: no current public link activation"
+    ],
+    "activation_gate": "HOLD",
+    "PUBLIC_LINK_ELIGIBLE": false
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-30",
+  "primaryPageMappings": [
+    {
+      "legacy_research_id": "cmvjizcfr0003lvrul04oua0j",
+      "current_page_id": "harness-draft-20261030-05",
+      "current_manifest_id": "pilot-20261030-05",
+      "legacy_keyword_ids": [
+        "kw-aedc2a26363762e6"
+      ],
+      "current_keyword_id": "kw-aedc2a26363762e6",
+      "current_keyword": "ruffwear front range harness review",
+      "legacy_primary_keyword": "ruffwear front range harness review",
+      "current_entity_id": "harness-20261030-front-range-30503-355m",
+      "comparison_entity_id": null,
+      "legacy_entity_id": null,
+      "legacy_product_identity_scope": "Model-family research record only; existingLibraryId=null. No recovered legacy database Product ID or exact-variant assertion.",
+      "legacy_candidate_references": [
+        "existing-ruffwear-front-range-harness"
+      ],
+      "legacy_cluster_id": "cmvjngsy60000lvrfceh66sb2",
+      "legacy_cluster_slug": "dog-harnesses",
+      "current_cluster_id": null,
+      "current_manifest_cluster": "dog-harnesses",
+      "cluster_match_type": "NO_MATCH",
+      "cluster_note": "Legacy cluster ID/slug is documented in canonicalPlans[0] and scorecards[0]; current isolated ContentCluster table is empty. Preserve as integration map; do not create/assign an invented row.",
+      "legacy_use_case_id": null,
+      "current_page_use_case_id": null,
+      "related_design_screen_use_case_id": "harness-front-clip-screen-20261030",
+      "use_case_match_type": "NO_MATCH",
+      "use_case_note": "No legacy/page use-case ID was supplied. The two existing design-screen score records are related evidence, not a replacement page use-case assignment or a pulling-performance equivalence.",
+      "match_type": "EXACT",
+      "match_confidence": "HIGH — documentary correspondence; not a numerical probability or USA SERP clearance",
+      "evidence": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/180",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/3",
+        "docs/research/2026-10-30/FINAL-PILOT.json#/pages/4",
+        "Isolated PageManifest pilot-20261030-05 contentId/entityId; current Product SKU evidence in VERIFIED-VARIANTS.json"
+      ],
+      "legacy_proposed_slug": "ruffwear-front-range-harness",
+      "current_slug": "ruffwear-front-range-harness",
+      "route_reconciliation_status": "EXACT proposed slug; original production existence still pending",
+      "mapping_effect": "DOCUMENTED CONTINUATION; no source ID, URL, canonical or content record merged/rekeyed"
+    },
+    {
+      "legacy_research_id": "cmvjq5qwv009wlv694omqrv5h",
+      "current_page_id": "harness-draft-20261030-06",
+      "current_manifest_id": "pilot-20261030-06",
+      "legacy_keyword_ids": [
+        "kw-1bca5ba54305e7fd"
+      ],
+      "current_keyword_id": null,
+      "current_keyword": "ruffwear web master harness review",
+      "legacy_primary_keyword": "ruffwear web master dog harness with handle review",
+      "current_entity_id": "harness-20261030-web-master-30104-355m",
+      "comparison_entity_id": null,
+      "legacy_entity_id": null,
+      "legacy_product_identity_scope": "Model-family research record only; existingLibraryId=null. No recovered legacy database Product ID or exact-variant assertion.",
+      "legacy_candidate_references": [
+        "existing-ruffwear-web-master-harness"
+      ],
+      "legacy_cluster_id": "cmvjngsy60000lvrfceh66sb2",
+      "legacy_cluster_slug": "dog-harnesses",
+      "current_cluster_id": null,
+      "current_manifest_cluster": "dog-harnesses",
+      "cluster_match_type": "NO_MATCH",
+      "cluster_note": "Legacy cluster ID/slug is documented in canonicalPlans[0] and scorecards[0]; current isolated ContentCluster table is empty. Preserve as integration map; do not create/assign an invented row.",
+      "legacy_use_case_id": null,
+      "current_page_use_case_id": null,
+      "related_design_screen_use_case_id": "harness-front-clip-screen-20261030",
+      "use_case_match_type": "NO_MATCH",
+      "use_case_note": "No legacy/page use-case ID was supplied. The two existing design-screen score records are related evidence, not a replacement page use-case assignment or a pulling-performance equivalence.",
+      "match_type": "INTENT_MATCH",
+      "match_confidence": "HIGH — documentary correspondence; not a numerical probability or USA SERP clearance",
+      "evidence": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/181",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/4",
+        "docs/research/2026-10-30/FINAL-PILOT.json#/pages/5",
+        "Isolated PageManifest pilot-20261030-06 contentId/entityId; current Product SKU evidence in VERIFIED-VARIANTS.json"
+      ],
+      "legacy_proposed_slug": "ruffwear-web-master-harness",
+      "current_slug": "ruffwear-web-master-harness",
+      "route_reconciliation_status": "EXACT proposed slug; original production existence still pending",
+      "mapping_effect": "DOCUMENTED CONTINUATION; no source ID, URL, canonical or content record merged/rekeyed"
+    },
+    {
+      "legacy_research_id": "cmvjq89zl0001lv7ac67r6nw0",
+      "current_page_id": "harness-draft-20261030-07",
+      "current_manifest_id": "pilot-20261030-07",
+      "legacy_keyword_ids": [
+        "kw-40d9b1fcf2697aa8"
+      ],
+      "current_keyword_id": "kw-40d9b1fcf2697aa8",
+      "current_keyword": "ruffwear front range vs web master",
+      "legacy_primary_keyword": "ruffwear front range vs web master",
+      "current_entity_id": "harness-20261030-front-range-30503-355m",
+      "comparison_entity_id": "harness-20261030-web-master-30104-355m",
+      "legacy_entity_id": null,
+      "legacy_product_identity_scope": "Model-family research record only; existingLibraryId=null. No recovered legacy database Product ID or exact-variant assertion.",
+      "legacy_candidate_references": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "legacy_cluster_id": "cmvjngsy60000lvrfceh66sb2",
+      "legacy_cluster_slug": "dog-harnesses",
+      "current_cluster_id": null,
+      "current_manifest_cluster": "dog-harnesses",
+      "cluster_match_type": "NO_MATCH",
+      "cluster_note": "Legacy cluster ID/slug is documented in canonicalPlans[0] and scorecards[0]; current isolated ContentCluster table is empty. Preserve as integration map; do not create/assign an invented row.",
+      "legacy_use_case_id": null,
+      "current_page_use_case_id": null,
+      "related_design_screen_use_case_id": "harness-front-clip-screen-20261030",
+      "use_case_match_type": "NO_MATCH",
+      "use_case_note": "No legacy/page use-case ID was supplied. The two existing design-screen score records are related evidence, not a replacement page use-case assignment or a pulling-performance equivalence.",
+      "match_type": "EXACT",
+      "match_confidence": "HIGH — documentary correspondence; not a numerical probability or USA SERP clearance",
+      "evidence": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/187",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/5",
+        "docs/research/2026-10-30/FINAL-PILOT.json#/pages/6",
+        "Isolated PageManifest pilot-20261030-07 contentId/entityId; current Product SKU evidence in VERIFIED-VARIANTS.json"
+      ],
+      "legacy_proposed_slug": "ruffwear-front-range-vs-web-master-harness",
+      "current_slug": "ruffwear-front-range-vs-web-master",
+      "route_reconciliation_status": "MANUAL_REVIEW_REQUIRED - original proposed comparison route differs; actual production route unknown",
+      "mapping_effect": "DOCUMENTED CONTINUATION; no source ID, URL, canonical or content record merged/rekeyed"
+    }
+  ],
+  "summary": {
+    "researchIDsReconciled": 3,
+    "exactMatches": 2,
+    "normalizedExactMatches": 0,
+    "intentMatches": 1,
+    "manualReviewMappings": 0,
+    "separateRouteDecisionsRequiringReview": 1
+  },
+  "confidenceIsDocumentaryNotSERP": true
+}

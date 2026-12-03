@@ -1,0 +1,4093 @@
+{
+  "version": "external-distribution-p2-v1",
+  "phase": "P2_PRIVATE_RESEARCH",
+  "checked_at": "2026-10-30",
+  "previous_registry": "data/external-distribution/p1/registry.json",
+  "method": {
+    "version": "p2-evidence-ordinal-v1",
+    "scoring": "Ordinal evidence judgments; no weighted numeric traffic, difficulty, conversion or earnings estimates.",
+    "decision_order": "Authority dependence/independent-value failure => REJECT; duplicate/clinical angle => REWORK; missing US gap/source/host-surface evidence => HOLD; otherwise QUALIFY.",
+    "merchant_rule": "Unknown merchant is not alone a blocker for editorial-reference-only content. Direct affiliate links require verified merchant and platform permission.",
+    "host_status_scope": "VERIFIED_CONDITIONAL means positive evidence for limited behavior, with named unresolved topics; not fully policy verified.",
+    "site_risk": "Conservative internal editorial screen, not a Google adjudication. Byline, editing, disclosure and subfolder placement do not cure ranking-signal dependence.",
+    "first_hand": "No authenticated first-hand testing available; no REAL_FIRST_HAND_EXPERIENCE value source.",
+    "evidence_limit": "Search tool exposes no confirmed US locale/device. Historical examples show topic presence, not measured readership. Local recovered research is incomplete; absence locally is not proof of original absence."
+  },
+  "hosts": [
+    {
+      "host_id": "ext-host-medium",
+      "name": "Medium",
+      "policy_status": "VERIFIED_CONDITIONAL",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://help.medium.com/hc/en-us/articles/213477928-Medium-Rules",
+          "title": "Medium Rules",
+          "scope": "Commercial links, sponsorship, promotion, spam",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Disclosed affiliate links.",
+          "conditional": "Original editorial purpose and transparent benefit.",
+          "prohibited": "Third-party sponsor ads; traffic-first spam.",
+          "uncertainties": "Specific publication admission and distribution."
+        },
+        {
+          "url": "https://help.medium.com/hc/en-us/articles/22576852947223-Artificial-Intelligence-AI-content-policy",
+          "title": "Artificial Intelligence content policy",
+          "scope": "AI writing and monetization",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Reviewed, labelled assistance subject to rules.",
+          "conditional": "AI-assisted disclosure; distribution eligibility differs.",
+          "prohibited": "AI SEO/affiliate farms; majority-AI Partner Program paywalls.",
+          "uncertainties": "No automatic distribution or account clearance."
+        },
+        {
+          "url": "https://help.medium.com/hc/en-us/articles/360006362473-Medium-s-Distribution-Guidelines-How-curators-review-stories-for-Boost-General-and-Network-Distribution",
+          "title": "Distribution Guidelines",
+          "scope": "Network, General, Boost eligibility",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Eligible original stories may be considered.",
+          "conditional": "Distribution reviewed separately from permission.",
+          "prohibited": "No entitlement to reach.",
+          "uncertainties": "Specific story eligibility."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [
+          "ex-medium"
+        ],
+        "evidence_urls": [],
+        "topic_fit": "CONDITIONAL",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "CONDITIONAL — Rules + disclosure",
+        "sponsored/commercial content": "RESTRICTED — third-party sponsor ads",
+        "self-promotion": "CONDITIONAL — reader value, not traffic-first spam",
+        "outbound links": "CONDITIONAL — relevant non-spam references",
+        "AI/automated content": "CONDITIONAL/RESTRICTED — AI and distribution policies above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-substack",
+      "name": "Substack",
+      "policy_status": "RESTRICTED",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://substack.com/content",
+          "title": "Content Guidelines",
+          "scope": "Publication purpose, commercial content, spam",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Genuine editorial newsletters.",
+          "conditional": "Brand verification may apply.",
+          "prohibited": "Primarily external advertising/traffic/SEO publications.",
+          "uncertainties": "A new referral-first brand newsletter is not cleared; updated 2026-09-29."
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037455072-Can-I-use-affiliate-links-or-advertising-in-my-emails",
+          "title": "Affiliate links or advertising in emails",
+          "scope": "Newsletter monetization",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Editorial monetization is discussed.",
+          "conditional": "Content Guidelines still govern purpose.",
+          "prohibited": "No blanket permission for referral-first publishing.",
+          "uncertainties": "Account and merchant surface approval."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [
+          "ex-substack"
+        ],
+        "evidence_urls": [],
+        "topic_fit": "CONDITIONAL",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "CONDITIONAL — monetization help does not override purpose restriction",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "RESTRICTED for referral-first publication",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "CONDITIONAL — genuine editorial publication"
+      }
+    },
+    {
+      "host_id": "ext-host-wordpress",
+      "name": "WordPress.com",
+      "policy_status": "VERIFIED_CONDITIONAL",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://wordpress.com/support/monetize-your-site/",
+          "title": "Monetize your site",
+          "scope": "Affiliate, sponsor and advertising options",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Original-content-led affiliate posts.",
+          "conditional": "Restricted merchants; sponsorship secondary; ads plan-dependent.",
+          "prohibited": "Affiliate-first spam.",
+          "uncertainties": "Plan/account eligibility; reviewed 2026-09-03."
+        },
+        {
+          "url": "https://wordpress.com/support/user-guidelines/",
+          "title": "User Guidelines",
+          "scope": "Site purpose and abuse",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Original editorial sites.",
+          "conditional": "Genuine reader value.",
+          "prohibited": "Primarily third-party traffic/SEO/affiliate spam; machine-generated spam.",
+          "uncertainties": "Specific new site review; reviewed 2026-08-12."
+        },
+        {
+          "url": "https://wordpress.com/tos/",
+          "title": "Terms of Service",
+          "scope": "AI responsibility and general service terms",
+          "date_checked": "2026-10-30",
+          "read_status": "OFFICIAL_INDEXED_EXCERPT",
+          "allowed": "Use subject to terms.",
+          "conditional": "Author responsible for reviewing AI input/output.",
+          "prohibited": "No automatic-publishing exemption.",
+          "uncertainties": "Account, plan and AI-guideline applicability."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [
+          "ex-wordpress-tnr",
+          "ex-wordpress-country"
+        ],
+        "evidence_urls": [],
+        "topic_fit": "CONDITIONAL",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "CONDITIONAL — content-led, restricted merchants excluded",
+        "sponsored/commercial content": "CONDITIONAL — secondary",
+        "self-promotion": "CONDITIONAL — no third-party-traffic-first purpose",
+        "outbound links": "CONDITIONAL — useful references",
+        "AI/automated content": "CONDITIONAL — responsible review; no generated spam",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "CONDITIONAL — plan dependent",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-blogger",
+      "name": "Blogger",
+      "policy_status": "VERIFIED_CONDITIONAL",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://www.blogger.com/content-policy?hl=en-US",
+          "title": "Blogger Content Policy",
+          "scope": "Spam, commercial abuse, identity",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Original blogs subject to policy.",
+          "conditional": "Apply current version on audit date.",
+          "prohibited": "Unwanted commercial, repetitive or automated spam.",
+          "uncertainties": "Notice announces changes effective 2026-12-16; not treated as current."
+        },
+        {
+          "url": "https://support.google.com/blogger/answer/1269077?hl=en",
+          "title": "Advertise on your blog",
+          "scope": "AdSense and other ads",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Eligible advertising integrations.",
+          "conditional": "Advertising and account rules apply.",
+          "prohibited": "No unrestricted affiliate clearance inferred.",
+          "uncertainties": "Affiliate and AI-specific approval not established."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "UNKNOWN",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "No usable current pet-audience evidence.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Unknown",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "UNKNOWN",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-hubpages",
+      "name": "HubPages",
+      "policy_status": "VERIFY_REQUIRED",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://hubpages.com/faq/",
+          "title": "HubPages FAQ",
+          "scope": "Historical author eligibility",
+          "date_checked": "2026-10-30",
+          "read_status": "OFFICIAL_INDEXED_EXCERPT",
+          "allowed": "Not established currently.",
+          "conditional": "Current intake must be checked.",
+          "prohibited": "Do not infer current eligibility from old FAQ.",
+          "uncertainties": "Current submission route unresolved."
+        },
+        {
+          "url": "https://hubpages.com/help/sites-editorial-policy",
+          "title": "Sites Editorial Policy",
+          "scope": "Editorial standards",
+          "date_checked": "2026-10-30",
+          "read_status": "ACCESS_FAILED",
+          "allowed": "Unverified.",
+          "conditional": "Read current complete policy.",
+          "prohibited": "Unknown.",
+          "uncertainties": "Direct fetch returned 502."
+        },
+        {
+          "url": "https://hubpages.com/community/forum/363791/upcoming-changes-to-hubpages-sites",
+          "title": "Upcoming Changes to HubPages Sites",
+          "scope": "Official staff notice / network transition",
+          "date_checked": "2026-10-30",
+          "read_status": "OFFICIAL_INDEXED_EXCERPT",
+          "allowed": "Historical network changes documented.",
+          "conditional": "PetHelpful intake cannot be assumed via HubPages.",
+          "prohibited": "Do not treat moved network as open author route.",
+          "uncertainties": "Indexed staff notice; full current eligibility unresolved."
+        },
+        {
+          "url": "https://hubpages.com/community/forum/369776/important-announcement-about-the-future-of-hubpages",
+          "title": "Important Announcement About the Future of HubPages",
+          "scope": "Current platform availability",
+          "date_checked": "2026-10-30",
+          "read_status": "ACCESS_FAILED",
+          "allowed": "Unverified.",
+          "conditional": "Current operation needs confirmation.",
+          "prohibited": "Unknown.",
+          "uncertainties": "Full page returned 502; closure not asserted from user quotations."
+        }
+      ],
+      "gates": {
+        "A": "UNKNOWN",
+        "B": "UNKNOWN",
+        "C": "UNKNOWN",
+        "D": "UNKNOWN"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "No usable current pet-audience evidence.",
+        "D": "Current publication/property and control unknown."
+      },
+      "audience": {
+        "type": "Unknown",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "UNKNOWN",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "VERIFY_REQUIRED — current surface/admission unresolved",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-beehiiv",
+      "name": "beehiiv",
+      "policy_status": "VERIFIED_CONDITIONAL",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://www.beehiiv.com/aup",
+          "title": "Acceptable Use Policy",
+          "scope": "Affiliate newsletters, AI, consent, promotion",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Occasional editorial-secondary affiliate content.",
+          "conditional": "Opt-in readers; responsible human-led AI assistance.",
+          "prohibited": "Primarily affiliate/leadgen; mass AI marketing; cold lists.",
+          "uncertainties": "No actual pet newsletter audience or account verified; updated 2026-07-16."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "UNKNOWN",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "No usable current pet-audience evidence.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Unknown",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "UNKNOWN",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "CONDITIONAL — occasional, secondary",
+        "sponsored/commercial content": "CONDITIONAL — not primary publication purpose",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "CONDITIONAL — human-led; mass AI marketing restricted",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "CONDITIONAL — opt-in, editorial-led"
+      }
+    },
+    {
+      "host_id": "ext-host-linkedin",
+      "name": "LinkedIn Articles",
+      "policy_status": "NOT_SUITABLE",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://www.linkedin.com/legal/professional-community-policies",
+          "title": "Professional Community Policies",
+          "scope": "Professional relevance, benefits, spam",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Relevant professional original content.",
+          "conditional": "Disclose promotional benefits.",
+          "prohibited": "Spam and search manipulation.",
+          "uncertainties": "Consumer harness buying is an audience mismatch, not a global pet-content ban."
+        },
+        {
+          "url": "https://www.linkedin.com/help/linkedin/answer/a1123063",
+          "title": "AI-generated content best practices",
+          "scope": "AI content",
+          "date_checked": "2026-10-30",
+          "read_status": "OFFICIAL_INDEXED_EXCERPT",
+          "allowed": "Responsible original contributions.",
+          "conditional": "Human review required.",
+          "prohibited": "No spam exemption.",
+          "uncertainties": "Specific account eligibility."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "FAIL",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Professional/developer mission mismatches consumer pet selection.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Professional / developer readers",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "FAIL",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "HIGH",
+      "risk_reason": "Audience/format mismatch for this pet-consumer long-form proposal.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "NOT_SUITABLE for this pilot",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-pinterest",
+      "name": "Pinterest",
+      "policy_status": "NOT_SUITABLE",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "VISUAL_DISTRIBUTION_ONLY",
+      "policy_records": [
+        {
+          "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines",
+          "title": "Commercial and Branded Content Guidelines",
+          "scope": "Affiliate Pins, disclosure, commercial abuse",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Original useful commercial visual content.",
+          "conditional": "Moderation and disclosure.",
+          "prohibited": "Repetitive bulk promotion, fake accounts, manipulation.",
+          "uncertainties": "Visual distribution only here; not a long-form article host."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "FAIL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "No eligible long-form surface selected."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "CONDITIONAL",
+        "format_fit": "FAIL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "HIGH",
+      "risk_reason": "Audience/format mismatch for this pet-consumer long-form proposal.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "CONDITIONAL for Pins, not long-form pilot",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "NOT_SUITABLE for this pilot",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-dev",
+      "name": "DEV Community",
+      "policy_status": "NOT_SUITABLE",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://dev.to/code-of-conduct",
+          "title": "DEV Code of Conduct",
+          "scope": "Developer/professional community",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Relevant developer participation.",
+          "conditional": "Community mission applies.",
+          "prohibited": "Abuse and disruptive promotion.",
+          "uncertainties": "Pet consumer guides lack audience fit."
+        },
+        {
+          "url": "https://dev.to/guidelines-for-ai-assisted-articles-on-dev",
+          "title": "Guidelines for AI-assisted Articles on DEV",
+          "scope": "AI assistance",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Accountable assistance subject to guidelines.",
+          "conditional": "Human responsibility.",
+          "prohibited": "No exemption for unrelated promotion.",
+          "uncertainties": "Pet publishing suitability not established."
+        },
+        {
+          "url": "https://dev.to/help/organizations/importing-your-organizations-content",
+          "title": "Importing organization content",
+          "scope": "Organization content",
+          "date_checked": "2026-10-30",
+          "read_status": "OFFICIAL_INDEXED_EXCERPT",
+          "allowed": "Useful community contributions.",
+          "conditional": "Avoid purely promotional content.",
+          "prohibited": "Promotion without community value.",
+          "uncertainties": "No pet audience evidence."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "FAIL",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Professional/developer mission mismatches consumer pet selection.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Professional / developer readers",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "FAIL",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "HIGH",
+      "risk_reason": "Audience/format mismatch for this pet-consumer long-form proposal.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "NOT_SUITABLE for this pilot",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-hashnode",
+      "name": "Hashnode",
+      "policy_status": "NOT_SUITABLE",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://hashnode.com/code-of-conduct",
+          "title": "Code of Conduct",
+          "scope": "Developer mission, AI and promotion",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Responsible knowledge sharing.",
+          "conditional": "Human accountability for AI-assisted content.",
+          "prohibited": "SEO abuse, bulk spam, self-promotion-only content.",
+          "uncertainties": "Generic pet buyers are outside intended mission; updated 2026-06-04."
+        },
+        {
+          "url": "https://hashnode.com/terms",
+          "title": "Terms",
+          "scope": "Publication service eligibility",
+          "date_checked": "2026-10-30",
+          "read_status": "OFFICIAL_INDEXED_EXCERPT",
+          "allowed": "Use subject to terms.",
+          "conditional": "Publisher obligations apply.",
+          "prohibited": "No automatic permission from service availability.",
+          "uncertainties": "Terms updated 2026-02-15."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "FAIL",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Professional/developer mission mismatches consumer pet selection.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Professional / developer readers",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "FAIL",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "HIGH",
+      "risk_reason": "Audience/format mismatch for this pet-consumer long-form proposal.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "NOT_SUITABLE for this pilot",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-vocal",
+      "name": "Vocal",
+      "policy_status": "VERIFIED_CONDITIONAL",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://vocal.media/resources/community-guidelines",
+          "title": "Community Guidelines",
+          "scope": "Stories, AI labels, promotion and moderation",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Substantive English stories.",
+          "conditional": "Featured media; moderation; AI-generated tag for any AI contribution.",
+          "prohibited": "Promotional/link-stuffed submissions and comment link drops.",
+          "uncertainties": "Direct affiliate permission not established by author stories; updated 2026-07-08."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "PASS",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [
+          "ex-vocal"
+        ],
+        "evidence_urls": [
+          "https://vocal.media/petlife"
+        ],
+        "topic_fit": "PASS",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "RESTRICTED for promotional-only stories",
+        "outbound links": "CONDITIONAL — no link stuffing",
+        "AI/automated content": "CONDITIONAL — AI tag for any AI contribution",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-tumblr",
+      "name": "Tumblr",
+      "policy_status": "VERIFIED_CONDITIONAL",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://help.tumblr.com/knowledge-base/how-affiliate-links-work-on-tumblr/",
+          "title": "How affiliate links work on Tumblr",
+          "scope": "Personal affiliate codes",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Personal affiliate codes subject to guidelines.",
+          "conditional": "Blog must provide value beyond affiliate marketing.",
+          "prohibited": "Affiliate-first spam.",
+          "uncertainties": "Full current community and AI rules unresolved."
+        },
+        {
+          "url": "https://www.tumblr.com/policy/en/user-guidelines",
+          "title": "User Guidelines",
+          "scope": "Full community rules",
+          "date_checked": "2026-10-30",
+          "read_status": "ACCESS_FAILED",
+          "allowed": "Unknown.",
+          "conditional": "Must verify before use.",
+          "prohibited": "Unknown.",
+          "uncertainties": "Fetch returned 406; no bypass attempted."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "UNKNOWN",
+        "D": "CONDITIONAL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "No usable current pet-audience evidence.",
+        "D": "Public examples or service capability; actual account controls and discovery unverified."
+      },
+      "audience": {
+        "type": "Unknown",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "UNKNOWN",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "CONDITIONAL — narrow personal-code guidance; full rules unresolved",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-quora",
+      "name": "Quora",
+      "policy_status": "RESTRICTED",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "PARTICIPATION_ONLY",
+      "policy_records": [
+        {
+          "url": "https://business.quora.com/resources/writing-on-quora-as-a-business",
+          "title": "Writing on Quora as a business",
+          "scope": "Answers, business profiles, promotion",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Helpful standalone relevant answers.",
+          "conditional": "Business promotion through appropriate professional profile.",
+          "prohibited": "Affiliate links; link-only answers.",
+          "uncertainties": "Participation only; help subdomain blocked to crawler; no bypass."
+        }
+      ],
+      "gates": {
+        "A": "FAIL",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "FAIL"
+      },
+      "gate_reasons": {
+        "A": "Conventional affiliate article placement is not an allowed answer strategy.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "No eligible long-form surface selected."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "CONDITIONAL",
+        "format_fit": "FAIL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "NOT_ALLOWED in intended answer surface",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "CONDITIONAL — relevant business-profile answers",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "RESTRICTED — standalone helpful participation only",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-reddit",
+      "name": "Reddit",
+      "policy_status": "RESTRICTED",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "PARTICIPATION_ONLY",
+      "policy_records": [
+        {
+          "url": "https://support.reddithelp.com/hc/en-us/articles/360043504051-Spam",
+          "title": "Spam",
+          "scope": "Spam and community participation",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Useful authentic participation.",
+          "conditional": "Individual community rules independently apply.",
+          "prohibited": "Mass unsolicited manual/automated repetition; promotional link dependence.",
+          "uncertainties": "No subreddit or affiliate surface cleared; updated 2026-10-22."
+        }
+      ],
+      "gates": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "FAIL"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "No eligible long-form surface selected."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "CONDITIONAL",
+        "format_fit": "FAIL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "CONDITIONAL — account/publication-specific check remains",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "CONDITIONAL — subreddit-specific, no mass promotion",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    },
+    {
+      "host_id": "ext-host-ghost-owned",
+      "name": "Ghost / proposed owned publication",
+      "policy_status": "VERIFY_REQUIRED",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "OWNED_DISTRIBUTION",
+      "policy_records": [
+        {
+          "url": "https://ghost.org/abuse/",
+          "title": "Ghost Abuse Policy",
+          "scope": "Ghost(Pro) service restrictions",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Genuine publications subject to service rules.",
+          "conditional": "Hosting provider matters; self-hosted software is separate.",
+          "prohibited": "Ghost(Pro) primarily third-party traffic/SEO/affiliate-spam sites.",
+          "uncertainties": "No owned property/provider selected; no creation authorized."
+        },
+        {
+          "url": "https://ghost.org/help/seo/",
+          "title": "SEO in Ghost",
+          "scope": "Software controls",
+          "date_checked": "2026-10-30",
+          "read_status": "FULL_READABLE",
+          "allowed": "Documented SEO capabilities.",
+          "conditional": "Actual control requires a real property.",
+          "prohibited": "No reach or indexation guarantee.",
+          "uncertainties": "Directory association does not prove another site currently uses Ghost."
+        }
+      ],
+      "gates": {
+        "A": "UNKNOWN",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "UNKNOWN"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "Relevant pet-content presence only; no readership/reach claim.",
+        "D": "Current publication/property and control unknown."
+      },
+      "audience": {
+        "type": "Pet owners / lifestyle readers",
+        "example_ids": [
+          "ex-owned-fi"
+        ],
+        "evidence_urls": [
+          "https://explore.ghost.org/p/off-leash"
+        ],
+        "topic_fit": "CONDITIONAL",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "RESTRICTED on Ghost(Pro) if primarily third-party traffic/SEO",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "VERIFY_REQUIRED — current surface/admission unresolved",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above"
+      }
+    },
+    {
+      "host_id": "ext-host-pet-publisher",
+      "name": "Relevant independent pet publisher — identity pending",
+      "policy_status": "VERIFY_REQUIRED",
+      "policy_scope": "Proposed original pet consumer editorial with optional owned reference; not blanket affiliate, AI, sponsor or account clearance.",
+      "role": "EDITORIAL_HOST_CANDIDATE",
+      "policy_records": [
+        {
+          "url": "https://moderndogmagazine.com/submissions/",
+          "title": "Modern Dog submissions — attempted",
+          "scope": "Potential publisher eligibility",
+          "date_checked": "2026-10-30",
+          "read_status": "ACCESS_FAILED",
+          "allowed": "Unknown.",
+          "conditional": "Actual publisher terms and editorial fit required.",
+          "prohibited": "Unknown.",
+          "uncertainties": "403/cache failures; no permission inferred."
+        },
+        {
+          "url": "https://thebark.com/content/submission-guidelines",
+          "title": "The Bark submission guidelines — attempted",
+          "scope": "Potential contributor route",
+          "date_checked": "2026-10-30",
+          "read_status": "ACCESS_FAILED",
+          "allowed": "Unknown.",
+          "conditional": "Current editorial admission must be verified.",
+          "prohibited": "Unknown.",
+          "uncertainties": "Page unavailable to tool; no outreach."
+        },
+        {
+          "url": "https://www.whole-dog-journal.com/about-us/",
+          "title": "Whole Dog Journal about — attempted",
+          "scope": "Publisher identity, not permission",
+          "date_checked": "2026-10-30",
+          "read_status": "ACCESS_FAILED",
+          "allowed": "Unknown.",
+          "conditional": "Contributor permission separate.",
+          "prohibited": "Unknown.",
+          "uncertainties": "Unavailable; no partnership claimed."
+        }
+      ],
+      "gates": {
+        "A": "UNKNOWN",
+        "B": "UNKNOWN",
+        "C": "UNKNOWN",
+        "D": "UNKNOWN"
+      },
+      "gate_reasons": {
+        "A": "See scoped policy records; permission for every intended behavior is not established.",
+        "B": "Merchant and registered surface not selected or authorized.",
+        "C": "No usable current pet-audience evidence.",
+        "D": "Current publication/property and control unknown."
+      },
+      "audience": {
+        "type": "Unknown",
+        "example_ids": [],
+        "evidence_urls": [],
+        "topic_fit": "UNKNOWN",
+        "format_fit": "CONDITIONAL",
+        "commercial_tolerance": "Scoped / conditional; merchant clearance separate",
+        "likely_intent": "Learn and compare within relevant topic; not measured traffic"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "New surface, unverified readership/control or commercial-purpose constraints; no publication arrangement approved.",
+      "authority_rental": {
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "depends_on_host_ranking": false,
+        "readership_verified": false,
+        "arrangement_observed": false
+      },
+      "affiliate_link_allowed": false,
+      "policy_topic_ledger": {
+        "affiliate links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "sponsored/commercial content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "self-promotion": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "outbound links": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "AI/automated content": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "spam": "RESTRICTED — scoped abuse rules above; no automated/bulk posting",
+        "publication eligibility": "VERIFY_REQUIRED — current surface/admission unresolved",
+        "advertising": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "community/link-dropping": "VERIFY_REQUIRED — no standalone permission inferred; apply scoped records above",
+        "newsletter monetization": "NOT_EVALUATED — not proposed newsletter surface"
+      }
+    }
+  ],
+  "article_examples": [
+    {
+      "id": "ex-medium",
+      "host_id": "ext-host-medium",
+      "url": "https://medium.com/the-bunny-years/dog-harness-cornucopia-4d6169874b4e",
+      "author": "Dalcash Dvinsky",
+      "date": "2023-05-01",
+      "topic": "Personal harness comparison",
+      "intent": "COMPARISON",
+      "format": "First-person essay with model discussions",
+      "disclosure": "No affiliate/gift notice located in readable body; no commerce body links observed.",
+      "commercial_links": "0 direct merchant product links observed in readable body.",
+      "supporting_sources": "0 independently linked manufacturer/primary specification sources observed.",
+      "claims": "Self-reported use is not Petsmartinn testing; older generation description differs from current Web Master details. Do not assign an old SKU or declare old review wrong.",
+      "useful_without_links": true,
+      "excessive_links": "Not observed in body.",
+      "native_features": "Personal voice, tags, subscription prompts",
+      "currentness": "Public representation accessible on audit date; article is historical, not current-generation proof."
+    },
+    {
+      "id": "ex-substack",
+      "host_id": "ext-host-substack",
+      "url": "https://honinghercraft.substack.com/p/favorite-things-i-tested-last-year",
+      "author": "Amelia Arvesen",
+      "date": "2026-02-06",
+      "topic": "Outdoor/lifestyle products including dog walking",
+      "intent": "SELECTION",
+      "format": "Personal keeper list",
+      "disclosure": "Gift/sample acknowledgement in Forét section; blanket commission disclosure not found in readable body. Reader-supported banner is not proof of affiliate disclosure.",
+      "commercial_links": "12 go.shopmy.us redirects and 3 direct manufacturer product links observed; destination permissions not audited.",
+      "supporting_sources": "0 separately linked primary specification citations; one linked Field Mag feature is secondary reporting.",
+      "claims": "Testing and photos self-reported, not independently authenticated.",
+      "useful_without_links": true,
+      "excessive_links": "Commerce-heavy structure; this observation is not a legal violation finding.",
+      "native_features": "Newsletter subscription and author-led personal narrative",
+      "currentness": "2026 dated article; freshness of product claims not independently established."
+    },
+    {
+      "id": "ex-vocal",
+      "host_id": "ext-host-vocal",
+      "url": "https://vocal.media/petlife/is-it-bad-for-a-dog-to-wear-a-harness-all-the-time",
+      "author": "Erica",
+      "date": null,
+      "displayed_date": "about a year ago",
+      "topic": "All-day harness use",
+      "intent": "INFORMATIONAL",
+      "format": "Direct answer, lists, questions",
+      "disclosure": "AI-Generated tag visible; commercial benefit disclosure not found in readable body.",
+      "commercial_links": "Repeated bit.ly ebook CTA; internal cross-references. Redirect ownership not established.",
+      "supporting_sources": "0 traceable primary citations observed.",
+      "claims": "Unsupported health/safety claims: excluded as product/medical evidence and not a pilot topic.",
+      "useful_without_links": true,
+      "excessive_links": "Repeated lead-magnet CTA detracts from answer.",
+      "native_features": "Petlife community, AI tag, featured media",
+      "currentness": "Exact publication date unknown; relative date not converted."
+    },
+    {
+      "id": "ex-wordpress-tnr",
+      "host_id": "ext-host-wordpress",
+      "url": "https://tnrtrustnairobi.wordpress.com/2018/03/01/collars-which-one-for-which-dog/",
+      "author": "TNR Trust; footer credits Elisabeth Geier / Rover",
+      "date": null,
+      "displayed_date": "March 1, 2018 / February 28, 2018",
+      "topic": "Collar and harness types",
+      "intent": "SELECTION",
+      "format": "Educational category list",
+      "disclosure": "No affiliate notice or affiliate body CTA observed; donate/shop navigation separate.",
+      "commercial_links": "No affiliate body links observed.",
+      "supporting_sources": "1 secondary Rover attribution link; no field-level primary evidence.",
+      "claims": "Reused attributed information; safety/training claims need verification, not a model for original copy.",
+      "useful_without_links": true,
+      "excessive_links": "Not observed in body.",
+      "native_features": "Organization archive, categories, comments",
+      "currentness": "Historical Kenya context; neither current US audience nor product proof."
+    },
+    {
+      "id": "ex-wordpress-country",
+      "host_id": "ext-host-wordpress",
+      "url": "https://countryhounds.wordpress.com/2011/01/31/types-of-harnesses/",
+      "author": "Country Hounds",
+      "date": "2011-01-31",
+      "topic": "Working/sport harness designs",
+      "intent": "SELECTION",
+      "format": "Activity-oriented type guide",
+      "disclosure": "Commercial supplier context; no specific affiliate/gift notice located.",
+      "commercial_links": "No affiliate commerce body links observed.",
+      "supporting_sources": "0 primary citations observed.",
+      "claims": "Old performance/breed claims not verified; retain only structural lesson of activity mapping.",
+      "useful_without_links": true,
+      "excessive_links": "Not observed in body.",
+      "native_features": "Blog archive and discussion",
+      "currentness": "Historical; no current US readership proof."
+    },
+    {
+      "id": "ex-owned-fi",
+      "host_id": "ext-host-ghost-owned",
+      "url": "https://blog.fitracking.com/introducing-fi-levels-every-walk-your-dog-has-ever-taken-finally-adding-up/",
+      "author": "Fi Team",
+      "date": null,
+      "displayed_date": "1 month ago",
+      "topic": "Brand app feature announcement",
+      "intent": "INFORMATIONAL",
+      "format": "Feature explainer with TOC/screenshots",
+      "disclosure": "First-party brand relationship explicit in context; not independent endorsement.",
+      "commercial_links": "Native app/product CTA, not third-party affiliate clearance.",
+      "supporting_sources": "0 separately linked independent sources observed.",
+      "claims": "First-party feature statements are not independent testing.",
+      "useful_without_links": true,
+      "excessive_links": "Native feature navigation, not a link-only article.",
+      "native_features": "App-owner instructions and screenshots",
+      "currentness": "Exact date unknown. Ghost directory associates Off Leash with Fi; current CMS unverified, not a Ghost permissions example."
+    }
+  ],
+  "serp_audits": [
+    {
+      "key": "size",
+      "query": "dog harness between sizes",
+      "checked_at": "2026-10-30",
+      "requested_country": "US",
+      "language": "English",
+      "market_confirmed": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "representative_urls": [
+        "https://mimsafe.com/uk/wp-content/uploads/2024/07/AllSafe_Harness_Size_advice.pdf",
+        "https://fursize.com/find-my-size",
+        "https://goobypet.reamaze.com/kb/sizing/selecting-the-correct-gooby-harness-size",
+        "https://www.baileyandcoco.com/pages/harness",
+        "https://www.baileyandcoco.com/pages/harness-size-chart",
+        "https://www.thule.com/-/s/approved/std.lang.all/79/94/1597994.pdf?rev=2.1",
+        "https://pupsizer.com/guides/how-to-measure-a-dog-for-a-harness/",
+        "https://www.thatdog.com/guides/how-to-measure-your-dog-for-a-harness/",
+        "https://www.thule.com/-/s/approved/std.lang.all/79/94/1597994.pdf",
+        "https://www.pelucci.com.au/blogs/news/how-to-measure-your-dog-for-a-harness",
+        "https://dogharnessco.com.au/pages/size-guide-personalised",
+        "https://img.cdn.mountainwarehouse.com/marketplace/sellers/BarcLondon/SizeGuide_BarcLondon_20222804.pdf?maxheight=4000"
+      ],
+      "sample_scope": "Live search-tool returned sample; not a verified USA top-ten or desktop/mobile ranking.",
+      "id": "serp-size",
+      "dominant_intent": "SELECTION / COMPATIBILITY",
+      "dominant_result_types": "Manufacturer charts, retailer guides, calculators, PDFs",
+      "forums_observed_in_sample": true,
+      "video_observed_in_sample": true,
+      "ecommerce_observed_in_sample": true,
+      "editorial_observed_in_sample": true,
+      "serp_widgets_verified": false,
+      "freshness": "Mixed historical documents and current-looking guides; crawl dates are not publish dates.",
+      "missing_evidence": "No verified US locale/device, measured demand or defensible US gap. Snippet publication dates not uniformly confirmed.",
+      "missing_decision_support": "Source instructions differ by exact model; generic upsizing is not universal.",
+      "possible_unique_answer": "Two-model boundary worksheet with explicit instruction provenance.",
+      "gap_verified": false,
+      "demand": null,
+      "verdict": "HOLD",
+      "exclusions": []
+    },
+    {
+      "key": "clip",
+      "query": "front clip vs back clip dog harness",
+      "checked_at": "2026-10-30",
+      "requested_country": "US",
+      "language": "English",
+      "market_confirmed": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "representative_urls": [
+        "https://www.which.co.uk/reviews/pets/article/best-dog-harnesses-afakm4y0gthG",
+        "https://www.edmontonhumanesociety.com/wp-content/uploads/2024/05/2023-canine-collar-harness-selection-EHS-Resource2.pdf",
+        "https://vth.upei.ca/wp-content/uploads/2023/05/Behaviour-Tips_Harnesses_final-2022.pdf",
+        "https://www.gentlewuff.com/guides/front-clip-vs-back-clip-harness",
+        "https://www.edmontonhumanesociety.com/wp-content/uploads/2024/05/2023-canine-harness-selection-EHS-Resources.pdf",
+        "https://caninegeardigest.com/articles/front-clip-vs-back-clip-harness/",
+        "https://fitmypet.co.uk/dogs/guides/harness-types/",
+        "https://sportsresearchcorp.net/articles/front-clip-vs-back-clip-harness/",
+        "https://fitmypet.co.uk/dogs/guides/harness-types/front-clip-or-back-clip-harness/",
+        "https://www.mypetguid.com/dogs/gear/front-clip-vs-back-clip-dog-harness",
+        "https://www.nehumanesociety.org/for-pet-owners/behavior-help/collars-and-harnesses.pdf",
+        "https://dogbreedguide.org/articles/front-clip-vs-back-clip-harness/"
+      ],
+      "sample_scope": "Live search-tool returned sample; not a verified USA top-ten or desktop/mobile ranking.",
+      "id": "serp-clip",
+      "dominant_intent": "COMPARISON",
+      "dominant_result_types": "Editorial comparisons, supplier pages, humane-society PDFs",
+      "forums_observed_in_sample": true,
+      "video_observed_in_sample": true,
+      "ecommerce_observed_in_sample": true,
+      "editorial_observed_in_sample": true,
+      "serp_widgets_verified": false,
+      "freshness": "Mixed; cannot infer product revision from crawl dates.",
+      "missing_evidence": "No verified US locale/device, measured demand or defensible US gap. Snippet publication dates not uniformly confirmed.",
+      "missing_decision_support": "Existing results already discuss clip tradeoffs; no demonstrated broad content gap.",
+      "possible_unique_answer": "Narrow decision worksheet only after overlap rework.",
+      "gap_verified": false,
+      "demand": null,
+      "verdict": "HOLD",
+      "exclusions": []
+    },
+    {
+      "key": "care",
+      "query": "how to wash a dog harness",
+      "checked_at": "2026-10-30",
+      "requested_country": "US",
+      "language": "English",
+      "market_confirmed": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "representative_urls": [
+        "https://www.akc.org/expert-advice/gear/choosing-the-right-dog-harness/",
+        "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-clothes.html?fmt=png-alpha",
+        "https://www.wienerandco.com/en/dachshund-advice/washing-and-caring-for-a-harness",
+        "https://ruffwear.com/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+        "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-leashes-and-harnesses.html?fmt=png-alpha",
+        "https://ruffwear.co.uk/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+        "https://collarcreek.com/harnesses/how-to-wash-a-harness",
+        "https://dogsafer.com/resources/wash-inspect-dog-harness",
+        "https://www.jockdogfood.co.za/wp-content/uploads/2020/04/CANINE-ZONE-APRIL-MAY-2020-Full-Copy-.pdf",
+        "https://bigandlittledogs.com/blogs/the-dog-park-big-little-dogs-blog/how-to-clean-a-dog-harness",
+        "https://windchill.com.au/downloads/SleddingHarnessFit%26Care.pdf"
+      ],
+      "sample_scope": "Live search-tool returned sample; not a verified USA top-ten or desktop/mobile ranking.",
+      "id": "serp-care",
+      "dominant_intent": "CARE_GUIDE",
+      "dominant_result_types": "Manufacturer care guides, appliance-brand articles, editorial sections",
+      "forums_observed_in_sample": false,
+      "video_observed_in_sample": false,
+      "ecommerce_observed_in_sample": true,
+      "editorial_observed_in_sample": true,
+      "serp_widgets_verified": false,
+      "freshness": "Mixed; verify labels before reuse.",
+      "missing_evidence": "No verified US locale/device, measured demand or defensible US gap. Snippet publication dates not uniformly confirmed.",
+      "missing_decision_support": "Label-first care is already answered; unsupported generic wash rules add no value.",
+      "possible_unique_answer": "Exact-model care checklist with clear exclusions.",
+      "gap_verified": false,
+      "demand": null,
+      "verdict": "HOLD",
+      "exclusions": [
+        {
+          "url": "https://www.petzl.com/sfc/servlet.shepherd/version/download/068Tx00000GXUhHIAX",
+          "reason": "Human climbing equipment, not pet evidence."
+        }
+      ]
+    },
+    {
+      "key": "generation",
+      "query": "Ruffwear Web Master updated neck buckle harness old new review",
+      "checked_at": "2026-10-30",
+      "requested_country": "US",
+      "language": "English",
+      "market_confirmed": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "representative_urls": [
+        "https://www.treelinereview.com/gearreviews/best-dog-harnesses",
+        "https://spots.com/reviews/best-dog-harness/",
+        "https://www.scheels.com/p/ruffwear-web-master-dog-harness/748960-30102-615M/",
+        "https://milled.com/ruffwear/our-most-time-tested-harness-the-web-master-0T_NOzgiIABHK0AR",
+        "https://ruffwear.com/products/web-master-harness",
+        "https://ruffwear.com/blogs/explored/behind-the-redesign-the-new-web-master-harness",
+        "https://houndandfield.com/harnesses-leashes-collars/ruffwear-web-master-harness-review",
+        "https://ruffwear.eu/products/web-master-harness",
+        "https://ruffwear.co.uk/products/web-master-harness",
+        "https://pawandpassport.com/outdoor-adventure/ruffwear-web-master-harness-review",
+        "https://caninespirit.com.au/products/ruffwear-web-master-dog-harness",
+        "https://www.gearpatrol.com/outdoors/how-ruffwear-designed-worlds-best-dog-harness/"
+      ],
+      "sample_scope": "Live tool sample; market/device unverified, not a Google USA top-ten.",
+      "id": "serp-generation",
+      "dominant_intent": "COMPARISON / COMMENTARY",
+      "dominant_result_types": "Manufacturer redesign, merchant SKUs, editorial reviews",
+      "forums_observed_in_sample": false,
+      "video_observed_in_sample": false,
+      "ecommerce_observed_in_sample": true,
+      "editorial_observed_in_sample": true,
+      "serp_widgets_verified": false,
+      "freshness": "Current-generation references and old SKU listings coexist; publication date alone is insufficient.",
+      "missing_evidence": "No verified US locale/device, measured demand or defensible US gap. Snippet publication dates not uniformly confirmed.",
+      "missing_decision_support": "Current redesign already covered; older reviews can describe another generation.",
+      "possible_unique_answer": "Method for checking review date/model against current specifications.",
+      "gap_verified": false,
+      "demand": null,
+      "verdict": "HOLD",
+      "exclusions": []
+    }
+  ],
+  "opportunities": [
+    {
+      "opportunity_id": "ext-op-01",
+      "host_id": "ext-host-wordpress",
+      "title": "Reading a harness girth chart at a size boundary",
+      "reader": "Owners comparing two documented Medium harness variants",
+      "buying_task": "Choose the correct model-specific size instruction",
+      "constraint": "Same nominal range, differing between-size instructions",
+      "outcome": "Know which official chart to follow and when to seek a fit check",
+      "primary_query": "dog harness between sizes",
+      "intent": "SELECTION",
+      "commercial_proximity": "MEDIUM",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "NARROWER_EXTERNAL_ANGLE",
+      "decision": "HOLD",
+      "decision_reason": "US intent/gap evidence and viable host surface required.",
+      "serp_id": "serp-size",
+      "unique_value": [
+        "SOURCE_BACKED_COMPARISON",
+        "DECISION_FRAMEWORK"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [
+        "cmvuz5dhk000mlv48yeleppjn",
+        "cmvuz5dhl000olv481kxbqcw9",
+        "cmvuz5di1001klv48is002n8w",
+        "cmvuz5dik002alv48wq3x6204",
+        "cmvuz5dil002clv486n8gikmc",
+        "cmvuz5dj00038lv48grifrv6w"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json"
+      ],
+      "facts_allowed": "Only exact, existing source-bound variant facts after a current recheck; no other implied product characteristics.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "US intent/gap evidence and viable host surface required.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq89zl0001lv7ac67r6nw0",
+          "title": "Ruffwear Front Range vs Web Master Harness",
+          "url": "/compare/ruffwear-front-range-vs-web-master-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjizcg20006lvruqpm0zvj8",
+          "title": "How to Measure a Dog for a Harness",
+          "url": "/guides/how-to-measure-a-dog-for-a-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "article_id": "harness-draft-20261030-05",
+          "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+          "url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-06",
+          "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+          "url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-07",
+          "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+          "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        }
+      ],
+      "overlap": {
+        "intent": "Different narrow task; owned page covers broader purchase decision.",
+        "entity": "Same two exact variants",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "Shared existing specifications, not new original test data.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [
+        {
+          "target_url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+          "related_page_id": "harness-draft-20261030-07",
+          "link_type": "COMPARISON",
+          "anchor": "documented differences between these two models",
+          "reason": "Optional deeper explanation after the worksheet; not essential to its usefulness.",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "public_resolution": "NOT_RETESTED; local record is private",
+          "enabled": false
+        }
+      ],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "serp-size"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "serp-size"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "PARTIAL",
+            "reason": "Existing typed harness facts referenced; source recheck needed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "MEDIUM",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-02",
+      "host_id": "ext-host-wordpress",
+      "title": "Front versus back clip decision criteria",
+      "reader": "Owner choosing a leash attachment",
+      "buying_task": "Compare attachment choices",
+      "constraint": "No evidence for claimed pulling reduction",
+      "outcome": "Distinguish documented attachment facts from untested training outcomes",
+      "primary_query": "front clip vs back clip dog harness",
+      "intent": "COMPARISON",
+      "commercial_proximity": "MEDIUM_HIGH",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "TOO_DUPLICATIVE",
+      "decision": "REWORK",
+      "decision_reason": "Broad query and decision job duplicate planned owned comparison; narrow the reader task first.",
+      "serp_id": "serp-clip",
+      "unique_value": [
+        "DECISION_FRAMEWORK"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [
+        "cmvuz5dhm000qlv48g1j9pafx",
+        "cmvuz5dhm000slv48obs6k3rc",
+        "cmvuz5dhn000ulv48umn62kad",
+        "cmvuz5dim002elv48odv3uv8a",
+        "cmvuz5din002glv48awifv4kt",
+        "cmvuz5dio002ilv48d2c31xim"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json"
+      ],
+      "facts_allowed": "Only exact, existing source-bound variant facts after a current recheck; no other implied product characteristics.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Broad query and decision job duplicate planned owned comparison; narrow the reader task first.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjngt0z000jlvrfxr3u9h0b",
+          "title": "Front Clip vs Back Clip Harness",
+          "url": "/compare/front-clip-vs-back-clip-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "article_id": "harness-draft-20261030-05",
+          "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+          "url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-06",
+          "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+          "url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-07",
+          "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+          "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        }
+      ],
+      "overlap": {
+        "intent": "Same owned decision job; rework/reject.",
+        "entity": "Same two exact variants",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "Shared existing specifications, not new original test data.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [
+        {
+          "target_url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+          "related_page_id": "harness-draft-20261030-05",
+          "link_type": "RELATED_REVIEW",
+          "anchor": "Front Range model details",
+          "reason": "Potential model-specific background after intent rework.",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "public_resolution": "NOT_RETESTED; local record is private",
+          "enabled": false
+        }
+      ],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "serp-clip"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "serp-clip"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "PARTIAL",
+            "reason": "Existing typed harness facts referenced; source recheck needed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "MISSING",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM_HIGH",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "MEDIUM",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "REWORK"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-03",
+      "host_id": "ext-host-wordpress",
+      "title": "Read the care label before washing a harness",
+      "reader": "Owner of one of the two sourced models",
+      "buying_task": "Plan cleaning before purchase or continued use",
+      "constraint": "Generic laundry instructions may contradict model label",
+      "outcome": "Follow exact care instruction without invented machine-wash rules",
+      "primary_query": "how to wash a dog harness",
+      "intent": "CARE_GUIDE",
+      "commercial_proximity": "LOW",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "INDEPENDENT_GUIDE",
+      "decision": "HOLD",
+      "decision_reason": "US gap and host audience/current surface need evidence; label recheck before future writing.",
+      "serp_id": "serp-care",
+      "unique_value": [
+        "VERIFIED_DATA_TABLE",
+        "AUDIENCE_SPECIFIC_GUIDANCE"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5dix0032lv48skbs1lnb"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json"
+      ],
+      "facts_allowed": "Only exact, existing source-bound variant facts after a current recheck; no other implied product characteristics.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "US gap and host audience/current surface need evidence; label recheck before future writing.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjizcfr0003lvrul04oua0j",
+          "title": "Ruffwear Front Range Harness Review",
+          "url": "/reviews/ruffwear-front-range-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq5qwv009wlv694omqrv5h",
+          "title": "Ruffwear Web Master Dog Harness with Handle Review",
+          "url": "/reviews/ruffwear-web-master-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq89zl0001lv7ac67r6nw0",
+          "title": "Ruffwear Front Range vs Web Master Harness",
+          "url": "/compare/ruffwear-front-range-vs-web-master-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "article_id": "harness-draft-20261030-05",
+          "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+          "url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-06",
+          "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+          "url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-07",
+          "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+          "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        }
+      ],
+      "overlap": {
+        "intent": "Different narrow task; owned page covers broader purchase decision.",
+        "entity": "Same two exact variants",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "Shared existing specifications, not new original test data.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "serp-care"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "serp-care"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "PARTIAL",
+            "reason": "Existing typed harness facts referenced; source recheck needed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "LOW",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "MEDIUM",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-04",
+      "host_id": "ext-host-medium",
+      "title": "How to recognize version differences in older harness reviews",
+      "reader": "Reader comparing an older review with a current listing",
+      "buying_task": "Interpret a review before buying",
+      "constraint": "Publication date and model name alone do not identify generation",
+      "outcome": "Record what is known and unknown about version-specific claims",
+      "primary_query": "Ruffwear Web Master updated neck buckle harness old new review",
+      "intent": "COMMENTARY",
+      "commercial_proximity": "MEDIUM",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "HOST_NATIVE_EDITORIAL",
+      "decision": "HOLD",
+      "decision_reason": "US gap unverified; do not identify old SKU or claim older author was wrong.",
+      "serp_id": "serp-generation",
+      "unique_value": [
+        "ORIGINAL_EDITORIAL_ANGLE",
+        "SOURCE_BACKED_COMPARISON"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [
+        "cmvuz5dhb0006lv485f6k04zb",
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5did001ulv48dt3dk64q",
+        "cmvuz5dix0032lv48skbs1lnb",
+        "cmvuz5dj2003clv48eck94yu8"
+      ],
+      "source_ids": [
+        "harness-source-web-page",
+        "harness-source-front-page"
+      ],
+      "facts_allowed": "Only exact, existing source-bound variant facts after a current recheck; no other implied product characteristics.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "US gap unverified; do not identify old SKU or claim older author was wrong.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq5qwv009wlv694omqrv5h",
+          "title": "Ruffwear Web Master Dog Harness with Handle Review",
+          "url": "/reviews/ruffwear-web-master-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "article_id": "harness-draft-20261030-05",
+          "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+          "url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-06",
+          "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+          "url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        },
+        {
+          "article_id": "harness-draft-20261030-07",
+          "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+          "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        }
+      ],
+      "overlap": {
+        "intent": "Different narrow task; owned page covers broader purchase decision.",
+        "entity": "Same two exact variants",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "Shared existing specifications, not new original test data.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "serp-generation"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "serp-generation"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "PARTIAL",
+            "reason": "Existing typed harness facts referenced; source recheck needed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "MEDIUM",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-05",
+      "host_id": "ext-host-wordpress",
+      "title": "Narrow-chest small-dog harness fit worksheet",
+      "reader": "Small-dog owner concerned about bulky fit",
+      "buying_task": "Evaluate fit constraints",
+      "constraint": "Only Medium variants are verified; small-size/bulk evidence absent",
+      "outcome": "Identify measurements needing verification instead of promising fit",
+      "primary_query": "small dog harness narrow chest fit",
+      "intent": "COMPATIBILITY",
+      "commercial_proximity": "MEDIUM_HIGH",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "NARROWER_EXTERNAL_ANGLE",
+      "decision": "HOLD",
+      "decision_reason": "Small-size exact models, dimensions, evidence and US SERP/audience qualification missing.",
+      "serp_id": null,
+      "unique_value": [
+        "AUDIENCE_SPECIFIC_GUIDANCE"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Small-size exact models, dimensions, evidence and US SERP/audience qualification missing.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-03",
+          "title": "Best Dog Harnesses for Small Dogs",
+          "url": "/best/dog-harnesses/small-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-32",
+          "title": "Best Dental Chews for Small Dogs",
+          "url": "/best/dog-dental-chews/small-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-42",
+          "title": "Best Dog Travel & Safety for Small Dogs",
+          "url": "/best/dog-car-safety/small-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qo4000glv6915kd4j76",
+          "title": "Best Dog Car Harnesses for small dogs",
+          "slug": "dog-car-harnesses-for-small-dogs",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/expansion-data.json",
+          "article_id": "cmvjquz2q0063lvhvvr8g27li",
+          "title": "Sweaters for Small Dogs: Fit Without Restricting Movement",
+          "slug": "sweaters-for-small-dogs",
+          "url": "/best/sweaters-for-small-dogs",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjizcfd0000lvruu3s5i6xn",
+          "title": "Best Dog Harnesses",
+          "url": "/best/dog-harnesses",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjizcfi0001lvruvul9qgtr",
+          "title": "Best No Pull Dog Harnesses",
+          "url": "/best/no-pull-dog-harnesses",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjngt0m000dlvrfdn5utynf",
+          "title": "Best Dog Harnesses for Large Dogs",
+          "url": "/best/dog-harnesses-for-large-dogs",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        }
+      ],
+      "overlap": {
+        "intent": "Different narrow task; owned page covers broader purchase decision.",
+        "entity": "Planned category overlap; exact external entity set unverified.",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "No verified new exact-product dataset.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM_HIGH",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-06",
+      "host_id": "ext-host-vocal",
+      "title": "Flat and martingale collar adjustment checklist",
+      "reader": "Owner comparing collar closures",
+      "buying_task": "Choose a documented adjustment mechanism",
+      "constraint": "Training/safety outcomes cannot be inferred from product type",
+      "outcome": "Compare verified construction and exclusions",
+      "primary_query": "flat vs martingale dog collars",
+      "intent": "COMPARISON",
+      "commercial_proximity": "MEDIUM",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "NARROWER_EXTERNAL_ANGLE",
+      "decision": "HOLD",
+      "decision_reason": "No verified collar variants/manuals or US SERP gap; no efficacy advice.",
+      "serp_id": null,
+      "unique_value": [
+        "DECISION_FRAMEWORK"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "No verified collar variants/manuals or US SERP gap; no efficacy advice.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-11",
+          "title": "Best Dog Collars",
+          "url": "/best/dog-collars",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-12",
+          "title": "Best Dog Collars for Puppies",
+          "url": "/best/dog-collars/puppies",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-13",
+          "title": "Best Dog Collars for Large Dogs",
+          "url": "/best/dog-collars/large-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-14",
+          "title": "Best Dog Collars for Training",
+          "url": "/best/dog-collars/training",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qnk0006lv69sncdp8ax",
+          "title": "Best Dog Collars",
+          "slug": "dog-collars",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qnp0008lv69u9swgwru",
+          "title": "Best Dog Collars for puppies",
+          "slug": "dog-collars-for-puppies",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qnt000alv69f6fctajq",
+          "title": "Flat vs Martingale Dog Collars",
+          "slug": "flat-vs-martingale-dog-collars",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        }
+      ],
+      "overlap": {
+        "intent": "Different narrow task; owned page covers broader purchase decision.",
+        "entity": "Planned category overlap; exact external entity set unverified.",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "No verified new exact-product dataset.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-07",
+      "host_id": "ext-host-wordpress",
+      "title": "Orthopedic bed selection for joint relief",
+      "reader": "Owner choosing an accessible resting place",
+      "buying_task": "Compare bed access and footprint",
+      "constraint": "Joint-relief claim lacks clinical and exact product evidence",
+      "outcome": "Reframe to measurable entry height and sleeping space",
+      "primary_query": "orthopedic dog bed selection",
+      "intent": "SELECTION",
+      "commercial_proximity": "HIGH",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "TOO_DUPLICATIVE",
+      "decision": "REWORK",
+      "decision_reason": "Remove clinical promise; establish a distinct measurable task and verified bed dimensions.",
+      "serp_id": null,
+      "unique_value": [
+        "COMPATIBILITY_MATRIX"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": true,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Remove clinical promise; establish a distinct measurable task and verified bed dimensions.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-21",
+          "title": "Best Dog Beds",
+          "url": "/best/dog-beds",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-22",
+          "title": "Best Dog Beds for Senior Dogs",
+          "url": "/best/dog-beds/senior-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-23",
+          "title": "Best Dog Beds for Large Dogs",
+          "url": "/best/dog-beds/large-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-24",
+          "title": "Best Dog Beds for Hot Weather",
+          "url": "/best/dog-beds/hot-weather",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qow000xlv69sbotfqfv",
+          "title": "Best Orthopedic Dog Beds",
+          "slug": "orthopedic-dog-beds",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qp1000zlv69p4gbz7xd",
+          "title": "Best Orthopedic Dog Beds for large dogs",
+          "slug": "orthopedic-dog-beds-for-large-dogs",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qp40011lv69o2lcs6k5",
+          "title": "Solid Foam vs Egg Crate Dog Beds",
+          "slug": "solid-foam-vs-egg-crate-dog-beds",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qpc0018lv69y7e0l2zv",
+          "title": "Best Calming Dog Beds",
+          "slug": "calming-dog-beds",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qpf001alv69en737hpz",
+          "title": "Best Calming Dog Beds for dogs that curl up",
+          "slug": "calming-dog-beds-for-dogs-that-curl-up",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qpi001clv69v5ml1oso",
+          "title": "Donut vs Bolster Dog Beds",
+          "slug": "donut-vs-bolster-dog-beds",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        }
+      ],
+      "overlap": {
+        "intent": "Same owned decision job; rework/reject.",
+        "entity": "Planned category overlap; exact external entity set unverified.",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "No verified new exact-product dataset.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "MISSING",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "HIGH",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "REWORK"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-08",
+      "host_id": "ext-host-beehiiv",
+      "title": "Training treat label and carrying checklist",
+      "reader": "Owner planning a training pouch",
+      "buying_task": "Select label-supported treat portions",
+      "constraint": "Calories, sizes and feeding limits unknown",
+      "outcome": "List exact label checks without invented nutrition claims",
+      "primary_query": "training treats size label portions",
+      "intent": "PURCHASE_ADJACENT",
+      "commercial_proximity": "MEDIUM",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "INDEPENDENT_GUIDE",
+      "decision": "HOLD",
+      "decision_reason": "Exact label facts, opt-in pet audience and US search evidence unavailable.",
+      "serp_id": null,
+      "unique_value": [
+        "DECISION_FRAMEWORK"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Exact label facts, opt-in pet audience and US search evidence unavailable.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjquyyy0030lvhvt7l8p9d9",
+          "title": "How to Introduce a Treat-Dispensing Dog Toy",
+          "url": "/guides/introduce-treat-dispensing-dog-toy",
+          "note": "Related treat-dispensing use, not an exact training-treat selection intent.",
+          "original_database_existence": "UNKNOWN"
+        }
+      ],
+      "overlap": {
+        "intent": "No exact training-treat plan matched in available structured corpus; related treat-dispensing guide checked. Incomplete recovery prevents claiming site-wide absence.",
+        "entity": "Planned category overlap; exact external entity set unverified.",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "No verified new exact-product dataset.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-09",
+      "host_id": "ext-host-vocal",
+      "title": "Dental chews and plaque outcomes",
+      "reader": "Owner comparing chew labels",
+      "buying_task": "Compare size and feeding restrictions",
+      "constraint": "Clinical outcome angle outside pilot scope",
+      "outcome": "Reframe to verified label constraints without treatment claims",
+      "primary_query": "dental chews plaque benefits",
+      "intent": "SELECTION",
+      "commercial_proximity": "HIGH",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "TOO_DUPLICATIVE",
+      "decision": "REWORK",
+      "decision_reason": "Exclude clinical outcome task; exact products/labels absent and new overlap review required.",
+      "serp_id": null,
+      "unique_value": [
+        "AUDIENCE_SPECIFIC_GUIDANCE"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": true,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Exclude clinical outcome task; exact products/labels absent and new overlap review required.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-31",
+          "title": "Best Dental Chews",
+          "url": "/best/dog-dental-chews",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-32",
+          "title": "Best Dental Chews for Small Dogs",
+          "url": "/best/dog-dental-chews/small-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-33",
+          "title": "Best Dental Chews for Large Dogs",
+          "url": "/best/dog-dental-chews/large-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-34",
+          "title": "Best Dental Chews for Senior Dogs",
+          "url": "/best/dog-dental-chews/senior-dogs",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        }
+      ],
+      "overlap": {
+        "intent": "Same owned decision job; rework/reject.",
+        "entity": "Planned category overlap; exact external entity set unverified.",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "No verified new exact-product dataset.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "MISSING",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "HIGH",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "REWORK"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-10",
+      "host_id": "ext-host-wordpress",
+      "title": "Vehicle restraint manual compatibility checks",
+      "reader": "Owner checking a vehicle restraint",
+      "buying_task": "Match exact restraint instructions to vehicle",
+      "constraint": "Walking harness details do not establish car/crash approval",
+      "outcome": "Know which manuals and exclusions must match",
+      "primary_query": "dog car harness vehicle compatibility",
+      "intent": "COMPATIBILITY",
+      "commercial_proximity": "MEDIUM_HIGH",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "NARROWER_EXTERNAL_ANGLE",
+      "decision": "HOLD",
+      "decision_reason": "Verified restraint/vehicle manuals and US SERP evidence missing; no crash protection claim.",
+      "serp_id": null,
+      "unique_value": [
+        "COMPATIBILITY_MATRIX"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Verified restraint/vehicle manuals and US SERP evidence missing; no crash protection claim.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-45",
+          "title": "Unverified Car Harness Candidate A Review",
+          "url": "/reviews/unverified-car-harness-candidate-a",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-46",
+          "title": "Unverified Car Harness Candidate B Review",
+          "url": "/reviews/unverified-car-harness-candidate-b",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-47",
+          "title": "Dog Seat Belt vs Car Harness",
+          "url": "/compare/dog-seat-belt-vs-car-harness",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-30/FINAL-PILOT.json",
+          "article_id": "pilot-20261030-48",
+          "title": "How to Check a Car Harness Compatibility Guide",
+          "url": "/guides/how-to-check-a-car-harness-compatibility-guide",
+          "record_exists": "manifest planning record only",
+          "published": false,
+          "indexable": false
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjizcfn0002lvruw27i5g3k",
+          "title": "Best Dog Car Harnesses",
+          "slug": "dog-car-harnesses",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qo4000glv6915kd4j76",
+          "title": "Best Dog Car Harnesses for small dogs",
+          "slug": "dog-car-harnesses-for-small-dogs",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjngt220019lvrfu56vjl6l",
+          "title": "Dog Seat Belt vs Car Harness",
+          "slug": "dog-seat-belt-vs-car-harness",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qo8000ilv69rh9blnns",
+          "title": "How to Inspect a Dog Car Harness",
+          "slug": "how-to-inspect-a-dog-car-harness",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        }
+      ],
+      "overlap": {
+        "intent": "Different narrow task; owned page covers broader purchase decision.",
+        "entity": "Planned category overlap; exact external entity set unverified.",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "No verified new exact-product dataset.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM_HIGH",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-11",
+      "host_id": "ext-host-wordpress",
+      "title": "Multi-cat litter box footprint and access worksheet",
+      "reader": "Multi-cat household with limited floor space",
+      "buying_task": "Compare product footprint and access",
+      "constraint": "Product dimensions and clearance manuals unverified",
+      "outcome": "Measure placement constraints without invented capacity rules",
+      "primary_query": "multi cat litter box space clearance",
+      "intent": "COMPATIBILITY",
+      "commercial_proximity": "MEDIUM",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "NARROWER_EXTERNAL_ANGLE",
+      "decision": "HOLD",
+      "decision_reason": "Exact box/manual dimensions and US gap missing; do not infer cats-per-box suitability.",
+      "serp_id": null,
+      "unique_value": [
+        "COMPATIBILITY_MATRIX"
+      ],
+      "independent_value_without_link": true,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Exact box/manual dimensions and US gap missing; do not infer cats-per-box suitability.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-22/research-data.json",
+          "article_id": "cmvjq5qtw0064lv69e33vrt00",
+          "title": "How to Choose a Cat Litter Box Size",
+          "slug": "how-to-choose-a-cat-litter-box-size",
+          "url": null,
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/expansion-data.json",
+          "article_id": "cmvjquz7l0096lvhvb8yz9hka",
+          "title": "Cat Litter for Multi-Cat Homes: Maintenance and Compatibility",
+          "slug": "cat-litter-for-multi-cat-homes",
+          "url": "/best/cat-litter-for-multi-cat-homes",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN",
+          "published": "UNKNOWN",
+          "indexable": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq5qtr005ylv69k0jz1ful",
+          "title": "Best Cat Litter Boxes",
+          "url": "/best/cat-litter-boxes",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq5qtt0060lv69ofx7agnf",
+          "title": "Best Cat Litter Boxes for large cats",
+          "url": "/best/cat-litter-boxes-for-large-cats",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq5qtw0064lv69e33vrt00",
+          "title": "How to Choose a Cat Litter Box Size",
+          "url": "/guides/how-to-choose-a-cat-litter-box-size",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        }
+      ],
+      "overlap": {
+        "intent": "Different narrow task; owned page covers broader purchase decision.",
+        "entity": "Planned category overlap; exact external entity set unverified.",
+        "recommendation": "No cloned rankings or verdicts; no recommendations drafted.",
+        "unique_data": "No verified new exact-product dataset.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "MEDIUM",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "PROPOSED",
+            "reason": "No prose drafted; standalone tool/angle proposed.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "PARTIAL",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "MEDIUM",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "MEDIUM",
+            "reason": "Unverified surface readership/control; no authority-led arrangement approved.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "HOLD"
+      }
+    },
+    {
+      "opportunity_id": "ext-op-12",
+      "host_id": "ext-host-medium",
+      "title": "Repeat Front Range versus Web Master comparison",
+      "reader": "Owner choosing the same two harnesses",
+      "buying_task": "Make the same product choice as owned comparison",
+      "constraint": "Identical entities, decision job and evidence",
+      "outcome": "No independent additional reader outcome established",
+      "primary_query": "Ruffwear Front Range vs Web Master",
+      "intent": "COMPARISON",
+      "commercial_proximity": "HIGH",
+      "market": "US",
+      "language": "English",
+      "article_angle": "Standalone reader decision tool or original commentary; not an owned article copy.",
+      "relationship": "TOO_DUPLICATIVE",
+      "decision": "REJECT",
+      "decision_reason": "Repeats owned money-page job with no independent value; reject internal candidate, not an observed rental offer.",
+      "serp_id": null,
+      "unique_value": [],
+      "independent_value_without_link": false,
+      "requires_medical_treatment": false,
+      "excluded_clinical_angle": false,
+      "available_product_spec_ids": [],
+      "source_ids": [],
+      "facts_allowed": "No product-specific facts cleared for this idea.",
+      "facts_unknown": "Prices, ratings, reviews, stock, outcomes, performance, small-size fit, commissions and earnings are not authorized by this research.",
+      "source_requirements": "Repeats owned money-page job with no independent value; reject internal candidate, not an observed rental offer.",
+      "first_hand_evidence_ids": [],
+      "owned_comparators": [
+        {
+          "source": "docs/research/2026-10-22/phase-1-roadmap.json",
+          "article_id": "cmvjq89zl0001lv7ac67r6nw0",
+          "title": "Ruffwear Front Range vs Web Master Harness",
+          "url": "/compare/ruffwear-front-range-vs-web-master-harness",
+          "original_record_locally_resolves": false,
+          "original_database_existence": "UNKNOWN"
+        },
+        {
+          "article_id": "harness-draft-20261030-07",
+          "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+          "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+          "record_exists": true,
+          "published": false,
+          "indexable": false,
+          "source": "local read-only Content snapshot"
+        }
+      ],
+      "overlap": {
+        "intent": "Same owned decision job; rework/reject.",
+        "entity": "Same two exact variants",
+        "recommendation": "Same decision/recommendation structure",
+        "unique_data": "Shared existing specifications, not new original test data.",
+        "prose_risk": "No prose exists to measure; prohibit copying, paraphrase-only reuse or token substitution."
+      },
+      "proposed_links": [],
+      "affiliate_link_allowed": false,
+      "merchant_status": "VERIFY_REQUIRED",
+      "site_reputation_risk": "REJECT",
+      "authority_rental": {
+        "depends_on_host_ranking": false,
+        "selected_for_dr_da": false,
+        "paid_subfolder_offer": false,
+        "ranking_promise": false,
+        "bulk_commercial_plan": false,
+        "minimal_editorial_involvement": false,
+        "arrangement_observed": false,
+        "readership_verified": false
+      },
+      "qualification": {
+        "market_confirmed": false,
+        "serp_gap_verified": false,
+        "source_ready": false,
+        "host_surface_verified": false,
+        "originality_verified": false
+      },
+      "scorecard": {
+        "method_version": "p2-evidence-ordinal-v1",
+        "dimensions": {
+          "reader_problem_clarity": {
+            "value": "SUPPORTED",
+            "reason": "Specific person, task, constraint and outcome recorded.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "host_audience_fit": {
+            "value": "PARTIAL",
+            "reason": "Pet-content evidence is historical or property/audience not selected.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "platform_policy_confidence": {
+            "value": "PARTIAL",
+            "reason": "Conditional original-editorial permission, not blanket clearance.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "merchant_compatibility": {
+            "value": "NOT_REQUIRED_FOR_REFERENCE_ONLY",
+            "reason": "No external affiliate links; eventual program and surface unverified.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "search_intent_clarity": {
+            "value": "PARTIAL",
+            "reason": "Query and proposed intent recorded; USA evidence incomplete.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "SERP_gap": {
+            "value": "MISSING",
+            "reason": "No verified USA market/device sample or demonstrated unmet answer.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "unique_value": {
+            "value": "MISSING",
+            "reason": "Same owned comparison job without independent value.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "evidence_availability": {
+            "value": "MISSING",
+            "reason": "No exact relevant product fact set verified for this task.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "Petsmartinn_complementarity": {
+            "value": "MISSING",
+            "reason": "See five-axis overlap review and source pointers.",
+            "evidence": [
+              "existing-research-overlap"
+            ]
+          },
+          "commercial_proximity": {
+            "value": "HIGH",
+            "reason": "Editorial classification, not a traffic or earnings prediction.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "editorial_effort": {
+            "value": "HIGH",
+            "reason": "Human source and originality review still needed; no effort-hours estimate.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          },
+          "site_reputation_risk": {
+            "value": "REJECT",
+            "reason": "Duplicated commercial job fails independent-value guard.",
+            "evidence": [
+              "p2-editorial-assessment"
+            ]
+          }
+        },
+        "decision": "REJECT"
+      }
+    }
+  ],
+  "merchant_checks": [
+    {
+      "check_id": "p2-merchant-ext-op-01",
+      "opportunity_id": "ext-op-01",
+      "merchant": "UNSELECTED; current real products are MANUAL records, not assumed Amazon",
+      "host_id": "ext-host-wordpress",
+      "merchant_surface_permission": "UNKNOWN",
+      "source": "https://affiliate-program.amazon.com/help/operating/policies",
+      "source_scope": "Conditional Amazon policy reference only, not proof these products use Amazon or any account/surface is registered.",
+      "date_checked": "2026-10-30",
+      "status": "VERIFY_REQUIRED",
+      "affiliate_link_allowed": false,
+      "reason": "No merchant/program, enrolled account, registered surface or exact affiliate destination supplied; no URL invented or changed."
+    },
+    {
+      "check_id": "p2-merchant-ext-op-03",
+      "opportunity_id": "ext-op-03",
+      "merchant": "UNSELECTED; current real products are MANUAL records, not assumed Amazon",
+      "host_id": "ext-host-wordpress",
+      "merchant_surface_permission": "UNKNOWN",
+      "source": "https://affiliate-program.amazon.com/help/operating/policies",
+      "source_scope": "Conditional Amazon policy reference only, not proof these products use Amazon or any account/surface is registered.",
+      "date_checked": "2026-10-30",
+      "status": "VERIFY_REQUIRED",
+      "affiliate_link_allowed": false,
+      "reason": "No merchant/program, enrolled account, registered surface or exact affiliate destination supplied; no URL invented or changed."
+    },
+    {
+      "check_id": "p2-merchant-ext-op-04",
+      "opportunity_id": "ext-op-04",
+      "merchant": "UNSELECTED; current real products are MANUAL records, not assumed Amazon",
+      "host_id": "ext-host-medium",
+      "merchant_surface_permission": "UNKNOWN",
+      "source": "https://affiliate-program.amazon.com/help/operating/policies",
+      "source_scope": "Conditional Amazon policy reference only, not proof these products use Amazon or any account/surface is registered.",
+      "date_checked": "2026-10-30",
+      "status": "VERIFY_REQUIRED",
+      "affiliate_link_allowed": false,
+      "reason": "No merchant/program, enrolled account, registered surface or exact affiliate destination supplied; no URL invented or changed."
+    }
+  ],
+  "selected_opportunity_ids": [],
+  "conditional_shortlist": [
+    "ext-op-01",
+    "ext-op-03",
+    "ext-op-04"
+  ],
+  "briefs": [],
+  "actions": {
+    "full_articles_drafted": 0,
+    "published": 0,
+    "accounts_created": 0,
+    "publisher_contacts": 0,
+    "direct_external_affiliate_links": 0,
+    "active_referral_only_experiments": 0,
+    "deployed": false
+  }
+}

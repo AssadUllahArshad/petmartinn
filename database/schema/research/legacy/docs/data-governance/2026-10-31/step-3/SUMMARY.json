@@ -1,0 +1,350 @@
+{
+  "normalizedKeywordsAnalyzed": 998,
+  "normalizedKeywordTarget": 998,
+  "keywordObservationsPreserved": 2359,
+  "mappedToGrammar": 567,
+  "unresolved": 343,
+  "irrelevant": 88,
+  "mappingCounts": {
+    "EXACT": 2,
+    "IRRELEVANT": 88,
+    "MULTI_GRAMMAR": 27,
+    "NORMALIZED": 538,
+    "UNRESOLVED": 343
+  },
+  "grammarFamiliesEvaluated": 20,
+  "grammarStatuses": {
+    "CONDITIONAL": 14,
+    "HOLD": 1,
+    "VALID": 5,
+    "REJECT": 0
+  },
+  "variableRecords": {
+    "COMPARISON_CANDIDATES": 48,
+    "COMPATIBILITY_TARGETS": 5,
+    "CORE_ENTITIES": 392,
+    "FEATURES": 11,
+    "LOCATIONS": 1,
+    "PET_USER_TYPES": 10,
+    "PROBLEMS": 7,
+    "SUPPORT_TOPICS": 85,
+    "USE_CASES": 12,
+    "BUDGET_BANDS": 0
+  },
+  "coreNormalizedTypes": 380,
+  "exactRealProductVariables": 2,
+  "brandReferenceVariables": 10,
+  "locationsApproved": 0,
+  "potentialValidCombinations": 1,
+  "combinationDecisions": {
+    "DO_NOT_CREATE": 141,
+    "HOLD_DATA": 336,
+    "HOLD_INTENT": 308,
+    "MERGE_LIKELY": 48,
+    "NOINDEX_UTILITY": 164,
+    "VALID_CANDIDATE": 1,
+    "CONDITIONAL": 0
+  },
+  "preliminaryIntentGroups": 519,
+  "likelySameIntentGroups": 40,
+  "ambiguousMappingsRequiringReview": 478,
+  "ambiguousTypesPreserved": 16,
+  "top10": [
+    {
+      "grammar_id": "A",
+      "pattern": "Best [PRODUCT] for [USE CASE]",
+      "status": "CONDITIONAL",
+      "score": 73,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 5,
+        "scalability": 4,
+        "unique_value": 5,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 2,
+        "risk_control": 3
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 38,
+      "measured_keywords": 19,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    },
+    {
+      "grammar_id": "C",
+      "pattern": "[EXACT PRODUCT] review",
+      "status": "VALID",
+      "score": 72,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 4,
+        "scalability": 2,
+        "unique_value": 4,
+        "data_availability": 2,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 3,
+        "risk_control": 4
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 15,
+      "measured_keywords": 1,
+      "data_status": "HOLD_DATA",
+      "rationale": "Two exact identities/spec sets; distinct editorial review and images still pending"
+    },
+    {
+      "grammar_id": "J",
+      "pattern": "How to choose [PRODUCT]",
+      "status": "VALID",
+      "score": 72,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 4,
+        "scalability": 4,
+        "unique_value": 4,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 4,
+        "risk_control": 4
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 29,
+      "measured_keywords": 0,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    },
+    {
+      "grammar_id": "K",
+      "pattern": "How to size [PRODUCT]",
+      "status": "VALID",
+      "score": 72,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 4,
+        "scalability": 4,
+        "unique_value": 4,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 4,
+        "risk_control": 4
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 19,
+      "measured_keywords": 0,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    },
+    {
+      "grammar_id": "T",
+      "pattern": "How to maintain / inspect [PRODUCT]",
+      "status": "VALID",
+      "score": 70,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 3,
+        "scalability": 4,
+        "unique_value": 3,
+        "data_availability": 3,
+        "decision_usefulness": 4,
+        "maintenance_feasibility": 4,
+        "risk_control": 4
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 36,
+      "measured_keywords": 0,
+      "data_status": "BOUNDED_SOURCE_INPUTS_PRESENT",
+      "rationale": "Known harness instructions support bounded decision help; editorial and SERP qualification still pending"
+    },
+    {
+      "grammar_id": "B",
+      "pattern": "[PRODUCT A] vs [PRODUCT B]",
+      "status": "CONDITIONAL",
+      "score": 69,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 5,
+        "scalability": 2,
+        "unique_value": 5,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 2,
+        "risk_control": 3
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 3,
+      "measured_keywords": 0,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    },
+    {
+      "grammar_id": "D",
+      "pattern": "Best [PRODUCT] for [PET SIZE]",
+      "status": "CONDITIONAL",
+      "score": 66,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 4,
+        "scalability": 3,
+        "unique_value": 4,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 3,
+        "risk_control": 3
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 38,
+      "measured_keywords": 22,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    },
+    {
+      "grammar_id": "F",
+      "pattern": "Best [PRODUCT] with [FEATURE]",
+      "status": "CONDITIONAL",
+      "score": 66,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 4,
+        "scalability": 3,
+        "unique_value": 4,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 3,
+        "risk_control": 3
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 36,
+      "measured_keywords": 29,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    },
+    {
+      "grammar_id": "I",
+      "pattern": "[PRODUCT TYPE A] vs [PRODUCT TYPE B]",
+      "status": "CONDITIONAL",
+      "score": 66,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 4,
+        "scalability": 3,
+        "unique_value": 4,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 3,
+        "risk_control": 3
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 45,
+      "measured_keywords": 0,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    },
+    {
+      "grammar_id": "N",
+      "pattern": "Best [PRODUCT] compatible with [TARGET]",
+      "status": "CONDITIONAL",
+      "score": 61,
+      "score_class": "EDITORIAL_JUDGMENT",
+      "factors": {
+        "business_value": 4,
+        "scalability": 2,
+        "unique_value": 5,
+        "data_availability": 0,
+        "decision_usefulness": 5,
+        "maintenance_feasibility": 1,
+        "risk_control": 2
+      },
+      "weights": {
+        "business_value": 20,
+        "scalability": 10,
+        "unique_value": 15,
+        "data_availability": 15,
+        "decision_usefulness": 20,
+        "maintenance_feasibility": 10,
+        "risk_control": 10
+      },
+      "observed_keywords": 3,
+      "measured_keywords": 0,
+      "data_status": "HOLD_DATA",
+      "rationale": "Useful potential mechanism, but present evidence/criteria/relationships insufficient. Strategic validity is separate from activation."
+    }
+  ],
+  "remainingBlockerClassesForStep4": 4,
+  "publicPagesCreated": 0,
+  "newBriefs": 0,
+  "newPageManifests": 0,
+  "productScoresCalculated": 0,
+  "liveSerpRequests": 0
+}

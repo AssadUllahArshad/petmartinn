@@ -1,0 +1,240 @@
+{
+ "matches": true,
+ "tables": [
+ {
+ "table": "AdminUser",
+ "expected_rows": 1,
+ "actual_rows": 1,
+ "values_match": true
+ },
+ {
+ "table": "Author",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "Product",
+ "expected_rows": 110,
+ "actual_rows": 110,
+ "values_match": true
+ },
+ {
+ "table": "ProductImage",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "ProductRelation",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "Category",
+ "expected_rows": 35,
+ "actual_rows": 35,
+ "values_match": true
+ },
+ {
+ "table": "ProductCategory",
+ "expected_rows": 110,
+ "actual_rows": 110,
+ "values_match": true
+ },
+ {
+ "table": "Brand",
+ "expected_rows": 51,
+ "actual_rows": 51,
+ "values_match": true
+ },
+ {
+ "table": "Content",
+ "expected_rows": 222,
+ "actual_rows": 222,
+ "values_match": true
+ },
+ {
+ "table": "ContentProduct",
+ "expected_rows": 275,
+ "actual_rows": 275,
+ "values_match": true
+ },
+ {
+ "table": "ContentCategory",
+ "expected_rows": 160,
+ "actual_rows": 160,
+ "values_match": true
+ },
+ {
+ "table": "RelatedContent",
+ "expected_rows": 889,
+ "actual_rows": 889,
+ "values_match": true
+ },
+ {
+ "table": "FAQItem",
+ "expected_rows": 181,
+ "actual_rows": 181,
+ "values_match": true
+ },
+ {
+ "table": "SourceReference",
+ "expected_rows": 716,
+ "actual_rows": 716,
+ "values_match": true
+ },
+ {
+ "table": "AffiliateClick",
+ "expected_rows": 604,
+ "actual_rows": 604,
+ "values_match": true
+ },
+ {
+ "table": "Media",
+ "expected_rows": 216,
+ "actual_rows": 216,
+ "values_match": true
+ },
+ {
+ "table": "NavigationItem",
+ "expected_rows": 50,
+ "actual_rows": 50,
+ "values_match": true
+ },
+ {
+ "table": "SiteSetting",
+ "expected_rows": 1,
+ "actual_rows": 1,
+ "values_match": true
+ },
+ {
+ "table": "AuditLog",
+ "expected_rows": 5501,
+ "actual_rows": 5501,
+ "values_match": true
+ },
+ {
+ "table": "RateLimit",
+ "expected_rows": 1,
+ "actual_rows": 1,
+ "values_match": true
+ },
+ {
+ "table": "AmazonImportRule",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "AmazonSearchBatch",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "AmazonExclusion",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "AmazonLog",
+ "expected_rows": 212,
+ "actual_rows": 212,
+ "values_match": true
+ },
+ {
+ "table": "ContentCluster",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "ClusterProduct",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "ClusterCategory",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "EditorialRecord",
+ "expected_rows": 560,
+ "actual_rows": 560,
+ "values_match": true
+ },
+ {
+ "table": "EvidenceSource",
+ "expected_rows": 231,
+ "actual_rows": 231,
+ "values_match": true
+ },
+ {
+ "table": "ProductSpec",
+ "expected_rows": 1385,
+ "actual_rows": 1385,
+ "values_match": true
+ },
+ {
+ "table": "UseCase",
+ "expected_rows": 28,
+ "actual_rows": 28,
+ "values_match": true
+ },
+ {
+ "table": "ProductUseCaseScore",
+ "expected_rows": 2,
+ "actual_rows": 2,
+ "values_match": true
+ },
+ {
+ "table": "ProductEvidenceRelation",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "PageManifest",
+ "expected_rows": 50,
+ "actual_rows": 50,
+ "values_match": true
+ },
+ {
+ "table": "ContentAudit",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "PageMetric",
+ "expected_rows": 0,
+ "actual_rows": 0,
+ "values_match": true
+ },
+ {
+ "table": "UseCaseMethod",
+ "expected_rows": 3,
+ "actual_rows": 3,
+ "values_match": true
+ },
+ {
+ "table": "UseCaseEvaluation",
+ "expected_rows": 6,
+ "actual_rows": 6,
+ "values_match": true
+ },
+ {
+ "table": "_prisma_migrations",
+ "expected_rows": 10,
+ "actual_rows": 10,
+ "values_match": true
+ }
+ ],
+ "rows": 11610
+}

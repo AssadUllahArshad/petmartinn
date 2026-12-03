@@ -1,0 +1,18 @@
+[
+  {
+    "source_product": "harness-20261030-front-range-30503-355m",
+    "minimum_qualified_substitutes": 2,
+    "qualified_alternative_count": 0,
+    "ready": false,
+    "status": "MODULE_ONLY_HOLD_DATA",
+    "public_page_created": false
+  },
+  {
+    "source_product": "harness-20261030-web-master-30104-355m",
+    "minimum_qualified_substitutes": 2,
+    "qualified_alternative_count": 0,
+    "ready": false,
+    "status": "MODULE_ONLY_HOLD_DATA",
+    "public_page_created": false
+  }
+]

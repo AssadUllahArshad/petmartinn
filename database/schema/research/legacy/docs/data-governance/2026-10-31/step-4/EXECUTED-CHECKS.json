@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "command": "npm run lint",
+      "result": "PASS",
+      "passed": null,
+      "failed": 0,
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "result": "PASS",
+      "passed": 112,
+      "failed": 0,
+      "log_sha256": "eab7eca3f3e17a085685fc8e06613f276d5c6ff15781876b014ed16fe0b52ac4"
+    },
+    {
+      "command": "npm run test:db",
+      "result": "PASS",
+      "passed": 20,
+      "failed": 0,
+      "log_sha256": "123249820d3afafaf5fe2ef4adee233ab230ec66eb409077c90a0155e03e974b"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS",
+      "passed": null,
+      "failed": 0,
+      "log_sha256": "dbcf3d69eaa143abb6b168dbfaf9ea60ecd0ce1406eb173573597af36ab9be7e"
+    }
+  ],
+  "database_scope": "Existing isolated localhost:55433 validation database only"
+}

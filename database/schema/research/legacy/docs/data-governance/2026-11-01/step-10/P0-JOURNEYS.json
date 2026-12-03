@@ -1,0 +1,207 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "arrives_from": [
+      "hub:demo-harnesses",
+      "pilot-20261030-07",
+      "step6-intent-6c120cf27450f495",
+      "pilot-20261030-08"
+    ],
+    "current_question": "ruffwear front range harness review",
+    "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+    "next_helpful": [
+      {
+        "target": "pilot-20261030-07",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Move from one exact variant to the source-backed two-product choice"
+      },
+      {
+        "target": "pilot-20261030-08",
+        "anchor": "our dog harness sizing guide",
+        "reason": "Consult measurement instructions before interpreting exact variant dimensions"
+      },
+      {
+        "target": "step6-intent-6c120cf27450f495",
+        "anchor": "how to clean a dog harness",
+        "reason": "Separate model-specific care explanation from the product decision"
+      }
+    ],
+    "distracting_links": [
+      "Unqualified alternatives/budget tiers",
+      "Unrelated categories",
+      "Keyword-only siblings",
+      "Repeated generic sizing copy instead of product-specific implications"
+    ],
+    "clear_next_decision": true,
+    "publication_and_link_state": "HOLD; no active public candidate link"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "arrives_from": [
+      "hub:demo-harnesses",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495"
+    ],
+    "current_question": "ruffwear web master dog harness with handle review",
+    "user_job": "Evaluate this exact Web Master design and verified handle for the reader's walking job",
+    "next_helpful": [
+      {
+        "target": "pilot-20261030-07",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Move from one exact variant to the source-backed two-product choice"
+      },
+      {
+        "target": "pilot-20261030-08",
+        "anchor": "our dog harness sizing guide",
+        "reason": "Consult measurement instructions before interpreting exact variant dimensions"
+      },
+      {
+        "target": "step6-intent-6c120cf27450f495",
+        "anchor": "how to clean a dog harness",
+        "reason": "Separate model-specific care explanation from the product decision"
+      }
+    ],
+    "distracting_links": [
+      "Unqualified alternatives/budget tiers",
+      "Unrelated categories",
+      "Keyword-only siblings",
+      "Repeated generic sizing copy instead of product-specific implications"
+    ],
+    "clear_next_decision": true,
+    "publication_and_link_state": "HOLD; no active public candidate link"
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "arrives_from": [
+      "hub:demo-harnesses",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-08",
+      "step6-intent-cf4eee299f3fa0da"
+    ],
+    "current_question": "ruffwear front range vs web master",
+    "user_job": "Choose between the two exact harness variants for a documented walking job",
+    "next_helpful": [
+      {
+        "target": "pilot-20261030-05",
+        "anchor": "ruffwear front range harness review",
+        "reason": "Read the Front Range exact entity context before a model-specific decision"
+      },
+      {
+        "target": "pilot-20261030-06",
+        "anchor": "ruffwear web master Harness Review",
+        "reason": "Read the Web Master exact entity context before a model-specific decision"
+      },
+      {
+        "target": "step6-intent-cf4eee299f3fa0da",
+        "anchor": "front clip vs back clip harness",
+        "reason": "Explain coexisting attachment positions without claiming effectiveness"
+      },
+      {
+        "target": "pilot-20261030-08",
+        "anchor": "our dog harness sizing guide",
+        "reason": "The exact two-variant choice requires actual dog measurements and scoped chart interpretation before choosing a size"
+      }
+    ],
+    "distracting_links": [
+      "Unqualified alternatives/budget tiers",
+      "Unrelated categories",
+      "Keyword-only siblings",
+      "Repeated generic sizing copy instead of product-specific implications"
+    ],
+    "clear_next_decision": true,
+    "publication_and_link_state": "HOLD; no active public candidate link"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "arrives_from": [
+      "hub:demo-harnesses",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03",
+      "pilot-20261030-07"
+    ],
+    "current_question": "how to measure a dog for a harness",
+    "user_job": "Learn to measure and interpret a manufacturer chart before choosing size",
+    "next_helpful": [
+      {
+        "target": "pilot-20261030-07",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Apply measured size context to the actual two-variant decision"
+      },
+      {
+        "target": "pilot-20261030-05",
+        "anchor": "ruffwear front range harness review",
+        "reason": "Apply the general measurement explanation to the exact sourced variant and its own sizing limits, which the guide explicitly references"
+      },
+      {
+        "target": "pilot-20261030-06",
+        "anchor": "ruffwear web master Harness Review",
+        "reason": "Apply the general measurement explanation to the exact sourced variant and its own sizing limits, which the guide explicitly references"
+      }
+    ],
+    "distracting_links": [
+      "Unqualified alternatives/budget tiers",
+      "Unrelated categories",
+      "Keyword-only siblings",
+      "Repeated generic sizing copy instead of product-specific implications"
+    ],
+    "clear_next_decision": true,
+    "publication_and_link_state": "HOLD; no active public candidate link"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "arrives_from": [
+      "hub:demo-harnesses",
+      "pilot-20261030-05",
+      "pilot-20261030-06"
+    ],
+    "current_question": "how to clean a dog harness",
+    "user_job": "Clean equipment according to its actual manufacturer instructions",
+    "next_helpful": [
+      {
+        "target": "pilot-20261030-05",
+        "anchor": "ruffwear front range harness review",
+        "reason": "Consult exact Front Range model documentation for applicable care scope"
+      },
+      {
+        "target": "pilot-20261030-06",
+        "anchor": "ruffwear web master Harness Review",
+        "reason": "Consult the exact Web Master source context for manufacturer care scope, rather than applying a generic wash instruction"
+      }
+    ],
+    "distracting_links": [
+      "Unqualified alternatives/budget tiers",
+      "Unrelated categories",
+      "Keyword-only siblings",
+      "Repeated generic sizing copy instead of product-specific implications"
+    ],
+    "clear_next_decision": true,
+    "publication_and_link_state": "HOLD; no active public candidate link"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "arrives_from": [
+      "hub:demo-harnesses",
+      "pilot-20261030-07"
+    ],
+    "current_question": "front clip vs back clip harness",
+    "user_job": "Understand attachment design before choosing or using a harness",
+    "next_helpful": [
+      {
+        "target": "pilot-20261030-07",
+        "anchor": "compare Front Range with Web Master",
+        "reason": "Apply configuration definitions to documented real variant differences"
+      }
+    ],
+    "distracting_links": [
+      "Unqualified alternatives/budget tiers",
+      "Unrelated categories",
+      "Keyword-only siblings",
+      "Repeated generic sizing copy instead of product-specific implications"
+    ],
+    "clear_next_decision": true,
+    "publication_and_link_state": "HOLD; no active public candidate link"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "scope": "Six observed/reproduced risk families, not six demonstrated infinite crawls",
+  "found": 6,
+  "mitigated": 6,
+  "risks": [
+    {
+      "family": "Ignored unsupported facets",
+      "finding": "Arbitrary size/feature and unknown queries could return generic 200",
+      "mitigation": "404 unsupported combinations; no canonical or route generation",
+      "evidence": "HTTP before/after plus unit and middleware tests"
+    },
+    {
+      "family": "Invalid/unbounded pagination",
+      "finding": "NaN, huge, conflicting or empty page N could return generic 200",
+      "mitigation": "Integer/duplicate/input limits and actual inventory bounds; 404 recovery",
+      "evidence": "HTTP before/after; unit tests"
+    },
+    {
+      "family": "Equivalent request identities",
+      "finding": "page=1, page=01, blanks and different parameter ordering",
+      "mitigation": "Stable ordering, trim, page-1 removal, normalized 301; tracking exception",
+      "evidence": "HTTP + supplemental ordering check; unit tests"
+    },
+    {
+      "family": "Wrong pagination canonical",
+      "finding": "Archive metadata ignored page and used base canonical",
+      "mitigation": "Distinct valid page N self-canonical; empty current page N 404",
+      "evidence": "Synthetic nonempty metadata test + current HTTP empty-state proof"
+    },
+    {
+      "family": "Robots/noindex contradiction",
+      "finding": "Search disallow prevented discovery of noindex",
+      "mitigation": "Allow crawl of noindex search; keep it out of sitemap",
+      "evidence": "Generated robots and search HTTP assertions"
+    },
+    {
+      "family": "Streamed missing-resource soft 404",
+      "finding": "Not-found UI could commit 200 for nonexistent/private paths",
+      "mitigation": "Shared existing public resolver; middleware returns 404 before streaming",
+      "evidence": "Ten private candidate HTTP checks; missing product/location/budget/health probes"
+    }
+  ],
+  "residuals": [
+    "Arbitrary externally requested search/tracking strings cannot be eliminated while retaining UX/analytics",
+    "Original production database and crawl remain unavailable",
+    "Nonempty pagination canonical is verified synthetically because current page-2 inventory is empty"
+  ]
+}

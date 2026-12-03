@@ -1,0 +1,151 @@
+[
+  {
+    "ownership_id": "owner10-1",
+    "topic": "General harness measurement and chart interpretation",
+    "canonical_explanation_owner": "pilot-20261030-08",
+    "supporting_pages": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "pilot-20261030-03"
+    ],
+    "summary_allowed_on_supporting_pages": "Keep only exact product implications/short measurement reminder; deep procedure belongs to the guide",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-2",
+    "topic": "Meaning of front/back attachment design",
+    "canonical_explanation_owner": "step6-intent-cf4eee299f3fa0da",
+    "supporting_pages": [
+      "pilot-20261030-07"
+    ],
+    "summary_allowed_on_supporting_pages": "Comparison keeps actual configuration differences, not repeated generic mechanics or effectiveness claims",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-3",
+    "topic": "Exact Front Range variant dimensions and implications",
+    "canonical_explanation_owner": "pilot-20261030-05",
+    "supporting_pages": [
+      "pilot-20261030-08",
+      "pilot-20261030-07"
+    ],
+    "summary_allowed_on_supporting_pages": "General guide may cite the scoped variant example; detailed model interpretation remains in its review",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-4",
+    "topic": "Exact Web Master variant dimensions and implications",
+    "canonical_explanation_owner": "pilot-20261030-06",
+    "supporting_pages": [
+      "pilot-20261030-08",
+      "pilot-20261030-07"
+    ],
+    "summary_allowed_on_supporting_pages": "General guide may cite the scoped variant example; detailed model interpretation remains in its review",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-5",
+    "topic": "Front Range versus Web Master decision differences",
+    "canonical_explanation_owner": "pilot-20261030-07",
+    "supporting_pages": [
+      "pilot-20261030-05",
+      "pilot-20261030-06"
+    ],
+    "summary_allowed_on_supporting_pages": "Reviews retain their own product facts and a concise difference pointer, not a duplicate complete comparison",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-6",
+    "topic": "Model-scoped harness cleaning education",
+    "canonical_explanation_owner": "step6-intent-6c120cf27450f495",
+    "supporting_pages": [
+      "pilot-20261030-05",
+      "pilot-20261030-06"
+    ],
+    "summary_allowed_on_supporting_pages": "Each review keeps exact care facts; the source-reviewed procedure belongs to the maintenance guide",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-7",
+    "topic": "Paw width/length measurement procedure",
+    "canonical_explanation_owner": "step6-intent-6085f1a744639c46",
+    "supporting_pages": [
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "summary_allowed_on_supporting_pages": "Retention troubleshooting refers to measurement, never harness girth or generic breed fit",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-8",
+    "topic": "Sock fit and allowed retention troubleshooting",
+    "canonical_explanation_owner": "step6-intent-6bdcc04808d5c3cf",
+    "supporting_pages": [
+      "step6-intent-6085f1a744639c46"
+    ],
+    "summary_allowed_on_supporting_pages": "Measurement stays a sizing task; retention remains a different source-reviewed instruction job",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  },
+  {
+    "ownership_id": "owner10-9",
+    "topic": "Choosing leash length/hardware for a walking setup",
+    "canonical_explanation_owner": "step6-intent-4da355cc66ea5c1d",
+    "supporting_pages": [],
+    "summary_allowed_on_supporting_pages": "No invented product reviews or unrelated harness instructions to force a commercial next link",
+    "deep_copy_repetition_allowed": false,
+    "status": "PLANNED_HELD_NOT_SEO_CANONICAL",
+    "created_from": [
+      "Step6 distinct user job",
+      "Step9 repetition/unique-value audit"
+    ],
+    "no_content_rewritten": true
+  }
+]

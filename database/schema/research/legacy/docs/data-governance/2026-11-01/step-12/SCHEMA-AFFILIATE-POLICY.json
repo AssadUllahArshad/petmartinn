@@ -1,0 +1,3015 @@
+{
+  "as_of": "2026-11-01T13:22:53.928Z",
+  "scope": "Existing isolated local corpus; original production DB unavailable",
+  "audits": [
+    {
+      "page_id": "pilot-20261030-05",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-05",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "harness-source-front-json"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "harness-source-front-json"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-05",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-05",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "harness-source-front-page"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "harness-source-front-page"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-05",
+      "schema_type": "WebPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:pilot-20261030-05"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:pilot-20261030-05"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-05",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-05",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "harness-source-web-json"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "harness-source-web-json"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "harness-source-web-page"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "schema_type": "WebPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:pilot-20261030-06"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:pilot-20261030-06"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "schema_type": "WebPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:pilot-20261030-07"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:pilot-20261030-07"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "schema_type": "Article",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "headline"
+      ],
+      "field_checks": [
+        {
+          "field": "headline",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:pilot-20261030-08"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:pilot-20261030-08"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "schema_type": "Article",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "headline"
+      ],
+      "field_checks": [
+        {
+          "field": "headline",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:step6-intent-6c120cf27450f495"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:step6-intent-6c120cf27450f495"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "schema_type": "Article",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "headline"
+      ],
+      "field_checks": [
+        {
+          "field": "headline",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:step6-intent-cf4eee299f3fa0da"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:step6-intent-cf4eee299f3fa0da"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "schema_type": "WebPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:pilot-20261030-03"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:pilot-20261030-03"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "schema_type": "Article",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "headline"
+      ],
+      "field_checks": [
+        {
+          "field": "headline",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:step6-intent-4da355cc66ea5c1d"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:step6-intent-4da355cc66ea5c1d"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "schema_type": "Article",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "headline"
+      ],
+      "field_checks": [
+        {
+          "field": "headline",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:step6-intent-6085f1a744639c46"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:step6-intent-6085f1a744639c46"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "schema_type": "BreadcrumbList",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemListElement"
+      ],
+      "field_checks": [
+        {
+          "field": "itemListElement",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "existing-published-route-hierarchy"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "existing-published-route-hierarchy"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "schema_type": "Product",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "name"
+      ],
+      "field_checks": [
+        {
+          "field": "name",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:name",
+        "name:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "schema_type": "Review",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "itemReviewed",
+        "author",
+        "reviewBody"
+      ],
+      "field_checks": [
+        {
+          "field": "itemReviewed",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "author",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        },
+        {
+          "field": "reviewBody",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:itemReviewed",
+        "REQUIRED_FIELD_MISSING:author",
+        "REQUIRED_FIELD_MISSING:reviewBody",
+        "TYPE_SPECIFIC_SUPPORT_MISSING",
+        "itemReviewed:REQUIRED_FIELD_MISSING",
+        "author:REQUIRED_FIELD_MISSING",
+        "reviewBody:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "schema_type": "FAQPage",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "mainEntity"
+      ],
+      "field_checks": [
+        {
+          "field": "mainEntity",
+          "result": "FAIL",
+          "reason": [
+            "REQUIRED_FIELD_MISSING"
+          ],
+          "source_ids": []
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "REQUIRED_FIELD_MISSING:mainEntity",
+        "mainEntity:REQUIRED_FIELD_MISSING"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "schema_type": "Article",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": true,
+      "source_support": true,
+      "entity_match": true,
+      "required_fields_present": true,
+      "forbidden_claims_absent": true,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [
+        "headline"
+      ],
+      "field_checks": [
+        {
+          "field": "headline",
+          "result": "PASS",
+          "reason": [],
+          "source_ids": [
+            "preserved-manifest:step6-intent-6bdcc04808d5c3cf"
+          ]
+        }
+      ],
+      "reason": [
+        "PAGE_STATE_BLOCKED"
+      ],
+      "source_ids": [
+        "preserved-manifest:step6-intent-6bdcc04808d5c3cf"
+      ],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "schema_type": "AggregateRating",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "schema_type": "Offer",
+      "schema_version": "schema-affiliate-1.0.0",
+      "eligibility": "BLOCKED",
+      "visible_content_support": false,
+      "source_support": false,
+      "entity_match": false,
+      "required_fields_present": false,
+      "forbidden_claims_absent": false,
+      "page_state_allowed": false,
+      "schema_eligible": false,
+      "fields_included": [],
+      "fields_blocked": [],
+      "field_checks": [],
+      "reason": [
+        "PAGE_STATE_BLOCKED",
+        "OFFER_AND_AGGREGATE_NOT_AUTHORIZED"
+      ],
+      "source_ids": [],
+      "generated_at": "2026-11-01T13:22:53.928Z",
+      "value": null
+    }
+  ],
+  "candidates": [
+    {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "product_ids": [
+        "harness-20261030-front-range-30503-355m"
+      ],
+      "monetization": "MONETIZATION_BLOCKED",
+      "disclosure_state": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "pilot-20261030-06",
+      "page_type": "PRODUCT_REVIEW",
+      "product_ids": [
+        "harness-20261030-web-master-30104-355m"
+      ],
+      "monetization": "MONETIZATION_BLOCKED",
+      "disclosure_state": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "pilot-20261030-07",
+      "page_type": "COMPARISON",
+      "product_ids": [
+        "harness-20261030-front-range-30503-355m",
+        "harness-20261030-web-master-30104-355m"
+      ],
+      "monetization": "MONETIZATION_BLOCKED",
+      "disclosure_state": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "page_type": "GUIDE",
+      "product_ids": [
+        "harness-20261030-front-range-30503-355m",
+        "harness-20261030-web-master-30104-355m"
+      ],
+      "monetization": "NOT_MONETIZED",
+      "disclosure_state": "DISCLOSURE_NOT_APPLICABLE",
+      "owner_approval_required": false,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "page_type": "GUIDE",
+      "product_ids": [
+        "harness-20261030-front-range-30503-355m",
+        "harness-20261030-web-master-30104-355m"
+      ],
+      "monetization": "NOT_MONETIZED",
+      "disclosure_state": "DISCLOSURE_NOT_APPLICABLE",
+      "owner_approval_required": false,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "page_type": "GUIDE",
+      "product_ids": [
+        "harness-20261030-front-range-30503-355m",
+        "harness-20261030-web-master-30104-355m"
+      ],
+      "monetization": "NOT_MONETIZED",
+      "disclosure_state": "DISCLOSURE_NOT_APPLICABLE",
+      "owner_approval_required": false,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "pilot-20261030-03",
+      "page_type": "BEST_FOR",
+      "product_ids": [],
+      "monetization": "MONETIZATION_BLOCKED",
+      "disclosure_state": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "step6-intent-4da355cc66ea5c1d",
+      "page_type": "GUIDE",
+      "product_ids": [],
+      "monetization": "NOT_MONETIZED",
+      "disclosure_state": "DISCLOSURE_NOT_APPLICABLE",
+      "owner_approval_required": false,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "step6-intent-6085f1a744639c46",
+      "page_type": "GUIDE",
+      "product_ids": [],
+      "monetization": "NOT_MONETIZED",
+      "disclosure_state": "DISCLOSURE_NOT_APPLICABLE",
+      "owner_approval_required": false,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    },
+    {
+      "page_id": "step6-intent-6bdcc04808d5c3cf",
+      "page_type": "GUIDE",
+      "product_ids": [],
+      "monetization": "NOT_MONETIZED",
+      "disclosure_state": "DISCLOSURE_NOT_APPLICABLE",
+      "owner_approval_required": false,
+      "page_level_placement_ready": false,
+      "PUBLIC": false,
+      "INDEX_ELIGIBLE": false,
+      "SITEMAP": false,
+      "SCHEMA_ACTIVE": false,
+      "PUBLIC_AFFILIATE_CTA": false
+    }
+  ],
+  "productStates": [
+    {
+      "product_id": "demo-product-0",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "demo-product-1",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "demo-product-2",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "demo-product-3",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "demo-product-4",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "demo-product-5",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "demo-product-6",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "demo-product-7",
+      "is_demo": true,
+      "publication": "PUBLISHED",
+      "missing_destination": false,
+      "destination_present": true,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": false,
+          "relationship_valid": false,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "entity_verified",
+          "relationship_valid",
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "Shop Now",
+        "affiliate_state": "REVIEW_REQUIRED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": false,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "is_demo": false,
+      "publication": "DRAFT",
+      "missing_destination": true,
+      "destination_present": false,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "View at Ruffwear",
+        "affiliate_state": "AFFILIATE LINK NEEDED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": true,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    },
+    {
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "is_demo": false,
+      "publication": "DRAFT",
+      "missing_destination": true,
+      "destination_present": false,
+      "active_destination_verified": false,
+      "cta": {
+        "status": "CTA_BLOCKED",
+        "commercial_module": "COMMERCIAL_MODULE_BLOCKED",
+        "gates": {
+          "entity_verified": true,
+          "relationship_valid": true,
+          "claim_provenance_pass": false,
+          "affiliate_destination_pass": false,
+          "disclosure_pass": false,
+          "paid_link_pass": true,
+          "public_state_pass": false
+        },
+        "reason": [
+          "claim_provenance_pass",
+          "affiliate_destination_pass",
+          "disclosure_pass",
+          "public_state_pass"
+        ],
+        "destination": null,
+        "text": "View at Ruffwear",
+        "affiliate_state": "AFFILIATE LINK NEEDED"
+      },
+      "disclosure_status": "DISCLOSURE_REVIEW_REQUIRED",
+      "owner_approval_required": true,
+      "image_rights_unresolved": true,
+      "external_destination_health": "NOT_NETWORK_VERIFIED",
+      "destination_bytes_changed": false
+    }
+  ],
+  "disclosure": {
+    "status": "DISCLOSURE_REVIEW_REQUIRED",
+    "owner_approval_required": true,
+    "approval_id": null,
+    "owner_id": null,
+    "approved_at": null,
+    "scope": "NONE"
+  },
+  "preview_comparison": {
+    "count": 10,
+    "previous_output_unchanged": true,
+    "schema_scripts": 0,
+    "ctas": 0,
+    "field_visibility_failures": 0
+  },
+  "policy_verification_items": [
+    {
+      "id": "AMAZON_ACCOUNT",
+      "status": "POLICY_VERIFICATION_REQUIRED",
+      "reason": "Actual Associates relationship/marketplace and approved identification wording are owner-only facts"
+    },
+    {
+      "id": "DISCLOSURE_COPY",
+      "status": "POLICY_VERIFICATION_REQUIRED",
+      "reason": "Owner/legal/program confirmation and conspicuous placement before real monetization"
+    },
+    {
+      "id": "CONTENT_LICENSE",
+      "status": "POLICY_VERIFICATION_REQUIRED",
+      "reason": "Creators API content, image/logo rights, required attribution and cache/price refresh rules; no inferred licensing"
+    },
+    {
+      "id": "LINK_AND_REPORTING",
+      "status": "POLICY_VERIFICATION_REQUIRED",
+      "reason": "Current program link use, destination validation and authorized reporting; clicks are not earnings"
+    }
+  ],
+  "high_repetition": {
+    "reviewed": 9,
+    "resolved": 0,
+    "hold": 9
+  },
+  "public_state_changed": false
+}

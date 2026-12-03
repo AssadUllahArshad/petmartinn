@@ -1,0 +1,224 @@
+[
+  {
+    "log_line": 2950,
+    "timestamp": "2026-10-22T15:52:32.636Z",
+    "rows": [
+      {
+        "id": "cmvjngsyq0005lvrfzt88ad47",
+        "slug": "dog-beds",
+        "name": "Dog Beds",
+        "pillarId": null
+      },
+      {
+        "id": "cmvjngsys0006lvrfdbpmi1a5",
+        "slug": "dog-toys",
+        "name": "Dog Toys",
+        "pillarId": null
+      },
+      {
+        "id": "cmvjngsyu0007lvrf8tfwufb7",
+        "slug": "dog-grooming",
+        "name": "Dog Grooming",
+        "pillarId": null
+      },
+      {
+        "id": "cmvjngsyw0008lvrfv5ryjf9j",
+        "slug": "cat-beds",
+        "name": "Cat Beds",
+        "pillarId": null
+      },
+      {
+        "id": "cmvjngsyy0009lvrf67101445",
+        "slug": "cat-toys",
+        "name": "Cat Toys",
+        "pillarId": null
+      },
+      {
+        "id": "cmvjngsz0000alvrfwaoh0jv9",
+        "slug": "cat-grooming",
+        "name": "Cat Grooming",
+        "pillarId": null
+      },
+      {
+        "id": "cmvjngsz2000blvrf21715onz",
+        "slug": "cat-accessories",
+        "name": "Cat Accessories",
+        "pillarId": null
+      },
+      {
+        "id": "cmvjngsy60000lvrfceh66sb2",
+        "slug": "dog-harnesses",
+        "name": "Dog Harnesses",
+        "pillarId": "cmvjizcfd0000lvruu3s5i6xn"
+      },
+      {
+        "id": "cmvjngsyg0001lvrf7x3e6rwi",
+        "slug": "dog-paw-protection",
+        "name": "Dog Paw Protection",
+        "pillarId": "cmvjizcg90008lvruaiw22pzt"
+      },
+      {
+        "id": "cmvjngsyi0002lvrfdtwv948g",
+        "slug": "dog-leashes",
+        "name": "Dog Leashes",
+        "pillarId": "cmvjizcgx000flvruscir2rk2"
+      },
+      {
+        "id": "cmvjngsyl0003lvrftqx4iv0y",
+        "slug": "dog-car-safety",
+        "name": "Dog Car Safety",
+        "pillarId": "cmvjizche000llvruvgu5hakc"
+      },
+      {
+        "id": "cmvjngsyo0004lvrf5t2eymvt",
+        "slug": "dog-clothing",
+        "name": "Dog Clothing",
+        "pillarId": "cmvjizch5000ilvrur8yft9z1"
+      }
+    ],
+    "fields": [
+      "id",
+      "name",
+      "pillarId",
+      "slug"
+    ]
+  },
+  {
+    "log_line": 3117,
+    "timestamp": "2026-10-22T16:17:58.456Z",
+    "rows": [
+      {
+        "id": "cmvjquyyt002xlvhvbmyjbu4v",
+        "title": "Puppy Chew Toys: Age, Size and Materials to Check",
+        "keyword": "puppy chew toys"
+      },
+      {
+        "id": "cmvjquz2t0066lvhvquux1aui",
+        "title": "Dog Boots for Snow: Fit, Closures and Care",
+        "keyword": "dog boots for snow"
+      },
+      {
+        "id": "cmvjquz3a006ilvhvxt4nqcrf",
+        "title": "Best Covered Cat Beds",
+        "keyword": "covered cat beds"
+      },
+      {
+        "id": "cmvjquz5z0089lvhv7q51j09t",
+        "title": "Toys for Indoor Cats: Play Formats for Small Spaces",
+        "keyword": "toys for indoor cats"
+      },
+      {
+        "id": "cmvjquz77008xlvhvahxt5zkz",
+        "title": "Best Covered Cat Litter Boxes",
+        "keyword": "covered cat litter boxes"
+      },
+      {
+        "id": "cmvjquz9r00aflvhvfgfnynyq",
+        "title": "Brushes for Long-Haired Cats: Coat-Friendly Options Compared",
+        "keyword": "brushes for long-haired cats"
+      }
+    ],
+    "fields": [
+      "id",
+      "keyword",
+      "title"
+    ]
+  },
+  {
+    "log_line": 3206,
+    "timestamp": "2026-10-22T16:26:19.011Z",
+    "rows": [
+      {
+        "id": "cmvjquz7r0099lvhvevjowa65",
+        "slug": "automatic-vs-traditional-cat-litter-boxes",
+        "title": "Automatic vs Traditional Cat Litter Boxes: Maintenance Compared",
+        "type": "COMPARISON",
+        "keyword": "automatic vs traditional cat litter boxes"
+      },
+      {
+        "id": "cmvjquz7y009clvhviqm1igtu",
+        "slug": "check-cat-litter-box-compatibility",
+        "title": "How to Check Litter Compatibility Before Changing Boxes",
+        "type": "HOW_TO",
+        "keyword": "how to check litter compatibility before changing boxes"
+      },
+      {
+        "id": "cmvjquzai00awlvhvfk33qt9l",
+        "slug": "litter-robot-4",
+        "title": "Whisker Litter-Robot 4 Review",
+        "type": "REVIEW",
+        "keyword": "whisker litter-robot 4 review"
+      },
+      {
+        "id": "cmvjquzan00b0lvhvtkvwcckh",
+        "slug": "petsafe-scoopfree-smartspin",
+        "title": "PetSafe ScoopFree SmartSpin Review",
+        "type": "REVIEW",
+        "keyword": "petsafe scoopfree smartspin review"
+      },
+      {
+        "id": "cmvjquzay00b8lvhvxvb3q60b",
+        "slug": "so-phresh-jumbo-enclosed-box",
+        "title": "So Phresh Jumbo Enclosed Cat Litter Box Review",
+        "type": "REVIEW",
+        "keyword": "so phresh jumbo enclosed cat litter box review"
+      },
+      {
+        "id": "cmvjquzbg00bllvhv1xoejwuq",
+        "slug": "litter-robot-4-vs-petsafe-smartspin",
+        "title": "Litter-Robot 4 vs PetSafe SmartSpin: Compatibility and Maintenance",
+        "type": "COMPARISON",
+        "keyword": "litter robot 4 vs petsafe smartspin"
+      },
+      {
+        "id": "cmvjquzbl00bqlvhvhx2dj45e",
+        "slug": "litter-robot-4-alternatives",
+        "title": "Litter-Robot 4 Alternatives: Designs Worth Researching",
+        "type": "ALTERNATIVES",
+        "keyword": "litter robot 4 alternatives"
+      },
+      {
+        "id": "cmvjq5qtr005ylv69k0jz1ful",
+        "slug": "cat-litter-boxes",
+        "title": "Best Cat Litter Boxes",
+        "type": "BEST_GUIDE",
+        "keyword": "cat litter boxes"
+      },
+      {
+        "id": "cmvjq5qtt0060lv69ofx7agnf",
+        "slug": "cat-litter-boxes-for-large-cats",
+        "title": "Best Cat Litter Boxes for large cats",
+        "type": "BEST_GUIDE",
+        "keyword": "cat litter boxes for large cats"
+      },
+      {
+        "id": "cmvjq5qtv0062lv69wpwzan0a",
+        "slug": "open-vs-covered-cat-litter-boxes",
+        "title": "Open vs Covered Cat Litter Boxes",
+        "type": "COMPARISON",
+        "keyword": "open vs covered cat litter boxes"
+      },
+      {
+        "id": "cmvjq5qtw0064lv69e33vrt00",
+        "slug": "how-to-choose-a-cat-litter-box-size",
+        "title": "How to Choose a Cat Litter Box Size",
+        "type": "HOW_TO",
+        "keyword": "how to choose a cat litter box size"
+      },
+      {
+        "id": "cmvjq5qty0066lv69506qvf7y",
+        "slug": "how-to-clean-a-cat-litter-box",
+        "title": "How to Clean a Cat Litter Box",
+        "type": "HOW_TO",
+        "keyword": "how to clean a cat litter box"
+      }
+    ],
+    "fields": [
+      "id",
+      "keyword",
+      "slug",
+      "title",
+      "type"
+    ]
+  }
+]

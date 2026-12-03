@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "rows": 50,
+  "columns": 23,
+  "all_fields_match_assessments": true,
+  "null_scores_preserved": true
+}

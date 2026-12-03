@@ -1,0 +1,137 @@
+{
+  "methodVersion": "url-governance-1.0.0",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string"
+      },
+      "page_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "page_type": {
+        "type": "string"
+      },
+      "state_type": {
+        "type": "string"
+      },
+      "index_intent": {
+        "type": "string",
+        "enum": [
+          "INDEX",
+          "NOINDEX",
+          "MERGE",
+          "REDIRECT",
+          "UTILITY_ONLY",
+          "PRIVATE",
+          "DO_NOT_CREATE"
+        ]
+      },
+      "canonical_target": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "redirect_target": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "robots_meta": {
+        "type": "string",
+        "enum": [
+          "index,follow",
+          "noindex,follow",
+          "noindex,nofollow"
+        ]
+      },
+      "crawl_policy": {
+        "type": "string",
+        "enum": [
+          "ALLOW",
+          "DISALLOW",
+          "AUTH_REQUIRED",
+          "NOT_APPLICABLE"
+        ]
+      },
+      "sitemap_included": {
+        "type": "boolean"
+      },
+      "reason": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "review_status": {
+        "type": "string"
+      },
+      "method_version": {
+        "type": "string"
+      },
+      "http_status": {
+        "type": "number"
+      },
+      "facet_classification": {
+        "anyOf": [
+          {
+            "type": "string",
+            "enum": [
+              "SEO_LANDING",
+              "USER_FILTER_ONLY",
+              "DUPLICATE_STATE",
+              "SORT_STATE",
+              "EMPTY_STATE",
+              "INVALID_STATE"
+            ]
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "url",
+      "page_id",
+      "page_type",
+      "state_type",
+      "index_intent",
+      "canonical_target",
+      "redirect_target",
+      "robots_meta",
+      "crawl_policy",
+      "sitemap_included",
+      "reason",
+      "review_status",
+      "method_version",
+      "http_status",
+      "facet_classification"
+    ],
+    "additionalProperties": false
+  },
+  "parameterRegistry": {
+    "q": "Internal search query; never an SEO landing",
+    "page": "Actual archive/search pagination only; bounded positive integer",
+    "species": "Implemented archive filter dogs/cats only",
+    "sort": "Alternative order, no new intent",
+    "brand": "No active public product filtering on editorial topic hubs",
+    "size": "No active public product filtering on editorial topic hubs",
+    "feature": "No active public product filtering on editorial topic hubs",
+    "price": "Legacy store key removed on dog/cat hubs; no price-band SEO dictionary",
+    "min": "Optional numeric input; blank undefined; legacy hub key reset",
+    "max": "Optional numeric input; blank undefined; legacy hub key reset",
+    "minPrice": "Legacy hub key reset",
+    "maxPrice": "Legacy hub key reset",
+    "lifeStage": "Unapproved public facet",
+    "useCase": "Unapproved public facet",
+    "filter": "Unapproved public facet",
+    "tracking": "Kept for analytics; excluded from canonical identity; outbound /go bypasses governance"
+  }
+}

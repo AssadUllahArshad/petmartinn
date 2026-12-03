@@ -1,0 +1,586 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "PASS",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 30,
+      "unknown_fields": 8,
+      "conflicts": 0,
+      "last_verified": "2026-10-30T19:38:27.045Z",
+      "decision_critical_fields_missing": [
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "MEDIUM",
+      "compared_with": [
+        "pilot-20261030-06"
+      ],
+      "duplicate_modules": [
+        "Quick Verdict",
+        "Verified Product Snapshot",
+        "Primary Specialty",
+        "Best For",
+        "Not Ideal For",
+        "Pros",
+        "Cons",
+        "Detailed Review Dimensions",
+        "Use-Case Fit",
+        "Key Differences",
+        "Comparison Opportunity",
+        "Who Should Buy",
+        "Who Should Skip",
+        "Alternatives",
+        "FAQ",
+        "Final Verdict Guidance",
+        "Sources",
+        "Factual Warnings"
+      ],
+      "required_data_specific_modules": [
+        "front-range-variant-fit-tradeoffs"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": true,
+      "affiliate_link_required_for_cta": true,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "PASS",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 31,
+      "unknown_fields": 7,
+      "conflicts": 0,
+      "last_verified": "2026-10-30T19:38:27.059Z",
+      "decision_critical_fields_missing": [
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "MEDIUM",
+      "compared_with": [
+        "pilot-20261030-05"
+      ],
+      "duplicate_modules": [
+        "Quick Verdict",
+        "Verified Product Snapshot",
+        "Primary Specialty",
+        "Best For",
+        "Not Ideal For",
+        "Pros",
+        "Cons",
+        "Detailed Review Dimensions",
+        "Use-Case Fit",
+        "Key Differences",
+        "Comparison Opportunity",
+        "Who Should Buy",
+        "Who Should Skip",
+        "Alternatives",
+        "FAQ",
+        "Final Verdict Guidance",
+        "Sources",
+        "Factual Warnings"
+      ],
+      "required_data_specific_modules": [
+        "web-master-handle-variant-fit"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": true,
+      "affiliate_link_required_for_cta": true,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "PASS",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 61,
+      "unknown_fields": 12,
+      "conflicts": 0,
+      "last_verified": "2026-10-30T19:38:27.059Z",
+      "decision_critical_fields_missing": [
+        "who_should_choose_each_reviewed",
+        "comparison_limitations_reviewed",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "MEDIUM",
+      "compared_with": [],
+      "duplicate_modules": [],
+      "required_data_specific_modules": [
+        "current-variant-difference-grid"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": true,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "PASS",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 12,
+      "unknown_fields": 6,
+      "conflicts": 0,
+      "last_verified": "2026-10-30T00:00:00.000Z",
+      "decision_critical_fields_missing": [
+        "manufacturer_measurement_instructions_reviewed",
+        "measurement_landmarks_verified",
+        "between_size_guidance_scoped",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "MEDIUM",
+      "compared_with": [
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "duplicate_modules": [
+        "Direct Answer",
+        "Concept Definition",
+        "Decision Steps",
+        "Verified Criteria",
+        "Mistakes to Avoid",
+        "When Product Choice Changes",
+        "Related Product Categories",
+        "Relevant Reviews/Comparisons",
+        "FAQ",
+        "Sources",
+        "Warnings"
+      ],
+      "required_data_specific_modules": [
+        "measurement-to-variant-checklist"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": false,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "PASS",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 10,
+      "unknown_fields": 8,
+      "conflicts": 0,
+      "last_verified": "2026-10-30T00:00:00.000Z",
+      "decision_critical_fields_missing": [
+        "care_instruction_scope_reviewed",
+        "hardware_inspection_guidance_sourced",
+        "drying_guidance_sourced",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "MEDIUM",
+      "compared_with": [
+        "pilot-20261030-08",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "duplicate_modules": [
+        "Direct Answer",
+        "Concept Definition",
+        "Decision Steps",
+        "Verified Criteria",
+        "Mistakes to Avoid",
+        "When Product Choice Changes",
+        "Related Product Categories",
+        "Relevant Reviews/Comparisons",
+        "FAQ",
+        "Sources",
+        "Warnings"
+      ],
+      "required_data_specific_modules": [
+        "care-by-material-instruction-matrix"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": false,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "PASS",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 10,
+      "unknown_fields": 8,
+      "conflicts": 0,
+      "last_verified": "2026-10-30T00:00:00.000Z",
+      "decision_critical_fields_missing": [
+        "attachment_definitions_sourced",
+        "mechanics_limits_reviewed",
+        "walking_use_scope_reviewed",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "MEDIUM",
+      "compared_with": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "duplicate_modules": [
+        "Direct Answer",
+        "Concept Definition",
+        "Decision Steps",
+        "Verified Criteria",
+        "Mistakes to Avoid",
+        "When Product Choice Changes",
+        "Related Product Categories",
+        "Relevant Reviews/Comparisons",
+        "FAQ",
+        "Sources",
+        "Warnings"
+      ],
+      "required_data_specific_modules": [
+        "coexisting-attachment-design-map"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": false,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "HOLD",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 0,
+      "unknown_fields": 8,
+      "conflicts": 0,
+      "last_verified": null,
+      "decision_critical_fields_missing": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "HIGH",
+      "compared_with": [],
+      "duplicate_modules": [],
+      "required_data_specific_modules": [
+        "measured-small-body-fit-eligibility"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": true,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "HOLD",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 0,
+      "unknown_fields": 5,
+      "conflicts": 0,
+      "last_verified": null,
+      "decision_critical_fields_missing": [
+        "leash_use_context_reviewed",
+        "length_options_sourced",
+        "hardware_compatibility_sourced",
+        "handling_limits_sourced",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "HIGH",
+      "compared_with": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "duplicate_modules": [
+        "Direct Answer",
+        "Concept Definition",
+        "Decision Steps",
+        "Verified Criteria",
+        "Mistakes to Avoid",
+        "When Product Choice Changes",
+        "Related Product Categories",
+        "Relevant Reviews/Comparisons",
+        "FAQ",
+        "Sources",
+        "Warnings"
+      ],
+      "required_data_specific_modules": [
+        "leash-length-hardware-use-checklist"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": false,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "HOLD",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 0,
+      "unknown_fields": 5,
+      "conflicts": 0,
+      "last_verified": null,
+      "decision_critical_fields_missing": [
+        "paw_measurement_protocol_sourced",
+        "paw_width_length_landmarks_sourced",
+        "brand_chart_scope_reviewed",
+        "between_size_rules_reviewed",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "HIGH",
+      "compared_with": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "duplicate_modules": [
+        "Direct Answer",
+        "Concept Definition",
+        "Decision Steps",
+        "Verified Criteria",
+        "Mistakes to Avoid",
+        "When Product Choice Changes",
+        "Related Product Categories",
+        "Relevant Reviews/Comparisons",
+        "FAQ",
+        "Sources",
+        "Warnings"
+      ],
+      "required_data_specific_modules": [
+        "loaded-paw-measurement-protocol"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": false,
+      "medical_review_required": false
+    }
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "status": "BRIEF_BLOCKED",
+    "qa": {
+      "candidate_status_pass": "HOLD",
+      "intent_pass": "PASS",
+      "data_pass": "HOLD",
+      "source_pass": "HOLD",
+      "claim_provenance_pass": "PASS",
+      "unknown_handling_pass": "PASS",
+      "unique_value_pass": "HOLD",
+      "duplicate_risk_pass": "HOLD",
+      "internal_graph_pass": "PASS"
+    },
+    "evidence": {
+      "verified_fields": 0,
+      "unknown_fields": 5,
+      "conflicts": 0,
+      "last_verified": null,
+      "decision_critical_fields_missing": [
+        "sock_fit_instructions_sourced",
+        "retention_methods_sourced",
+        "supervision_limits_sourced",
+        "removal_warning_scope_reviewed",
+        "original_library_reconciliation"
+      ]
+    },
+    "boilerplate": {
+      "risk": "HIGH",
+      "compared_with": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46"
+      ],
+      "duplicate_modules": [
+        "Direct Answer",
+        "Concept Definition",
+        "Decision Steps",
+        "Verified Criteria",
+        "Mistakes to Avoid",
+        "When Product Choice Changes",
+        "Related Product Categories",
+        "Relevant Reviews/Comparisons",
+        "FAQ",
+        "Sources",
+        "Warnings"
+      ],
+      "required_data_specific_modules": [
+        "sock-fit-retention-troubleshooting"
+      ],
+      "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+    },
+    "handoff": {
+      "content_generation_allowed": false,
+      "editorial_review_required": true,
+      "image_required": false,
+      "affiliate_link_required_for_cta": false,
+      "medical_review_required": false
+    }
+  }
+]

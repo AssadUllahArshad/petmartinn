@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-10-31T22:53:19.000Z",
+  "result_hash": "511edbca380ff1575ce104dfa475ef7a9ae5ec2aa5f66693939163979ff58a42",
+  "history_file": "docs/data-governance/2026-11-01/step-8/history/2026-10-31T22-53-19.000Z-verified-brief-1.1.0.json",
+  "brief_directory": "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0",
+  "schema_version": "brief-v1",
+  "generator_version": "verified-brief-1.1.0",
+  "generator_source_hashes": [
+    {
+      "file": "lib/page-briefs/contracts.ts",
+      "sha256": "84eedf75db6d069f43a4d64526eba10a7623701b98ae9f530e8dab6d6f6054e9"
+    },
+    {
+      "file": "lib/page-briefs/engine.ts",
+      "sha256": "e62fbbe1288ad31e46bc6dcb810b21659b7eadad66b034b6ff9f685c9a1b3c2e"
+    },
+    {
+      "file": "lib/page-briefs/service.ts",
+      "sha256": "19069f5ea2d0d285d897f79a1181a7b34f82969e801bb84db8c4e113f3b363c2"
+    },
+    {
+      "file": "scripts/prepare-page-briefs.ts",
+      "sha256": "4c459e7d8fe763a34e66e079a59ed44c0c62cd6befba5062d9844e839316bc2b"
+    }
+  ],
+  "storage": "Private immutable research artifacts, no CMS/DB brief records or public consumers",
+  "database_writes": 0
+}

@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-10-31T23:46:38.107Z",
+  "scope": "Existing isolated localhost:55433 database and local file:// fixtures; original production database unavailable",
+  "commands": [
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "status": "PASS",
+      "log_sha256": "c95ec909801a8abeb622830c3fc1428f64ccdcf09c0ece19479f9099460af760",
+      "passed": 155
+    },
+    {
+      "command": "npm run test:db",
+      "status": "PASS",
+      "log_sha256": "fce95e3cb3a914d16fa6ecfc509d530dd07c476e07a29af273c6b059ee29deb6",
+      "passed": 32
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "log_sha256": "ee3c7710809ff49fae7c33511e8cc9e8568f75f35c89ba73b19cbc1b652bb1e9"
+    },
+    {
+      "command": "node --import tsx scripts/check-private-previews.ts",
+      "status": "PASS",
+      "log_sha256": "b534c38df6282a4ffe8aa757f74053554ed49c92fbe3e09139f3ee892cb7a717"
+    }
+  ],
+  "browser_version": "148.0.7778.96",
+  "browser_executable_basis": "Already installed Chromium; no dependency/browser download",
+  "browser_checks": 40,
+  "p0_screenshots": 6,
+  "actual_demo_records_rejected": 8,
+  "synthetic_cta_go_flow": "PASS: exact stored destination bytes and one click, no conversion/earnings claim; disposable fixture removed",
+  "public_consumers": [],
+  "public_routes": 0,
+  "preservation": "PASS",
+  "publication": false,
+  "deployment": false,
+  "step10_started": false
+}

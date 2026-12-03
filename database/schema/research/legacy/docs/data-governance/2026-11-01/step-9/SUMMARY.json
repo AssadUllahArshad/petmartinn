@@ -1,0 +1,41 @@
+{
+  "privateCandidatesRendered": 10,
+  "p0DeepPreviews": 6,
+  "statuses": {
+    "PREVIEW_PARTIAL": 6,
+    "PREVIEW_BLOCKED": 4
+  },
+  "families": {
+    "PRODUCT_REVIEW": 2,
+    "COMPARISON": 1,
+    "GUIDE": 6,
+    "BEST_FOR": 1
+  },
+  "modulesRendered": 44,
+  "modulesOmitted": 91,
+  "modulesBlocked": 29,
+  "unknownStatesRendered": 34,
+  "blockedClaimsPrevented": 110,
+  "productImagesRendered": 0,
+  "unsafeImagesPrevented": 4,
+  "affiliateCTAsRendered": 0,
+  "inactiveCTAsPrevented": 4,
+  "internalLinksRenderedPrivately": 0,
+  "invalidUnpublishedLinksPrevented": 25,
+  "uniqueValuePasses": 6,
+  "uniqueValueFails": 4,
+  "highRepetitionRisk": 9,
+  "schemaEligible": {
+    "BreadcrumbList": 0,
+    "Product": 0,
+    "Review": 0,
+    "FAQPage": 0
+  },
+  "schemaBlockedInsufficientVisibleSupport": 25,
+  "publiclyPublishableCandidates": 0,
+  "remainingBlockerCategoriesForStep10": 5,
+  "publicRoutesCreated": 0,
+  "newArticleBodies": 0,
+  "liveLinksInserted": 0,
+  "databaseWrites": 0
+}

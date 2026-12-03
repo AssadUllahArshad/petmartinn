@@ -1,0 +1,307 @@
+{
+  "date": "2026-10-30",
+  "mode": "READ ONLY",
+  "table_count": 37,
+  "all_tables_unchanged": true,
+  "database_mutations": 0,
+  "before": {
+    "AdminUser": {
+      "count": 1,
+      "sha256": "f004e1cd535655fbcc847fbe92b949fb0fb65e5cf221a887e6129413b248262d"
+    },
+    "AffiliateClick": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AmazonExclusion": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AmazonImportRule": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AmazonLog": {
+      "count": 30,
+      "sha256": "6efbea8187a2c21ffbb8c0d80dce030ed23a76b6cf54ee64aa09f99ccc50eea4"
+    },
+    "AmazonSearchBatch": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AuditLog": {
+      "count": 789,
+      "sha256": "b4210855da8bbb4fced3b752acb32ffb62b2a2253154759621d1e180c27cb5ab"
+    },
+    "Author": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Brand": {
+      "count": 4,
+      "sha256": "dd006480666fe2f740b8948538fb3bb8b2cad3f5d57b7e756a145d8baf7bfd97"
+    },
+    "Category": {
+      "count": 15,
+      "sha256": "927170f57d9d6697a2548b67ce2aab82cc8267abd3e1e59efc9c9460bceca213"
+    },
+    "ClusterCategory": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ClusterProduct": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Content": {
+      "count": 14,
+      "sha256": "39f658e3712c7d1c1cb18655b418097ce4e3414a27db4b718f86e94d09e66f81"
+    },
+    "ContentAudit": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ContentCategory": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ContentCluster": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ContentProduct": {
+      "count": 1,
+      "sha256": "389feff602528d91546d9b218743912ce8f6b8e85ae5fb1b87277a266f0fdbe3"
+    },
+    "EditorialRecord": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "EvidenceSource": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "FAQItem": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Media": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "NavigationItem": {
+      "count": 50,
+      "sha256": "2b46d53f62e21e9e75adb18b687b60d944272927f3730313d0ef84f558588937"
+    },
+    "PageManifest": {
+      "count": 50,
+      "sha256": "b283b537beaefb89b91663b33224893125a33c15124cd3e0791900dfe0df8fe4"
+    },
+    "PageMetric": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Product": {
+      "count": 8,
+      "sha256": "43cdc13aabbce498a71528181cb1d0de1a9af4f939909d6113d1ef0d765630d7"
+    },
+    "ProductCategory": {
+      "count": 8,
+      "sha256": "037b25e8abd7da05cffdb29110f0871787f489fb686cc654f3f3f71f3ea50755"
+    },
+    "ProductEvidenceRelation": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductImage": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductRelation": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductSpec": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductUseCaseScore": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "RateLimit": {
+      "count": 1,
+      "sha256": "7faec76104e37f7d8e267af587ec58cce74eaea84ad36a57fe89f27057a79988"
+    },
+    "RelatedContent": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "SiteSetting": {
+      "count": 1,
+      "sha256": "05e480f4053f71b4297a04bca44112d5690ef800ec63c2e81bd876c0ba2cf846"
+    },
+    "SourceReference": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "UseCase": {
+      "count": 15,
+      "sha256": "bc4692bf41cd51661f7d70aa7d5dade85eca5c153391280930617f1d7b642da6"
+    },
+    "_prisma_migrations": {
+      "count": 8,
+      "sha256": "db1d7ae1303192560176ef18f3506b439f4b72c763ed5d19017892d2ada6ce72"
+    }
+  },
+  "after": {
+    "AdminUser": {
+      "count": 1,
+      "sha256": "f004e1cd535655fbcc847fbe92b949fb0fb65e5cf221a887e6129413b248262d"
+    },
+    "AffiliateClick": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AmazonExclusion": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AmazonImportRule": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AmazonLog": {
+      "count": 30,
+      "sha256": "6efbea8187a2c21ffbb8c0d80dce030ed23a76b6cf54ee64aa09f99ccc50eea4"
+    },
+    "AmazonSearchBatch": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "AuditLog": {
+      "count": 789,
+      "sha256": "b4210855da8bbb4fced3b752acb32ffb62b2a2253154759621d1e180c27cb5ab"
+    },
+    "Author": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Brand": {
+      "count": 4,
+      "sha256": "dd006480666fe2f740b8948538fb3bb8b2cad3f5d57b7e756a145d8baf7bfd97"
+    },
+    "Category": {
+      "count": 15,
+      "sha256": "927170f57d9d6697a2548b67ce2aab82cc8267abd3e1e59efc9c9460bceca213"
+    },
+    "ClusterCategory": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ClusterProduct": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Content": {
+      "count": 14,
+      "sha256": "39f658e3712c7d1c1cb18655b418097ce4e3414a27db4b718f86e94d09e66f81"
+    },
+    "ContentAudit": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ContentCategory": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ContentCluster": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ContentProduct": {
+      "count": 1,
+      "sha256": "389feff602528d91546d9b218743912ce8f6b8e85ae5fb1b87277a266f0fdbe3"
+    },
+    "EditorialRecord": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "EvidenceSource": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "FAQItem": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Media": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "NavigationItem": {
+      "count": 50,
+      "sha256": "2b46d53f62e21e9e75adb18b687b60d944272927f3730313d0ef84f558588937"
+    },
+    "PageManifest": {
+      "count": 50,
+      "sha256": "b283b537beaefb89b91663b33224893125a33c15124cd3e0791900dfe0df8fe4"
+    },
+    "PageMetric": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Product": {
+      "count": 8,
+      "sha256": "43cdc13aabbce498a71528181cb1d0de1a9af4f939909d6113d1ef0d765630d7"
+    },
+    "ProductCategory": {
+      "count": 8,
+      "sha256": "037b25e8abd7da05cffdb29110f0871787f489fb686cc654f3f3f71f3ea50755"
+    },
+    "ProductEvidenceRelation": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductImage": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductRelation": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductSpec": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ProductUseCaseScore": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "RateLimit": {
+      "count": 1,
+      "sha256": "7faec76104e37f7d8e267af587ec58cce74eaea84ad36a57fe89f27057a79988"
+    },
+    "RelatedContent": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "SiteSetting": {
+      "count": 1,
+      "sha256": "05e480f4053f71b4297a04bca44112d5690ef800ec63c2e81bd876c0ba2cf846"
+    },
+    "SourceReference": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "UseCase": {
+      "count": 15,
+      "sha256": "bc4692bf41cd51661f7d70aa7d5dade85eca5c153391280930617f1d7b642da6"
+    },
+    "_prisma_migrations": {
+      "count": 8,
+      "sha256": "db1d7ae1303192560176ef18f3506b439f4b72c763ed5d19017892d2ada6ce72"
+    }
+  }
+}

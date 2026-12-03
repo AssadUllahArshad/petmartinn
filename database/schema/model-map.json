@@ -1,0 +1,3684 @@
+{
+  "AdminUser": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "email",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "passwordHash",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "role",
+        "type": "Role",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(EDITOR)"
+      },
+      {
+        "name": "active",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(true)"
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": [
+      {
+        "field": "audits",
+        "model": "AuditLog",
+        "many": true
+      }
+    ]
+  },
+  "Author": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "bio",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "image",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "jobTitle",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "credentials",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "expertise",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "socialLinks",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "type",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"Editorial\")"
+      }
+    ],
+    "relations": [
+      {
+        "field": "articles",
+        "model": "Content",
+        "many": true
+      },
+      {
+        "field": "reviewed",
+        "model": "Content",
+        "many": true
+      }
+    ]
+  },
+  "Product": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "research",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "sku",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": "@unique"
+      },
+      {
+        "name": "brandId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "valueNotes",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "specifications",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "priceTier",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "popularitySignal",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "commercialIntent",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "keywordDemand",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "productPriority",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "editorialSummary",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "ourTake",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "keywords",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "ratingVerified",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "shortDescription",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "description",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "features",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "pros",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "cons",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "bestFor",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "notIdealFor",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "mainImage",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"/images/product-harness.svg\")"
+      },
+      {
+        "name": "imageAlt",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "price",
+        "type": "Decimal",
+        "array": false,
+        "nullable": true,
+        "attributes": "@db.Decimal(10, 2)"
+      },
+      {
+        "name": "oldPrice",
+        "type": "Decimal",
+        "array": false,
+        "nullable": true,
+        "attributes": "@db.Decimal(10, 2)"
+      },
+      {
+        "name": "currency",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"USD\")"
+      },
+      {
+        "name": "rating",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "reviewCount",
+        "type": "Int",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "badge",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "featured",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "status",
+        "type": "Status",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(DRAFT)"
+      },
+      {
+        "name": "source",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"MANUAL\")"
+      },
+      {
+        "name": "amazonTitleManaged",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "amazonAsin",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": "@unique"
+      },
+      {
+        "name": "amazonMarketplace",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonProductUrl",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonAffiliateUrl",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonCategory",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonCommissionRate",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "estimatedCommissionPerSale",
+        "type": "Decimal",
+        "array": false,
+        "nullable": true,
+        "attributes": "@db.Decimal(12, 4)"
+      },
+      {
+        "name": "amazonCommissionSource",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonLastSyncAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonExpiresAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonSyncStatus",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonAvailability",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonBrandName",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonOpportunityScore",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "amazonManagedFields",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"[\\\"price\\\",\\\"availability\\\",\\\"images\\\",\\\"brand\\\"]\")"
+      },
+      {
+        "name": "affiliateClicks",
+        "type": "Int",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "outboundCtr",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "observedConversionRate",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "observedEarnings",
+        "type": "Decimal",
+        "array": false,
+        "nullable": true,
+        "attributes": "@db.Decimal(14, 4)"
+      },
+      {
+        "name": "earningsPerClick",
+        "type": "Decimal",
+        "array": false,
+        "nullable": true,
+        "attributes": "@db.Decimal(14, 6)"
+      },
+      {
+        "name": "performanceSource",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "performanceMeasuredAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "performanceWindowStart",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "performanceWindowEnd",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "merchant",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"Amazon\")"
+      },
+      {
+        "name": "affiliateUrl",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "buttonText",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"Shop Now\")"
+      },
+      {
+        "name": "openNewTab",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(true)"
+      },
+      {
+        "name": "trackClicks",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(true)"
+      },
+      {
+        "name": "affiliateDisclosure",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "isDemo",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "publishedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      },
+      {
+        "name": "seo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "aeo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      }
+    ],
+    "relations": [
+      {
+        "field": "verifiedSpecs",
+        "model": "ProductSpec",
+        "many": true
+      },
+      {
+        "field": "decisionEvaluations",
+        "model": "UseCaseEvaluation",
+        "many": true
+      },
+      {
+        "field": "useCaseScores",
+        "model": "ProductUseCaseScore",
+        "many": true
+      },
+      {
+        "field": "evidenceRelationsFrom",
+        "model": "ProductEvidenceRelation",
+        "many": true
+      },
+      {
+        "field": "evidenceRelationsTo",
+        "model": "ProductEvidenceRelation",
+        "many": true
+      },
+      {
+        "field": "brand",
+        "model": "Brand",
+        "many": false,
+        "foreign": "brandId",
+        "owner": "id"
+      },
+      {
+        "field": "clusters",
+        "model": "ClusterProduct",
+        "many": true
+      },
+      {
+        "field": "images",
+        "model": "ProductImage",
+        "many": true
+      },
+      {
+        "field": "categories",
+        "model": "ProductCategory",
+        "many": true
+      },
+      {
+        "field": "clicks",
+        "model": "AffiliateClick",
+        "many": true
+      },
+      {
+        "field": "recommendations",
+        "model": "ContentProduct",
+        "many": true
+      },
+      {
+        "field": "relatedFrom",
+        "model": "ProductRelation",
+        "many": true
+      },
+      {
+        "field": "relatedTo",
+        "model": "ProductRelation",
+        "many": true
+      }
+    ]
+  },
+  "ProductImage": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "url",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "alt",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "order",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(0)"
+      }
+    ],
+    "relations": [
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      }
+    ]
+  },
+  "ProductRelation": {
+    "primary_key": [
+      "fromId",
+      "toId"
+    ],
+    "fields": [
+      {
+        "name": "fromId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "toId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "from",
+        "model": "Product",
+        "many": false,
+        "foreign": "fromId",
+        "owner": "id"
+      },
+      {
+        "field": "to",
+        "model": "Product",
+        "many": false,
+        "foreign": "toId",
+        "owner": "id"
+      }
+    ]
+  },
+  "Category": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "path",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "parentId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "image",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"/images/product-harness.svg\")"
+      },
+      {
+        "name": "icon",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"paw\")"
+      },
+      {
+        "name": "intro",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "body",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "featured",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "status",
+        "type": "Status",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(DRAFT)"
+      },
+      {
+        "name": "order",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(0)"
+      },
+      {
+        "name": "seo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "aeo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": [
+      {
+        "field": "parent",
+        "model": "Category",
+        "many": false,
+        "foreign": "parentId",
+        "owner": "id"
+      },
+      {
+        "field": "children",
+        "model": "Category",
+        "many": true
+      },
+      {
+        "field": "products",
+        "model": "ProductCategory",
+        "many": true
+      },
+      {
+        "field": "content",
+        "model": "ContentCategory",
+        "many": true
+      },
+      {
+        "field": "clusters",
+        "model": "ClusterCategory",
+        "many": true
+      }
+    ]
+  },
+  "ProductCategory": {
+    "primary_key": [
+      "productId",
+      "categoryId"
+    ],
+    "fields": [
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "categoryId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "primary",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      }
+    ],
+    "relations": [
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      },
+      {
+        "field": "category",
+        "model": "Category",
+        "many": false,
+        "foreign": "categoryId",
+        "owner": "id"
+      }
+    ]
+  },
+  "Brand": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "logo",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "description",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "body",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "featured",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "status",
+        "type": "Status",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(DRAFT)"
+      },
+      {
+        "name": "seo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "aeo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": [
+      {
+        "field": "products",
+        "model": "Product",
+        "many": true
+      }
+    ]
+  },
+  "Content": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "production",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "clusterId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "reviewMethod",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"Editorial Research\")"
+      },
+      {
+        "name": "type",
+        "type": "ContentType",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "species",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"dogs\")"
+      },
+      {
+        "name": "excerpt",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "image",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "imageAlt",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "blocks",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"[]\")"
+      },
+      {
+        "name": "specialized",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "seo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "aeo",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "tags",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "authorId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "reviewerId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "reviewedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "emergencyWarning",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "disclaimer",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "status",
+        "type": "Status",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(DRAFT)"
+      },
+      {
+        "name": "publishedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": [
+      {
+        "field": "manifest",
+        "model": "PageManifest",
+        "many": false
+      },
+      {
+        "field": "cluster",
+        "model": "ContentCluster",
+        "many": false,
+        "foreign": "clusterId",
+        "owner": "id"
+      },
+      {
+        "field": "pillarFor",
+        "model": "ContentCluster",
+        "many": true
+      },
+      {
+        "field": "author",
+        "model": "Author",
+        "many": false,
+        "foreign": "authorId",
+        "owner": "id"
+      },
+      {
+        "field": "reviewer",
+        "model": "Author",
+        "many": false,
+        "foreign": "reviewerId",
+        "owner": "id"
+      },
+      {
+        "field": "sources",
+        "model": "SourceReference",
+        "many": true
+      },
+      {
+        "field": "faqs",
+        "model": "FAQItem",
+        "many": true
+      },
+      {
+        "field": "products",
+        "model": "ContentProduct",
+        "many": true
+      },
+      {
+        "field": "categories",
+        "model": "ContentCategory",
+        "many": true
+      },
+      {
+        "field": "relatedFrom",
+        "model": "RelatedContent",
+        "many": true
+      },
+      {
+        "field": "relatedTo",
+        "model": "RelatedContent",
+        "many": true
+      },
+      {
+        "field": "affiliateClicks",
+        "model": "AffiliateClick",
+        "many": true
+      }
+    ]
+  },
+  "ContentProduct": {
+    "primary_key": [
+      "contentId",
+      "productId"
+    ],
+    "fields": [
+      {
+        "name": "contentId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "label",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "reason",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "order",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(0)"
+      }
+    ],
+    "relations": [
+      {
+        "field": "content",
+        "model": "Content",
+        "many": false,
+        "foreign": "contentId",
+        "owner": "id"
+      },
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      }
+    ]
+  },
+  "ContentCategory": {
+    "primary_key": [
+      "contentId",
+      "categoryId"
+    ],
+    "fields": [
+      {
+        "name": "contentId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "categoryId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "content",
+        "model": "Content",
+        "many": false,
+        "foreign": "contentId",
+        "owner": "id"
+      },
+      {
+        "field": "category",
+        "model": "Category",
+        "many": false,
+        "foreign": "categoryId",
+        "owner": "id"
+      }
+    ]
+  },
+  "RelatedContent": {
+    "primary_key": [
+      "fromId",
+      "toId"
+    ],
+    "fields": [
+      {
+        "name": "fromId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "toId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "from",
+        "model": "Content",
+        "many": false,
+        "foreign": "fromId",
+        "owner": "id"
+      },
+      {
+        "field": "to",
+        "model": "Content",
+        "many": false,
+        "foreign": "toId",
+        "owner": "id"
+      }
+    ]
+  },
+  "FAQItem": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "contentId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "question",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "answer",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "order",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(0)"
+      }
+    ],
+    "relations": [
+      {
+        "field": "content",
+        "model": "Content",
+        "many": false,
+        "foreign": "contentId",
+        "owner": "id"
+      }
+    ]
+  },
+  "SourceReference": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "contentId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "url",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "accessedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "content",
+        "model": "Content",
+        "many": false,
+        "foreign": "contentId",
+        "owner": "id"
+      }
+    ]
+  },
+  "AffiliateClick": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "productTitle",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "categoryNames",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "brandName",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "merchant",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "contentId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "contentTitle",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "ctaText",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "trackingLabel",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "ctaPlacement",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "sourcePage",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "referrer",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "campaign",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "utmSource",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "utmMedium",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "utmCampaign",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "device",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      },
+      {
+        "field": "content",
+        "model": "Content",
+        "many": false,
+        "foreign": "contentId",
+        "owner": "id"
+      }
+    ]
+  },
+  "Media": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "filename",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "url",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "storageKey",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "mimeType",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "alt",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "caption",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "width",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "height",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "bytes",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": []
+  },
+  "NavigationItem": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "label",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "href",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "location",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"header\")"
+      },
+      {
+        "name": "parentId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "order",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(0)"
+      },
+      {
+        "name": "visible",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(true)"
+      },
+      {
+        "name": "featured",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      }
+    ],
+    "relations": [
+      {
+        "field": "parent",
+        "model": "NavigationItem",
+        "many": false,
+        "foreign": "parentId",
+        "owner": "id"
+      },
+      {
+        "field": "children",
+        "model": "NavigationItem",
+        "many": true
+      }
+    ]
+  },
+  "SiteSetting": {
+    "primary_key": [
+      "key"
+    ],
+    "fields": [
+      {
+        "name": "key",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id"
+      },
+      {
+        "name": "value",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": []
+  },
+  "AuditLog": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "adminId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "action",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "entity",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "entityId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "detail",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "admin",
+        "model": "AdminUser",
+        "many": false,
+        "foreign": "adminId",
+        "owner": "id"
+      }
+    ]
+  },
+  "RateLimit": {
+    "primary_key": [
+      "key"
+    ],
+    "fields": [
+      {
+        "name": "key",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id"
+      },
+      {
+        "name": "count",
+        "type": "Int",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(1)"
+      },
+      {
+        "name": "expiresAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": []
+  },
+  "AmazonImportRule": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "categoryId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "marketplace",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "searchIndex",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"PetSupplies\")"
+      },
+      {
+        "name": "browseNodeId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "exactTerms",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "excludedTerms",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "fallbacks",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"[]\")"
+      },
+      {
+        "name": "commissionRate",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "commissionSource",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "commissionVerifiedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "commissionValidUntil",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "syncFields",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([\"price\", \"availability\", \"images\", \"brand\"])"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": []
+  },
+  "AmazonSearchBatch": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "adminId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "categoryId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "marketplace",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "mock",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "query",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "results",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      },
+      {
+        "name": "expiresAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": []
+  },
+  "AmazonExclusion": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "categoryId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "asin",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "marketplace",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": []
+  },
+  "AmazonLog": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "adminId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "kind",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "message",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "asin",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "categoryId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "marketplace",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": []
+  },
+  "ContentCluster": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "planning",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "primaryTopic",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "primaryKeyword",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "kind",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"TOPIC\")"
+      },
+      {
+        "name": "demandEvidence",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "qualification",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "targets",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "status",
+        "type": "Status",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(DRAFT)"
+      },
+      {
+        "name": "pillarId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": [
+      {
+        "field": "pillar",
+        "model": "Content",
+        "many": false,
+        "foreign": "pillarId",
+        "owner": "id"
+      },
+      {
+        "field": "articles",
+        "model": "Content",
+        "many": true
+      },
+      {
+        "field": "products",
+        "model": "ClusterProduct",
+        "many": true
+      },
+      {
+        "field": "categories",
+        "model": "ClusterCategory",
+        "many": true
+      }
+    ]
+  },
+  "ClusterProduct": {
+    "primary_key": [
+      "clusterId",
+      "productId"
+    ],
+    "fields": [
+      {
+        "name": "clusterId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "cluster",
+        "model": "ContentCluster",
+        "many": false,
+        "foreign": "clusterId",
+        "owner": "id"
+      },
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      }
+    ]
+  },
+  "ClusterCategory": {
+    "primary_key": [
+      "clusterId",
+      "categoryId"
+    ],
+    "fields": [
+      {
+        "name": "clusterId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "categoryId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "cluster",
+        "model": "ContentCluster",
+        "many": false,
+        "foreign": "clusterId",
+        "owner": "id"
+      },
+      {
+        "field": "category",
+        "model": "Category",
+        "many": false,
+        "foreign": "categoryId",
+        "owner": "id"
+      }
+    ]
+  },
+  "EditorialRecord": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "kind",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "data",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": []
+  },
+  "EvidenceSource": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "publisher",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "retrievedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "url",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "sourceType",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "verifiedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "notes",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "specs",
+        "model": "ProductSpec",
+        "many": true
+      }
+    ]
+  },
+  "ProductSpec": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "valueState",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "stateReason",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "resolvedBy",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "resolvedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "specKey",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "specValue",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "valueType",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "unit",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "sourceId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "verifiedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "confidence",
+        "type": "Float",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "isVolatile",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "validUntil",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "decisionCritical",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "conflictStatus",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"NONE\")"
+      },
+      {
+        "name": "conflictNotes",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "resolution",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"UNRESOLVED\")"
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      },
+      {
+        "field": "source",
+        "model": "EvidenceSource",
+        "many": false,
+        "foreign": "sourceId",
+        "owner": "id"
+      }
+    ]
+  },
+  "UseCase": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "decisionModel",
+        "type": "Json",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "name",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "requirements",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"[]\")"
+      },
+      {
+        "name": "exclusions",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"[]\")"
+      },
+      {
+        "name": "methodVersion",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "methods",
+        "model": "UseCaseMethod",
+        "many": true
+      },
+      {
+        "field": "evaluations",
+        "model": "UseCaseEvaluation",
+        "many": true
+      },
+      {
+        "field": "scores",
+        "model": "ProductUseCaseScore",
+        "many": true
+      }
+    ]
+  },
+  "ProductUseCaseScore": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "useCaseId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "score",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "eligibilityStatus",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "reasons",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "evidence",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "methodVersion",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "calculatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      },
+      {
+        "field": "useCase",
+        "model": "UseCase",
+        "many": false,
+        "foreign": "useCaseId",
+        "owner": "id"
+      }
+    ]
+  },
+  "ProductEvidenceRelation": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "fromId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "toId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "type",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "reasons",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "evidence",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "verifiedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "from",
+        "model": "Product",
+        "many": false,
+        "foreign": "fromId",
+        "owner": "id"
+      },
+      {
+        "field": "to",
+        "model": "Product",
+        "many": false,
+        "foreign": "toId",
+        "owner": "id"
+      }
+    ]
+  },
+  "PageManifest": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "contentId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": "@unique"
+      },
+      {
+        "name": "pageType",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "slug",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "canonicalUrl",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "intentKey",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@unique"
+      },
+      {
+        "name": "primaryKeyword",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "secondaryKeywords",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "entityId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "comparisonEntityId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "useCaseId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "intent",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "status",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"DRAFT\")"
+      },
+      {
+        "name": "indexable",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(false)"
+      },
+      {
+        "name": "title",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "h1",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "summary",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"\")"
+      },
+      {
+        "name": "uniqueFacts",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"[]\")"
+      },
+      {
+        "name": "sourceIds",
+        "type": "String",
+        "array": true,
+        "nullable": false,
+        "attributes": "@default([])"
+      },
+      {
+        "name": "lastVerified",
+        "type": "DateTime",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "dataCompleteness",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "sourceConfidence",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "affiliateStatus",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"AFFILIATE LINK NEEDED\")"
+      },
+      {
+        "name": "parentCluster",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "parentId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "templateVersion",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"truth-v1\")"
+      },
+      {
+        "name": "qualityGate",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(\"{}\")"
+      },
+      {
+        "name": "updatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@updatedAt"
+      }
+    ],
+    "relations": [
+      {
+        "field": "content",
+        "model": "Content",
+        "many": false,
+        "foreign": "contentId",
+        "owner": "id"
+      },
+      {
+        "field": "parent",
+        "model": "PageManifest",
+        "many": false,
+        "foreign": "parentId",
+        "owner": "id"
+      },
+      {
+        "field": "children",
+        "model": "PageManifest",
+        "many": true
+      },
+      {
+        "field": "audits",
+        "model": "ContentAudit",
+        "many": true
+      },
+      {
+        "field": "metrics",
+        "model": "PageMetric",
+        "many": true
+      }
+    ]
+  },
+  "ContentAudit": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "pageId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "gates",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "evidence",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "reviewerId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "reviewedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "page",
+        "model": "PageManifest",
+        "many": false,
+        "foreign": "pageId",
+        "owner": "id"
+      }
+    ]
+  },
+  "PageMetric": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "pageId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "impressions",
+        "type": "Int",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "clicks",
+        "type": "Int",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "ctr",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "position",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "source",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "observedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      }
+    ],
+    "relations": [
+      {
+        "field": "page",
+        "model": "PageManifest",
+        "many": false,
+        "foreign": "pageId",
+        "owner": "id"
+      }
+    ]
+  },
+  "UseCaseMethod": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id"
+      },
+      {
+        "name": "key",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "useCaseId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "version",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "definition",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "definitionHash",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "createdAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "useCase",
+        "model": "UseCase",
+        "many": false,
+        "foreign": "useCaseId",
+        "owner": "id"
+      },
+      {
+        "field": "evaluations",
+        "model": "UseCaseEvaluation",
+        "many": true
+      }
+    ]
+  },
+  "UseCaseEvaluation": {
+    "primary_key": [
+      "id"
+    ],
+    "fields": [
+      {
+        "name": "id",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": "@id @default(cuid())"
+      },
+      {
+        "name": "productId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "useCaseId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "methodId",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "methodVersion",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "eligibilityStatus",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "score",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "scoreMax",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "scorePercentage",
+        "type": "Float",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "scoreStatus",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "reasons",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "evidence",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "missingFields",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "disqualifiers",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "fieldProvenance",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "qualityGates",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "limitations",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "inputSnapshot",
+        "type": "Json",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "inputHash",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "resultHash",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "confidence",
+        "type": "String",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "manualReviewRequired",
+        "type": "Boolean",
+        "array": false,
+        "nullable": false,
+        "attributes": ""
+      },
+      {
+        "name": "actorId",
+        "type": "String",
+        "array": false,
+        "nullable": true,
+        "attributes": ""
+      },
+      {
+        "name": "calculatedAt",
+        "type": "DateTime",
+        "array": false,
+        "nullable": false,
+        "attributes": "@default(now())"
+      }
+    ],
+    "relations": [
+      {
+        "field": "product",
+        "model": "Product",
+        "many": false,
+        "foreign": "productId",
+        "owner": "id"
+      },
+      {
+        "field": "useCase",
+        "model": "UseCase",
+        "many": false,
+        "foreign": "useCaseId",
+        "owner": "id"
+      },
+      {
+        "field": "method",
+        "model": "UseCaseMethod",
+        "many": false,
+        "foreign": "methodId",
+        "owner": "id"
+      }
+    ]
+  }
+}

@@ -1,0 +1,864 @@
+[
+  {
+    "file": "Screenshot 2026-10-23 at 11.33.19 AM.png",
+    "query": "Dog leashes",
+    "rows": 10,
+    "header": [
+      516,
+      1459,
+      1604,
+      1782,
+      1925,
+      583
+    ],
+    "sha256": "b163fb5041da311d6dac729ef23e0eb3b075ff3d759cff9c47cb725e17fd117d",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.34.24 AM.png",
+    "query": "Retractable leashes",
+    "rows": 10,
+    "header": [
+      516,
+      1459,
+      1604,
+      1782,
+      1925,
+      581
+    ],
+    "sha256": "1d8b549a6f48f553de4c41f766e0acdd86b1ceb23abbf8bffb07ce2e38ab64e0",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.35.12 AM.png",
+    "query": "Dog ID tags",
+    "rows": 10,
+    "header": [
+      510,
+      1453,
+      1598,
+      1776,
+      1919,
+      581
+    ],
+    "sha256": "ee4622a4eaef6114e1d41aca74bf7f936c54feae59cd776f824c2494f6f3e045",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.35.49 AM.png",
+    "query": "Tie-outs",
+    "rows": 10,
+    "header": [
+      528,
+      1471,
+      1616,
+      1794,
+      1937,
+      583
+    ],
+    "sha256": "3ba20945b56484101a662e3d4019b2df87d7164016e1defa756a236839d78af0",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.36.43 AM.png",
+    "query": "Chew toys",
+    "rows": 10,
+    "header": [
+      512,
+      1455,
+      1600,
+      1778,
+      1921,
+      581
+    ],
+    "sha256": "3709a29100f73340bf3c3c6bd6b723c377efdbc472e441aae0cb83b65053bf09",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.37.18 AM.png",
+    "query": "Fetch toys",
+    "rows": 10,
+    "header": [
+      522,
+      1465,
+      1610,
+      1788,
+      1931,
+      583
+    ],
+    "sha256": "e9a7c77f115d060e70de8323d11cdc1f87a982fd9c081c2520ae620476db11d1",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.37.51 AM.png",
+    "query": "Dog balls",
+    "rows": 10,
+    "header": [
+      516,
+      1459,
+      1604,
+      1782,
+      1925,
+      585
+    ],
+    "sha256": "be7839f902ad101c03ea250a52dd8be58a987d68767fcbd8e60c10ced8a24939",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.38.36 AM.png",
+    "query": "Rope toys",
+    "rows": 10,
+    "header": [
+      514,
+      1457,
+      1602,
+      1780,
+      1923,
+      589
+    ],
+    "sha256": "2c86c98f27e54a7387b6eeab73a31ed5b1682033b1dadcac749e934388a57f8a",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 11.39.10 AM.png",
+    "query": "Plush dog toys",
+    "rows": 10,
+    "header": [
+      522,
+      1465,
+      1610,
+      1788,
+      1931,
+      585
+    ],
+    "sha256": "ffdcffeeee43b234432a2b8be464436a9e4f7abc96ea7d4cf19677ac86981cf5",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.04.35 AM.png",
+    "query": "dog park near me",
+    "rows": 0,
+    "sha256": "8451c59d1f3acbf56651deb8b1a1d6d9530c49b6245314d054e0c9ca60629ddf",
+    "status": "OVERVIEW - 10 keyword terms and 6 strategy labels manually recovered"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.05.18 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      80,
+      1023,
+      1168,
+      1346,
+      1489,
+      95
+    ],
+    "sha256": "c0370d0c59d4b5e098cbc0312f082f13de58acc62ef8e26e10faa7b319c64964",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.06.38 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      84,
+      1027,
+      1172,
+      1350,
+      1493,
+      93
+    ],
+    "sha256": "a1142158f07e5c45cc788b61f8e69c3278f563c8ea82e1fa81d5710e87b06e13",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.07.24 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      82,
+      1025,
+      1170,
+      1348,
+      1491,
+      99
+    ],
+    "sha256": "c7de28791ca387d6ca8d8ecf8de9f3dc57584e0715f1b833144314dc7ca79b39",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.08.21 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      82,
+      1025,
+      1170,
+      1348,
+      1491,
+      93
+    ],
+    "sha256": "8dde7bf3387db8e86257195640381a828f92e592f49ba79959957a53bcad8327",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.09.02 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      80,
+      1023,
+      1168,
+      1346,
+      1489,
+      95
+    ],
+    "sha256": "adb71e00a0619ce8a3e4c0f4934f158922720a14f0aabeffee97d30fad4a48bc",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.09.44 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      78,
+      1021,
+      1166,
+      1344,
+      1487,
+      93
+    ],
+    "sha256": "c7a9e80f80a5cdb3add74fadf0e537a9996e72848784be81ad75627024eece23",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.11.03 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      76,
+      1019,
+      1164,
+      1342,
+      1485,
+      93
+    ],
+    "sha256": "751d8f3b7a2c2882619d02d2a2dfe53d8c9bcec5396aa9a49e0acae64943481a",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.11.33 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      76,
+      1019,
+      1164,
+      1342,
+      1485,
+      95
+    ],
+    "sha256": "a82730cd51fa2e35b3ddac6039647500473444833dffd442ab975e2dd2d12280",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.12.03 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      78,
+      1021,
+      1166,
+      1344,
+      1487,
+      93
+    ],
+    "sha256": "cf0c8ae5be65f6a126f5c6b2aa2b9f26b139bc418de630995dffc7803bfd7ec2",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.12.46 AM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      80,
+      1023,
+      1168,
+      1346,
+      1489,
+      97
+    ],
+    "sha256": "b2aba231afd9dbc57c185419d5edd381d1de534787656e6180be09c17ddffc56",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.13.21 AM.png",
+    "query": "Large-breed dog food",
+    "rows": 10,
+    "header": [
+      514,
+      1457,
+      1602,
+      1780,
+      1923,
+      577
+    ],
+    "sha256": "01fefafa749d14f687da1319933ec4c9a4283e7bfed9d76fad363ec427d39169",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.14.02 AM.png",
+    "query": "Breed-specific dog food",
+    "rows": 10,
+    "header": [
+      518,
+      1461,
+      1606,
+      1784,
+      1927,
+      585
+    ],
+    "sha256": "8cf119a615251ef66fdf45e6d775757aa3c5732f1d4dd607898de82b35a1051a",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.14.32 AM.png",
+    "query": "Limited-ingredient dog food",
+    "rows": 10,
+    "header": [
+      520,
+      1463,
+      1608,
+      1786,
+      1929,
+      581
+    ],
+    "sha256": "8eff6cac5ad9d61241d5e3cf5570182e8f41ca0eb9fa917b88c5ca8aa4ea30aa",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.15.51 AM.png",
+    "query": "Sensitive-stomach dog food",
+    "rows": 10,
+    "header": [
+      510,
+      1453,
+      1598,
+      1776,
+      1919,
+      577
+    ],
+    "sha256": "1a0dab44cdb1d5be7a18aa5ffd1cb838eefcabad9b105309f894fc548f0ac11b",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.16.32 AM.png",
+    "query": "prescription diet dog food",
+    "rows": 10,
+    "header": [
+      510,
+      1453,
+      1598,
+      1776,
+      1919,
+      581
+    ],
+    "sha256": "e533557d2cf64ee51f0cb2937b7339beb4eaa15ebdf06cc75ce9a463eb7993a2",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.17.11 AM.png",
+    "query": "Dog food toppers",
+    "rows": 10,
+    "header": [
+      530,
+      1473,
+      1618,
+      1796,
+      1939,
+      585
+    ],
+    "sha256": "8ca76e79309794918b59178876454bab29c96796c18cb0451aa93d3ac91d79ca",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.17.50 AM.png",
+    "query": "Dog meal mixers",
+    "rows": 1,
+    "header": [
+      518,
+      1461,
+      1606,
+      1784,
+      1927,
+      581
+    ],
+    "sha256": "5461c87d9be64af1c846a2e1dc8dbba40d5cd5b5d469beea46ef209fdbeb9296",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.18.22 AM.png",
+    "query": "Training treats",
+    "rows": 10,
+    "header": [
+      514,
+      1457,
+      1602,
+      1780,
+      1923,
+      585
+    ],
+    "sha256": "0584a32493fcd7ce80de62f7ccb474e20da5cb8c0f63342af0e7178fb0f9cb02",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.18.53 AM.png",
+    "query": "Dog biscuits",
+    "rows": 10,
+    "header": [
+      518,
+      1461,
+      1606,
+      1784,
+      1927,
+      581
+    ],
+    "sha256": "a78515a06d829f2a6b6bade602fe07125e48d1a6c5a898b9545a9483203ec232",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.19.46 AM.png",
+    "query": "Dental chews",
+    "rows": 10,
+    "header": [
+      512,
+      1455,
+      1600,
+      1778,
+      1921,
+      583
+    ],
+    "sha256": "9f3a60d257265e4b5a021a06c3b6db1626a13e493a47ed545b8c09654ab42bdf",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.20.17 AM.png",
+    "query": "Jerky treats",
+    "rows": 10,
+    "header": [
+      514,
+      1457,
+      1602,
+      1780,
+      1923,
+      583
+    ],
+    "sha256": "a9f7038386de43b7158c6fc7e3e3b209194bbb128836327ea10432de8eefd62a",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.21.38 AM.png",
+    "query": "Rawhide alternatives",
+    "rows": 10,
+    "header": [
+      560,
+      1500,
+      1682,
+      1904,
+      2012,
+      732
+    ],
+    "sha256": "76c0cd00558f5481b3b6c0de8ad3c46c42c6cd6d61fc022f299cddf8f87b21a6",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.22.17 AM.png",
+    "query": "Long-lasting chews",
+    "rows": 10,
+    "header": [
+      566,
+      1506,
+      1688,
+      1910,
+      2018,
+      726
+    ],
+    "sha256": "f052e5ee080b3f2175fd00422e8d1c2d145e62be590ed9452d6f66bc95f00fa6",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.22.50 AM.png",
+    "query": "Freeze-dried dog treats",
+    "rows": 10,
+    "header": [
+      564,
+      1504,
+      1686,
+      1908,
+      2016,
+      734
+    ],
+    "sha256": "1e371116fb16c48a4537ee253c7e2b0a9c1950f02a3b4f09b970024008bcec67",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.23.31 AM.png",
+    "query": "Soft dog treats",
+    "rows": 10,
+    "header": [
+      562,
+      1502,
+      1684,
+      1906,
+      2014,
+      734
+    ],
+    "sha256": "ac10fee5eb23a076827e9a1b31006026b7bace33fe98d0d9773b2aa573b742f8",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.24.04 AM.png",
+    "query": "Dog collars",
+    "rows": 10,
+    "header": [
+      576,
+      1516,
+      1698,
+      1920,
+      2028,
+      732
+    ],
+    "sha256": "e2d34768c2c8195764bed186e585d3616c67e6261e5378bb438fc66aa72cd036",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-23 at 12.24.36 AM.png",
+    "query": "Dog harnesses",
+    "rows": 10,
+    "header": [
+      558,
+      1498,
+      1680,
+      1902,
+      2010,
+      730
+    ],
+    "sha256": "35370699684e4ae3502a1927732d31889c09e22ea2947f3daa414494ebcf4018",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.23.56 PM.png",
+    "query": "Chew toys",
+    "rows": 10,
+    "header": [
+      514,
+      1457,
+      1602,
+      1780,
+      1923,
+      587
+    ],
+    "sha256": "767c95d17837ed6af0ca1ede6ae0831316c1331fe256e1731e234a96592e2ff5",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.24.28 PM.png",
+    "query": "Fetch toys",
+    "rows": 10,
+    "header": [
+      510,
+      1453,
+      1598,
+      1776,
+      1919,
+      583
+    ],
+    "sha256": "6ff32c85a28bfa1de4297634a67b9e807c1e2305e0ca7dabcc8d476267ea90d3",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.24.57 PM.png",
+    "query": "Dog balls",
+    "rows": 10,
+    "header": [
+      516,
+      1459,
+      1604,
+      1782,
+      1925,
+      585
+    ],
+    "sha256": "dad1f090e3ac57f348c04ce1b9a94a73a19318c6cf776a4ef4bec170e41806ba",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.25.31 PM.png",
+    "query": "Rope toys",
+    "rows": 10,
+    "header": [
+      520,
+      1463,
+      1608,
+      1786,
+      1929,
+      583
+    ],
+    "sha256": "5f881945780a1a372ac968bbea2ad04a8fc381a53ff623e1bc0b79ae055e587f",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.26.04 PM.png",
+    "query": "Plush dog toys",
+    "rows": 10,
+    "header": [
+      514,
+      1457,
+      1602,
+      1780,
+      1923,
+      581
+    ],
+    "sha256": "c47407ee34ce6d40ab7b246386a5906ae47530f0741b95f37c65d02908a4afe5",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.26.44 PM.png",
+    "query": "Puzzle toys",
+    "rows": 10,
+    "header": [
+      516,
+      1459,
+      1604,
+      1782,
+      1925,
+      585
+    ],
+    "sha256": "38e5b89cf8730c8ecef2cb42e0bd35dc9d7eb16b228422cd5a2fa832f024283d",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.27.23 PM.png",
+    "query": "Treat-dispensing toys",
+    "rows": 10,
+    "header": [
+      526,
+      1469,
+      1614,
+      1792,
+      1935,
+      583
+    ],
+    "sha256": "903a7ab6883b9b3496c82c058ee279c40407085a790141b53588806cbeeb41e1",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.27.55 PM.png",
+    "query": "Dog beds",
+    "rows": 10,
+    "header": [
+      512,
+      1455,
+      1600,
+      1778,
+      1921,
+      587
+    ],
+    "sha256": "9bfdbaa2746edf84a16d138e1d1a566dcbc1df8d8daeadf66557f33fc6c37fd8",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.28.33 PM.png",
+    "query": "Dog mats",
+    "rows": 10,
+    "header": [
+      516,
+      1459,
+      1604,
+      1782,
+      1925,
+      587
+    ],
+    "sha256": "8768000355999b36b14e7f6047f12166515c0094245c57f47c96a8f3c3b576a1",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.29.27 PM.png",
+    "query": "Elevated dog cots",
+    "rows": 10,
+    "header": [
+      516,
+      1459,
+      1604,
+      1782,
+      1925,
+      585
+    ],
+    "sha256": "d4cc462167586d2482229e7b1788f3c96e339178852110aa15f5faaea6461042",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.30.30 PM.png",
+    "query": "MISSING SOURCE DATA",
+    "rows": 10,
+    "header": [
+      514,
+      1456,
+      1602,
+      1780,
+      1922,
+      587
+    ],
+    "sha256": "92660fd0aa5249d76d98dd440ab1968996669a5e37336ead4d2965f56c91255d",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.30.58 PM.png",
+    "query": "Dog crates",
+    "rows": 10,
+    "header": [
+      512,
+      1455,
+      1600,
+      1778,
+      1921,
+      585
+    ],
+    "sha256": "743178d6a6f59e708787da075578d7d87dfec30955431bb07090e5a85641ce72",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.31.43 PM.png",
+    "query": "Dog kennels",
+    "rows": 10,
+    "header": [
+      512,
+      1455,
+      1600,
+      1778,
+      1921,
+      587
+    ],
+    "sha256": "d70791402ba0c0a970d42003e3009bb6e7e54c0fe80a45b93e28d70336b9d2b1",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.32.20 PM.png",
+    "query": "Dog houses",
+    "rows": 10,
+    "header": [
+      510,
+      1453,
+      1598,
+      1776,
+      1919,
+      589
+    ],
+    "sha256": "6d7009b62b8dc3deabf3c01f62fd6584b0b9dc81b7b338b100c5122b1c181a0c",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.32.59 PM.png",
+    "query": "Dog exercise pens",
+    "rows": 10,
+    "header": [
+      518,
+      1461,
+      1606,
+      1784,
+      1927,
+      591
+    ],
+    "sha256": "f419161bccf59886b71633abc49f76d5e303d9d66abb113a848b3c7b93a2be76",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.33.34 PM.png",
+    "query": "Dog carriers",
+    "rows": 10,
+    "header": [
+      506,
+      1449,
+      1594,
+      1772,
+      1915,
+      587
+    ],
+    "sha256": "94b04d7297ba1de3ce5d991cca6bb56a4230ac2a4b214b804805e01b0499748b",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.34.10 PM.png",
+    "query": "Car restraints",
+    "rows": 10,
+    "header": [
+      520,
+      1463,
+      1608,
+      1786,
+      1929,
+      589
+    ],
+    "sha256": "6740ec8da173efcbd29e98e3042581b1f957a8f154413420ec28e5f50309731c",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.34.46 PM.png",
+    "query": "Car seat covers",
+    "rows": 10,
+    "header": [
+      504,
+      1447,
+      1592,
+      1770,
+      1913,
+      587
+    ],
+    "sha256": "614437136a2c63eab98828e3e9395952db0abca544bd7d0e20dff9c3f094890d",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.35.34 PM.png",
+    "query": "Pet travel ramps",
+    "rows": 10,
+    "header": [
+      506,
+      1449,
+      1594,
+      1772,
+      1915,
+      589
+    ],
+    "sha256": "9b25e29985a5d9c8dc2a1e9c8541b8c2dd0294cd73a78c4a5b97c11a94a4deca",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 3.36.40 PM.png",
+    "query": "Travel bowls",
+    "rows": 10,
+    "header": [
+      526,
+      1469,
+      1614,
+      1792,
+      1935,
+      593
+    ],
+    "sha256": "6e84cd12dbb9e0c5fecaf4d0587a7745c64fc852b2b981a98a28f6b6bf26e0d5",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  },
+  {
+    "file": "Screenshot 2026-10-24 at 4.13.13 PM.png",
+    "query": "Portable water bottles",
+    "rows": 10,
+    "header": [
+      518,
+      1461,
+      1606,
+      1784,
+      1927,
+      587
+    ],
+    "sha256": "53aeb8a686f33c0da98f6cfe173775f9ce8888e6af7ffcb133b339628b5ca0af",
+    "status": "ALL DISPLAYED TABLE ROWS VISUALLY CHECKED"
+  }
+]

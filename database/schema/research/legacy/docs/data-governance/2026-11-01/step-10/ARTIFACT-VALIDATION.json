@@ -1,0 +1,188 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-01T00:17:12.162Z",
+  "candidates": 10,
+  "p0_journeys": 6,
+  "assessed_edges": 43,
+  "meaningful_private_edges": 42,
+  "blocked_edges": 1,
+  "public_eligible_edges": 0,
+  "meaningful_planned_inbound": "10/10",
+  "current_live_inbound": "0/10",
+  "planned_orphans": 0,
+  "launch_orphan_holds": 10,
+  "topic_owners": 9,
+  "role_separation_plans": 5,
+  "unresolved_high_repetition": 9,
+  "public_app_paths_checked": 55,
+  "existing_legacy_demo_cms_links": 8,
+  "existing_demo_product_links": 0,
+  "new_demo_links": 0,
+  "source_hashes_match": true,
+  "history_hash_matches": true,
+  "step9_html_unchanged": 10,
+  "private_browser_checks": 40,
+  "graph_list_browser_checks": 2,
+  "public_consumers": [],
+  "required_reports": 9,
+  "relative_report_links_checked": 24,
+  "artifact_hashes": [
+    {
+      "file": "BROWSER-QA.json",
+      "sha256": "b1cd2b21ae1a8fb8aee0db99910576fa1bf8632cdc66adbb4767c460878b4fa6"
+    },
+    {
+      "file": "COMPLETION-SUMMARY.json",
+      "sha256": "42cb9c05966b59015c035381da8a0f6ba3ac36523d823c6b9d28702d441b2988"
+    },
+    {
+      "file": "CONTEXTS.json",
+      "sha256": "b579f8e00d3516921cf1dd2ecb7446ec8d81555c245d6f86e305be1640fdf0fb"
+    },
+    {
+      "file": "COVERAGE.json",
+      "sha256": "c1674f421e6b38d09c82a7173861c8eb0763e10ba7cb224ba4f5617b26fdafde"
+    },
+    {
+      "file": "CURRENT-SITE-CRAWL.json",
+      "sha256": "d504b9decf355a8f831e343658891141326513c2338fbbf73228aec9ab62b95f"
+    },
+    {
+      "file": "EDGES.json",
+      "sha256": "493b676544ef17314e7050e357e21e4bab125df91266bc3b913562bc2e93f73f"
+    },
+    {
+      "file": "EXECUTED-CHECKS.json",
+      "sha256": "33193ea0816bf8d90afffb679567da23b83906585eb4fb4304db36ff576991ee"
+    },
+    {
+      "file": "FUTURE-COHORT.json",
+      "sha256": "1e130361dc4c75f157285a0c4c173c44bcfd58f4529feb8aa4a0160ede6672b0"
+    },
+    {
+      "file": "GUIDE-AUDIT.json",
+      "sha256": "a701f6f184e108235a2b0d58f12433a5fba98b7a27c00132fec9b5b74493120e"
+    },
+    {
+      "file": "MERGED-OWNERS.json",
+      "sha256": "ef09392a600c2631e61c92dd2466ac7ff1e36e19689366aebf057650101eda9c"
+    },
+    {
+      "file": "NODES.json",
+      "sha256": "8dbc66f1117329c0bafdbfdd82fe01e6c5fecee4b08d1a88b4bfa29ad8e38c1a"
+    },
+    {
+      "file": "OWNERSHIP.json",
+      "sha256": "e1c7dfcf2305c948ea695aab7bfac29416a892f2c38cb0302f659d70a7aefffa"
+    },
+    {
+      "file": "P0-JOURNEYS.json",
+      "sha256": "5c36997849491a06f4af78250924ea95e47f54ce081c8b4ac16548fb1d39cdbf"
+    },
+    {
+      "file": "PRESERVATION.json",
+      "sha256": "3986baac1533bb428f3f0e7c0f1741f869a8c950953436213a47ea05fadf9f43"
+    },
+    {
+      "file": "PREVIEWS.json",
+      "sha256": "91be2fcdcc286cf3f2abddd93fcf7564307774f96af6b3d8a2c7aa111429cefc"
+    },
+    {
+      "file": "ROLE-SEPARATION.json",
+      "sha256": "bb857774761720177bc46e850b3e3b79e0ee281a5a6fb7e4e7258a8f31b63e4b"
+    },
+    {
+      "file": "RUN.json",
+      "sha256": "0d8d6bdac91d047859a8f39ce06d08df4345a32b6581870cbb45cda5ad710ba6"
+    },
+    {
+      "file": "SELECTIONS.json",
+      "sha256": "617fd6e4327e38b5970b97c673dc62fad9ead9ffd8a025831c554045245086e4"
+    },
+    {
+      "file": "SUMMARY.json",
+      "sha256": "5de670724672c40090289065c32ceaa91dd1e8e91d7c1b8037c54d24a52b5025"
+    }
+  ],
+  "report_hashes": [
+    {
+      "file": "STEP-10-INTERNAL-LINK-POLICY.md",
+      "sha256": "c9f19f41ff100ae43c3602c6b9b344cfa7c92cb83e9f7fd071b7dfb41c91009e"
+    },
+    {
+      "file": "STEP-10-CONTEXTUAL-LINK-ENGINE.md",
+      "sha256": "51d32f54565380259bc1566694d76bf2e41f936ad0056645d5cf0cb2a99f8437"
+    },
+    {
+      "file": "STEP-10-CURRENT-SITE-GRAPH-AUDIT.md",
+      "sha256": "557f2cd6630fd750a5d2491e13b0817d0e7f9f4e4c4afee007c153443e76850c"
+    },
+    {
+      "file": "STEP-10-CANDIDATE-LINK-MAP.md",
+      "sha256": "7bd38f1c152685b4ade653e07efda0db9712075b949b7bc0a27164df38b4aec1"
+    },
+    {
+      "file": "STEP-10-P0-USER-JOURNEYS.md",
+      "sha256": "3a542c3eb5f0b6030605853e79da5e3d0fa3b6540065eb0af53410664c74e5bc"
+    },
+    {
+      "file": "STEP-10-TOPIC-OWNERSHIP.md",
+      "sha256": "6265b1ef9cc99a75522f8f5d479205e59cc4353bcac6f5f1c3d07bea86ada96d"
+    },
+    {
+      "file": "STEP-10-ORPHAN-AUDIT.md",
+      "sha256": "2981ec4e019b3009af3902d36ae85f321aa5ff9e84e427bf9db525f95c629db4"
+    },
+    {
+      "file": "STEP-10-LINK-SAFETY-AUDIT.md",
+      "sha256": "7e3f3fbb178db4fbad3173e652fb2c5731f6cb11690e61fb61eaca252345a12a"
+    },
+    {
+      "file": "STEP-10-VALIDATION.md",
+      "sha256": "1594d4a2f62889fbb06d9a28b401dc64d43de88e298d0d7144e2d5ba68b152e1"
+    }
+  ],
+  "graph_view_sha256": "5c0530b6061ca986a1cf56e878bc3b059c679242cc30b03db72362a43ed4d7bb",
+  "html_hashes": [
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/pilot-20261030-05.html",
+      "sha256": "9713a66bdca07df72ebb2be54e5e42d011b59a1ea414524dff56b1642d75a345"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/pilot-20261030-06.html",
+      "sha256": "72e521b8a1d1e23368b69f12c166594d2202033c19a16f10647dade95907312d"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/pilot-20261030-07.html",
+      "sha256": "b24894c5c87671483763f1686b811c5a8b03dfe01dd5b30132848138c722640c"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/pilot-20261030-08.html",
+      "sha256": "d8c1bfdb2968f13d972f9fae0bfe6c73450e810c65fc0658d98bc7ee4cda5afb"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/step6-intent-6c120cf27450f495.html",
+      "sha256": "ddd52d687b22a3c685bc862284c1f792cec9c7c6062b383b4dca5803ee0cb616"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/step6-intent-cf4eee299f3fa0da.html",
+      "sha256": "e8796abbd3c629fd8f89ec4cbc6fd89ce2879ecb36623c4c2153e3687690d318"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/pilot-20261030-03.html",
+      "sha256": "b6ec4f7740457c055cda804792b2612434704d9ee44a5f898f21e0865e786b1f"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/step6-intent-4da355cc66ea5c1d.html",
+      "sha256": "70ecde256b3bc2edc9c3f87037c229ac78ebf1105dd4fa5f93b02ae364cf0b06"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/step6-intent-6085f1a744639c46.html",
+      "sha256": "aec145d282bf8b6333a7800b6f499b5a1af73686e36ff605f14a98afd69642a8"
+    },
+    {
+      "file": "docs/data-governance/2026-11-01/step-10/fixtures/2026-11-01T00-09-38.000Z-contextual-links-1.0.1/step6-intent-6bdcc04808d5c3cf.html",
+      "sha256": "fe80d2da81a6e626f3076b44d62b5da5e6bb7ca97700d13cd5db838fd6f5ba13"
+    }
+  ]
+}

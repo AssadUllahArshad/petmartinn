@@ -1,0 +1,60 @@
+{
+  "remaining_actions_before_step16": 25,
+  "newly_registered_existing_dependencies": 4,
+  "resolved_in_step16": 0,
+  "still_open": 29,
+  "by_primary_resolver": {
+    "CODE": 0,
+    "RESEARCH": 6,
+    "EDITOR": 6,
+    "OWNER": 6,
+    "POLICY": 4,
+    "IMAGE_RIGHTS": 2,
+    "PRODUCTION_LIBRARY": 1,
+    "EXTERNAL_EVIDENCE": 4,
+    "PROFESSIONAL_REVIEW": 0
+  },
+  "sizing_conflict": "REMAINS",
+  "research_fixable_original": 4,
+  "research_closed": 0,
+  "research_remaining_immediate": 4,
+  "deferred_research_packages": 2,
+  "editor_packets": {
+    "READY_FOR_EDITOR": 0,
+    "PARTIAL": 4,
+    "BLOCKED": 0
+  },
+  "owner_actions_prepared": 6,
+  "policy_actions_prepared": 4,
+  "image_rights_actions": 2,
+  "affiliate_destination_actions": 2,
+  "pages_affected_by_destinations": 3,
+  "production_reconciliation": {
+    "protocol": "READY_PROTOCOL",
+    "execution": "BLOCKED_NO_ACCESS"
+  },
+  "candidate_states": {
+    "READY_FOR_EDITOR": 0,
+    "RESEARCH_COMPLETE_EDITOR_REQUIRED": 0,
+    "OWNER_ACTION_REQUIRED": 0,
+    "EXTERNAL_CONFIRMATION_REQUIRED": 0,
+    "READY_FOR_FINAL_QA": 0,
+    "BLOCKED_CRITICAL": 9,
+    "LONG_TERM_HOLD": 1
+  },
+  "step17_eligible": 0,
+  "pilot_state": "NO_GO_REMAINS",
+  "PILOT_COHORT_SIZE": 0,
+  "tests": {
+    "lint": "PASS",
+    "unit": 255,
+    "database": 45,
+    "build": "PASS",
+    "preservation": "PASS"
+  },
+  "original_rows_preserved": 4190,
+  "baseline_files_preserved": 964,
+  "original_clicks_preserved": 337,
+  "decision_events": 0,
+  "step17_started": false
+}

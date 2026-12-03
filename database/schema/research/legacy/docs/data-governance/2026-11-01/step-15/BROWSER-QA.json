@@ -1,0 +1,294 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-01T15:26:52.140Z",
+  "mechanism": "Current Step 15 private HTML loaded in isolated Chromium; requests blocked, no public route created",
+  "checks": 8,
+  "previews": [
+    {
+      "page_id": "pilot-20261030-07",
+      "layout_pass": true,
+      "accessibility_pass": true,
+      "checks": [
+        {
+          "width": 375,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 2,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        },
+        {
+          "width": 768,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 2,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        }
+      ]
+    },
+    {
+      "page_id": "pilot-20261030-08",
+      "layout_pass": true,
+      "accessibility_pass": true,
+      "checks": [
+        {
+          "width": 375,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 1,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        },
+        {
+          "width": 768,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 1,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        }
+      ]
+    },
+    {
+      "page_id": "step6-intent-6c120cf27450f495",
+      "layout_pass": true,
+      "accessibility_pass": true,
+      "checks": [
+        {
+          "width": 375,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 1,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        },
+        {
+          "width": 768,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 1,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        }
+      ]
+    },
+    {
+      "page_id": "step6-intent-cf4eee299f3fa0da",
+      "layout_pass": true,
+      "accessibility_pass": true,
+      "checks": [
+        {
+          "width": 375,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 1,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        },
+        {
+          "width": 768,
+          "h1_count": 1,
+          "empty_headings": 0,
+          "heading_hierarchy_valid": true,
+          "page_overflow": false,
+          "contained_tables": true,
+          "tables": 1,
+          "table_header_failures": 0,
+          "empty_link_labels": 0,
+          "small_targets": [],
+          "invalid_alt": 0,
+          "images": 0,
+          "active_ctas": 0,
+          "schema_scripts": 0,
+          "early_answer_present": false,
+          "diagnostic_notice": true,
+          "disclosure": "NOT_APPLICABLE_NO_ACTIVE_CTA",
+          "image_handling": "SAFELY_OMITTED",
+          "keyboard_focus": {
+            "focused": true,
+            "outline": "solid",
+            "visible": true
+          },
+          "layout_pass": true,
+          "accessibility_pass": true
+        }
+      ]
+    }
+  ],
+  "contrast": [
+    {
+      "foreground": "#213d49",
+      "background": "#ffffff",
+      "ratio": 11.48562857036523,
+      "threshold": 4.5,
+      "pass": true,
+      "scope": "Existing private-preview design-token pairs only; not a full accessibility certification"
+    },
+    {
+      "foreground": "#445963",
+      "background": "#ffffff",
+      "ratio": 7.35574696491132,
+      "threshold": 4.5,
+      "pass": true,
+      "scope": "Existing private-preview design-token pairs only; not a full accessibility certification"
+    },
+    {
+      "foreground": "#154f72",
+      "background": "#ffffff",
+      "ratio": 8.774642927942907,
+      "threshold": 4.5,
+      "pass": true,
+      "scope": "Existing private-preview design-token pairs only; not a full accessibility certification"
+    },
+    {
+      "foreground": "#664515",
+      "background": "#fff9e7",
+      "ratio": 8.222456515438987,
+      "threshold": 4.5,
+      "pass": true,
+      "scope": "Existing private-preview design-token pairs only; not a full accessibility certification"
+    },
+    {
+      "foreground": "#5c3500",
+      "background": "#ffffff",
+      "ratio": 10.690812607024148,
+      "threshold": 4.5,
+      "pass": true,
+      "scope": "Existing private-preview design-token pairs only; not a full accessibility certification"
+    }
+  ]
+}

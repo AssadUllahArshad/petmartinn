@@ -1,0 +1,83 @@
+{
+  "priority_candidates_repaired": 4,
+  "work_packages": 9,
+  "work_package_statuses": {
+    "COMPLETE": 0,
+    "PARTIAL": 4,
+    "BLOCKED_EXTERNAL": 1,
+    "BLOCKED_HUMAN": 2,
+    "DEFERRED": 2
+  },
+  "source_subgaps": {
+    "before": 11,
+    "closed": 5,
+    "remaining": 6
+  },
+  "full_blockers": {
+    "before": 93,
+    "closed": 0,
+    "reduced": 6,
+    "unchanged": 87,
+    "new": 0,
+    "new_research_conflicts": 1,
+    "reduced_blocker_ids": [
+      "pilot-20261030-08:DATA_GATE",
+      "pilot-20261030-08:SOURCE_GATE",
+      "step6-intent-6c120cf27450f495:DATA_GATE",
+      "step6-intent-6c120cf27450f495:SOURCE_GATE",
+      "step6-intent-cf4eee299f3fa0da:DATA_GATE",
+      "step6-intent-cf4eee299f3fa0da:SOURCE_GATE"
+    ],
+    "meaning": "Research subrequirements evidenced; same full QA gates remain blocked. Known prior facts and renamed blockers are not counted closed."
+  },
+  "repetition_cases": {
+    "before": 9,
+    "RESOLVED_BY_TOPIC_OWNER": 0,
+    "RESOLVED_BY_UNIQUE_MODULE": 0,
+    "MERGE_RECOMMENDED": 0,
+    "MODULE_ONLY": 0,
+    "STILL_HOLD": 9
+  },
+  "editor_packets": {
+    "READY": 0,
+    "PARTIAL": 4,
+    "BLOCKED": 0
+  },
+  "human_dependent_actions": 21,
+  "actions_by_type": {
+    "PRODUCTION_LIBRARY_REQUIRED": 1,
+    "EDITOR_REQUIRED": 4,
+    "OWNER_REQUIRED": 6,
+    "IMAGE_RIGHTS_REQUIRED": 2,
+    "POLICY_CONFIRMATION_REQUIRED": 4,
+    "EXTERNAL_EVIDENCE_REQUIRED": 4,
+    "RESEARCH_FIXABLE_NOW": 4
+  },
+  "candidate_readiness": {
+    "BLOCKED_CRITICAL": 9,
+    "RESEARCH_COMPLETE_EDITOR_NEEDED": 0,
+    "EDITOR_PACKET_READY": 0,
+    "NEAR_READY_AFTER_HUMAN_ACTION": 0,
+    "READY_FOR_FINAL_QA": 0,
+    "LONG_TERM_HOLD": 1
+  },
+  "global_pilot_state": "NO_GO_REMAINS",
+  "PILOT_COHORT_SIZE": 0,
+  "step16_eligible": 0,
+  "remaining_blocker_categories": 14,
+  "checks": {
+    "lint": "PASS",
+    "unit_tests": 250,
+    "database_tests": 43,
+    "production_build": "PASS",
+    "mobile_tablet_checks": 8,
+    "public_surfaces": 65,
+    "preservation": "PASS"
+  },
+  "preserved": {
+    "database_rows": 4016,
+    "baseline_files": 926,
+    "clicks": 316
+  },
+  "step16_started": false
+}

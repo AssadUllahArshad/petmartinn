@@ -1,0 +1,927 @@
+[
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "",
+      []
+    ],
+    "expected": [
+      {
+        "id": "/dogs/food",
+        "name": "Dog Food",
+        "path": "/dogs/food"
+      },
+      {
+        "id": "/dogs/treats",
+        "name": "Dog Treats",
+        "path": "/dogs/treats"
+      },
+      {
+        "id": "/dogs/harnesses",
+        "name": "Dog Harnesses",
+        "path": "/dogs/harnesses"
+      },
+      {
+        "id": "/dogs/collars",
+        "name": "Dog Collars",
+        "path": "/dogs/collars"
+      },
+      {
+        "id": "/dogs/leashes",
+        "name": "Dog Leashes",
+        "path": "/dogs/leashes"
+      },
+      {
+        "id": "/dogs/toys",
+        "name": "Dog Toys",
+        "path": "/dogs/toys"
+      },
+      {
+        "id": "/dogs/beds",
+        "name": "Dog Beds",
+        "path": "/dogs/beds"
+      },
+      {
+        "id": "/dogs/grooming",
+        "name": "Dog Grooming",
+        "path": "/dogs/grooming"
+      },
+      {
+        "id": "/dogs/car-safety",
+        "name": "Dog Travel & Safety",
+        "path": "/dogs/car-safety"
+      },
+      {
+        "id": "/dogs/crates-gates",
+        "name": "Dog Crates & Gates",
+        "path": "/dogs/crates-gates"
+      },
+      {
+        "id": "/dogs/feeding",
+        "name": "Dog Feeding",
+        "path": "/dogs/feeding"
+      },
+      {
+        "id": "/dogs/dental-care",
+        "name": "Dog Dental Care",
+        "path": "/dogs/dental-care"
+      },
+      {
+        "id": "/dogs/clothing",
+        "name": "Dog Clothing",
+        "path": "/dogs/clothing"
+      },
+      {
+        "id": "/dogs/paw-protection",
+        "name": "Dog Paw Protection",
+        "path": "/dogs/paw-protection"
+      },
+      {
+        "id": "/dog-breeds",
+        "name": "Dog Breeds",
+        "path": "/dog-breeds"
+      },
+      {
+        "id": "/pet-health/dogs",
+        "name": "Dog Health",
+        "path": "/pet-health/dogs"
+      },
+      {
+        "id": "/cats/food",
+        "name": "Cat Food",
+        "path": "/cats/food"
+      },
+      {
+        "id": "/cats/treats",
+        "name": "Cat Treats",
+        "path": "/cats/treats"
+      },
+      {
+        "id": "/cats/toys",
+        "name": "Cat Toys",
+        "path": "/cats/toys"
+      },
+      {
+        "id": "/cats/litter",
+        "name": "Cat Litter",
+        "path": "/cats/litter"
+      },
+      {
+        "id": "/cats/litter-boxes",
+        "name": "Cat Litter Boxes",
+        "path": "/cats/litter-boxes"
+      },
+      {
+        "id": "/cats/trees-scratchers",
+        "name": "Cat Trees & Scratchers",
+        "path": "/cats/trees-scratchers"
+      },
+      {
+        "id": "/cats/carriers",
+        "name": "Cat Carriers",
+        "path": "/cats/carriers"
+      },
+      {
+        "id": "/cats/feeding",
+        "name": "Cat Feeding",
+        "path": "/cats/feeding"
+      },
+      {
+        "id": "/cats/dental-care",
+        "name": "Cat Dental Care",
+        "path": "/cats/dental-care"
+      },
+      {
+        "id": "/cats/beds",
+        "name": "Cat Beds",
+        "path": "/cats/beds"
+      },
+      {
+        "id": "/cats/grooming",
+        "name": "Cat Grooming",
+        "path": "/cats/grooming"
+      },
+      {
+        "id": "/cats/travel-safety",
+        "name": "Cat Travel & Safety",
+        "path": "/cats/travel-safety"
+      },
+      {
+        "id": "/cats/accessories",
+        "name": "Cat Accessories",
+        "path": "/cats/accessories"
+      },
+      {
+        "id": "/cat-breeds",
+        "name": "Cat Breeds",
+        "path": "/cat-breeds"
+      },
+      {
+        "id": "/pet-health/cats",
+        "name": "Cat Health",
+        "path": "/pet-health/cats"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "",
+      [
+        {
+          "id": "custom",
+          "name": "Custom dog topic",
+          "path": "/dogs/custom"
+        },
+        {
+          "id": "real",
+          "name": "Override Food",
+          "path": "/dogs/food"
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "id": "custom",
+        "name": "Custom dog topic",
+        "path": "/dogs/custom"
+      },
+      {
+        "id": "/dogs/food",
+        "name": "Dog Food",
+        "path": "/dogs/food"
+      },
+      {
+        "id": "/dogs/treats",
+        "name": "Dog Treats",
+        "path": "/dogs/treats"
+      },
+      {
+        "id": "/dogs/harnesses",
+        "name": "Dog Harnesses",
+        "path": "/dogs/harnesses"
+      },
+      {
+        "id": "/dogs/collars",
+        "name": "Dog Collars",
+        "path": "/dogs/collars"
+      },
+      {
+        "id": "/dogs/leashes",
+        "name": "Dog Leashes",
+        "path": "/dogs/leashes"
+      },
+      {
+        "id": "/dogs/toys",
+        "name": "Dog Toys",
+        "path": "/dogs/toys"
+      },
+      {
+        "id": "/dogs/beds",
+        "name": "Dog Beds",
+        "path": "/dogs/beds"
+      },
+      {
+        "id": "/dogs/grooming",
+        "name": "Dog Grooming",
+        "path": "/dogs/grooming"
+      },
+      {
+        "id": "/dogs/car-safety",
+        "name": "Dog Travel & Safety",
+        "path": "/dogs/car-safety"
+      },
+      {
+        "id": "/dogs/crates-gates",
+        "name": "Dog Crates & Gates",
+        "path": "/dogs/crates-gates"
+      },
+      {
+        "id": "/dogs/feeding",
+        "name": "Dog Feeding",
+        "path": "/dogs/feeding"
+      },
+      {
+        "id": "/dogs/dental-care",
+        "name": "Dog Dental Care",
+        "path": "/dogs/dental-care"
+      },
+      {
+        "id": "/dogs/clothing",
+        "name": "Dog Clothing",
+        "path": "/dogs/clothing"
+      },
+      {
+        "id": "/dogs/paw-protection",
+        "name": "Dog Paw Protection",
+        "path": "/dogs/paw-protection"
+      },
+      {
+        "id": "/dog-breeds",
+        "name": "Dog Breeds",
+        "path": "/dog-breeds"
+      },
+      {
+        "id": "/pet-health/dogs",
+        "name": "Dog Health",
+        "path": "/pet-health/dogs"
+      },
+      {
+        "id": "/cats/food",
+        "name": "Cat Food",
+        "path": "/cats/food"
+      },
+      {
+        "id": "/cats/treats",
+        "name": "Cat Treats",
+        "path": "/cats/treats"
+      },
+      {
+        "id": "/cats/toys",
+        "name": "Cat Toys",
+        "path": "/cats/toys"
+      },
+      {
+        "id": "/cats/litter",
+        "name": "Cat Litter",
+        "path": "/cats/litter"
+      },
+      {
+        "id": "/cats/litter-boxes",
+        "name": "Cat Litter Boxes",
+        "path": "/cats/litter-boxes"
+      },
+      {
+        "id": "/cats/trees-scratchers",
+        "name": "Cat Trees & Scratchers",
+        "path": "/cats/trees-scratchers"
+      },
+      {
+        "id": "/cats/carriers",
+        "name": "Cat Carriers",
+        "path": "/cats/carriers"
+      },
+      {
+        "id": "/cats/feeding",
+        "name": "Cat Feeding",
+        "path": "/cats/feeding"
+      },
+      {
+        "id": "/cats/dental-care",
+        "name": "Cat Dental Care",
+        "path": "/cats/dental-care"
+      },
+      {
+        "id": "/cats/beds",
+        "name": "Cat Beds",
+        "path": "/cats/beds"
+      },
+      {
+        "id": "/cats/grooming",
+        "name": "Cat Grooming",
+        "path": "/cats/grooming"
+      },
+      {
+        "id": "/cats/travel-safety",
+        "name": "Cat Travel & Safety",
+        "path": "/cats/travel-safety"
+      },
+      {
+        "id": "/cats/accessories",
+        "name": "Cat Accessories",
+        "path": "/cats/accessories"
+      },
+      {
+        "id": "/cat-breeds",
+        "name": "Cat Breeds",
+        "path": "/cat-breeds"
+      },
+      {
+        "id": "/pet-health/cats",
+        "name": "Cat Health",
+        "path": "/pet-health/cats"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "Food",
+      []
+    ],
+    "expected": [
+      {
+        "id": "/dogs/food",
+        "name": "Dog Food",
+        "path": "/dogs/food"
+      },
+      {
+        "id": "/cats/food",
+        "name": "Cat Food",
+        "path": "/cats/food"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "Food",
+      [
+        {
+          "id": "custom",
+          "name": "Custom dog topic",
+          "path": "/dogs/custom"
+        },
+        {
+          "id": "real",
+          "name": "Override Food",
+          "path": "/dogs/food"
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "id": "/dogs/food",
+        "name": "Dog Food",
+        "path": "/dogs/food"
+      },
+      {
+        "id": "/cats/food",
+        "name": "Cat Food",
+        "path": "/cats/food"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "cat",
+      []
+    ],
+    "expected": [
+      {
+        "id": "/cats/food",
+        "name": "Cat Food",
+        "path": "/cats/food"
+      },
+      {
+        "id": "/cats/treats",
+        "name": "Cat Treats",
+        "path": "/cats/treats"
+      },
+      {
+        "id": "/cats/toys",
+        "name": "Cat Toys",
+        "path": "/cats/toys"
+      },
+      {
+        "id": "/cats/litter",
+        "name": "Cat Litter",
+        "path": "/cats/litter"
+      },
+      {
+        "id": "/cats/litter-boxes",
+        "name": "Cat Litter Boxes",
+        "path": "/cats/litter-boxes"
+      },
+      {
+        "id": "/cats/trees-scratchers",
+        "name": "Cat Trees & Scratchers",
+        "path": "/cats/trees-scratchers"
+      },
+      {
+        "id": "/cats/carriers",
+        "name": "Cat Carriers",
+        "path": "/cats/carriers"
+      },
+      {
+        "id": "/cats/feeding",
+        "name": "Cat Feeding",
+        "path": "/cats/feeding"
+      },
+      {
+        "id": "/cats/dental-care",
+        "name": "Cat Dental Care",
+        "path": "/cats/dental-care"
+      },
+      {
+        "id": "/cats/beds",
+        "name": "Cat Beds",
+        "path": "/cats/beds"
+      },
+      {
+        "id": "/cats/grooming",
+        "name": "Cat Grooming",
+        "path": "/cats/grooming"
+      },
+      {
+        "id": "/cats/travel-safety",
+        "name": "Cat Travel & Safety",
+        "path": "/cats/travel-safety"
+      },
+      {
+        "id": "/cats/accessories",
+        "name": "Cat Accessories",
+        "path": "/cats/accessories"
+      },
+      {
+        "id": "/cat-breeds",
+        "name": "Cat Breeds",
+        "path": "/cat-breeds"
+      },
+      {
+        "id": "/pet-health/cats",
+        "name": "Cat Health",
+        "path": "/pet-health/cats"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "cat",
+      [
+        {
+          "id": "custom",
+          "name": "Custom dog topic",
+          "path": "/dogs/custom"
+        },
+        {
+          "id": "real",
+          "name": "Override Food",
+          "path": "/dogs/food"
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "id": "/cats/food",
+        "name": "Cat Food",
+        "path": "/cats/food"
+      },
+      {
+        "id": "/cats/treats",
+        "name": "Cat Treats",
+        "path": "/cats/treats"
+      },
+      {
+        "id": "/cats/toys",
+        "name": "Cat Toys",
+        "path": "/cats/toys"
+      },
+      {
+        "id": "/cats/litter",
+        "name": "Cat Litter",
+        "path": "/cats/litter"
+      },
+      {
+        "id": "/cats/litter-boxes",
+        "name": "Cat Litter Boxes",
+        "path": "/cats/litter-boxes"
+      },
+      {
+        "id": "/cats/trees-scratchers",
+        "name": "Cat Trees & Scratchers",
+        "path": "/cats/trees-scratchers"
+      },
+      {
+        "id": "/cats/carriers",
+        "name": "Cat Carriers",
+        "path": "/cats/carriers"
+      },
+      {
+        "id": "/cats/feeding",
+        "name": "Cat Feeding",
+        "path": "/cats/feeding"
+      },
+      {
+        "id": "/cats/dental-care",
+        "name": "Cat Dental Care",
+        "path": "/cats/dental-care"
+      },
+      {
+        "id": "/cats/beds",
+        "name": "Cat Beds",
+        "path": "/cats/beds"
+      },
+      {
+        "id": "/cats/grooming",
+        "name": "Cat Grooming",
+        "path": "/cats/grooming"
+      },
+      {
+        "id": "/cats/travel-safety",
+        "name": "Cat Travel & Safety",
+        "path": "/cats/travel-safety"
+      },
+      {
+        "id": "/cats/accessories",
+        "name": "Cat Accessories",
+        "path": "/cats/accessories"
+      },
+      {
+        "id": "/cat-breeds",
+        "name": "Cat Breeds",
+        "path": "/cat-breeds"
+      },
+      {
+        "id": "/pet-health/cats",
+        "name": "Cat Health",
+        "path": "/pet-health/cats"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "DOG",
+      []
+    ],
+    "expected": [
+      {
+        "id": "/dogs/food",
+        "name": "Dog Food",
+        "path": "/dogs/food"
+      },
+      {
+        "id": "/dogs/treats",
+        "name": "Dog Treats",
+        "path": "/dogs/treats"
+      },
+      {
+        "id": "/dogs/harnesses",
+        "name": "Dog Harnesses",
+        "path": "/dogs/harnesses"
+      },
+      {
+        "id": "/dogs/collars",
+        "name": "Dog Collars",
+        "path": "/dogs/collars"
+      },
+      {
+        "id": "/dogs/leashes",
+        "name": "Dog Leashes",
+        "path": "/dogs/leashes"
+      },
+      {
+        "id": "/dogs/toys",
+        "name": "Dog Toys",
+        "path": "/dogs/toys"
+      },
+      {
+        "id": "/dogs/beds",
+        "name": "Dog Beds",
+        "path": "/dogs/beds"
+      },
+      {
+        "id": "/dogs/grooming",
+        "name": "Dog Grooming",
+        "path": "/dogs/grooming"
+      },
+      {
+        "id": "/dogs/car-safety",
+        "name": "Dog Travel & Safety",
+        "path": "/dogs/car-safety"
+      },
+      {
+        "id": "/dogs/crates-gates",
+        "name": "Dog Crates & Gates",
+        "path": "/dogs/crates-gates"
+      },
+      {
+        "id": "/dogs/feeding",
+        "name": "Dog Feeding",
+        "path": "/dogs/feeding"
+      },
+      {
+        "id": "/dogs/dental-care",
+        "name": "Dog Dental Care",
+        "path": "/dogs/dental-care"
+      },
+      {
+        "id": "/dogs/clothing",
+        "name": "Dog Clothing",
+        "path": "/dogs/clothing"
+      },
+      {
+        "id": "/dogs/paw-protection",
+        "name": "Dog Paw Protection",
+        "path": "/dogs/paw-protection"
+      },
+      {
+        "id": "/dog-breeds",
+        "name": "Dog Breeds",
+        "path": "/dog-breeds"
+      },
+      {
+        "id": "/pet-health/dogs",
+        "name": "Dog Health",
+        "path": "/pet-health/dogs"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "DOG",
+      [
+        {
+          "id": "custom",
+          "name": "Custom dog topic",
+          "path": "/dogs/custom"
+        },
+        {
+          "id": "real",
+          "name": "Override Food",
+          "path": "/dogs/food"
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "id": "custom",
+        "name": "Custom dog topic",
+        "path": "/dogs/custom"
+      },
+      {
+        "id": "/dogs/food",
+        "name": "Dog Food",
+        "path": "/dogs/food"
+      },
+      {
+        "id": "/dogs/treats",
+        "name": "Dog Treats",
+        "path": "/dogs/treats"
+      },
+      {
+        "id": "/dogs/harnesses",
+        "name": "Dog Harnesses",
+        "path": "/dogs/harnesses"
+      },
+      {
+        "id": "/dogs/collars",
+        "name": "Dog Collars",
+        "path": "/dogs/collars"
+      },
+      {
+        "id": "/dogs/leashes",
+        "name": "Dog Leashes",
+        "path": "/dogs/leashes"
+      },
+      {
+        "id": "/dogs/toys",
+        "name": "Dog Toys",
+        "path": "/dogs/toys"
+      },
+      {
+        "id": "/dogs/beds",
+        "name": "Dog Beds",
+        "path": "/dogs/beds"
+      },
+      {
+        "id": "/dogs/grooming",
+        "name": "Dog Grooming",
+        "path": "/dogs/grooming"
+      },
+      {
+        "id": "/dogs/car-safety",
+        "name": "Dog Travel & Safety",
+        "path": "/dogs/car-safety"
+      },
+      {
+        "id": "/dogs/crates-gates",
+        "name": "Dog Crates & Gates",
+        "path": "/dogs/crates-gates"
+      },
+      {
+        "id": "/dogs/feeding",
+        "name": "Dog Feeding",
+        "path": "/dogs/feeding"
+      },
+      {
+        "id": "/dogs/dental-care",
+        "name": "Dog Dental Care",
+        "path": "/dogs/dental-care"
+      },
+      {
+        "id": "/dogs/clothing",
+        "name": "Dog Clothing",
+        "path": "/dogs/clothing"
+      },
+      {
+        "id": "/dogs/paw-protection",
+        "name": "Dog Paw Protection",
+        "path": "/dogs/paw-protection"
+      },
+      {
+        "id": "/dog-breeds",
+        "name": "Dog Breeds",
+        "path": "/dog-breeds"
+      },
+      {
+        "id": "/pet-health/dogs",
+        "name": "Dog Health",
+        "path": "/pet-health/dogs"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "health",
+      []
+    ],
+    "expected": [
+      {
+        "id": "/pet-health/dogs",
+        "name": "Dog Health",
+        "path": "/pet-health/dogs"
+      },
+      {
+        "id": "/pet-health/cats",
+        "name": "Cat Health",
+        "path": "/pet-health/cats"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "health",
+      [
+        {
+          "id": "custom",
+          "name": "Custom dog topic",
+          "path": "/dogs/custom"
+        },
+        {
+          "id": "real",
+          "name": "Override Food",
+          "path": "/dogs/food"
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "id": "/pet-health/dogs",
+        "name": "Dog Health",
+        "path": "/pet-health/dogs"
+      },
+      {
+        "id": "/pet-health/cats",
+        "name": "Cat Health",
+        "path": "/pet-health/cats"
+      }
+    ]
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "%",
+      []
+    ],
+    "expected": []
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "%",
+      [
+        {
+          "id": "custom",
+          "name": "Custom dog topic",
+          "path": "/dogs/custom"
+        },
+        {
+          "id": "real",
+          "name": "Override Food",
+          "path": "/dogs/food"
+        }
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "ä",
+      []
+    ],
+    "expected": []
+  },
+  {
+    "fn": "matchingTopics",
+    "args": [
+      "ä",
+      [
+        {
+          "id": "custom",
+          "name": "Custom dog topic",
+          "path": "/dogs/custom"
+        },
+        {
+          "id": "real",
+          "name": "Override Food",
+          "path": "/dogs/food"
+        }
+      ]
+    ],
+    "expected": []
+  },
+  {
+    "fn": "term",
+    "args": [
+      null
+    ],
+    "expected": ""
+  },
+  {
+    "fn": "term",
+    "args": [
+      ""
+    ],
+    "expected": ""
+  },
+  {
+    "fn": "term",
+    "args": [
+      "  Cat  "
+    ],
+    "expected": "Cat"
+  },
+  {
+    "fn": "term",
+    "args": [
+      " Dog "
+    ],
+    "expected": "Dog"
+  },
+  {
+    "fn": "term",
+    "args": [
+      "﻿Ruffwear　"
+    ],
+    "expected": "Ruffwear"
+  },
+  {
+    "fn": "term",
+    "args": [
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+    ],
+    "expected": "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR"
+  },
+  {
+    "fn": "term",
+    "args": [
+      "🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶"
+    ],
+    "expected": "🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶🐶"
+  },
+  {
+    "fn": "term",
+    "args": [
+      "cat"
+    ],
+    "expected": "cat"
+  }
+]

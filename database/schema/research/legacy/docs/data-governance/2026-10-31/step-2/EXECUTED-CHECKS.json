@@ -1,0 +1,55 @@
+{
+  "scope": "Core Step 2 only, existing isolated validation database on localhost:55433; no original/remote DB reset or deployment",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "result": "PASS",
+      "passed": null,
+      "failed": 0,
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "result": "PASS",
+      "passed": 101,
+      "failed": 0,
+      "log_sha256": "311cf83d1b8a6a879eba623b689c86e5ece53d58652ee87eca731fbc7e537e4b"
+    },
+    {
+      "command": "npm run test",
+      "result": "PASS",
+      "passed": 101,
+      "failed": 0,
+      "log_sha256": "936a08fabc8440046759103829a99a1398777029dcb07204e6b4dd9eb07e5bef"
+    },
+    {
+      "command": "npm run test:db",
+      "result": "PASS",
+      "passed": 18,
+      "failed": 0,
+      "log_sha256": "4c5acc219b0885c89d947bf0f1393790227f52525ca3da5b1ac032416f89ba2e"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS",
+      "passed": null,
+      "failed": 0,
+      "log_sha256": "fb2b3ad5c67bdb5abca03365949b1c75d2c8dafb439650062a0feb2dc8df40fe"
+    },
+    {
+      "command": "npx prisma migrate deploy",
+      "result": "PASS",
+      "scope": "Applied isolated migration; current schema and all nine migration-file checksums verified"
+    },
+    {
+      "command": "npx prisma generate",
+      "result": "PASS",
+      "scope": "Generated during migration work and final npm run build"
+    },
+    {
+      "command": "canonical audit + 36-table/file preservation",
+      "result": "PASS",
+      "scope": "PRESERVATION.json and RENDERING-AUDIT.json"
+    }
+  ]
+}

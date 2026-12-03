@@ -1,0 +1,23 @@
+{
+  "unresolvedConflictGroups": [],
+  "sourcePriority": {
+    "MANUFACTURER": 1,
+    "TECHNICAL_DOCUMENT": 2,
+    "DISTRIBUTOR": 3,
+    "RETAILER": 4,
+    "SPECIALIST": 5,
+    "OTHER": 6
+  },
+  "conflictFieldsEquivalent": {
+    "field": "ProductSpec.specKey grouped by productId",
+    "source_a": "row A.sourceId",
+    "value_a": "row A.specValue/unit/valueType",
+    "source_b": "row B.sourceId",
+    "value_b": "row B.specValue/unit/valueType",
+    "conflict_status": "ProductSpec.conflictStatus plus live resolveSpecs conflict",
+    "conflict_notes": "ProductSpec.conflictNotes",
+    "resolution": "ProductSpec.resolution; owner selected/rejected rows retained"
+  },
+  "sourceRecords": 7,
+  "articleCitationOccurrences": 20
+}

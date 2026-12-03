@@ -1,0 +1,119 @@
+[
+  {
+    "page_id": "hub:demo-dogs",
+    "name": "Dogs",
+    "existing_path": "/dogs",
+    "category_id": "demo-dogs",
+    "architecture": "EXISTING_CATEGORY_RECORD",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": "PUBLISHED",
+    "noindex": true,
+    "published_assigned_content": [],
+    "planned_children": [],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  },
+  {
+    "page_id": "hub:demo-cats",
+    "name": "Cats",
+    "existing_path": "/cats",
+    "category_id": "demo-cats",
+    "architecture": "EXISTING_CATEGORY_RECORD",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": "PUBLISHED",
+    "noindex": true,
+    "published_assigned_content": [],
+    "planned_children": [],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  },
+  {
+    "page_id": "hub:demo-harnesses",
+    "name": "Dog Harnesses",
+    "existing_path": "/dogs/harnesses",
+    "category_id": "demo-harnesses",
+    "architecture": "EXISTING_CATEGORY_RECORD",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": "PUBLISHED",
+    "noindex": true,
+    "published_assigned_content": [],
+    "planned_children": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-03"
+    ],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  },
+  {
+    "page_id": "existing-topic:/dogs/beds",
+    "name": "Dog Beds",
+    "existing_path": "/dogs/beds",
+    "category_id": null,
+    "architecture": "EXISTING_VIRTUAL_TOPIC_ROUTE",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": null,
+    "noindex": null,
+    "published_assigned_content": [],
+    "planned_children": [],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  },
+  {
+    "page_id": "existing-topic:/dogs/treats",
+    "name": "Dog Treats",
+    "existing_path": "/dogs/treats",
+    "category_id": null,
+    "architecture": "EXISTING_VIRTUAL_TOPIC_ROUTE",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": null,
+    "noindex": null,
+    "published_assigned_content": [],
+    "planned_children": [],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  },
+  {
+    "page_id": "existing-topic:/cats/litter",
+    "name": "Cat Litter",
+    "existing_path": "/cats/litter",
+    "category_id": null,
+    "architecture": "EXISTING_VIRTUAL_TOPIC_ROUTE",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": null,
+    "noindex": null,
+    "published_assigned_content": [],
+    "planned_children": [],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  },
+  {
+    "page_id": "hub:demo-leashes",
+    "name": "Dog Leashes",
+    "existing_path": "/dogs/leashes",
+    "category_id": "demo-leashes",
+    "architecture": "EXISTING_CATEGORY_RECORD",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": "PUBLISHED",
+    "noindex": true,
+    "published_assigned_content": [],
+    "planned_children": [
+      "step6-intent-4da355cc66ea5c1d"
+    ],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  },
+  {
+    "page_id": "hub:demo-paws",
+    "name": "Dog Paw Protection",
+    "existing_path": "/dogs/paw-protection",
+    "category_id": "demo-paws",
+    "architecture": "EXISTING_CATEGORY_RECORD",
+    "classification": "EXISTING_NEEDS_UPDATE",
+    "cms_status": "PUBLISHED",
+    "noindex": true,
+    "published_assigned_content": [],
+    "planned_children": [
+      "step6-intent-6085f1a744639c46",
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "reason": "Existing route/record retained; populated development corpus is not proof of substantive non-demo hub coverage. No new empty hub, content or index change; original-library audit still required."
+  }
+]

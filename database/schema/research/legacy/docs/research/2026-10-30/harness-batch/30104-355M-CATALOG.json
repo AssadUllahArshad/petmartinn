@@ -1,0 +1,26 @@
+{
+  "handle": "web-master-harness",
+  "title": "Web Master™ Dog Harness with Handle",
+  "productId": 7486208049235,
+  "variant": {
+    "id": 42352466067539,
+    "title": "Medium / River Rock Green (355) / New",
+    "sku": "30104-355M",
+    "apiAvailable": true
+  },
+  "productUrl": "https://ruffwear.com/products/web-master-harness?variant=42352466067539",
+  "jsonUrl": "https://ruffwear.com/products/web-master-harness.js",
+  "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1577/4333/files/CompressedPNG-30104_Web-Master-Harness_River_Rock_Green_3_4-Left-STUDIO.png?v=1737653710",
+    "alt": "River Rock Green (355)",
+    "variant_ids": [
+      42352465608787,
+      42352465772627,
+      42352465903699,
+      42352466067539,
+      42352466198611
+    ],
+    "usageStatus": "IMAGE REQUIRED - reuse license not verified; not copied to public assets",
+    "photographedSize": "UNKNOWN; same manufacturer image shared by several sizes"
+  }
+}

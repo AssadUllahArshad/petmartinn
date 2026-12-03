@@ -1,0 +1,896 @@
+{
+  "schemas": {
+    "method": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "method_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "use_case_id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 5
+        },
+        "effective_date": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+        },
+        "requirements": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "requirement_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "use_case_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1
+              },
+              "requirement_type": {
+                "type": "string",
+                "enum": [
+                  "HARD_REQUIREMENT",
+                  "SOFT_REQUIREMENT",
+                  "PREFERENCE",
+                  "EXCLUSION",
+                  "EVIDENCE_REQUIREMENT"
+                ]
+              },
+              "product_spec_key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "comparison_operator": {
+                "type": "string",
+                "enum": [
+                  "EQ",
+                  "NEQ",
+                  "GTE",
+                  "LTE",
+                  "IN",
+                  "CONTAINS",
+                  "PRESENT",
+                  "SUBJECT_IN_GIRTH_RANGE"
+                ]
+              },
+              "threshold": {
+                "type": [
+                  "string",
+                  "number",
+                  "boolean",
+                  "null"
+                ]
+              },
+              "allowed_values": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                }
+              },
+              "weight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "required_for_eligibility": {
+                "type": "boolean"
+              },
+              "missing_data_behavior": {
+                "type": "string",
+                "enum": [
+                  "INSUFFICIENT_DATA",
+                  "REQUIRE_MANUAL_REVIEW",
+                  "OPTIONAL_FIELD_IGNORED"
+                ]
+              },
+              "evidence_priority": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 6
+              },
+              "minimum_source_confidence": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 10
+              },
+              "method_version": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scoring_behavior": {
+                "type": "string",
+                "enum": [
+                  "NONE",
+                  "BOOLEAN_PASS"
+                ]
+              }
+            },
+            "required": [
+              "requirement_id",
+              "use_case_id",
+              "name",
+              "description",
+              "requirement_type",
+              "product_spec_key",
+              "comparison_operator",
+              "threshold",
+              "allowed_values",
+              "weight",
+              "required_for_eligibility",
+              "missing_data_behavior",
+              "evidence_priority",
+              "minimum_source_confidence",
+              "rationale",
+              "method_version",
+              "scoring_behavior"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "mode": {
+          "type": "string",
+          "enum": [
+            "BINARY_ELIGIBILITY_ONLY",
+            "RANKED_ELIGIBILITY",
+            "COMPARISON_ONLY",
+            "EDITORIAL_ONLY"
+          ]
+        },
+        "scoring_enabled": {
+          "type": "boolean"
+        },
+        "score_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "FEATURE_DESIGN_SCREEN",
+            "DIMENSIONAL_SCREEN",
+            "USE_CASE_SUITABILITY"
+          ]
+        },
+        "species": {
+          "type": "string",
+          "const": "DOG"
+        },
+        "product_family": {
+          "type": "string",
+          "const": "DOG_HARNESS"
+        },
+        "minimum_evidence_threshold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "review_status": {
+          "type": "string",
+          "const": "PENDING_EDITORIAL_REVIEW"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "DEFINED",
+            "BLOCKED_DATA",
+            "READY_FOR_SCORING",
+            "DEPRECATED"
+          ]
+        },
+        "best_for_minimum_candidate_count": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 9007199254740991
+        },
+        "best_for_minimum_data_coverage": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "best_for_required_fields": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limitations": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "change_notes": {
+          "type": "string",
+          "minLength": 10
+        },
+        "created_from": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "method_id",
+        "version",
+        "use_case_id",
+        "name",
+        "effective_date",
+        "requirements",
+        "mode",
+        "scoring_enabled",
+        "score_name",
+        "scope",
+        "species",
+        "product_family",
+        "minimum_evidence_threshold",
+        "review_status",
+        "status",
+        "best_for_minimum_candidate_count",
+        "best_for_minimum_data_coverage",
+        "best_for_required_fields",
+        "limitations",
+        "change_notes",
+        "created_from"
+      ],
+      "additionalProperties": false
+    },
+    "subject": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "girth": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "unit": {
+          "type": "string",
+          "enum": [
+            "in",
+            "cm",
+            "mm"
+          ]
+        },
+        "measurement_uncertainty": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "useCase": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "use_case_id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "species": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "product_family": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "user_job": {
+          "type": "string"
+        },
+        "required_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "optional_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "minimum_evidence_threshold": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "scoring_enabled": {
+          "type": "boolean",
+          "const": false
+        },
+        "method_version": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "DEFINED",
+            "BLOCKED_DATA",
+            "READY_FOR_SCORING",
+            "DEPRECATED"
+          ]
+        },
+        "created_from": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_status": {
+          "type": "string",
+          "const": "PENDING_EDITORIAL_REVIEW"
+        },
+        "classification": {
+          "type": "string",
+          "enum": [
+            "REQUIREMENTS_DEFINABLE",
+            "DATA_INSUFFICIENT",
+            "TOO_SUBJECTIVE",
+            "YMYL_REVIEW_REQUIRED",
+            "NOT_MATERIAL"
+          ]
+        },
+        "classification_reason": {
+          "type": "string"
+        },
+        "method_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "best_for_minimum_candidate_count": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 2,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "best_for_minimum_data_coverage": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "best_for_required_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "use_case_id",
+        "name",
+        "species",
+        "product_family",
+        "description",
+        "user_job",
+        "required_fields",
+        "optional_fields",
+        "minimum_evidence_threshold",
+        "scoring_enabled",
+        "method_version",
+        "status",
+        "created_from",
+        "review_status",
+        "classification",
+        "classification_reason",
+        "method_ids",
+        "best_for_minimum_candidate_count",
+        "best_for_minimum_data_coverage",
+        "best_for_required_fields"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "builtinMethods": [
+    {
+      "method_id": "core5-front-attachment",
+      "version": "1.0.0",
+      "use_case_id": "core5-var-593bec57c5cd03fb",
+      "name": "Documented front-attachment design screen",
+      "effective_date": "2026-10-31",
+      "requirements": [
+        {
+          "requirement_id": "front-species",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Wrong species excludes this DOG scenario",
+          "description": "Wrong species excludes this DOG scenario",
+          "requirement_type": "EXCLUSION",
+          "product_spec_key": "species",
+          "comparison_operator": "NEQ",
+          "threshold": "DOG",
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "front-family",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Wrong family excludes this walking harness scenario",
+          "description": "Wrong family excludes this walking harness scenario",
+          "requirement_type": "EXCLUSION",
+          "product_spec_key": "product_type",
+          "comparison_operator": "NEQ",
+          "threshold": "DOG_HARNESS",
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "front-attribute",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Verified front attachment is present",
+          "description": "Verified front attachment is present",
+          "requirement_type": "HARD_REQUIREMENT",
+          "product_spec_key": "front_attachment_available",
+          "comparison_operator": "EQ",
+          "threshold": true,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "front-source",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Authoritative attachment documentation",
+          "description": "Authoritative attachment documentation",
+          "requirement_type": "EVIDENCE_REQUIREMENT",
+          "product_spec_key": "front_attachment_available",
+          "comparison_operator": "PRESENT",
+          "threshold": null,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        }
+      ],
+      "mode": "BINARY_ELIGIBILITY_ONLY",
+      "scoring_enabled": false,
+      "score_name": null,
+      "scope": "FEATURE_DESIGN_SCREEN",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "minimum_evidence_threshold": 1,
+      "review_status": "PENDING_EDITORIAL_REVIEW",
+      "status": "DEFINED",
+      "best_for_minimum_candidate_count": 3,
+      "best_for_minimum_data_coverage": 1,
+      "best_for_required_fields": [
+        "species",
+        "product_type",
+        "front_attachment_available",
+        "girth_min",
+        "girth_max",
+        "validated_control_requirement_evidence"
+      ],
+      "limitations": [
+        "No pulling-effectiveness, injury-prevention, crash, clinical or best-overall claim follows from this screen.",
+        "Stored exact-variant evidence only; breed is not a fit measurement.",
+        "Missing image rights and actual editorial approval remain separate public-page blockers."
+      ],
+      "change_notes": "Initial private implementation; no prior numeric results or method versions replaced.",
+      "created_from": [
+        "var-593bec57c5cd03fb",
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ]
+    },
+    {
+      "method_id": "core5-variant-girth",
+      "version": "1.0.0",
+      "use_case_id": "core5-var-593bec57c5cd03fb",
+      "name": "Stored-variant dimensional girth screen",
+      "effective_date": "2026-10-31",
+      "requirements": [
+        {
+          "requirement_id": "fit-species",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Wrong species excludes this DOG scenario",
+          "description": "Wrong species excludes this DOG scenario",
+          "requirement_type": "EXCLUSION",
+          "product_spec_key": "species",
+          "comparison_operator": "NEQ",
+          "threshold": "DOG",
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "fit-family",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Wrong family excludes this walking harness scenario",
+          "description": "Wrong family excludes this walking harness scenario",
+          "requirement_type": "EXCLUSION",
+          "product_spec_key": "product_type",
+          "comparison_operator": "NEQ",
+          "threshold": "DOG_HARNESS",
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "fit-range",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Measured girth lies in stored variant range",
+          "description": "Measured girth lies in stored variant range",
+          "requirement_type": "HARD_REQUIREMENT",
+          "product_spec_key": "girth_min",
+          "comparison_operator": "SUBJECT_IN_GIRTH_RANGE",
+          "threshold": null,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "fit-low-source",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Verified lower girth bound",
+          "description": "Verified lower girth bound",
+          "requirement_type": "EVIDENCE_REQUIREMENT",
+          "product_spec_key": "girth_min",
+          "comparison_operator": "PRESENT",
+          "threshold": null,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "fit-high-source",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Verified upper girth bound",
+          "description": "Verified upper girth bound",
+          "requirement_type": "EVIDENCE_REQUIREMENT",
+          "product_spec_key": "girth_max",
+          "comparison_operator": "PRESENT",
+          "threshold": null,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        }
+      ],
+      "mode": "BINARY_ELIGIBILITY_ONLY",
+      "scoring_enabled": false,
+      "score_name": null,
+      "scope": "DIMENSIONAL_SCREEN",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "minimum_evidence_threshold": 1,
+      "review_status": "PENDING_EDITORIAL_REVIEW",
+      "status": "DEFINED",
+      "best_for_minimum_candidate_count": 3,
+      "best_for_minimum_data_coverage": 1,
+      "best_for_required_fields": [
+        "species",
+        "product_type",
+        "front_attachment_available",
+        "girth_min",
+        "girth_max",
+        "validated_control_requirement_evidence"
+      ],
+      "limitations": [
+        "No pulling-effectiveness, injury-prevention, crash, clinical or best-overall claim follows from this screen.",
+        "Stored exact-variant evidence only; breed is not a fit measurement.",
+        "Missing image rights and actual editorial approval remain separate public-page blockers."
+      ],
+      "change_notes": "Initial private implementation; no prior numeric results or method versions replaced.",
+      "created_from": [
+        "var-593bec57c5cd03fb",
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ]
+    },
+    {
+      "method_id": "core5-pulling-requirements",
+      "version": "1.0.0",
+      "use_case_id": "core5-var-593bec57c5cd03fb",
+      "name": "Pulling-control requirements prototype, not an efficacy ranking",
+      "effective_date": "2026-10-31",
+      "requirements": [
+        {
+          "requirement_id": "pull-species",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Wrong species excludes this DOG scenario",
+          "description": "Wrong species excludes this DOG scenario",
+          "requirement_type": "EXCLUSION",
+          "product_spec_key": "species",
+          "comparison_operator": "NEQ",
+          "threshold": "DOG",
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "pull-family",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Wrong family excludes this walking harness scenario",
+          "description": "Wrong family excludes this walking harness scenario",
+          "requirement_type": "EXCLUSION",
+          "product_spec_key": "product_type",
+          "comparison_operator": "NEQ",
+          "threshold": "DOG_HARNESS",
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "pull-front",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Verified front attachment is present",
+          "description": "Verified front attachment is present",
+          "requirement_type": "HARD_REQUIREMENT",
+          "product_spec_key": "front_attachment_available",
+          "comparison_operator": "EQ",
+          "threshold": true,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "pull-fit",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Measured girth lies in stored variant range",
+          "description": "Measured girth lies in stored variant range",
+          "requirement_type": "HARD_REQUIREMENT",
+          "product_spec_key": "girth_min",
+          "comparison_operator": "SUBJECT_IN_GIRTH_RANGE",
+          "threshold": null,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "pull-protocol",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Reviewed control-specific requirement/protocol evidence",
+          "description": "Reviewed control-specific requirement/protocol evidence",
+          "requirement_type": "HARD_REQUIREMENT",
+          "product_spec_key": "validated_control_requirement_evidence",
+          "comparison_operator": "EQ",
+          "threshold": true,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "pull-source",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Authoritative attachment documentation",
+          "description": "Authoritative attachment documentation",
+          "requirement_type": "EVIDENCE_REQUIREMENT",
+          "product_spec_key": "front_attachment_available",
+          "comparison_operator": "PRESENT",
+          "threshold": null,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": true,
+          "missing_data_behavior": "INSUFFICIENT_DATA",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "adjustment-secondary",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Documented adjustment points",
+          "description": "Documented adjustment points",
+          "requirement_type": "SOFT_REQUIREMENT",
+          "product_spec_key": "adjustment_points",
+          "comparison_operator": "GTE",
+          "threshold": 2,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": false,
+          "missing_data_behavior": "REQUIRE_MANUAL_REVIEW",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "handle-optional",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Handle is a recorded optional feature, not an automatic preference win",
+          "description": "Handle is a recorded optional feature, not an automatic preference win",
+          "requirement_type": "PREFERENCE",
+          "product_spec_key": "handle",
+          "comparison_operator": "EQ",
+          "threshold": true,
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": false,
+          "missing_data_behavior": "OPTIONAL_FIELD_IGNORED",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        },
+        {
+          "requirement_id": "pull-exclusion",
+          "use_case_id": "core5-var-593bec57c5cd03fb",
+          "name": "Explicit manufacturer exclusion of this use",
+          "description": "Explicit manufacturer exclusion of this use",
+          "requirement_type": "EXCLUSION",
+          "product_spec_key": "manufacturer_excluded_uses",
+          "comparison_operator": "CONTAINS",
+          "threshold": "pulling-control",
+          "allowed_values": [],
+          "weight": 0,
+          "required_for_eligibility": false,
+          "missing_data_behavior": "OPTIONAL_FIELD_IGNORED",
+          "evidence_priority": 2,
+          "minimum_source_confidence": 0.8,
+          "rationale": "Only current explicit manufacturer/manual observations establish this condition; no missing-data or performance inference.",
+          "method_version": "1.0.0",
+          "scoring_behavior": "NONE"
+        }
+      ],
+      "mode": "BINARY_ELIGIBILITY_ONLY",
+      "scoring_enabled": false,
+      "score_name": null,
+      "scope": "USE_CASE_SUITABILITY",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "minimum_evidence_threshold": 1,
+      "review_status": "PENDING_EDITORIAL_REVIEW",
+      "status": "BLOCKED_DATA",
+      "best_for_minimum_candidate_count": 3,
+      "best_for_minimum_data_coverage": 1,
+      "best_for_required_fields": [
+        "species",
+        "product_type",
+        "front_attachment_available",
+        "girth_min",
+        "girth_max",
+        "validated_control_requirement_evidence"
+      ],
+      "limitations": [
+        "No pulling-effectiveness, injury-prevention, crash, clinical or best-overall claim follows from this screen.",
+        "Stored exact-variant evidence only; breed is not a fit measurement.",
+        "Missing image rights and actual editorial approval remain separate public-page blockers."
+      ],
+      "change_notes": "Initial private implementation; no prior numeric results or method versions replaced.",
+      "created_from": [
+        "var-593bec57c5cd03fb",
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ]
+    }
+  ]
+}

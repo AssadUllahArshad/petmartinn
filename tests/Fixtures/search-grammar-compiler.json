@@ -1,0 +1,1732 @@
+{
+  "keywords": [
+    {
+      "keyword_id": "small-a",
+      "normalized_keyword": "small dog harness",
+      "display_keyword": "small dog harness",
+      "observations": [
+        {
+          "observation_id": "small-a-obs",
+          "research_id": "fixture-existing-plan#small-a",
+          "volume": null,
+          "market": "UNKNOWN",
+          "collection_date": "2026-10-22",
+          "record_kind": "EDITORIAL PRIMARY TARGET",
+          "raw": {
+            "cluster": "dog-harnesses"
+          }
+        }
+      ]
+    },
+    {
+      "keyword_id": "small-b",
+      "normalized_keyword": "dog harness for small dogs",
+      "display_keyword": "dog harness for small dogs",
+      "observations": [
+        {
+          "observation_id": "small-b-obs",
+          "research_id": "fixture-existing-plan#small-b",
+          "volume": null,
+          "market": "UNKNOWN",
+          "collection_date": "2026-10-22",
+          "record_kind": "EDITORIAL PRIMARY TARGET",
+          "raw": {
+            "cluster": "dog-harnesses"
+          }
+        }
+      ]
+    },
+    {
+      "keyword_id": "noise",
+      "normalized_keyword": "bralettes for larger breasts",
+      "display_keyword": "bralettes for larger breasts",
+      "observations": [
+        {
+          "observation_id": "noise-obs",
+          "research_id": "fixture-existing-plan#noise",
+          "volume": null,
+          "market": "UNKNOWN",
+          "collection_date": "2026-10-22",
+          "record_kind": "SEMRUSH TABLE",
+          "raw": {
+            "cluster": "dog-harnesses"
+          }
+        }
+      ]
+    },
+    {
+      "keyword_id": "spec",
+      "normalized_keyword": "adjustment range",
+      "display_keyword": "adjustment range",
+      "observations": [
+        {
+          "observation_id": "spec-obs",
+          "research_id": "fixture-existing-plan#spec",
+          "volume": null,
+          "market": "UNKNOWN",
+          "collection_date": "2026-10-22",
+          "record_kind": "EDITORIAL SUPPORTING PHRASE",
+          "raw": {
+            "cluster": "dog-harnesses"
+          }
+        }
+      ]
+    },
+    {
+      "keyword_id": "unresolved",
+      "normalized_keyword": "dog socks",
+      "display_keyword": "dog socks",
+      "observations": [
+        {
+          "observation_id": "unresolved-obs",
+          "research_id": "fixture-existing-plan#unresolved",
+          "volume": null,
+          "market": "UNKNOWN",
+          "collection_date": "2026-10-22",
+          "record_kind": "EDITORIAL PRIMARY TARGET",
+          "raw": {
+            "cluster": "dog-harnesses"
+          }
+        }
+      ]
+    },
+    {
+      "keyword_id": "medical",
+      "normalized_keyword": "best dog food for sensitive stomach",
+      "display_keyword": "best dog food for sensitive stomach",
+      "observations": [
+        {
+          "observation_id": "medical-obs",
+          "research_id": "fixture-existing-plan#medical",
+          "volume": null,
+          "market": "UNKNOWN",
+          "collection_date": "2026-10-22",
+          "record_kind": "EDITORIAL PRIMARY TARGET",
+          "raw": {
+            "cluster": "dog-harnesses"
+          }
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "normalized_product_type_id": "xlsx:sheet1:r26",
+      "product_type": "dog harnesses",
+      "species": "dog",
+      "subcategory": "walking",
+      "product_family": null,
+      "ambiguous_label": false,
+      "raw": {
+        "label": "dog harnesses"
+      }
+    },
+    {
+      "normalized_product_type_id": "ambiguous",
+      "product_type": "dog harnesses",
+      "species": "dog",
+      "subcategory": "walking",
+      "product_family": null,
+      "ambiguous_label": true,
+      "raw": {
+        "label": "dog harnesses"
+      }
+    }
+  ],
+  "truths": [],
+  "expected": {
+    "variables": [
+      {
+        "variable_id": "entity:xlsx:sheet1:r26",
+        "family": "CORE_ENTITIES",
+        "subtype": "PRODUCT_TYPE",
+        "raw_value": "dog harnesses",
+        "normalized_value": "dog harnesses",
+        "species": "dog",
+        "product_family": null,
+        "source": [
+          {
+            "normalized_product_type_id": "xlsx:sheet1:r26",
+            "raw": {
+              "label": "dog harnesses"
+            }
+          }
+        ],
+        "evidence_count": 1,
+        "keyword_count": 2,
+        "known_search_demand": null,
+        "decision_relevance": "EDITORIAL_JUDGMENT: requires category-specific requirements",
+        "data_available": {
+          "status": "UNKNOWN"
+        },
+        "status": "CONDITIONAL",
+        "notes": "Source subcategory retained as context; missing canonical product family/species are not filled. Research taxonomy is not verified inventory.",
+        "keyword_ids": [
+          "small-a",
+          "small-b"
+        ],
+        "material_answer_change": "UNKNOWN",
+        "classification": "PRIMARY_PRODUCT_FAMILY",
+        "source_subcategory": "walking"
+      },
+      {
+        "variable_id": "entity:ambiguous",
+        "family": "CORE_ENTITIES",
+        "subtype": "PRODUCT_TYPE",
+        "raw_value": "dog harnesses",
+        "normalized_value": "dog harnesses",
+        "species": "dog",
+        "product_family": null,
+        "source": [
+          {
+            "normalized_product_type_id": "ambiguous",
+            "raw": {
+              "label": "dog harnesses"
+            }
+          }
+        ],
+        "evidence_count": 1,
+        "keyword_count": 0,
+        "known_search_demand": null,
+        "decision_relevance": "EDITORIAL_JUDGMENT: requires category-specific requirements",
+        "data_available": {
+          "status": "UNKNOWN"
+        },
+        "status": "UNRESOLVED",
+        "notes": "Source subcategory retained as context; missing canonical product family/species are not filled. Research taxonomy is not verified inventory.",
+        "keyword_ids": [],
+        "material_answer_change": "UNKNOWN",
+        "classification": "AMBIGUOUS",
+        "source_subcategory": "walking"
+      },
+      {
+        "variable_id": "var-18f444821f0b3882",
+        "family": "PET_USER_TYPES",
+        "subtype": "SIZE",
+        "raw_value": "small dog harness",
+        "normalized_value": "small",
+        "species": null,
+        "product_family": null,
+        "source": [
+          {
+            "observation_id": "small-a-obs",
+            "research_id": "fixture-existing-plan#small-a",
+            "record_kind": "EDITORIAL PRIMARY TARGET"
+          },
+          {
+            "observation_id": "small-b-obs",
+            "research_id": "fixture-existing-plan#small-b",
+            "record_kind": "EDITORIAL PRIMARY TARGET"
+          }
+        ],
+        "evidence_count": 2,
+        "keyword_count": 2,
+        "known_search_demand": null,
+        "decision_relevance": "EDITORIAL_JUDGMENT: requires category-specific requirements",
+        "data_available": {
+          "status": "INSUFFICIENT_DATA",
+          "coverage": []
+        },
+        "status": "CONDITIONAL",
+        "notes": "Only observed terms retained; material_answer_change is category-dependent, never applied to every entity.",
+        "keyword_ids": [
+          "small-a",
+          "small-b"
+        ],
+        "material_answer_change": "PARTIAL",
+        "spec_keys": [],
+        "category_scope": "REQUIRES_CATEGORY_REVIEW",
+        "known_unknown_coverage": [],
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professional_review_required": false,
+        "product_data_support": [],
+        "keyword_support": [
+          "small-a",
+          "small-b"
+        ],
+        "future_requirement_definition_status": "NOT_DEFINED"
+      },
+      {
+        "variable_id": "var-1c625609645b923b",
+        "family": "PROBLEMS",
+        "subtype": "PROBLEM",
+        "raw_value": "best dog food for sensitive stomach",
+        "normalized_value": "sensitive stomach",
+        "species": null,
+        "product_family": null,
+        "source": [
+          {
+            "observation_id": "medical-obs",
+            "research_id": "fixture-existing-plan#medical",
+            "record_kind": "EDITORIAL PRIMARY TARGET"
+          }
+        ],
+        "evidence_count": 1,
+        "keyword_count": 1,
+        "known_search_demand": null,
+        "decision_relevance": "EDITORIAL_JUDGMENT: requires category-specific requirements",
+        "data_available": {
+          "status": "INSUFFICIENT_DATA",
+          "coverage": []
+        },
+        "status": "CONDITIONAL",
+        "notes": "Feature presence/claim is not proof of effectiveness. Category applicability and exact subject context require review.",
+        "keyword_ids": [
+          "medical"
+        ],
+        "material_answer_change": "YES",
+        "spec_keys": [],
+        "category_scope": "REQUIRES_CATEGORY_REVIEW",
+        "known_unknown_coverage": [],
+        "risk": "YMYL_SENSITIVE",
+        "professional_review_required": true,
+        "product_data_support": [],
+        "keyword_support": [
+          "medical"
+        ],
+        "future_requirement_definition_status": "NOT_DEFINED"
+      }
+    ],
+    "rows": [
+      {
+        "keyword_id": "small-a",
+        "query": "small dog harness",
+        "observation_ids": [
+          "small-a-obs"
+        ],
+        "evidence_kind": [
+          "EDITORIAL PRIMARY TARGET"
+        ],
+        "source_context": [
+          "dog-harnesses"
+        ],
+        "grammar_ids": [
+          "D"
+        ],
+        "primary_grammar": "D",
+        "mapping": "NORMALIZED",
+        "entity_ids": [
+          "xlsx:sheet1:r26"
+        ],
+        "exact_product_ids": [],
+        "modifier_ids": [
+          "var-18f444821f0b3882"
+        ],
+        "intent": "SELECTION",
+        "species": [
+          "dog"
+        ],
+        "product_family": [],
+        "source_subcategories": [
+          "walking"
+        ],
+        "known_search_demand": [],
+        "material_answer_change": "PARTIAL",
+        "irrelevant": false,
+        "isLocal": false,
+        "supporting": false,
+        "feature": false,
+        "size": true,
+        "life": false,
+        "breed": false,
+        "problem": false,
+        "activity": false,
+        "compatibility": false,
+        "reason": "Preliminary user-job mapping; not SERP validation or a page decision"
+      },
+      {
+        "keyword_id": "small-b",
+        "query": "dog harness for small dogs",
+        "observation_ids": [
+          "small-b-obs"
+        ],
+        "evidence_kind": [
+          "EDITORIAL PRIMARY TARGET"
+        ],
+        "source_context": [
+          "dog-harnesses"
+        ],
+        "grammar_ids": [
+          "D"
+        ],
+        "primary_grammar": "D",
+        "mapping": "NORMALIZED",
+        "entity_ids": [
+          "xlsx:sheet1:r26"
+        ],
+        "exact_product_ids": [],
+        "modifier_ids": [
+          "var-18f444821f0b3882"
+        ],
+        "intent": "SELECTION",
+        "species": [
+          "dog"
+        ],
+        "product_family": [],
+        "source_subcategories": [
+          "walking"
+        ],
+        "known_search_demand": [],
+        "material_answer_change": "PARTIAL",
+        "irrelevant": false,
+        "isLocal": false,
+        "supporting": false,
+        "feature": false,
+        "size": true,
+        "life": false,
+        "breed": false,
+        "problem": false,
+        "activity": false,
+        "compatibility": false,
+        "reason": "Preliminary user-job mapping; not SERP validation or a page decision"
+      },
+      {
+        "keyword_id": "noise",
+        "query": "bralettes for larger breasts",
+        "observation_ids": [
+          "noise-obs"
+        ],
+        "evidence_kind": [
+          "SEMRUSH TABLE"
+        ],
+        "source_context": [
+          "dog-harnesses"
+        ],
+        "grammar_ids": [],
+        "primary_grammar": null,
+        "mapping": "IRRELEVANT",
+        "entity_ids": [],
+        "exact_product_ids": [],
+        "modifier_ids": [],
+        "intent": null,
+        "species": [],
+        "product_family": [],
+        "source_subcategories": [],
+        "known_search_demand": [],
+        "material_answer_change": "UNKNOWN",
+        "irrelevant": true,
+        "isLocal": false,
+        "supporting": false,
+        "feature": false,
+        "size": false,
+        "life": false,
+        "breed": false,
+        "problem": false,
+        "activity": false,
+        "compatibility": false,
+        "reason": "IRRELEVANT_TO_SITE: explicit non-pet/noise job"
+      },
+      {
+        "keyword_id": "spec",
+        "query": "adjustment range",
+        "observation_ids": [
+          "spec-obs"
+        ],
+        "evidence_kind": [
+          "EDITORIAL SUPPORTING PHRASE"
+        ],
+        "source_context": [
+          "dog-harnesses"
+        ],
+        "grammar_ids": [],
+        "primary_grammar": null,
+        "mapping": "UNRESOLVED",
+        "entity_ids": [],
+        "exact_product_ids": [],
+        "modifier_ids": [],
+        "intent": null,
+        "species": [],
+        "product_family": [],
+        "source_subcategories": [],
+        "known_search_demand": [],
+        "material_answer_change": "UNKNOWN",
+        "irrelevant": false,
+        "isLocal": false,
+        "supporting": true,
+        "feature": false,
+        "size": false,
+        "life": false,
+        "breed": false,
+        "problem": false,
+        "activity": false,
+        "compatibility": false,
+        "reason": "Standalone supporting/specification phrase; not a demonstrated standalone search job"
+      },
+      {
+        "keyword_id": "unresolved",
+        "query": "dog socks",
+        "observation_ids": [
+          "unresolved-obs"
+        ],
+        "evidence_kind": [
+          "EDITORIAL PRIMARY TARGET"
+        ],
+        "source_context": [
+          "dog-harnesses"
+        ],
+        "grammar_ids": [
+          "S"
+        ],
+        "primary_grammar": "S",
+        "mapping": "NORMALIZED",
+        "entity_ids": [],
+        "exact_product_ids": [],
+        "modifier_ids": [],
+        "intent": "COMMERCIAL_INVESTIGATION",
+        "species": [],
+        "product_family": [],
+        "source_subcategories": [],
+        "known_search_demand": [],
+        "material_answer_change": "UNKNOWN",
+        "irrelevant": false,
+        "isLocal": false,
+        "supporting": false,
+        "feature": false,
+        "size": false,
+        "life": false,
+        "breed": false,
+        "problem": false,
+        "activity": false,
+        "compatibility": false,
+        "reason": "Grammar recognizable but canonical entity unresolved; no guessed taxonomy parent"
+      },
+      {
+        "keyword_id": "medical",
+        "query": "best dog food for sensitive stomach",
+        "observation_ids": [
+          "medical-obs"
+        ],
+        "evidence_kind": [
+          "EDITORIAL PRIMARY TARGET"
+        ],
+        "source_context": [
+          "dog-harnesses"
+        ],
+        "grammar_ids": [
+          "R"
+        ],
+        "primary_grammar": "R",
+        "mapping": "NORMALIZED",
+        "entity_ids": [],
+        "exact_product_ids": [],
+        "modifier_ids": [
+          "var-1c625609645b923b"
+        ],
+        "intent": "COMMERCIAL_INVESTIGATION",
+        "species": [],
+        "product_family": [],
+        "source_subcategories": [],
+        "known_search_demand": [],
+        "material_answer_change": "YES",
+        "irrelevant": false,
+        "isLocal": false,
+        "supporting": false,
+        "feature": false,
+        "size": false,
+        "life": false,
+        "breed": false,
+        "problem": true,
+        "activity": false,
+        "compatibility": false,
+        "reason": "Grammar recognizable but canonical entity unresolved; no guessed taxonomy parent"
+      }
+    ],
+    "preclusters": [
+      {
+        "group_id": "intent-6112aa018804adc9",
+        "status": "LIKELY_SAME_INTENT",
+        "alternative_assessment": "DISTINCT_BY_STRUCTURE",
+        "keyword_ids": [
+          "small-a",
+          "small-b"
+        ],
+        "queries": [
+          "small dog harness",
+          "dog harness for small dogs"
+        ],
+        "provisional_query_owner": "small dog harness",
+        "owner_keyword_id": "small-a",
+        "owner_basis": "Clarity, natural wording and job breadth; raw dated/market demand retained, no comparable-metric assumption or summed volume. Editorial provisional judgment.",
+        "query_evidence": [
+          {
+            "keyword_id": "small-a",
+            "metrics": []
+          },
+          {
+            "keyword_id": "small-b",
+            "metrics": []
+          }
+        ],
+        "url": null,
+        "final_canonical": null
+      },
+      {
+        "group_id": "intent-8381baaf48f46c5e",
+        "status": "NEEDS_SERP_VALIDATION",
+        "alternative_assessment": "DISTINCT_BY_STRUCTURE",
+        "keyword_ids": [
+          "unresolved"
+        ],
+        "queries": [
+          "dog socks"
+        ],
+        "provisional_query_owner": "dog socks",
+        "owner_keyword_id": "unresolved",
+        "owner_basis": "Clarity, natural wording and job breadth; raw dated/market demand retained, no comparable-metric assumption or summed volume. Editorial provisional judgment.",
+        "query_evidence": [
+          {
+            "keyword_id": "unresolved",
+            "metrics": []
+          }
+        ],
+        "url": null,
+        "final_canonical": null
+      },
+      {
+        "group_id": "intent-4ec3aaadac067e59",
+        "status": "NEEDS_SERP_VALIDATION",
+        "alternative_assessment": "DISTINCT_BY_STRUCTURE",
+        "keyword_ids": [
+          "medical"
+        ],
+        "queries": [
+          "best dog food for sensitive stomach"
+        ],
+        "provisional_query_owner": "best dog food for sensitive stomach",
+        "owner_keyword_id": "medical",
+        "owner_basis": "Clarity, natural wording and job breadth; raw dated/market demand retained, no comparable-metric assumption or summed volume. Editorial provisional judgment.",
+        "query_evidence": [
+          {
+            "keyword_id": "medical",
+            "metrics": []
+          }
+        ],
+        "url": null,
+        "final_canonical": null
+      }
+    ],
+    "combinations": [
+      {
+        "keyword_id": "small-a",
+        "query": "small dog harness",
+        "grammar_ids": [
+          "D"
+        ],
+        "input": {
+          "entityValid": true,
+          "observedEvidence": true,
+          "variableRelevant": null,
+          "answerChange": "PARTIAL",
+          "dataAvailable": false,
+          "intentPlausible": true,
+          "risk": "LOW_RISK_PRODUCT_DECISION",
+          "professionalReview": false,
+          "duplicateOwner": null,
+          "location": false,
+          "localityChangesAnswer": false,
+          "utility": false,
+          "irrelevant": false,
+          "productSetCount": 0,
+          "requiresProducts": true,
+          "ranking": true,
+          "bestOverall": false,
+          "budget": false,
+          "freshPrice": false,
+          "compatibility": false,
+          "verifiedCompatibility": false,
+          "breed": false,
+          "breedEvidence": false,
+          "comparison": false,
+          "buyerSubstitution": false,
+          "feature": false,
+          "featureCoverage": false,
+          "alternative": false,
+          "relationshipEvidence": false,
+          "demoProductCount": 0
+        },
+        "decision": "HOLD_DATA",
+        "reasons": [
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "violations": [
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "finalPageDecision": false,
+        "later_gates": [
+          "INTENT_VALIDATION",
+          "LIVE_SERP_VALIDATION",
+          "DATA_SUFFICIENCY",
+          "UNIQUE_VALUE",
+          "DUPLICATE_CANNIBALIZATION",
+          "PAGE_USEFULNESS",
+          "EDITORIAL_REVIEW"
+        ]
+      },
+      {
+        "keyword_id": "small-b",
+        "query": "dog harness for small dogs",
+        "grammar_ids": [
+          "D"
+        ],
+        "input": {
+          "entityValid": true,
+          "observedEvidence": true,
+          "variableRelevant": null,
+          "answerChange": "PARTIAL",
+          "dataAvailable": false,
+          "intentPlausible": true,
+          "risk": "LOW_RISK_PRODUCT_DECISION",
+          "professionalReview": false,
+          "duplicateOwner": "small-a",
+          "location": false,
+          "localityChangesAnswer": false,
+          "utility": false,
+          "irrelevant": false,
+          "productSetCount": 0,
+          "requiresProducts": true,
+          "ranking": true,
+          "bestOverall": false,
+          "budget": false,
+          "freshPrice": false,
+          "compatibility": false,
+          "verifiedCompatibility": false,
+          "breed": false,
+          "breedEvidence": false,
+          "comparison": false,
+          "buyerSubstitution": false,
+          "feature": false,
+          "featureCoverage": false,
+          "alternative": false,
+          "relationshipEvidence": false,
+          "demoProductCount": 0
+        },
+        "decision": "MERGE_LIKELY",
+        "reasons": [
+          "SAME_INTENT",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "violations": [
+          "SAME_INTENT",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "finalPageDecision": false,
+        "later_gates": [
+          "INTENT_VALIDATION",
+          "LIVE_SERP_VALIDATION",
+          "DATA_SUFFICIENCY",
+          "UNIQUE_VALUE",
+          "DUPLICATE_CANNIBALIZATION",
+          "PAGE_USEFULNESS",
+          "EDITORIAL_REVIEW"
+        ]
+      },
+      {
+        "keyword_id": "noise",
+        "query": "bralettes for larger breasts",
+        "grammar_ids": [],
+        "input": {
+          "entityValid": false,
+          "observedEvidence": true,
+          "variableRelevant": true,
+          "answerChange": "UNKNOWN",
+          "dataAvailable": false,
+          "intentPlausible": false,
+          "risk": "LOW_RISK_PRODUCT_DECISION",
+          "professionalReview": false,
+          "duplicateOwner": null,
+          "location": false,
+          "localityChangesAnswer": false,
+          "utility": false,
+          "irrelevant": true,
+          "productSetCount": 0,
+          "requiresProducts": true,
+          "ranking": false,
+          "bestOverall": false,
+          "budget": false,
+          "freshPrice": false,
+          "compatibility": false,
+          "verifiedCompatibility": false,
+          "breed": false,
+          "breedEvidence": false,
+          "comparison": false,
+          "buyerSubstitution": false,
+          "feature": false,
+          "featureCoverage": false,
+          "alternative": false,
+          "relationshipEvidence": false,
+          "demoProductCount": 0
+        },
+        "decision": "DO_NOT_CREATE",
+        "reasons": [
+          "IRRELEVANT_TO_SITE",
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "violations": [
+          "IRRELEVANT_TO_SITE",
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "finalPageDecision": false,
+        "later_gates": [
+          "INTENT_VALIDATION",
+          "LIVE_SERP_VALIDATION",
+          "DATA_SUFFICIENCY",
+          "UNIQUE_VALUE",
+          "DUPLICATE_CANNIBALIZATION",
+          "PAGE_USEFULNESS",
+          "EDITORIAL_REVIEW"
+        ]
+      },
+      {
+        "keyword_id": "spec",
+        "query": "adjustment range",
+        "grammar_ids": [],
+        "input": {
+          "entityValid": false,
+          "observedEvidence": true,
+          "variableRelevant": true,
+          "answerChange": "UNKNOWN",
+          "dataAvailable": false,
+          "intentPlausible": false,
+          "risk": "LOW_RISK_PRODUCT_DECISION",
+          "professionalReview": false,
+          "duplicateOwner": null,
+          "location": false,
+          "localityChangesAnswer": false,
+          "utility": true,
+          "irrelevant": false,
+          "productSetCount": 0,
+          "requiresProducts": true,
+          "ranking": false,
+          "bestOverall": false,
+          "budget": false,
+          "freshPrice": false,
+          "compatibility": false,
+          "verifiedCompatibility": false,
+          "breed": false,
+          "breedEvidence": false,
+          "comparison": false,
+          "buyerSubstitution": false,
+          "feature": false,
+          "featureCoverage": false,
+          "alternative": false,
+          "relationshipEvidence": false,
+          "demoProductCount": 0
+        },
+        "decision": "NOINDEX_UTILITY",
+        "reasons": [
+          "SUPPORTING_METADATA_OR_LOCAL_UTILITY",
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "violations": [
+          "SUPPORTING_METADATA_OR_LOCAL_UTILITY",
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "finalPageDecision": false,
+        "later_gates": [
+          "INTENT_VALIDATION",
+          "LIVE_SERP_VALIDATION",
+          "DATA_SUFFICIENCY",
+          "UNIQUE_VALUE",
+          "DUPLICATE_CANNIBALIZATION",
+          "PAGE_USEFULNESS",
+          "EDITORIAL_REVIEW"
+        ]
+      },
+      {
+        "keyword_id": "unresolved",
+        "query": "dog socks",
+        "grammar_ids": [
+          "S"
+        ],
+        "input": {
+          "entityValid": false,
+          "observedEvidence": true,
+          "variableRelevant": true,
+          "answerChange": "UNKNOWN",
+          "dataAvailable": false,
+          "intentPlausible": true,
+          "risk": "LOW_RISK_PRODUCT_DECISION",
+          "professionalReview": false,
+          "duplicateOwner": null,
+          "location": false,
+          "localityChangesAnswer": false,
+          "utility": false,
+          "irrelevant": false,
+          "productSetCount": 0,
+          "requiresProducts": true,
+          "ranking": false,
+          "bestOverall": false,
+          "budget": false,
+          "freshPrice": false,
+          "compatibility": false,
+          "verifiedCompatibility": false,
+          "breed": false,
+          "breedEvidence": false,
+          "comparison": false,
+          "buyerSubstitution": false,
+          "feature": false,
+          "featureCoverage": false,
+          "alternative": false,
+          "relationshipEvidence": false,
+          "demoProductCount": 0
+        },
+        "decision": "HOLD_INTENT",
+        "reasons": [
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "violations": [
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "finalPageDecision": false,
+        "later_gates": [
+          "INTENT_VALIDATION",
+          "LIVE_SERP_VALIDATION",
+          "DATA_SUFFICIENCY",
+          "UNIQUE_VALUE",
+          "DUPLICATE_CANNIBALIZATION",
+          "PAGE_USEFULNESS",
+          "EDITORIAL_REVIEW"
+        ]
+      },
+      {
+        "keyword_id": "medical",
+        "query": "best dog food for sensitive stomach",
+        "grammar_ids": [
+          "R"
+        ],
+        "input": {
+          "entityValid": false,
+          "observedEvidence": true,
+          "variableRelevant": null,
+          "answerChange": "YES",
+          "dataAvailable": false,
+          "intentPlausible": true,
+          "risk": "YMYL_SENSITIVE",
+          "professionalReview": false,
+          "duplicateOwner": null,
+          "location": false,
+          "localityChangesAnswer": false,
+          "utility": false,
+          "irrelevant": false,
+          "productSetCount": 0,
+          "requiresProducts": true,
+          "ranking": true,
+          "bestOverall": false,
+          "budget": false,
+          "freshPrice": false,
+          "compatibility": false,
+          "verifiedCompatibility": false,
+          "breed": false,
+          "breedEvidence": false,
+          "comparison": false,
+          "buyerSubstitution": false,
+          "feature": false,
+          "featureCoverage": false,
+          "alternative": false,
+          "relationshipEvidence": false,
+          "demoProductCount": 0
+        },
+        "decision": "DO_NOT_CREATE",
+        "reasons": [
+          "MEDICAL_GATE",
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "violations": [
+          "MEDICAL_GATE",
+          "ENTITY_OR_OBSERVED_JOB_UNRESOLVED",
+          "EMPTY_SET",
+          "DATA_INCOMPLETE",
+          "MATERIAL_CHANGE_REQUIRES_REVIEW"
+        ],
+        "finalPageDecision": false,
+        "later_gates": [
+          "INTENT_VALIDATION",
+          "LIVE_SERP_VALIDATION",
+          "DATA_SUFFICIENCY",
+          "UNIQUE_VALUE",
+          "DUPLICATE_CANNIBALIZATION",
+          "PAGE_USEFULNESS",
+          "EDITORIAL_REVIEW"
+        ]
+      }
+    ],
+    "registry": [
+      {
+        "grammar_id": "A",
+        "pattern": "Best [PRODUCT] for [USE CASE]",
+        "primary_intent": "SELECTION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "USE_CASES"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified non-demo products",
+          "shared verified comparison fields",
+          "relevant source-backed criteria",
+          "explicit requirements, weights, hard disqualifiers and method version",
+          "distinct user job"
+        ],
+        "why_variable_changes_answer": "Eligibility, exclusion and criteria depend on the observed job",
+        "page_family_candidate": "BEST_FOR",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE",
+          "CALCULATED"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "B",
+        "pattern": "[PRODUCT A] vs [PRODUCT B]",
+        "primary_intent": "COMPARISON",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "COMPARISON_CANDIDATES"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "two qualified same-job products or types",
+          "buyer substitution evidence",
+          "shared verified attributes",
+          "meaningful source-backed differences",
+          "editorial interpretation"
+        ],
+        "why_variable_changes_answer": "Real buyer substitutes with meaningful verified differences",
+        "page_family_candidate": "COMPARISON",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "C",
+        "pattern": "[EXACT PRODUCT] review",
+        "primary_intent": "PRODUCT_REVIEW",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "EXACT_PRODUCT"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "verified exact identity",
+          "decision-critical specs",
+          "sources",
+          "editorial interpretation"
+        ],
+        "why_variable_changes_answer": "An identified model/variant changes specs, fit and trade-offs",
+        "page_family_candidate": "PRODUCT_REVIEW",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "MEDIUM — exact specs alone are not a useful review",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "ORIGINAL",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "D",
+        "pattern": "Best [PRODUCT] for [PET SIZE]",
+        "primary_intent": "SELECTION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "PET_SIZE"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified non-demo products",
+          "shared verified comparison fields",
+          "relevant source-backed criteria",
+          "explicit requirements, weights, hard disqualifiers and method version",
+          "distinct user job"
+        ],
+        "why_variable_changes_answer": "Verified fit or capacity changes eligibility",
+        "page_family_candidate": "BEST_FOR",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE",
+          "CALCULATED"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "CONDITIONAL",
+        "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 2,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 2,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "E",
+        "pattern": "Best [PRODUCT] for [LIFE STAGE]",
+        "primary_intent": "SELECTION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "LIFE_STAGE"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified non-demo products",
+          "shared verified comparison fields",
+          "relevant source-backed criteria",
+          "explicit requirements, weights, hard disqualifiers and method version",
+          "distinct user job"
+        ],
+        "why_variable_changes_answer": "Eligibility and instructions can depend on maturity; not a treatment claim",
+        "page_family_candidate": "BEST_FOR",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE",
+          "CALCULATED"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "F",
+        "pattern": "Best [PRODUCT] with [FEATURE]",
+        "primary_intent": "SELECTION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "FEATURES"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified non-demo products",
+          "shared verified comparison fields",
+          "relevant source-backed criteria",
+          "explicit requirements, weights, hard disqualifiers and method version",
+          "distinct user job"
+        ],
+        "why_variable_changes_answer": "Verified feature presence can change the eligible set",
+        "page_family_candidate": "FEATURE_LANDING",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE",
+          "CALCULATED"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "G",
+        "pattern": "Alternatives to [PRODUCT]",
+        "primary_intent": "COMMERCIAL_INVESTIGATION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "EXACT_PRODUCT"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "verified alternative relationship logic",
+          "nonempty verified product set",
+          "source-backed reasons to switch"
+        ],
+        "why_variable_changes_answer": "A substantiated reason to switch changes the substitution set",
+        "page_family_candidate": "ALTERNATIVES",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "H",
+        "pattern": "Best [PRODUCT] for [ACTIVITY / ENVIRONMENT]",
+        "primary_intent": "SELECTION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "ACTIVITY_ENVIRONMENT"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified non-demo products",
+          "shared verified comparison fields",
+          "relevant source-backed criteria",
+          "explicit requirements, weights, hard disqualifiers and method version",
+          "distinct user job"
+        ],
+        "why_variable_changes_answer": "Environment changes required features, eligibility or exclusions",
+        "page_family_candidate": "BEST_FOR",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE",
+          "CALCULATED"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "I",
+        "pattern": "[PRODUCT TYPE A] vs [PRODUCT TYPE B]",
+        "primary_intent": "COMPARISON",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "PRODUCT_TYPES"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "two qualified same-job products or types",
+          "buyer substitution evidence",
+          "shared verified attributes",
+          "meaningful source-backed differences",
+          "editorial interpretation"
+        ],
+        "why_variable_changes_answer": "Different design choices can change the answer to the same buyer job",
+        "page_family_candidate": "COMPARISON",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "J",
+        "pattern": "How to choose [PRODUCT]",
+        "primary_intent": "INFORMATIONAL",
+        "commercial_stage": "DECISION_SUPPORT",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "SUPPORT_TOPICS"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "authoritative instructions or sources",
+          "specific user question",
+          "editorial/safety review where applicable"
+        ],
+        "why_variable_changes_answer": "Decision criteria guide selection without inventing product rankings",
+        "page_family_candidate": "GUIDE",
+        "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "ORIGINAL",
+          "INTERACTIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "K",
+        "pattern": "How to size [PRODUCT]",
+        "primary_intent": "INFORMATIONAL",
+        "commercial_stage": "DECISION_SUPPORT",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "SUPPORT_TOPICS"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "authoritative instructions or sources",
+          "specific user question",
+          "editorial/safety review where applicable"
+        ],
+        "why_variable_changes_answer": "Body/space measurements and exact sizing instructions matter",
+        "page_family_candidate": "GUIDE",
+        "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "ORIGINAL",
+          "INTERACTIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "L",
+        "pattern": "How to use [PRODUCT]",
+        "primary_intent": "CARE_GUIDE",
+        "commercial_stage": "DECISION_SUPPORT",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "SUPPORT_TOPICS"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "authoritative instructions or sources",
+          "specific user question",
+          "editorial/safety review where applicable"
+        ],
+        "why_variable_changes_answer": "Manufacturer instructions change safe handling and use",
+        "page_family_candidate": "GUIDE",
+        "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "ORIGINAL",
+          "INTERACTIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "M",
+        "pattern": "Best [PRODUCT] under / within [BUDGET]",
+        "primary_intent": "SELECTION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "BUDGET_BANDS"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified products",
+          "current sourced price bands",
+          "price freshness policy"
+        ],
+        "why_variable_changes_answer": "Only trustworthy fresh price bands change eligibility",
+        "page_family_candidate": "BEST_FOR",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "HIGH — no token expansion",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "FRESH",
+          "SELECTION"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. VALID_ONLY_WITH_FRESH_PRICE_DATA; inactive today",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "N",
+        "pattern": "Best [PRODUCT] compatible with [TARGET]",
+        "primary_intent": "COMPATIBILITY",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "COMPATIBILITY_TARGETS"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "verified compatibility targets and constraints",
+          "current authoritative requirements",
+          "verified compatible product set"
+        ],
+        "why_variable_changes_answer": "Verified dimensions, model or current requirements change eligibility",
+        "page_family_candidate": "COMPATIBILITY",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE",
+          "CALCULATED"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "O",
+        "pattern": "Best [PRODUCT] for [BREED]",
+        "primary_intent": "SELECTION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "BREED"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "source-backed breed-specific morphology or requirements",
+          "verified product fit/eligibility fields",
+          "qualified safety review where needed"
+        ],
+        "why_variable_changes_answer": "Only evidenced morphology or requirements justify a distinct answer",
+        "page_family_candidate": "BEST_FOR",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "HIGH — no token expansion",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "P",
+        "pattern": "[BRAND] [PRODUCT CATEGORY]",
+        "primary_intent": "TRANSACTION_ADJACENT",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "BRAND"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified products in the same brand/category",
+          "observed brand/category user job",
+          "genuine selection/navigation value"
+        ],
+        "why_variable_changes_answer": "Multiple real products and genuine category navigation intent are required",
+        "page_family_candidate": "BRAND_CATEGORY",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "HIGH — no token expansion",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "Q",
+        "pattern": "Is [PRODUCT] good/safe/suitable for [USE CASE]",
+        "primary_intent": "INFORMATIONAL",
+        "commercial_stage": "DECISION_SUPPORT",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "USE_CASES"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "authoritative instructions or sources",
+          "specific user question",
+          "editorial/safety review where applicable"
+        ],
+        "why_variable_changes_answer": "A sourced suitability answer may require safety or medical review",
+        "page_family_candidate": "GUIDE",
+        "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "ORIGINAL",
+          "INTERACTIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "R",
+        "pattern": "[PRODUCT] for [PROBLEM]",
+        "primary_intent": "COMMERCIAL_INVESTIGATION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "PROBLEMS"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified non-demo products",
+          "shared verified comparison fields",
+          "relevant source-backed criteria",
+          "explicit requirements, weights, hard disqualifiers and method version",
+          "distinct user job"
+        ],
+        "why_variable_changes_answer": "A real product-decision problem may alter exclusions; treatment topics are blocked",
+        "page_family_candidate": "BEST_FOR",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "CONDITIONAL",
+        "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 1,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 1,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "S",
+        "pattern": "[PRODUCT CATEGORY] selection",
+        "primary_intent": "COMMERCIAL_INVESTIGATION",
+        "commercial_stage": "EVALUATION",
+        "required_variables": [
+          "CORE_ENTITIES"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "multiple verified non-demo products",
+          "shared verified comparison fields",
+          "relevant source-backed criteria",
+          "explicit requirements, weights, hard disqualifiers and method version",
+          "distinct user job"
+        ],
+        "why_variable_changes_answer": "An observed category selection job; not every taxonomy row needs a page",
+        "page_family_candidate": "CATEGORY_HUB",
+        "monetization_fit": "Potential merchant referrals; no earnings forecast",
+        "cannibalization_risk": "HIGH — overlapping category/modifier intent",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "SELECTION",
+          "COMPARATIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "CONDITIONAL",
+        "reason": "Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 1,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 1,
+        "current_data_status": "HOLD_DATA"
+      },
+      {
+        "grammar_id": "T",
+        "pattern": "How to maintain / inspect [PRODUCT]",
+        "primary_intent": "CARE_GUIDE",
+        "commercial_stage": "DECISION_SUPPORT",
+        "required_variables": [
+          "CORE_ENTITIES",
+          "SUPPORT_TOPICS"
+        ],
+        "optional_variables": [
+          "SOURCE_BACKED_SCOPE"
+        ],
+        "required_data": [
+          "authoritative instructions or sources",
+          "specific user question",
+          "editorial/safety review where applicable"
+        ],
+        "why_variable_changes_answer": "Cleaning, inspection and replacement instructions differ by construction",
+        "page_family_candidate": "GUIDE",
+        "monetization_fit": "Indirect contextual; never manufacture an affiliate link",
+        "cannibalization_risk": "MEDIUM — requires later SERP/user-job review",
+        "thin_content_risk": "HIGH until minimum evidence and distinct value pass",
+        "doorway_risk": "CONTROLLED — observed evidence only",
+        "scalability": "Bounded by observed queries and source coverage; never Cartesian",
+        "unique_value_potential": [
+          "ORIGINAL",
+          "INTERACTIVE"
+        ],
+        "business_value": "Requires editorial assessment; no traffic or revenue invented",
+        "status": "HOLD",
+        "reason": "No observed normalized keyword instantiation; do not synthesize one. Strategic grammar only; every observed combination has separate intent/data gates",
+        "observed_keywords": 0,
+        "measured_keyword_count": 0,
+        "observed_planning_keywords": 0,
+        "current_data_status": "HOLD_DATA"
+      }
+    ],
+    "real_product_ids": [],
+    "budget_policy": "VALID_ONLY_WITH_FRESH_PRICE_DATA",
+    "locations_approved": 0
+  }
+}

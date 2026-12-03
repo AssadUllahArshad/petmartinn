@@ -1,0 +1,143 @@
+[
+  {
+    "relationship_id": "rel7-competitor-9ec29d671bd25334",
+    "product_a": "harness-20261030-front-range-30503-355m",
+    "product_b": "harness-20261030-web-master-30104-355m",
+    "relationship_type": "COMPETITOR",
+    "alternative_type": null,
+    "direction": "UNDIRECTED",
+    "reason": "Both exact harness variants support a documented walking-equipment choice with sourced attachment and between-size instruction differences",
+    "evidence": [
+      "product_type",
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max",
+      "care",
+      "manufacturer_positioning"
+    ],
+    "source_ids": [
+      "harness-source-front-page",
+      "harness-source-web-page"
+    ],
+    "confidence": "MEDIUM",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "status": "PROPOSED",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#ruffwear front range vs web master"
+    ],
+    "method_version": "1.0.0",
+    "created_at": "2026-10-31T16:11:13.576Z",
+    "reviewed_at": null,
+    "reviewed_by": null,
+    "review_status": "PENDING_REVIEW",
+    "review_reason": null,
+    "original_result_hash": "8c85def29e1c08010d78fb7e2c9de695394b2444350507d99e609a7f720daddb",
+    "evidence_hash": "b1d469e69a680cbeb843b63c0e0f778519f049c4e04fbfb38cb5b222ccddcba4",
+    "missing_evidence": [
+      "OWNER_METHOD_AND_RELATIONSHIP_REVIEW"
+    ],
+    "shared_job": "DOG_WALKING_EQUIPMENT",
+    "key_shared_attributes": [
+      "product_type",
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max",
+      "care",
+      "manufacturer_positioning"
+    ],
+    "key_differences": [
+      "between_sizes_instruction",
+      "leash_attachment_points"
+    ],
+    "why_alternative_matters": null,
+    "situations_where_alternative_wins": [],
+    "limitations": [
+      "No measured pulling/control/safety effectiveness evidence",
+      "Fit requires actual measurements and manufacturer instructions",
+      "Front Range handle remains NOT VERIFIED; Web Master has a documented handle",
+      "Price proximity UNKNOWN; no budget/premium claim",
+      "Method and relationship review pending; no automatic public use"
+    ],
+    "manual_review_required": true,
+    "public_usable": false
+  },
+  {
+    "relationship_id": "rel7-alternative-9ec29d671bd25334",
+    "product_a": "harness-20261030-front-range-30503-355m",
+    "product_b": "harness-20261030-web-master-30104-355m",
+    "relationship_type": "ALTERNATIVE",
+    "alternative_type": "GENERAL_ALTERNATIVE",
+    "direction": "A_TO_B",
+    "reason": "Web Master is a possible walking-equipment substitute with a documented handle and three attachment points; no claim Front Range lacks a handle",
+    "evidence": [
+      "product_type",
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max",
+      "care",
+      "manufacturer_positioning",
+      "handle"
+    ],
+    "source_ids": [
+      "harness-source-front-page",
+      "harness-source-web-page"
+    ],
+    "confidence": "MEDIUM",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "status": "HOLD_DATA",
+    "created_from": [
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#ruffwear front range vs web master"
+    ],
+    "method_version": "1.0.0",
+    "created_at": "2026-10-31T16:11:13.576Z",
+    "reviewed_at": null,
+    "reviewed_by": null,
+    "review_status": "PENDING_REVIEW",
+    "review_reason": null,
+    "original_result_hash": "8c85def29e1c08010d78fb7e2c9de695394b2444350507d99e609a7f720daddb",
+    "evidence_hash": "b1d469e69a680cbeb843b63c0e0f778519f049c4e04fbfb38cb5b222ccddcba4",
+    "missing_evidence": [
+      "MEASURED_SUBJECT_FIT",
+      "SOURCE_REVIEWED_HANDLING_LIMITS",
+      "OWNER_METHOD_AND_RELATIONSHIP_REVIEW"
+    ],
+    "shared_job": "DOG_WALKING_EQUIPMENT",
+    "key_shared_attributes": [
+      "product_type",
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max",
+      "care",
+      "manufacturer_positioning"
+    ],
+    "key_differences": [
+      "between_sizes_instruction",
+      "leash_attachment_points"
+    ],
+    "why_alternative_matters": "A user who requires a documented handle can inspect the Web Master evidence and instructions rather than assume an unknown Front Range feature. This is not proof of superior performance.",
+    "situations_where_alternative_wins": [
+      "Conditional selection only: a documented handle is required, this exact variant fits actual measurements, and manufacturer handling instructions support the intended job. Front Range handle is unknown; no comparative absence or safety/medical claim."
+    ],
+    "limitations": [
+      "No measured pulling/control/safety effectiveness evidence",
+      "Fit requires actual measurements and manufacturer instructions",
+      "Front Range handle remains NOT VERIFIED; Web Master has a documented handle",
+      "Price proximity UNKNOWN; no budget/premium claim",
+      "Method and relationship review pending; no automatic public use"
+    ],
+    "manual_review_required": true,
+    "public_usable": false
+  }
+]

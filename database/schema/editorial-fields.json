@@ -1,0 +1,109 @@
+{
+  "editorialFields": {
+    "BEST_GUIDE": [
+      "introduction",
+      "howWeChose",
+      "researchMethod",
+      "howWeResearched",
+      "whatWeCompared",
+      "howToChoose",
+      "buyingCriteria"
+    ],
+    "BUYING_GUIDE": [
+      "introduction",
+      "howWeChose",
+      "researchMethod",
+      "howWeResearched",
+      "whatWeCompared",
+      "howToChoose",
+      "buyingCriteria"
+    ],
+    "REVIEW": [
+      "quickVerdict",
+      "pros",
+      "cons",
+      "detailedReview",
+      "comfort",
+      "buildQuality",
+      "designBuild",
+      "performance",
+      "sizingCompatibility",
+      "easeOfUse",
+      "value",
+      "fitSizing",
+      "durability",
+      "whoShouldBuy",
+      "whoShouldSkip",
+      "alternatives",
+      "safety",
+      "maintenance",
+      "comparisonAnalysis",
+      "whereThisProductIsStronger",
+      "whereAlternativesAreStronger",
+      "whoShouldChooseAlternatives",
+      "finalVerdict"
+    ],
+    "COMPARISON": [
+      "quickAnswer",
+      "productASummary",
+      "productBSummary",
+      "comfort",
+      "durability",
+      "fit",
+      "features",
+      "priceValue",
+      "bestForDifferentUsers",
+      "winnerByCategory",
+      "overallRecommendation"
+    ],
+    "ALTERNATIVES": [
+      "quickAnswer",
+      "originalProductOrNeed",
+      "whyConsiderAlternatives",
+      "buyingCriteria",
+      "overallRecommendation"
+    ],
+    "DOG_BREED": [
+      "breedOverview",
+      "temperament",
+      "exercise",
+      "grooming",
+      "feeding",
+      "healthConsiderations",
+      "livingWithThisBreed"
+    ],
+    "CAT_BREED": [
+      "breedOverview",
+      "temperament",
+      "grooming",
+      "feeding",
+      "environment",
+      "healthConsiderations"
+    ],
+    "HEALTH": [
+      "overview",
+      "symptoms",
+      "whenToContactAVet",
+      "diagnosisContext",
+      "careContext",
+      "medicalSources"
+    ],
+    "HOW_TO": [
+      "introduction",
+      "whatYouNeed",
+      "steps",
+      "commonMistakes"
+    ],
+    "ADVICE": [
+      "introduction",
+      "practicalAdvice"
+    ]
+  },
+  "commercialTypes": [
+    "BEST_GUIDE",
+    "REVIEW",
+    "COMPARISON",
+    "ALTERNATIVES",
+    "BUYING_GUIDE"
+  ]
+}

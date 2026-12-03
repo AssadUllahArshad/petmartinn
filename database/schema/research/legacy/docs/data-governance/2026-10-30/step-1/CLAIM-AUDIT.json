@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-30",
+  "scope": "All text recursively in available Product, Content, ProductSpec, EditorialRecord, PageManifest, EvidenceSource, SourceReference, Brand, Category and FAQItem plus lib/components/services/scripts/app/prisma TS/TSX. Controlled test fixtures excluded. Original library unavailable.",
+  "classificationCounts": {
+    "EDITORIAL BUT VALID": 15
+  },
+  "unsupportedClaims": 0,
+  "needsEvidence": 0,
+  "occurrences": [
+    {
+      "scope": "CODE",
+      "path": "lib/admin/mutations.ts:315",
+      "phrase": "Hands-on Tested",
+      "context": "v.reviewMethod === \"Hands-on Tested\" &&",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/admin/mutations.ts:319",
+      "phrase": "Hands-on Tested",
+      "context": "\"Hands-on Tested requires a genuine testing evidence note before publication.\",",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/truth/policy.ts:263",
+      "phrase": "we tested",
+      "context": "/\\b(?:we tested|hands[ -]on tested|our dogs (?:used|tried)|comfort score|durability score|safest|most durable|veterinarian[ -]recommended|vet(?:erinarian)? (?:approved|approval|recommended)|clinically proven|best overall|customer favou?rite",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/truth/policy.ts:263",
+      "phrase": "comfort score",
+      "context": "/\\b(?:we tested|hands[ -]on tested|our dogs (?:used|tried)|comfort score|durability score|safest|most durable|veterinarian[ -]recommended|vet(?:erinarian)? (?:approved|approval|recommended)|clinically proven|best overall|customer favou?rite",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/truth/policy.ts:263",
+      "phrase": "durability score",
+      "context": "/\\b(?:we tested|hands[ -]on tested|our dogs (?:used|tried)|comfort score|durability score|safest|most durable|veterinarian[ -]recommended|vet(?:erinarian)? (?:approved|approval|recommended)|clinically proven|best overall|customer favou?rite",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/truth/policy.ts:263",
+      "phrase": "safest",
+      "context": "/\\b(?:we tested|hands[ -]on tested|our dogs (?:used|tried)|comfort score|durability score|safest|most durable|veterinarian[ -]recommended|vet(?:erinarian)? (?:approved|approval|recommended)|clinically proven|best overall|customer favou?rite",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/truth/policy.ts:263",
+      "phrase": "most durable",
+      "context": "/\\b(?:we tested|hands[ -]on tested|our dogs (?:used|tried)|comfort score|durability score|safest|most durable|veterinarian[ -]recommended|vet(?:erinarian)? (?:approved|approval|recommended)|clinically proven|best overall|customer favou?rite",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/truth/policy.ts:263",
+      "phrase": "clinically proven",
+      "context": "/\\b(?:we tested|hands[ -]on tested|our dogs (?:used|tried)|comfort score|durability score|safest|most durable|veterinarian[ -]recommended|vet(?:erinarian)? (?:approved|approval|recommended)|clinically proven|best overall|customer favou?rite",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/truth/policy.ts:263",
+      "phrase": "best overall",
+      "context": "/\\b(?:we tested|hands[ -]on tested|our dogs (?:used|tried)|comfort score|durability score|safest|most durable|veterinarian[ -]recommended|vet(?:erinarian)? (?:approved|approval|recommended)|clinically proven|best overall|customer favou?rite",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "lib/validation.ts:212",
+      "phrase": "Hands-on Tested",
+      "context": "\"Hands-on Tested\",",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "components/admin/publication-controls.tsx:323",
+      "phrase": "Best Overall",
+      "context": "\"Best Overall\",",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "components/admin/record-editor.tsx:500",
+      "phrase": "Hands-on Tested",
+      "context": "\"Hands-on Tested\",",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "components/admin/record-editor.tsx:1037",
+      "phrase": "Hands-on Tested",
+      "context": "\"Hands-on Tested\",",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "components/admin/record-editor.tsx:1041",
+      "phrase": "Hands-on Tested",
+      "context": "{data.reviewMethod === \"Hands-on Tested\" &&",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Admin label, validation or guard definition; not a public assertion.",
+      "publiclyExposed": false
+    },
+    {
+      "scope": "CODE",
+      "path": "app/(public)/[...segments]/page.tsx:405",
+      "phrase": "hands-on tested",
+      "context": "\"We research and compare products using category relevance, features, quality, value, suitability, availability and brand information. Ratings and reviews are considered only when verified. Writers explain the evidence, tradeoffs, intended ",
+      "status": "EDITORIAL BUT VALID",
+      "reason": "Conditional editorial-policy rule: testing label permitted only after actual testing; no product claimed tested.",
+      "publiclyExposed": true
+    }
+  ],
+  "controls": "Expanded affirmative-claim guard at existing public discovery projection and manifest audit; exact fresh nonconflicting source-backed exceptions retained. Not an NLP proof that arbitrary long-form prose is factual; human review remains required."
+}

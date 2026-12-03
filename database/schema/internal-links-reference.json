@@ -1,0 +1,316 @@
+{
+  "schemas": {
+    "node": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "page_id": {
+          "type": "string"
+        },
+        "page_type": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PUBLIC_LIVE",
+            "PRIVATE_VALID",
+            "PRIVATE_PARTIAL",
+            "PRIVATE_BLOCKED",
+            "PLANNED",
+            "MISSING",
+            "RETIRED"
+          ]
+        },
+        "public_page": {
+          "type": "boolean"
+        },
+        "candidate": {
+          "type": "boolean"
+        },
+        "blocked": {
+          "type": "boolean"
+        },
+        "is_demo": {
+          "type": "boolean"
+        },
+        "noindex": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "http_status": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "redirect_to": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "entity_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "product_family": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "user_job": {
+          "type": "string"
+        },
+        "created_from": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "page_id",
+        "page_type",
+        "title",
+        "path",
+        "status",
+        "public_page",
+        "candidate",
+        "blocked",
+        "is_demo",
+        "noindex",
+        "http_status",
+        "redirect_to",
+        "parent_id",
+        "entity_ids",
+        "product_family",
+        "user_job",
+        "created_from"
+      ],
+      "additionalProperties": false
+    },
+    "edge": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "edge_id": {
+          "type": "string"
+        },
+        "from_page_id": {
+          "type": "string"
+        },
+        "to_page_id": {
+          "type": "string"
+        },
+        "relationship_type": {
+          "type": "string",
+          "enum": [
+            "PARENT",
+            "CHILD",
+            "SIBLING",
+            "ENTITY_REFERENCE",
+            "NEXT_DECISION",
+            "COMPARISON",
+            "ALTERNATIVE",
+            "SUPPORTING_GUIDE",
+            "METHODOLOGY",
+            "CATEGORY_CONTEXT"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 12
+        },
+        "user_journey_role": {
+          "type": "string"
+        },
+        "anchor_type": {
+          "type": "string",
+          "enum": [
+            "ENTITY_NAME",
+            "DESCRIPTIVE_TOPIC",
+            "DECISION_ACTION",
+            "GUIDE_REFERENCE",
+            "METHODOLOGY_REFERENCE",
+            "CATEGORY_CONTEXT"
+          ]
+        },
+        "suggested_anchor": {
+          "type": "string",
+          "minLength": 3
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "P0",
+            "P1",
+            "P2"
+          ]
+        },
+        "target_status": {
+          "type": "string",
+          "enum": [
+            "PUBLIC_LIVE",
+            "PRIVATE_VALID",
+            "PRIVATE_PARTIAL",
+            "PRIVATE_BLOCKED",
+            "PLANNED",
+            "MISSING",
+            "RETIRED"
+          ]
+        },
+        "render_state": {
+          "type": "string",
+          "enum": [
+            "PLANNED_PRIVATE",
+            "READY_WHEN_TARGET_LIVE",
+            "PUBLIC_RENDERABLE",
+            "BLOCKED",
+            "REJECTED"
+          ]
+        },
+        "created_from": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "method_version": {
+          "type": "string"
+        },
+        "edge_created_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "edge_last_checked": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "broken": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "redirected": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "noindex_target": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "orphan_contribution": {
+          "type": "string",
+          "enum": [
+            "MEANINGFUL_PLANNED",
+            "LIVE_CRAWLABLE",
+            "NONE"
+          ]
+        },
+        "context_score": {
+          "type": "null"
+        },
+        "context_strength": {
+          "type": "string",
+          "enum": [
+            "MEANINGFUL",
+            "WEAK",
+            "REJECTED"
+          ]
+        },
+        "context_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "PUBLIC_LINK_ELIGIBLE": {
+          "type": "boolean"
+        },
+        "anchor_approved": {
+          "type": "boolean"
+        },
+        "relationship_still_valid": {
+          "type": "boolean"
+        },
+        "rejection_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "edge_id",
+        "from_page_id",
+        "to_page_id",
+        "relationship_type",
+        "reason",
+        "user_journey_role",
+        "anchor_type",
+        "suggested_anchor",
+        "priority",
+        "target_status",
+        "render_state",
+        "created_from",
+        "method_version",
+        "edge_created_at",
+        "edge_last_checked",
+        "broken",
+        "redirected",
+        "noindex_target",
+        "orphan_contribution",
+        "context_score",
+        "context_strength",
+        "context_rules",
+        "PUBLIC_LINK_ELIGIBLE",
+        "anchor_approved",
+        "relationship_still_valid",
+        "rejection_reasons"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "methodVersion": "contextual-links-1.0.1",
+  "relationships": [
+    "PARENT",
+    "CHILD",
+    "SIBLING",
+    "ENTITY_REFERENCE",
+    "NEXT_DECISION",
+    "COMPARISON",
+    "ALTERNATIVE",
+    "SUPPORTING_GUIDE",
+    "METHODOLOGY",
+    "CATEGORY_CONTEXT"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "page_id": "pilot-20261030-07",
+  "result": "QUALIFIED_KEEP",
+  "previous_status": "HOLD_DATA",
+  "resulting_status": "HOLD_DATA",
+  "changes_required": false,
+  "reason": "Pair usefulness is distinct from full page/data/duplicate/image/editorial/locale readiness. Existing HOLD_DATA and all Step 6 independent gates remain unchanged; no duplicate candidate or path created.",
+  "relationship_result": "QUALIFIED",
+  "ready_for_brief": false,
+  "source_manifest_hash": "e9e49a9195379c7186f4434a91ca4ab6361da62ef7e0b8edac7cc48f77d83479",
+  "all_ten_candidates_unchanged": true
+}

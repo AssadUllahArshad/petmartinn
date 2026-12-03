@@ -1,0 +1,322 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-05",
+    "schema_type_candidate": "Product",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-05",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-05",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "schema_type_candidate": "Product",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "schema_type_candidate": "Product",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "schema_type_candidate": "Product",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "schema_type_candidate": "Product",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "schema_type_candidate": "Product",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "schema_type_candidate": "Product",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "schema_type_candidate": "Product",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "schema_type_candidate": "Product",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "schema_type_candidate": "BreadcrumbList",
+    "visible_support": true,
+    "source_support": true,
+    "schema_eligible": false,
+    "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "schema_type_candidate": "Product",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "schema_type_candidate": "Review",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "schema_type_candidate": "FAQPage",
+    "visible_support": false,
+    "source_support": false,
+    "schema_eligible": false,
+    "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+  }
+]

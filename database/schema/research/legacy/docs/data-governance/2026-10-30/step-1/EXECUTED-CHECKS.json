@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-30",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": null,
+      "log": "lint.log",
+      "sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": 60,
+      "log": "tests.log",
+      "sha256": "e3e857370372ffe42bbd357a3f418a0ea20262a9704df88961d54f29a14e435a"
+    },
+    {
+      "command": "npm run test:db",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": 15,
+      "log": "test-db.log",
+      "sha256": "9f5612c46f78bff8ec079770d49d87c1229fc642a449e43b092f1a23442097d6"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": null,
+      "log": "build.log",
+      "sha256": "a5229ca91cb5bc1c8dfbf494382471b6a3faf3acc2068f914471d0437d319ffb"
+    }
+  ],
+  "databaseScope": "Established isolated validation database only",
+  "preservation": "PRESERVATION.json",
+  "originalDatabaseAccessed": false,
+  "schemaChangesApplied": 0,
+  "newPersistentArticleProductCandidateScoreRows": 0,
+  "published": 0,
+  "deployed": false,
+  "step2Started": false
+}

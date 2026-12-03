@@ -1,0 +1,44 @@
+{
+  "why_products_compared": "Both documented exact dog harness variants offer a plausible walking-equipment choice",
+  "decision_helped": "Choose which documented configuration and sizing instruction warrants further exact fit review",
+  "decisive_attributes": [
+    {
+      "field": "between_sizes_instruction",
+      "a": {
+        "value": "choose larger size",
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": "choose smaller size",
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    },
+    {
+      "field": "leash_attachment_points",
+      "a": {
+        "value": 2,
+        "label": "VERIFIED",
+        "source_id": "harness-source-front-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      },
+      "b": {
+        "value": 3,
+        "label": "VERIFIED",
+        "source_id": "harness-source-web-page",
+        "verified_at": "2026-10-30T00:00:00.000Z"
+      }
+    }
+  ],
+  "unknowns": [
+    "Front Range handle",
+    "Actual pet measurements and individual fit",
+    "Pulling-control performance and safety outcomes",
+    "Current verified prices and price tiers",
+    "Image rights, affiliate destinations, original full-body reconciliation and localized SERP demand"
+  ],
+  "not_final_prose": true
+}

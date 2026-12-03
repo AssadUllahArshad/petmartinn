@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-30",
+  "databaseScope": "isolated validation, not original data",
+  "originalDatabaseValidated": false,
+  "originalClusterMissing": [
+    "PG_VERSION",
+    "global/pg_control",
+    "postgresql.conf"
+  ],
+  "preservationFiles": 20,
+  "fileChanges": [],
+  "pilotCandidates": 50,
+  "indexableCandidates": 0,
+  "uniqueIntentKeys": 50,
+  "uniquePrimaryKeywords": 50,
+  "uniqueCanonicals": 50,
+  "blockedByProduct": 40,
+  "blockedBySources": 10,
+  "publicRoutesChecked": 54,
+  "broken": [],
+  "invalidSchema": [],
+  "duplicateCanonicals": [],
+  "staticRedirectsChecked": 10,
+  "redirectErrors": [],
+  "publicDraftCandidates": [],
+  "semrushDatasetVerified": false,
+  "complete381InventoryAvailable": false,
+  "deployed": false,
+  "checks": {
+    "lint": "passed",
+    "unitTests": 53,
+    "databaseIntegrationTests": 14,
+    "browserDesktopMobileChecks": 12,
+    "productionBuild": "passed",
+    "validationMigrationsApplied": 8
+  },
+  "liveReadiness": "BLOCKED: original database recovery and source/intent verification required",
+  "originalDatabaseMigrated": false,
+  "pilotPublished": 0,
+  "temporaryProductArticleSourceFixturesCleaned": true
+}

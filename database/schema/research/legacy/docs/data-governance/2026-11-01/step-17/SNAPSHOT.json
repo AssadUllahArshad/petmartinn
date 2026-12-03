@@ -1,0 +1,4765 @@
+{
+  "version": "evidence-intake-1.0.0",
+  "created_at": "2026-11-01T16:11:29.890065+00:00",
+  "open_actions_entering": 29,
+  "new_evidence_items_received": 0,
+  "real_actions_resolved": 0,
+  "open_actions": 29,
+  "intake_records": [],
+  "approval_events": [],
+  "new_conflicts": [],
+  "sizing_conflict": {
+    "status": "CONFLICT_REMAINS",
+    "prior_conflict_id": "step15-growing-puppy-boundary",
+    "sources": [
+      "harness-source-web-page",
+      "step16-measure",
+      "step16-puppy-faq",
+      "step16-sizing-faq"
+    ],
+    "exact_model": "Web Master 30104",
+    "exact_variant": "Medium / River Rock Green (355) / New; variant 42352466067539",
+    "manufacturer_revision_dates": "UNKNOWN; retrieval date is not revision date",
+    "measurement_location": "Model chart and sizing FAQ use broadest rib cage girth",
+    "range_boundaries": "Preserved chart: M 27\u201332 inches, S 22\u201327 inches; conditional overlap at boundary, not a new recommended size",
+    "instructions": "Web model downsize at boundary; generic growing-puppy sources upsize. FAQ explicitly allows model design differences but does not expressly exempt growing Web Master puppies.",
+    "decision": "No averaging, precedence invented, universal rule or silently chosen advice. Need manufacturer clarification or reviewed source-backed exclusion of affected scope.",
+    "canonical_values_changed": false
+  },
+  "actions": [
+    {
+      "action_id": "production-library",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "blocker_type": "PRODUCTION_LIBRARY_REQUIRED",
+      "description": "Supply/review actual original content/owner/slug/publication/canonical state; local exports do not replace production confirmation",
+      "primary_resolver": "PRODUCTION_LIBRARY",
+      "secondary_resolver": [
+        "OWNER"
+      ],
+      "exact_required_input": "Supply/review actual original content/owner/slug/publication/canonical state; local exports do not replace production confirmation",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#production-library"
+      ],
+      "missing_evidence": [
+        "Supply/review actual original content/owner/slug/publication/canonical state; local exports do not replace production confirmation"
+      ],
+      "blocking_gate": [
+        "INTERNAL_LINK_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_EXTERNAL_CHECK",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 1,
+      "candidate_count": 10,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "source-nonpriority",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf",
+        "step6-intent-4da355cc66ea5c1d",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "EXISTING_GATE_COVERAGE",
+      "description": "Complete exact candidate-family critical source requirements in the existing briefs; reviews need scoped fit/use limits, paw/leash guides need their own authoritative evidence, Best-for needs eligible inventory and reviewed method. Deferred until four priorities are repaired.",
+      "primary_resolver": "RESEARCH",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Complete exact candidate-family critical source requirements in the existing briefs; reviews need scoped fit/use limits, paw/leash guides need their own authoritative evidence, Best-for needs eligible inventory and reviewed method. Deferred until four priorities are repaired.",
+      "current_evidence": [
+        "Step 13 blocked gate snapshots",
+        "STEP-10-TOPIC-OWNERSHIP.md"
+      ],
+      "missing_evidence": [
+        "Complete exact candidate-family critical source requirements in the existing briefs; reviews need scoped fit/use limits, paw/leash guides need their own authoritative evidence, Best-for needs eligible inventory and reviewed method. Deferred until four priorities are repaired."
+      ],
+      "blocking_gate": [
+        "DATA_GATE",
+        "SOURCE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; retain individual critical dependencies",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "New action registration for an existing Step 15 gate; not a newly discovered blocker. Nonpriority research is deferred, not additional immediate research-fixable work.",
+      "dependencies": [],
+      "inherited": false,
+      "priority_group": 2,
+      "candidate_count": 6,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "source15-1",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06"
+      ],
+      "blocker_type": "EXTERNAL_EVIDENCE_REQUIRED",
+      "description": "Exact model/variant use limitations and actual fit boundaries; no inference from handle or material",
+      "primary_resolver": "EXTERNAL_EVIDENCE",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Exact model/variant use limitations and actual fit boundaries; no inference from handle or material",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#source15-1"
+      ],
+      "missing_evidence": [
+        "Exact model/variant use limitations and actual fit boundaries; no inference from handle or material"
+      ],
+      "blocking_gate": [
+        "DATA_GATE",
+        "SOURCE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_EXTERNAL_CHECK",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 2,
+      "candidate_count": 3,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "source15-10",
+      "candidate_ids": [
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "blocker_type": "RESEARCH_FIXABLE_NOW",
+      "description": "Actual manufacturer instructions for simultaneous/multiple connection use; do not invent routing",
+      "primary_resolver": "RESEARCH",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Actual manufacturer instructions for simultaneous/multiple connection use; do not invent routing",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#source15-10"
+      ],
+      "missing_evidence": [
+        "Actual manufacturer instructions for simultaneous/multiple connection use; do not invent routing"
+      ],
+      "blocking_gate": [
+        "DATA_GATE",
+        "SOURCE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": true,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "PARTIAL",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 2,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "source15-11",
+      "candidate_ids": [
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "blocker_type": "RESEARCH_FIXABLE_NOW",
+      "description": "Authoritative scoped mechanics/use evidence or omit claimed outcome; manufacturer marketing is not independent effectiveness testing",
+      "primary_resolver": "RESEARCH",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Authoritative scoped mechanics/use evidence or omit claimed outcome; manufacturer marketing is not independent effectiveness testing",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#source15-11"
+      ],
+      "missing_evidence": [
+        "Authoritative scoped mechanics/use evidence or omit claimed outcome; manufacturer marketing is not independent effectiveness testing"
+      ],
+      "blocking_gate": [
+        "SOURCE_GATE",
+        "DATA_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": true,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "PARTIAL",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 2,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "source15-4",
+      "candidate_ids": [
+        "pilot-20261030-08"
+      ],
+      "blocker_type": "EXTERNAL_EVIDENCE_REQUIRED",
+      "description": "Model-specific fit check/uncertainty protocol; divergent size advice alone is not complete individual-fit instruction; also Manufacturer scope clarification or explicit source-backed audience restriction and editor review required",
+      "primary_resolver": "EXTERNAL_EVIDENCE",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Model-specific fit check/uncertainty protocol; divergent size advice alone is not complete individual-fit instruction; also Manufacturer scope clarification or explicit source-backed audience restriction and editor review required",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#source15-4"
+      ],
+      "missing_evidence": [
+        "Model-specific fit check/uncertainty protocol; divergent size advice alone is not complete individual-fit instruction; also Manufacturer scope clarification or explicit source-backed audience restriction and editor review required"
+      ],
+      "blocking_gate": [
+        "DATA_GATE",
+        "SOURCE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_EXTERNAL_CHECK",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 2,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "source15-6",
+      "candidate_ids": [
+        "step6-intent-6c120cf27450f495"
+      ],
+      "blocker_type": "EXTERNAL_EVIDENCE_REQUIRED",
+      "description": "Applicable manufacturer inspection criteria for hardware/webbing; no fall-protection substitution",
+      "primary_resolver": "EXTERNAL_EVIDENCE",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Applicable manufacturer inspection criteria for hardware/webbing; no fall-protection substitution",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#source15-6"
+      ],
+      "missing_evidence": [
+        "Applicable manufacturer inspection criteria for hardware/webbing; no fall-protection substitution"
+      ],
+      "blocking_gate": [
+        "DATA_GATE",
+        "SOURCE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_EXTERNAL_CHECK",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 2,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "source15-7",
+      "candidate_ids": [
+        "step6-intent-6c120cf27450f495"
+      ],
+      "blocker_type": "EXTERNAL_EVIDENCE_REQUIRED",
+      "description": "Applicable source for when to stop using/replace damaged harness; warranty terms are not safety criteria",
+      "primary_resolver": "EXTERNAL_EVIDENCE",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Applicable source for when to stop using/replace damaged harness; warranty terms are not safety criteria",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#source15-7"
+      ],
+      "missing_evidence": [
+        "Applicable source for when to stop using/replace damaged harness; warranty terms are not safety criteria"
+      ],
+      "blocking_gate": [
+        "SOURCE_GATE",
+        "DATA_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_EXTERNAL_CHECK",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 2,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "repetition-shared",
+      "candidate_ids": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf",
+        "step6-intent-4da355cc66ea5c1d",
+        "pilot-20261030-03",
+        "pilot-20261030-07"
+      ],
+      "blocker_type": "EXISTING_GATE_COVERAGE",
+      "description": "Substantively redistribute deep teaching to the existing topic owners and review all nine original repetition cases. Supply reviewed module/body diffs and duplicate-intent decisions.",
+      "primary_resolver": "EDITOR",
+      "secondary_resolver": [
+        "PRODUCTION_LIBRARY"
+      ],
+      "exact_required_input": "Substantively redistribute deep teaching to the existing topic owners and review all nine original repetition cases. Supply reviewed module/body diffs and duplicate-intent decisions.",
+      "current_evidence": [
+        "Step 13 blocked gate snapshots",
+        "STEP-10-TOPIC-OWNERSHIP.md"
+      ],
+      "missing_evidence": [
+        "Substantively redistribute deep teaching to the existing topic owners and review all nine original repetition cases. Supply reviewed module/body diffs and duplicate-intent decisions."
+      ],
+      "blocking_gate": [
+        "DUPLICATION_GATE",
+        "UNIQUE_VALUE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; retain individual critical dependencies",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "New action registration for an existing Step 15 gate; not a newly discovered blocker. Nonpriority research is deferred, not additional immediate research-fixable work.",
+      "dependencies": [
+        "production-library"
+      ],
+      "inherited": false,
+      "priority_group": 3,
+      "candidate_count": 10,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "editor-nonpriority",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf",
+        "step6-intent-4da355cc66ea5c1d",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "EXISTING_GATE_COVERAGE",
+      "description": "Review the six remaining candidate-specific briefs/bodies and scope, claims and tradeoffs after sources and duplicate roles are ready; P2/Best-for remain deferred.",
+      "primary_resolver": "EDITOR",
+      "secondary_resolver": [
+        "PRODUCTION_LIBRARY"
+      ],
+      "exact_required_input": "Review the six remaining candidate-specific briefs/bodies and scope, claims and tradeoffs after sources and duplicate roles are ready; P2/Best-for remain deferred.",
+      "current_evidence": [
+        "Step 13 blocked gate snapshots",
+        "STEP-10-TOPIC-OWNERSHIP.md"
+      ],
+      "missing_evidence": [
+        "Review the six remaining candidate-specific briefs/bodies and scope, claims and tradeoffs after sources and duplicate roles are ready; P2/Best-for remain deferred."
+      ],
+      "blocking_gate": [
+        "EDITORIAL_GATE",
+        "FRESHNESS_GATE",
+        "UX_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; retain individual critical dependencies",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "New action registration for an existing Step 15 gate; not a newly discovered blocker. Nonpriority research is deferred, not additional immediate research-fixable work.",
+      "dependencies": [
+        "production-library",
+        "source-nonpriority",
+        "repetition-shared"
+      ],
+      "inherited": false,
+      "priority_group": 4,
+      "candidate_count": 6,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "editor-pilot-20261030-07",
+      "candidate_ids": [
+        "pilot-20261030-07"
+      ],
+      "blocker_type": "EDITOR_REQUIRED",
+      "description": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "primary_resolver": "EDITOR",
+      "secondary_resolver": [],
+      "exact_required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#editor-pilot-20261030-07"
+      ],
+      "missing_evidence": [
+        "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim"
+      ],
+      "blocking_gate": [
+        "EDITORIAL_GATE",
+        "UX_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [
+        "production-library",
+        "repetition-shared",
+        "source15-1"
+      ],
+      "inherited": true,
+      "priority_group": 4,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "editor-pilot-20261030-08",
+      "candidate_ids": [
+        "pilot-20261030-08"
+      ],
+      "blocker_type": "EDITOR_REQUIRED",
+      "description": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "primary_resolver": "EDITOR",
+      "secondary_resolver": [],
+      "exact_required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#editor-pilot-20261030-08"
+      ],
+      "missing_evidence": [
+        "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim"
+      ],
+      "blocking_gate": [
+        "EDITORIAL_GATE",
+        "UX_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [
+        "production-library",
+        "repetition-shared",
+        "source15-4"
+      ],
+      "inherited": true,
+      "priority_group": 4,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "editor-step6-intent-6c120cf27450f495",
+      "candidate_ids": [
+        "step6-intent-6c120cf27450f495"
+      ],
+      "blocker_type": "EDITOR_REQUIRED",
+      "description": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "primary_resolver": "EDITOR",
+      "secondary_resolver": [],
+      "exact_required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#editor-step6-intent-6c120cf27450f495"
+      ],
+      "missing_evidence": [
+        "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim"
+      ],
+      "blocking_gate": [
+        "EDITORIAL_GATE",
+        "UX_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [
+        "production-library",
+        "repetition-shared",
+        "source15-6",
+        "source15-7"
+      ],
+      "inherited": true,
+      "priority_group": 4,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "editor-step6-intent-cf4eee299f3fa0da",
+      "candidate_ids": [
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "blocker_type": "EDITOR_REQUIRED",
+      "description": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "primary_resolver": "EDITOR",
+      "secondary_resolver": [],
+      "exact_required_input": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#editor-step6-intent-cf4eee299f3fa0da"
+      ],
+      "missing_evidence": [
+        "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim"
+      ],
+      "blocking_gate": [
+        "EDITORIAL_GATE",
+        "UX_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [
+        "production-library",
+        "repetition-shared",
+        "source15-10",
+        "source15-11"
+      ],
+      "inherited": true,
+      "priority_group": 4,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "owner-disclosure-1",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "OWNER_REQUIRED",
+      "description": "Does the owner confirm actual current Amazon Associates participation and applicable account/marketplaces?",
+      "primary_resolver": "OWNER",
+      "secondary_resolver": [],
+      "exact_required_input": "Does the owner confirm actual current Amazon Associates participation and applicable account/marketplaces?",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#owner-disclosure-1"
+      ],
+      "missing_evidence": [
+        "Does the owner confirm actual current Amazon Associates participation and applicable account/marketplaces?"
+      ],
+      "blocking_gate": [
+        "DISCLOSURE_GATE",
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 5,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "owner-disclosure-2",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "OWNER_REQUIRED",
+      "description": "What exact factually accurate disclosure wording does the owner approve for current real merchant relationships?",
+      "primary_resolver": "OWNER",
+      "secondary_resolver": [],
+      "exact_required_input": "What exact factually accurate disclosure wording does the owner approve for current real merchant relationships?",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#owner-disclosure-2"
+      ],
+      "missing_evidence": [
+        "What exact factually accurate disclosure wording does the owner approve for current real merchant relationships?"
+      ],
+      "blocking_gate": [
+        "DISCLOSURE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [
+        "owner-disclosure-1",
+        "owner-disclosure-4"
+      ],
+      "inherited": true,
+      "priority_group": 5,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "owner-disclosure-3",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "OWNER_REQUIRED",
+      "description": "Which global/page-level/near-CTA placement and scope does the owner approve?",
+      "primary_resolver": "OWNER",
+      "secondary_resolver": [],
+      "exact_required_input": "Which global/page-level/near-CTA placement and scope does the owner approve?",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#owner-disclosure-3"
+      ],
+      "missing_evidence": [
+        "Which global/page-level/near-CTA placement and scope does the owner approve?"
+      ],
+      "blocking_gate": [
+        "DISCLOSURE_GATE",
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [
+        "owner-disclosure-2"
+      ],
+      "inherited": true,
+      "priority_group": 5,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "owner-disclosure-4",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "OWNER_REQUIRED",
+      "description": "Which merchant relationships and exact supplied destinations are currently active and verified?",
+      "primary_resolver": "OWNER",
+      "secondary_resolver": [],
+      "exact_required_input": "Which merchant relationships and exact supplied destinations are currently active and verified?",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#owner-disclosure-4"
+      ],
+      "missing_evidence": [
+        "Which merchant relationships and exact supplied destinations are currently active and verified?"
+      ],
+      "blocking_gate": [
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 5,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "destination-harness-20261030-front-range-30503-355m",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-07"
+      ],
+      "blocker_type": "OWNER_REQUIRED",
+      "description": "Supply exact legitimate destination for harness-20261030-front-range-30503-355m; do not modify encoding or infer account activity",
+      "primary_resolver": "OWNER",
+      "secondary_resolver": [],
+      "exact_required_input": "Supply exact legitimate destination for harness-20261030-front-range-30503-355m; do not modify encoding or infer account activity",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#destination-harness-20261030-front-range-30503-355m"
+      ],
+      "missing_evidence": [
+        "Supply exact legitimate destination for harness-20261030-front-range-30503-355m; do not modify encoding or infer account activity"
+      ],
+      "blocking_gate": [
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 5,
+      "candidate_count": 2,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "destination-harness-20261030-web-master-30104-355m",
+      "candidate_ids": [
+        "pilot-20261030-06",
+        "pilot-20261030-07"
+      ],
+      "blocker_type": "OWNER_REQUIRED",
+      "description": "Supply exact legitimate destination for harness-20261030-web-master-30104-355m; do not modify encoding or infer account activity",
+      "primary_resolver": "OWNER",
+      "secondary_resolver": [],
+      "exact_required_input": "Supply exact legitimate destination for harness-20261030-web-master-30104-355m; do not modify encoding or infer account activity",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#destination-harness-20261030-web-master-30104-355m"
+      ],
+      "missing_evidence": [
+        "Supply exact legitimate destination for harness-20261030-web-master-30104-355m; do not modify encoding or infer account activity"
+      ],
+      "blocking_gate": [
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 5,
+      "candidate_count": 2,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "rights-harness-20261030-front-range-30503-355m",
+      "candidate_ids": [
+        "pilot-20261030-05"
+      ],
+      "blocker_type": "IMAGE_RIGHTS_REQUIRED",
+      "description": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-front-range-30503-355m; known catalog URL is not a license",
+      "primary_resolver": "IMAGE_RIGHTS",
+      "secondary_resolver": [
+        "OWNER"
+      ],
+      "exact_required_input": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-front-range-30503-355m; known catalog URL is not a license",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#rights-harness-20261030-front-range-30503-355m"
+      ],
+      "missing_evidence": [
+        "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-front-range-30503-355m; known catalog URL is not a license"
+      ],
+      "blocking_gate": [
+        "IMAGE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 6,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "rights-harness-20261030-web-master-30104-355m",
+      "candidate_ids": [
+        "pilot-20261030-06"
+      ],
+      "blocker_type": "IMAGE_RIGHTS_REQUIRED",
+      "description": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-web-master-30104-355m; known catalog URL is not a license",
+      "primary_resolver": "IMAGE_RIGHTS",
+      "secondary_resolver": [
+        "OWNER"
+      ],
+      "exact_required_input": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-web-master-30104-355m; known catalog URL is not a license",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#rights-harness-20261030-web-master-30104-355m"
+      ],
+      "missing_evidence": [
+        "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-web-master-30104-355m; known catalog URL is not a license"
+      ],
+      "blocking_gate": [
+        "IMAGE_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 6,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "policy-AMAZON_ACCOUNT",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "POLICY_CONFIRMATION_REQUIRED",
+      "description": "Confirm AMAZON_ACCOUNT under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "primary_resolver": "POLICY",
+      "secondary_resolver": [
+        "OWNER"
+      ],
+      "exact_required_input": "Confirm AMAZON_ACCOUNT under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#policy-AMAZON_ACCOUNT"
+      ],
+      "missing_evidence": [
+        "Confirm AMAZON_ACCOUNT under actual account/content use; retain POLICY_VERIFICATION_REQUIRED"
+      ],
+      "blocking_gate": [
+        "DISCLOSURE_GATE",
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [
+        "owner-disclosure-1"
+      ],
+      "inherited": true,
+      "priority_group": 7,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "policy-CONTENT_LICENSE",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "POLICY_CONFIRMATION_REQUIRED",
+      "description": "Confirm CONTENT_LICENSE under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "primary_resolver": "POLICY",
+      "secondary_resolver": [
+        "OWNER"
+      ],
+      "exact_required_input": "Confirm CONTENT_LICENSE under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#policy-CONTENT_LICENSE"
+      ],
+      "missing_evidence": [
+        "Confirm CONTENT_LICENSE under actual account/content use; retain POLICY_VERIFICATION_REQUIRED"
+      ],
+      "blocking_gate": [
+        "DISCLOSURE_GATE",
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 7,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "policy-DISCLOSURE_COPY",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "POLICY_CONFIRMATION_REQUIRED",
+      "description": "Confirm DISCLOSURE_COPY under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "primary_resolver": "POLICY",
+      "secondary_resolver": [
+        "OWNER"
+      ],
+      "exact_required_input": "Confirm DISCLOSURE_COPY under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#policy-DISCLOSURE_COPY"
+      ],
+      "missing_evidence": [
+        "Confirm DISCLOSURE_COPY under actual account/content use; retain POLICY_VERIFICATION_REQUIRED"
+      ],
+      "blocking_gate": [
+        "DISCLOSURE_GATE",
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 7,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "policy-LINK_AND_REPORTING",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "POLICY_CONFIRMATION_REQUIRED",
+      "description": "Confirm LINK_AND_REPORTING under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "primary_resolver": "POLICY",
+      "secondary_resolver": [
+        "OWNER"
+      ],
+      "exact_required_input": "Confirm LINK_AND_REPORTING under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#policy-LINK_AND_REPORTING"
+      ],
+      "missing_evidence": [
+        "Confirm LINK_AND_REPORTING under actual account/content use; retain POLICY_VERIFICATION_REQUIRED"
+      ],
+      "blocking_gate": [
+        "DISCLOSURE_GATE",
+        "AFFILIATE_GATE"
+      ],
+      "severity": "SCOPE_DEPENDENT_LAUNCH_OR_MONETIZATION",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "READY_FOR_HUMAN",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 7,
+      "candidate_count": 4,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "intent-nonpriority",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf",
+        "step6-intent-4da355cc66ea5c1d",
+        "pilot-20261030-03"
+      ],
+      "blocker_type": "EXISTING_GATE_COVERAGE",
+      "description": "Resolve actual existing query/intent/library overlap and appropriately localized evidence before intent upgrades for the remaining six; no new SERP campaign for long-term hold.",
+      "primary_resolver": "RESEARCH",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Resolve actual existing query/intent/library overlap and appropriately localized evidence before intent upgrades for the remaining six; no new SERP campaign for long-term hold.",
+      "current_evidence": [
+        "Step 13 blocked gate snapshots",
+        "STEP-10-TOPIC-OWNERSHIP.md"
+      ],
+      "missing_evidence": [
+        "Resolve actual existing query/intent/library overlap and appropriately localized evidence before intent upgrades for the remaining six; no new SERP campaign for long-term hold."
+      ],
+      "blocking_gate": [
+        "INTENT_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": false,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; retain individual critical dependencies",
+      "status": "BLOCKED_DEPENDENCY",
+      "notes": "New action registration for an existing Step 15 gate; not a newly discovered blocker. Nonpriority research is deferred, not additional immediate research-fixable work.",
+      "dependencies": [
+        "production-library"
+      ],
+      "inherited": false,
+      "priority_group": 8,
+      "candidate_count": 6,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "intent-guides",
+      "candidate_ids": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "blocker_type": "RESEARCH_FIXABLE_NOW",
+      "description": "SEO reviewer may assess universal teaching-job stability from preserved evidence; do not treat manufacturer country selector or local output as confirmed USA SERP",
+      "primary_resolver": "RESEARCH",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "SEO reviewer may assess universal teaching-job stability from preserved evidence; do not treat manufacturer country selector or local output as confirmed USA SERP",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#intent-guides"
+      ],
+      "missing_evidence": [
+        "SEO reviewer may assess universal teaching-job stability from preserved evidence; do not treat manufacturer country selector or local output as confirmed USA SERP"
+      ],
+      "blocking_gate": [
+        "INTENT_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": true,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "PARTIAL",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 8,
+      "candidate_count": 3,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    },
+    {
+      "action_id": "intent-comparison",
+      "candidate_ids": [
+        "pilot-20261030-07"
+      ],
+      "blocker_type": "RESEARCH_FIXABLE_NOW",
+      "description": "Preserve SEARCH_DEMAND_UNCONFIRMED and LOCALE_NOT_CONFIRMED; obtain appropriate scoped evidence before any intent upgrade",
+      "primary_resolver": "RESEARCH",
+      "secondary_resolver": [
+        "EDITOR"
+      ],
+      "exact_required_input": "Preserve SEARCH_DEMAND_UNCONFIRMED and LOCALE_NOT_CONFIRMED; obtain appropriate scoped evidence before any intent upgrade",
+      "current_evidence": [
+        "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json#intent-comparison"
+      ],
+      "missing_evidence": [
+        "Preserve SEARCH_DEMAND_UNCONFIRMED and LOCALE_NOT_CONFIRMED; obtain appropriate scoped evidence before any intent upgrade"
+      ],
+      "blocking_gate": [
+        "INTENT_GATE"
+      ],
+      "severity": "CRITICAL",
+      "can_codex_progress_now": true,
+      "state_after_resolution": "REASSESS_DEPENDENT_GATES; no automatic promotion",
+      "status": "PARTIAL",
+      "notes": "Inherited request; evidence/approval absent. Local records do not establish production state.",
+      "dependencies": [],
+      "inherited": true,
+      "priority_group": 8,
+      "candidate_count": 1,
+      "ranking_basis": "Dependency order first, affected candidates next, then clear actionable answer; business value qualitative/unmeasured"
+    }
+  ],
+  "research_recheck": [
+    {
+      "action_id": "source15-10",
+      "task": "Dual-attachment instructions",
+      "status": "PARTIAL",
+      "exact_model": "Historical Front Range in 2021 Switchbak examples; current exact variant not established by that source",
+      "configuration": "Historical double-ended front/back examples; no universal routing/load/setup prescription",
+      "source": "https://ruffwear.com/blogs/explored/behind-the-design-the-switchbak-leash",
+      "limit": "Manufacturer-curated testimonials do not verify current exact-model setup/safety. No source upgrade; action remains open."
+    },
+    {
+      "action_id": "source15-11",
+      "task": "Control-claim limits",
+      "status": "PARTIAL",
+      "source": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+      "allowed_boundary": "Attributed manufacturer description of the Front Range chest connection for redirecting pulling dogs; design positioning, not proven effectiveness. Existing exact source-bound fact statements only.",
+      "blocked_claims": [
+        "stops pulling",
+        "prevents choking",
+        "safest for pulling",
+        "prevents injury",
+        "independently tested better control",
+        "universal front-clip safety"
+      ],
+      "limit": "Scope/wording boundary prepared; editor has not approved final prose or independent behavioral/safety outcomes."
+    },
+    {
+      "action_id": "intent-guides",
+      "task": "Guide-intent admissibility",
+      "status": "PARTIAL",
+      "guides": [
+        {
+          "candidate_id": "pilot-20261030-08",
+          "editorial_user_job": "EDITORIALLY_JUSTIFIED",
+          "seo_intent": "SEO_INTENT_UNCERTAIN",
+          "current_content_eligibility": "HOLD",
+          "reason": "Authoritative measurement/care/configuration sources substantiate a real instructional question; critical full-answer and production/duplication/editor review remain."
+        },
+        {
+          "candidate_id": "step6-intent-6c120cf27450f495",
+          "editorial_user_job": "EDITORIALLY_JUSTIFIED",
+          "seo_intent": "SEO_INTENT_UNCERTAIN",
+          "current_content_eligibility": "HOLD",
+          "reason": "Authoritative measurement/care/configuration sources substantiate a real instructional question; critical full-answer and production/duplication/editor review remain."
+        },
+        {
+          "candidate_id": "step6-intent-cf4eee299f3fa0da",
+          "editorial_user_job": "EDITORIALLY_JUSTIFIED",
+          "seo_intent": "SEO_INTENT_UNCERTAIN",
+          "current_content_eligibility": "HOLD",
+          "reason": "Authoritative measurement/care/configuration sources substantiate a real instructional question; critical full-answer and production/duplication/editor review remain."
+        }
+      ],
+      "limit": "Question usefulness is neither an approved complete article nor an SEO landing/index gate pass."
+    },
+    {
+      "action_id": "intent-comparison",
+      "task": "Comparison-demand confidence",
+      "status": "UNCONFIRMED",
+      "buyer_decision_usefulness": "Documented model configuration/sizing distinctions justify a buyer question, subject to limitations and editor interpretation.",
+      "observed_query_evidence": "Preserved Step 4 and intent reports only; no new live/localized SERP observation or demand measurement in Step 17.",
+      "localized_search_demand_confidence": "UNCONFIRMED",
+      "source": "docs/data-governance/2026-10-31/step-4/SUMMARY.json",
+      "limit": "No volume, KD, CPC, traffic or confirmed U.S. locale invented; buyer usefulness is not search-demand proof."
+    }
+  ],
+  "editor_packets": [
+    {
+      "candidate_id": "pilot-20261030-07",
+      "status": "PARTIAL",
+      "facts_allowed": [
+        {
+          "claim_id": "claim-75f93959169dd52ef974",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "brand"
+          ]
+        },
+        {
+          "claim_id": "claim-af3aea02294eefd2e634",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "exact_product_name"
+          ]
+        },
+        {
+          "claim_id": "claim-8d938798016245fa503f",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-9fa4da0414fc16bdeedf",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "variant_title"
+          ]
+        },
+        {
+          "claim_id": "claim-2bd59b7de44f7b3c01a9",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "sku"
+          ]
+        },
+        {
+          "claim_id": "claim-bd0123a6f8d1e387e4b7",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "manufacturer_variant_id"
+          ]
+        },
+        {
+          "claim_id": "claim-fe7494cc066479dab961",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "product_type"
+          ]
+        },
+        {
+          "claim_id": "claim-df8eeda9c1cf3786e40c",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "species"
+          ]
+        },
+        {
+          "claim_id": "claim-89fa33487d6f84481cde",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "size"
+          ]
+        },
+        {
+          "claim_id": "claim-aa33e67eac7ee96fa459",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "color"
+          ]
+        },
+        {
+          "claim_id": "claim-1d96dc536241914fd8c5",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "girth_min"
+          ]
+        },
+        {
+          "claim_id": "claim-9479f15e798f0c52ba87",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "girth_max"
+          ]
+        },
+        {
+          "claim_id": "claim-9f33c710475bfb1566d8",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "size_chart_in"
+          ]
+        },
+        {
+          "claim_id": "claim-7640fe48bdc3d3c22566",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "adjustment_points"
+          ]
+        },
+        {
+          "claim_id": "claim-29fe6ff29c5d24e53259",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "leash_attachment_points"
+          ]
+        },
+        {
+          "claim_id": "claim-f530b589df5d847d704f",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "front_attachment_available"
+          ]
+        },
+        {
+          "claim_id": "claim-57b892aaaed4ed88e5db",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "front_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-ab754b480b12896283d4",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "back_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-157954ff49b1b99504ab",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "reflective_trim"
+          ]
+        },
+        {
+          "claim_id": "claim-67257eddfcf57097dcd3",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "light_attachment_loop"
+          ]
+        },
+        {
+          "claim_id": "claim-e23baf605fa595c1a228",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "shell"
+          ]
+        },
+        {
+          "claim_id": "claim-b421f1033ed6d41254f6",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "padding"
+          ]
+        },
+        {
+          "claim_id": "claim-c90a79e4283c260d7927",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "lining"
+          ]
+        },
+        {
+          "claim_id": "claim-07d4346fab0d8face6bc",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "webbing_material"
+          ]
+        },
+        {
+          "claim_id": "claim-0e399398d2f62f601767",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "buckles"
+          ]
+        },
+        {
+          "claim_id": "claim-85230e4b88c1418f4134",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "care"
+          ]
+        },
+        {
+          "claim_id": "claim-c70161a3ff3231fb618f",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "between_sizes_instruction"
+          ]
+        },
+        {
+          "claim_id": "claim-8a7376df932cc99df1fb",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "manufacturer_positioning"
+          ]
+        },
+        {
+          "claim_id": "claim-0d209d7456f227313221",
+          "source_ids": [
+            "harness-source-guarantee"
+          ],
+          "fields": [
+            "warranty_scope"
+          ]
+        },
+        {
+          "claim_id": "claim-cff5ec6b8117adcc3cf4",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "merchant_url"
+          ]
+        },
+        {
+          "claim_id": "claim-699f57fb72a816211e33",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "brand"
+          ]
+        },
+        {
+          "claim_id": "claim-e51ff3556c155b4ca5da",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "exact_product_name"
+          ]
+        },
+        {
+          "claim_id": "claim-7101560e0a9183c81c61",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-68cfbdf7124c4576383b",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "variant_title"
+          ]
+        },
+        {
+          "claim_id": "claim-791c6839cdaf096ca59f",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "sku"
+          ]
+        },
+        {
+          "claim_id": "claim-24a51167a22a0d401424",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "manufacturer_variant_id"
+          ]
+        },
+        {
+          "claim_id": "claim-79606da021bd3eb54064",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "product_type"
+          ]
+        },
+        {
+          "claim_id": "claim-13fb1286f1f541d129c4",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "species"
+          ]
+        },
+        {
+          "claim_id": "claim-a2564cb91ef7b38515b7",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "size"
+          ]
+        },
+        {
+          "claim_id": "claim-ffefa863b6dccfbba3f3",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "color"
+          ]
+        },
+        {
+          "claim_id": "claim-c356b191f67b8c12d569",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "girth_min"
+          ]
+        },
+        {
+          "claim_id": "claim-4e5f9bfec038ef5f1081",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "girth_max"
+          ]
+        },
+        {
+          "claim_id": "claim-06e897d74e93f906c436",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "size_chart_in"
+          ]
+        },
+        {
+          "claim_id": "claim-6a46f47c2af88122f112",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "adjustment_points"
+          ]
+        },
+        {
+          "claim_id": "claim-d3242aff23bb3b67a0a7",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "leash_attachment_points"
+          ]
+        },
+        {
+          "claim_id": "claim-a29cb6f508c860353e95",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "front_attachment_available"
+          ]
+        },
+        {
+          "claim_id": "claim-f4dedcff63a593005cfc",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "front_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-d20ffb83a707ddb219bf",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "back_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-c2a613705787143d6a4d",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "handle"
+          ]
+        },
+        {
+          "claim_id": "claim-cdcbedadc9ed463e392a",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "reflective_trim"
+          ]
+        },
+        {
+          "claim_id": "claim-671449e76dd310a21dc2",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "light_attachment_loop"
+          ]
+        },
+        {
+          "claim_id": "claim-d4087a6d1c955555af94",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "shell"
+          ]
+        },
+        {
+          "claim_id": "claim-9fd9d6427f84856e18a3",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "padding"
+          ]
+        },
+        {
+          "claim_id": "claim-331ff816e03f6e03b0c5",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "lining"
+          ]
+        },
+        {
+          "claim_id": "claim-e7e008b8441f557a4c2f",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "webbing_material"
+          ]
+        },
+        {
+          "claim_id": "claim-c7607f813c9b78310968",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "buckles"
+          ]
+        },
+        {
+          "claim_id": "claim-82f846a3b22e304887f9",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "care"
+          ]
+        },
+        {
+          "claim_id": "claim-11a510ac034cfc644511",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "between_sizes_instruction"
+          ]
+        },
+        {
+          "claim_id": "claim-52757219d705bf99979c",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "manufacturer_positioning"
+          ]
+        },
+        {
+          "claim_id": "claim-d8fd098def59232dd779",
+          "source_ids": [
+            "harness-source-guarantee"
+          ],
+          "fields": [
+            "warranty_scope"
+          ]
+        },
+        {
+          "claim_id": "claim-aefa68bdcd9fe6dcdf61",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "merchant_url"
+          ]
+        },
+        {
+          "claim_id": "claim-d50bf502729a155684d9",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "girth_min",
+            "girth_max"
+          ]
+        },
+        {
+          "claim_id": "claim-1ee9c9b4adc4665dca16",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "girth_min",
+            "girth_max"
+          ]
+        }
+      ],
+      "additional_scoped_research": [],
+      "claims_blocked": [
+        {
+          "claim": "hands-on tested",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "hands_on_test_evidence"
+          ],
+          "required_review_type": "Actual testing evidence and editorial review"
+        },
+        {
+          "claim": "most durable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_durability_testing"
+          ],
+          "required_review_type": "Comparative test methodology review"
+        },
+        {
+          "claim": "safest",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_safety_evidence"
+          ],
+          "required_review_type": "Qualified safety review"
+        },
+        {
+          "claim": "vet recommended",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "named_veterinary_endorsement"
+          ],
+          "required_review_type": "Named qualified veterinary review"
+        },
+        {
+          "claim": "prevents injury",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "injury_prevention_evidence"
+          ],
+          "required_review_type": "Qualified medical/safety review"
+        },
+        {
+          "claim": "best overall",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "approved_overall_ranking_method"
+          ],
+          "required_review_type": "Reviewed explicit overall framework"
+        },
+        {
+          "claim": "comfortable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comfort_testing_evidence"
+          ],
+          "required_review_type": "Source-backed scoped comfort evaluation"
+        },
+        {
+          "claim": "escape-proof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "escape_resistance_evidence"
+          ],
+          "required_review_type": "Qualified design and evidence review"
+        },
+        {
+          "claim": "indestructible",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "destructive_testing_evidence"
+          ],
+          "required_review_type": "Source-backed durability review"
+        },
+        {
+          "claim": "waterproof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "waterproof_performance_evidence"
+          ],
+          "required_review_type": "Scoped technical verification"
+        },
+        {
+          "claim": "machine washable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "machine_wash_instructions"
+          ],
+          "required_review_type": "Exact manufacturer care-instruction verification"
+        }
+      ],
+      "unknowns": [
+        {
+          "candidate": "pilot-20261030-07",
+          "field": "fit_use_limitations",
+          "required": "Exact model/variant use limitations and actual fit boundaries; no inference from handle or material",
+          "support": false,
+          "gap_id": "source15-1",
+          "before_gap": true,
+          "status": "STILL_HOLD",
+          "preferred_source_priority": "MANUFACTURER/MANUAL > OFFICIAL_DISTRIBUTOR > MAJOR_RETAILER > REPUTABLE_SPECIALIST > OTHER",
+          "existing_sources": [
+            "harness-source-front-page",
+            "harness-source-front-json",
+            "harness-source-guarantee",
+            "harness-source-web-page",
+            "harness-source-web-json"
+          ],
+          "scope": "Atomic research/evidence subgap, not a full Step 13 source or data gate",
+          "completion": "EXTERNAL_EVIDENCE_REQUIRED"
+        }
+      ],
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "Whether documented configuration matters to a specified user need",
+        "Who should choose each under verified constraints, without overall winner"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Summarize documented attachment-count and between-size differences; no performance ranking"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "faq_requires_approval": [
+        "Editor selects genuinely useful questions only after source-backed answers exist"
+      ],
+      "existing_draft_references": [
+        "docs/research/2026-10-30/harness-batch/ruffwear-front-range-vs-web-master.md"
+      ],
+      "final_approval": null,
+      "source_conflicts": [],
+      "page_intent": "COMPARE_PRODUCTS",
+      "user_job": "ruffwear front range vs web master",
+      "source_notes": [
+        {
+          "source_id": "harness-source-front-json",
+          "source": "Ruffwear Front Range exact variant catalog",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness.js",
+          "supporting_fields": [
+            "brand",
+            "exact_product_name",
+            "model",
+            "variant_title",
+            "sku",
+            "manufacturer_variant_id",
+            "size",
+            "color",
+            "merchant_url"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-front-page",
+          "source": "Ruffwear Front Range current product specifications and sizing",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "supporting_fields": [
+            "product_type",
+            "species",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "adjustment_points",
+            "leash_attachment_points",
+            "front_attachment_available",
+            "front_attachment",
+            "back_attachment",
+            "reflective_trim",
+            "light_attachment_loop",
+            "shell",
+            "padding",
+            "lining",
+            "webbing_material",
+            "buckles",
+            "care",
+            "between_sizes_instruction",
+            "manufacturer_positioning"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-guarantee",
+          "source": "Ruffwear Trail Tested Promise / guarantee",
+          "url": "https://ruffwear.com/pages/our-guarantee",
+          "supporting_fields": [
+            "warranty_scope"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-json",
+          "source": "Ruffwear Web Master exact variant catalog",
+          "url": "https://ruffwear.com/products/web-master-harness.js",
+          "supporting_fields": [
+            "brand",
+            "exact_product_name",
+            "model",
+            "variant_title",
+            "sku",
+            "manufacturer_variant_id",
+            "size",
+            "color",
+            "merchant_url"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-page",
+          "source": "Ruffwear Web Master current specifications and sizing",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "supporting_fields": [
+            "product_type",
+            "species",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "adjustment_points",
+            "leash_attachment_points",
+            "front_attachment_available",
+            "front_attachment",
+            "back_attachment",
+            "handle",
+            "reflective_trim",
+            "light_attachment_loop",
+            "shell",
+            "padding",
+            "lining",
+            "webbing_material",
+            "buckles",
+            "care",
+            "between_sizes_instruction",
+            "manufacturer_positioning"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        }
+      ],
+      "unique_modules": [
+        {
+          "module": "Quick Decision",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Product A identity",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Product B identity",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Shared Verified Attributes",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-75f93959169dd52ef974",
+            "claim-af3aea02294eefd2e634",
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-2bd59b7de44f7b3c01a9",
+            "claim-bd0123a6f8d1e387e4b7",
+            "claim-fe7494cc066479dab961",
+            "claim-df8eeda9c1cf3786e40c",
+            "claim-89fa33487d6f84481cde",
+            "claim-aa33e67eac7ee96fa459",
+            "claim-1d96dc536241914fd8c5",
+            "claim-9479f15e798f0c52ba87",
+            "claim-9f33c710475bfb1566d8",
+            "claim-7640fe48bdc3d3c22566",
+            "claim-29fe6ff29c5d24e53259",
+            "claim-f530b589df5d847d704f",
+            "claim-57b892aaaed4ed88e5db",
+            "claim-ab754b480b12896283d4",
+            "claim-157954ff49b1b99504ab",
+            "claim-67257eddfcf57097dcd3",
+            "claim-e23baf605fa595c1a228",
+            "claim-b421f1033ed6d41254f6",
+            "claim-c90a79e4283c260d7927",
+            "claim-07d4346fab0d8face6bc",
+            "claim-0e399398d2f62f601767",
+            "claim-85230e4b88c1418f4134",
+            "claim-c70161a3ff3231fb618f",
+            "claim-8a7376df932cc99df1fb",
+            "claim-0d209d7456f227313221",
+            "claim-cff5ec6b8117adcc3cf4",
+            "claim-699f57fb72a816211e33",
+            "claim-e51ff3556c155b4ca5da",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-791c6839cdaf096ca59f",
+            "claim-24a51167a22a0d401424",
+            "claim-79606da021bd3eb54064",
+            "claim-13fb1286f1f541d129c4",
+            "claim-a2564cb91ef7b38515b7",
+            "claim-ffefa863b6dccfbba3f3",
+            "claim-c356b191f67b8c12d569",
+            "claim-4e5f9bfec038ef5f1081",
+            "claim-06e897d74e93f906c436",
+            "claim-6a46f47c2af88122f112",
+            "claim-d3242aff23bb3b67a0a7",
+            "claim-a29cb6f508c860353e95",
+            "claim-f4dedcff63a593005cfc",
+            "claim-d20ffb83a707ddb219bf",
+            "claim-c2a613705787143d6a4d",
+            "claim-cdcbedadc9ed463e392a",
+            "claim-671449e76dd310a21dc2",
+            "claim-d4087a6d1c955555af94",
+            "claim-9fd9d6427f84856e18a3",
+            "claim-331ff816e03f6e03b0c5",
+            "claim-e7e008b8441f557a4c2f",
+            "claim-c7607f813c9b78310968",
+            "claim-82f846a3b22e304887f9",
+            "claim-11a510ac034cfc644511",
+            "claim-52757219d705bf99979c",
+            "claim-d8fd098def59232dd779",
+            "claim-aefa68bdcd9fe6dcdf61",
+            "claim-d50bf502729a155684d9",
+            "claim-1ee9c9b4adc4665dca16"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        },
+        {
+          "module": "Key Differences",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-75f93959169dd52ef974",
+            "claim-af3aea02294eefd2e634",
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-2bd59b7de44f7b3c01a9",
+            "claim-bd0123a6f8d1e387e4b7",
+            "claim-fe7494cc066479dab961",
+            "claim-df8eeda9c1cf3786e40c",
+            "claim-89fa33487d6f84481cde",
+            "claim-aa33e67eac7ee96fa459",
+            "claim-1d96dc536241914fd8c5",
+            "claim-9479f15e798f0c52ba87",
+            "claim-9f33c710475bfb1566d8",
+            "claim-7640fe48bdc3d3c22566",
+            "claim-29fe6ff29c5d24e53259",
+            "claim-f530b589df5d847d704f",
+            "claim-57b892aaaed4ed88e5db",
+            "claim-ab754b480b12896283d4",
+            "claim-157954ff49b1b99504ab",
+            "claim-67257eddfcf57097dcd3",
+            "claim-e23baf605fa595c1a228",
+            "claim-b421f1033ed6d41254f6",
+            "claim-c90a79e4283c260d7927",
+            "claim-07d4346fab0d8face6bc",
+            "claim-0e399398d2f62f601767",
+            "claim-85230e4b88c1418f4134",
+            "claim-c70161a3ff3231fb618f",
+            "claim-8a7376df932cc99df1fb",
+            "claim-0d209d7456f227313221",
+            "claim-cff5ec6b8117adcc3cf4",
+            "claim-699f57fb72a816211e33",
+            "claim-e51ff3556c155b4ca5da",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-791c6839cdaf096ca59f",
+            "claim-24a51167a22a0d401424",
+            "claim-79606da021bd3eb54064",
+            "claim-13fb1286f1f541d129c4",
+            "claim-a2564cb91ef7b38515b7",
+            "claim-ffefa863b6dccfbba3f3",
+            "claim-c356b191f67b8c12d569",
+            "claim-4e5f9bfec038ef5f1081",
+            "claim-06e897d74e93f906c436",
+            "claim-6a46f47c2af88122f112",
+            "claim-d3242aff23bb3b67a0a7",
+            "claim-a29cb6f508c860353e95",
+            "claim-f4dedcff63a593005cfc",
+            "claim-d20ffb83a707ddb219bf",
+            "claim-c2a613705787143d6a4d",
+            "claim-cdcbedadc9ed463e392a",
+            "claim-671449e76dd310a21dc2",
+            "claim-d4087a6d1c955555af94",
+            "claim-9fd9d6427f84856e18a3",
+            "claim-331ff816e03f6e03b0c5",
+            "claim-e7e008b8441f557a4c2f",
+            "claim-c7607f813c9b78310968",
+            "claim-82f846a3b22e304887f9",
+            "claim-11a510ac034cfc644511",
+            "claim-52757219d705bf99979c",
+            "claim-d8fd098def59232dd779",
+            "claim-aefa68bdcd9fe6dcdf61",
+            "claim-d50bf502729a155684d9",
+            "claim-1ee9c9b4adc4665dca16"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        },
+        {
+          "module": "Where A Has an Advantage",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Where B Has an Advantage",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Best User for A",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Best User for B",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Limitations",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Alternative Paths",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "FAQ",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Sources",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-75f93959169dd52ef974",
+            "claim-af3aea02294eefd2e634",
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-2bd59b7de44f7b3c01a9",
+            "claim-bd0123a6f8d1e387e4b7",
+            "claim-fe7494cc066479dab961",
+            "claim-df8eeda9c1cf3786e40c",
+            "claim-89fa33487d6f84481cde",
+            "claim-aa33e67eac7ee96fa459",
+            "claim-1d96dc536241914fd8c5",
+            "claim-9479f15e798f0c52ba87",
+            "claim-9f33c710475bfb1566d8",
+            "claim-7640fe48bdc3d3c22566",
+            "claim-29fe6ff29c5d24e53259",
+            "claim-f530b589df5d847d704f",
+            "claim-57b892aaaed4ed88e5db",
+            "claim-ab754b480b12896283d4",
+            "claim-157954ff49b1b99504ab",
+            "claim-67257eddfcf57097dcd3",
+            "claim-e23baf605fa595c1a228",
+            "claim-b421f1033ed6d41254f6",
+            "claim-c90a79e4283c260d7927",
+            "claim-07d4346fab0d8face6bc",
+            "claim-0e399398d2f62f601767",
+            "claim-85230e4b88c1418f4134",
+            "claim-c70161a3ff3231fb618f",
+            "claim-8a7376df932cc99df1fb",
+            "claim-0d209d7456f227313221",
+            "claim-cff5ec6b8117adcc3cf4",
+            "claim-699f57fb72a816211e33",
+            "claim-e51ff3556c155b4ca5da",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-791c6839cdaf096ca59f",
+            "claim-24a51167a22a0d401424",
+            "claim-79606da021bd3eb54064",
+            "claim-13fb1286f1f541d129c4",
+            "claim-a2564cb91ef7b38515b7",
+            "claim-ffefa863b6dccfbba3f3",
+            "claim-c356b191f67b8c12d569",
+            "claim-4e5f9bfec038ef5f1081",
+            "claim-06e897d74e93f906c436",
+            "claim-6a46f47c2af88122f112",
+            "claim-d3242aff23bb3b67a0a7",
+            "claim-a29cb6f508c860353e95",
+            "claim-f4dedcff63a593005cfc",
+            "claim-d20ffb83a707ddb219bf",
+            "claim-c2a613705787143d6a4d",
+            "claim-cdcbedadc9ed463e392a",
+            "claim-671449e76dd310a21dc2",
+            "claim-d4087a6d1c955555af94",
+            "claim-9fd9d6427f84856e18a3",
+            "claim-331ff816e03f6e03b0c5",
+            "claim-e7e008b8441f557a4c2f",
+            "claim-c7607f813c9b78310968",
+            "claim-82f846a3b22e304887f9",
+            "claim-11a510ac034cfc644511",
+            "claim-52757219d705bf99979c",
+            "claim-d8fd098def59232dd779",
+            "claim-aefa68bdcd9fe6dcdf61",
+            "claim-d50bf502729a155684d9",
+            "claim-1ee9c9b4adc4665dca16"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        },
+        {
+          "module": "Factual Warnings",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-75f93959169dd52ef974",
+            "claim-af3aea02294eefd2e634",
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-2bd59b7de44f7b3c01a9",
+            "claim-bd0123a6f8d1e387e4b7",
+            "claim-fe7494cc066479dab961",
+            "claim-df8eeda9c1cf3786e40c",
+            "claim-89fa33487d6f84481cde",
+            "claim-aa33e67eac7ee96fa459",
+            "claim-1d96dc536241914fd8c5",
+            "claim-9479f15e798f0c52ba87",
+            "claim-9f33c710475bfb1566d8",
+            "claim-7640fe48bdc3d3c22566",
+            "claim-29fe6ff29c5d24e53259",
+            "claim-f530b589df5d847d704f",
+            "claim-57b892aaaed4ed88e5db",
+            "claim-ab754b480b12896283d4",
+            "claim-157954ff49b1b99504ab",
+            "claim-67257eddfcf57097dcd3",
+            "claim-e23baf605fa595c1a228",
+            "claim-b421f1033ed6d41254f6",
+            "claim-c90a79e4283c260d7927",
+            "claim-07d4346fab0d8face6bc",
+            "claim-0e399398d2f62f601767",
+            "claim-85230e4b88c1418f4134",
+            "claim-c70161a3ff3231fb618f",
+            "claim-8a7376df932cc99df1fb",
+            "claim-0d209d7456f227313221",
+            "claim-cff5ec6b8117adcc3cf4",
+            "claim-699f57fb72a816211e33",
+            "claim-e51ff3556c155b4ca5da",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-791c6839cdaf096ca59f",
+            "claim-24a51167a22a0d401424",
+            "claim-79606da021bd3eb54064",
+            "claim-13fb1286f1f541d129c4",
+            "claim-a2564cb91ef7b38515b7",
+            "claim-ffefa863b6dccfbba3f3",
+            "claim-c356b191f67b8c12d569",
+            "claim-4e5f9bfec038ef5f1081",
+            "claim-06e897d74e93f906c436",
+            "claim-6a46f47c2af88122f112",
+            "claim-d3242aff23bb3b67a0a7",
+            "claim-a29cb6f508c860353e95",
+            "claim-f4dedcff63a593005cfc",
+            "claim-d20ffb83a707ddb219bf",
+            "claim-c2a613705787143d6a4d",
+            "claim-cdcbedadc9ed463e392a",
+            "claim-671449e76dd310a21dc2",
+            "claim-d4087a6d1c955555af94",
+            "claim-9fd9d6427f84856e18a3",
+            "claim-331ff816e03f6e03b0c5",
+            "claim-e7e008b8441f557a4c2f",
+            "claim-c7607f813c9b78310968",
+            "claim-82f846a3b22e304887f9",
+            "claim-11a510ac034cfc644511",
+            "claim-52757219d705bf99979c",
+            "claim-d8fd098def59232dd779",
+            "claim-aefa68bdcd9fe6dcdf61",
+            "claim-d50bf502729a155684d9",
+            "claim-1ee9c9b4adc4665dca16"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        }
+      ],
+      "duplication_guidance": {
+        "required_action": "CREATE_COMPARISON_ONLY_MODULE",
+        "acceptance_criterion": "Compare supported model differences; do not concatenate reviews; do not infer a winner."
+      },
+      "quick_answer_needing_approval": [
+        "Summarize documented attachment-count and between-size differences; no performance ranking"
+      ],
+      "required_final_decision": "Actual named editor must record ACCEPT / REWORK / MERGE / HOLD with exact reviewed version, source scope, claims and actor/timestamp; source completion and production/duplicate roles precede candidate readiness.",
+      "ready_for_editor_gate": false,
+      "additional_sources_for_review": [
+        {
+          "action_id": "intent-comparison",
+          "candidate_ids": [
+            "pilot-20261030-07"
+          ],
+          "field": "localized_commercial_demand",
+          "preferred_evidence_source": "Current exact-model manufacturer/manual, then official distributor, major retailer, reputable specialist; scoped primary research for outcome claims",
+          "sources_reviewed": [
+            "STEP-4-INTENT-VALIDATION.md",
+            "STEP-15-LAUNCH-PREPARATION.md"
+          ],
+          "result": "Existing product differences establish a buyer-decision question; no new U.S.-localized SERP or demand evidence obtained.",
+          "resolved": false,
+          "remaining_uncertainty": "SEARCH_DEMAND_UNCONFIRMED / LOCALE_NOT_CONFIRMED; production intent collisions unconfirmed.",
+          "status": "PARTIAL"
+        }
+      ],
+      "intake_status": "NOT_RECEIVED",
+      "decision_form": {
+        "editor_identity": null,
+        "reviewed_at": null,
+        "reviewed_artifact_sha256": null,
+        "decision": null,
+        "allowed_decisions": [
+          "APPROVED",
+          "APPROVED_WITH_CHANGES",
+          "REJECTED",
+          "MORE_RESEARCH_REQUIRED",
+          "DEFERRED"
+        ],
+        "quick_answer": null,
+        "tradeoffs": null,
+        "who_for": null,
+        "who_avoid": null,
+        "faq": null,
+        "duplicate_role": null,
+        "claims_modified": [],
+        "claims_rejected": [],
+        "additional_research": [],
+        "notes": null
+      },
+      "ready_for_editor_decision": false
+    },
+    {
+      "candidate_id": "pilot-20261030-08",
+      "status": "PARTIAL",
+      "facts_allowed": [
+        {
+          "claim_id": "claim-8d938798016245fa503f",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-9fa4da0414fc16bdeedf",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "variant_title"
+          ]
+        },
+        {
+          "claim_id": "claim-1d96dc536241914fd8c5",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "girth_min"
+          ]
+        },
+        {
+          "claim_id": "claim-9479f15e798f0c52ba87",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "girth_max"
+          ]
+        },
+        {
+          "claim_id": "claim-9f33c710475bfb1566d8",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "size_chart_in"
+          ]
+        },
+        {
+          "claim_id": "claim-c70161a3ff3231fb618f",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "between_sizes_instruction"
+          ]
+        },
+        {
+          "claim_id": "claim-7101560e0a9183c81c61",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-68cfbdf7124c4576383b",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "variant_title"
+          ]
+        },
+        {
+          "claim_id": "claim-c356b191f67b8c12d569",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "girth_min"
+          ]
+        },
+        {
+          "claim_id": "claim-4e5f9bfec038ef5f1081",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "girth_max"
+          ]
+        },
+        {
+          "claim_id": "claim-06e897d74e93f906c436",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "size_chart_in"
+          ]
+        },
+        {
+          "claim_id": "claim-11a510ac034cfc644511",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "between_sizes_instruction"
+          ]
+        },
+        {
+          "claim_id": "claim-d50bf502729a155684d9",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "girth_min",
+            "girth_max"
+          ]
+        },
+        {
+          "claim_id": "claim-1ee9c9b4adc4665dca16",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "girth_min",
+            "girth_max"
+          ]
+        }
+      ],
+      "additional_scoped_research": [
+        {
+          "field": "measurement_landmark",
+          "source_ids": [
+            "step15-source-front",
+            "step15-source-web"
+          ],
+          "scope": "MODEL_CHART_INSTRUCTION"
+        },
+        {
+          "field": "measurement_method",
+          "source_ids": [
+            "step15-source-measure"
+          ],
+          "scope": "MANUFACTURER_GENERAL_MEASURING_METHOD"
+        }
+      ],
+      "claims_blocked": [
+        {
+          "claim": "hands-on tested",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "hands_on_test_evidence"
+          ],
+          "required_review_type": "Actual testing evidence and editorial review"
+        },
+        {
+          "claim": "most durable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_durability_testing"
+          ],
+          "required_review_type": "Comparative test methodology review"
+        },
+        {
+          "claim": "safest",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_safety_evidence"
+          ],
+          "required_review_type": "Qualified safety review"
+        },
+        {
+          "claim": "vet recommended",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "named_veterinary_endorsement"
+          ],
+          "required_review_type": "Named qualified veterinary review"
+        },
+        {
+          "claim": "prevents injury",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "injury_prevention_evidence"
+          ],
+          "required_review_type": "Qualified medical/safety review"
+        },
+        {
+          "claim": "best overall",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "approved_overall_ranking_method"
+          ],
+          "required_review_type": "Reviewed explicit overall framework"
+        },
+        {
+          "claim": "comfortable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comfort_testing_evidence"
+          ],
+          "required_review_type": "Source-backed scoped comfort evaluation"
+        },
+        {
+          "claim": "escape-proof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "escape_resistance_evidence"
+          ],
+          "required_review_type": "Qualified design and evidence review"
+        },
+        {
+          "claim": "indestructible",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "destructive_testing_evidence"
+          ],
+          "required_review_type": "Source-backed durability review"
+        },
+        {
+          "claim": "waterproof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "waterproof_performance_evidence"
+          ],
+          "required_review_type": "Scoped technical verification"
+        },
+        {
+          "claim": "machine washable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "machine_wash_instructions"
+          ],
+          "required_review_type": "Exact manufacturer care-instruction verification"
+        }
+      ],
+      "unknowns": [
+        {
+          "candidate": "pilot-20261030-08",
+          "field": "boundary_fit_verification",
+          "required": "Model-specific fit check/uncertainty protocol; divergent size advice alone is not complete individual-fit instruction",
+          "support": false,
+          "gap_id": "source15-4",
+          "before_gap": true,
+          "status": "STILL_HOLD",
+          "preferred_source_priority": "MANUFACTURER/MANUAL > OFFICIAL_DISTRIBUTOR > MAJOR_RETAILER > REPUTABLE_SPECIALIST > OTHER",
+          "existing_sources": [
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "scope": "Atomic research/evidence subgap, not a full Step 13 source or data gate",
+          "completion": "EXTERNAL_EVIDENCE_REQUIRED"
+        }
+      ],
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "How to explain the scoped method without universalizing model rules",
+        "Which unknowns are useful to readers versus internal-only"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "faq_requires_approval": [
+        "Editor selects genuinely useful questions only after source-backed answers exist"
+      ],
+      "existing_draft_references": [],
+      "final_approval": null,
+      "source_conflicts": [
+        {
+          "id": "step15-growing-puppy-boundary",
+          "status": "CONFLICT_OPEN",
+          "candidate_id": "pilot-20261030-08",
+          "sources": [
+            "step15-source-web",
+            "step15-source-measure"
+          ],
+          "issue": "Generic growing-puppy size-up guidance and model-specific Web Master size-down guidance overlap for a boundary-size growing dog; no universal rule selected",
+          "resolution": "Manufacturer scope clarification or explicit source-backed audience restriction and editor review required",
+          "canonical_model_rule_unchanged": true
+        }
+      ],
+      "page_intent": "SIZE_PRODUCT",
+      "user_job": "how to measure a dog for a harness",
+      "source_notes": [
+        {
+          "source_id": "harness-source-front-json",
+          "source": "Ruffwear Front Range exact variant catalog",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness.js",
+          "supporting_fields": [
+            "model",
+            "variant_title"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-front-page",
+          "source": "Ruffwear Front Range current product specifications and sizing",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "supporting_fields": [
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "between_sizes_instruction"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-json",
+          "source": "Ruffwear Web Master exact variant catalog",
+          "url": "https://ruffwear.com/products/web-master-harness.js",
+          "supporting_fields": [
+            "model",
+            "variant_title"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-page",
+          "source": "Ruffwear Web Master current specifications and sizing",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "supporting_fields": [
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "between_sizes_instruction"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        }
+      ],
+      "unique_modules": [
+        {
+          "module": "Direct Answer",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Concept Definition",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Decision Steps",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Verified Criteria",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Mistakes to Avoid",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "When Product Choice Changes",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Related Product Categories",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Relevant Reviews/Comparisons",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "FAQ",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Sources",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-1d96dc536241914fd8c5",
+            "claim-9479f15e798f0c52ba87",
+            "claim-9f33c710475bfb1566d8",
+            "claim-c70161a3ff3231fb618f",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-c356b191f67b8c12d569",
+            "claim-4e5f9bfec038ef5f1081",
+            "claim-06e897d74e93f906c436",
+            "claim-11a510ac034cfc644511",
+            "claim-d50bf502729a155684d9",
+            "claim-1ee9c9b4adc4665dca16"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        },
+        {
+          "module": "Warnings",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-1d96dc536241914fd8c5",
+            "claim-9479f15e798f0c52ba87",
+            "claim-9f33c710475bfb1566d8",
+            "claim-c70161a3ff3231fb618f",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-c356b191f67b8c12d569",
+            "claim-4e5f9bfec038ef5f1081",
+            "claim-06e897d74e93f906c436",
+            "claim-11a510ac034cfc644511",
+            "claim-d50bf502729a155684d9",
+            "claim-1ee9c9b4adc4665dca16"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        }
+      ],
+      "duplication_guidance": {
+        "candidate_id": "pilot-20261030-08",
+        "required_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+        "module_to_create": "Harness measurement landmarks and unit/between-size decision tree",
+        "acceptance_criterion": "Source actual measurement location, units, uncertainty and model-scoped chart instructions; teach a process rather than repeat two model girth cells",
+        "owner": "EDITOR",
+        "dependencies": [
+          "production-library",
+          "repetition-shared"
+        ],
+        "status": "STILL_UNRESOLVED",
+        "responsibility_changed": false,
+        "risk_recomputed": false,
+        "risk_reason": "No authored module/role ownership was changed; reuse Step 15 diagnostic measurement instead of unnecessary regeneration",
+        "prior_measurement": {
+          "page_id": "pilot-20261030-08",
+          "status": "HIGH_REPETITION_RISK",
+          "heuristic_threshold": 0.4,
+          "google_rule": false,
+          "visible_unique_value": true,
+          "comparisons": [
+            {
+              "page_id": "step6-intent-6c120cf27450f495",
+              "shared_heading_ratio": 0.8333333333333334,
+              "module_text_five_word_overlap": 0.5337078651685393,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-cf4eee299f3fa0da",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": 0.5921052631578947,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-4da355cc66ea5c1d",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-6085f1a744639c46",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-6bdcc04808d5c3cf",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            }
+          ],
+          "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+          "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+        }
+      },
+      "quick_answer_needing_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "required_final_decision": "Actual named editor must record ACCEPT / REWORK / MERGE / HOLD with exact reviewed version, source scope, claims and actor/timestamp; source completion and production/duplicate roles precede candidate readiness.",
+      "ready_for_editor_gate": false,
+      "additional_sources_for_review": [
+        {
+          "action_id": "intent-guides",
+          "candidate_ids": [
+            "pilot-20261030-08",
+            "step6-intent-6c120cf27450f495",
+            "step6-intent-cf4eee299f3fa0da"
+          ],
+          "field": "guide_intent_admissibility",
+          "preferred_evidence_source": "Current exact-model manufacturer/manual, then official distributor, major retailer, reputable specialist; scoped primary research for outcome claims",
+          "sources_reviewed": [
+            "step16-sizing-faq",
+            "step16-puppy-faq",
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "result": "Official measuring/care/configuration instructions support real user tasks independent of keyword volume; useful article scope can be planned.",
+          "resolved": false,
+          "remaining_uncertainty": "SEO/editor admissibility decision, full instructional sources and production reconciliation remain; universal usefulness is not index approval.",
+          "status": "PARTIAL"
+        }
+      ],
+      "intake_status": "NOT_RECEIVED",
+      "decision_form": {
+        "editor_identity": null,
+        "reviewed_at": null,
+        "reviewed_artifact_sha256": null,
+        "decision": null,
+        "allowed_decisions": [
+          "APPROVED",
+          "APPROVED_WITH_CHANGES",
+          "REJECTED",
+          "MORE_RESEARCH_REQUIRED",
+          "DEFERRED"
+        ],
+        "quick_answer": null,
+        "tradeoffs": null,
+        "who_for": null,
+        "who_avoid": null,
+        "faq": null,
+        "duplicate_role": null,
+        "claims_modified": [],
+        "claims_rejected": [],
+        "additional_research": [],
+        "notes": null
+      },
+      "ready_for_editor_decision": false
+    },
+    {
+      "candidate_id": "step6-intent-6c120cf27450f495",
+      "status": "PARTIAL",
+      "facts_allowed": [
+        {
+          "claim_id": "claim-8d938798016245fa503f",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-9fa4da0414fc16bdeedf",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "variant_title"
+          ]
+        },
+        {
+          "claim_id": "claim-85230e4b88c1418f4134",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "care"
+          ]
+        },
+        {
+          "claim_id": "claim-e23baf605fa595c1a228",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "shell"
+          ]
+        },
+        {
+          "claim_id": "claim-b421f1033ed6d41254f6",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "padding"
+          ]
+        },
+        {
+          "claim_id": "claim-7101560e0a9183c81c61",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-68cfbdf7124c4576383b",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "variant_title"
+          ]
+        },
+        {
+          "claim_id": "claim-82f846a3b22e304887f9",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "care"
+          ]
+        },
+        {
+          "claim_id": "claim-d4087a6d1c955555af94",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "shell"
+          ]
+        },
+        {
+          "claim_id": "claim-9fd9d6427f84856e18a3",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "padding"
+          ]
+        }
+      ],
+      "additional_scoped_research": [
+        {
+          "field": "drying_guidance",
+          "source_ids": [
+            "step15-source-front",
+            "step15-source-web"
+          ],
+          "scope": "TWO_MODELS_ONLY"
+        },
+        {
+          "field": "manufacturer_repair_route",
+          "source_ids": [
+            "step15-source-repair"
+          ],
+          "scope": "SUPPORT_CONTACT_NOT_RETIREMENT_CRITERIA"
+        }
+      ],
+      "claims_blocked": [
+        {
+          "claim": "hands-on tested",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "hands_on_test_evidence"
+          ],
+          "required_review_type": "Actual testing evidence and editorial review"
+        },
+        {
+          "claim": "most durable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_durability_testing"
+          ],
+          "required_review_type": "Comparative test methodology review"
+        },
+        {
+          "claim": "safest",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_safety_evidence"
+          ],
+          "required_review_type": "Qualified safety review"
+        },
+        {
+          "claim": "vet recommended",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "named_veterinary_endorsement"
+          ],
+          "required_review_type": "Named qualified veterinary review"
+        },
+        {
+          "claim": "prevents injury",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "injury_prevention_evidence"
+          ],
+          "required_review_type": "Qualified medical/safety review"
+        },
+        {
+          "claim": "best overall",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "approved_overall_ranking_method"
+          ],
+          "required_review_type": "Reviewed explicit overall framework"
+        },
+        {
+          "claim": "comfortable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comfort_testing_evidence"
+          ],
+          "required_review_type": "Source-backed scoped comfort evaluation"
+        },
+        {
+          "claim": "escape-proof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "escape_resistance_evidence"
+          ],
+          "required_review_type": "Qualified design and evidence review"
+        },
+        {
+          "claim": "indestructible",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "destructive_testing_evidence"
+          ],
+          "required_review_type": "Source-backed durability review"
+        },
+        {
+          "claim": "waterproof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "waterproof_performance_evidence"
+          ],
+          "required_review_type": "Scoped technical verification"
+        },
+        {
+          "claim": "machine washable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "machine_wash_instructions"
+          ],
+          "required_review_type": "Exact manufacturer care-instruction verification"
+        }
+      ],
+      "unknowns": [
+        {
+          "candidate": "step6-intent-6c120cf27450f495",
+          "field": "hardware_inspection_guidance",
+          "required": "Applicable manufacturer inspection criteria for hardware/webbing; no fall-protection substitution",
+          "support": false,
+          "gap_id": "source15-6",
+          "before_gap": true,
+          "status": "STILL_HOLD",
+          "preferred_source_priority": "MANUFACTURER/MANUAL > OFFICIAL_DISTRIBUTOR > MAJOR_RETAILER > REPUTABLE_SPECIALIST > OTHER",
+          "existing_sources": [
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "scope": "Atomic research/evidence subgap, not a full Step 13 source or data gate",
+          "completion": "EXTERNAL_EVIDENCE_REQUIRED"
+        },
+        {
+          "candidate": "step6-intent-6c120cf27450f495",
+          "field": "damage_retirement_criteria",
+          "required": "Applicable source for when to stop using/replace damaged harness; warranty terms are not safety criteria",
+          "support": false,
+          "gap_id": "source15-7",
+          "before_gap": true,
+          "status": "STILL_HOLD",
+          "preferred_source_priority": "MANUFACTURER/MANUAL > OFFICIAL_DISTRIBUTOR > MAJOR_RETAILER > REPUTABLE_SPECIALIST > OTHER",
+          "existing_sources": [
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "scope": "Atomic research/evidence subgap, not a full Step 13 source or data gate",
+          "completion": "EXTERNAL_EVIDENCE_REQUIRED"
+        }
+      ],
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "How to explain the scoped method without universalizing model rules",
+        "Which unknowns are useful to readers versus internal-only"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "faq_requires_approval": [
+        "Editor selects genuinely useful questions only after source-backed answers exist"
+      ],
+      "existing_draft_references": [],
+      "final_approval": null,
+      "source_conflicts": [],
+      "page_intent": "MAINTAIN_PRODUCT",
+      "user_job": "how to clean a dog harness",
+      "source_notes": [
+        {
+          "source_id": "harness-source-front-json",
+          "source": "Ruffwear Front Range exact variant catalog",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness.js",
+          "supporting_fields": [
+            "model",
+            "variant_title"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-front-page",
+          "source": "Ruffwear Front Range current product specifications and sizing",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "supporting_fields": [
+            "care",
+            "shell",
+            "padding"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-json",
+          "source": "Ruffwear Web Master exact variant catalog",
+          "url": "https://ruffwear.com/products/web-master-harness.js",
+          "supporting_fields": [
+            "model",
+            "variant_title"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-page",
+          "source": "Ruffwear Web Master current specifications and sizing",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "supporting_fields": [
+            "care",
+            "shell",
+            "padding"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        }
+      ],
+      "unique_modules": [
+        {
+          "module": "Direct Answer",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Concept Definition",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Decision Steps",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Verified Criteria",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Mistakes to Avoid",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "When Product Choice Changes",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Related Product Categories",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Relevant Reviews/Comparisons",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "FAQ",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Sources",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-85230e4b88c1418f4134",
+            "claim-e23baf605fa595c1a228",
+            "claim-b421f1033ed6d41254f6",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-82f846a3b22e304887f9",
+            "claim-d4087a6d1c955555af94",
+            "claim-9fd9d6427f84856e18a3"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        },
+        {
+          "module": "Warnings",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-8d938798016245fa503f",
+            "claim-9fa4da0414fc16bdeedf",
+            "claim-85230e4b88c1418f4134",
+            "claim-e23baf605fa595c1a228",
+            "claim-b421f1033ed6d41254f6",
+            "claim-7101560e0a9183c81c61",
+            "claim-68cfbdf7124c4576383b",
+            "claim-82f846a3b22e304887f9",
+            "claim-d4087a6d1c955555af94",
+            "claim-9fd9d6427f84856e18a3"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        }
+      ],
+      "duplication_guidance": {
+        "candidate_id": "step6-intent-6c120cf27450f495",
+        "required_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+        "module_to_create": "Model/material-scoped care and inspection decision table",
+        "acceptance_criterion": "Separate verified washing/drying limits and documented inspection guidance by model; do not invent a universal cleaning protocol",
+        "owner": "EDITOR",
+        "dependencies": [
+          "production-library",
+          "repetition-shared"
+        ],
+        "status": "STILL_UNRESOLVED",
+        "responsibility_changed": false,
+        "risk_recomputed": false,
+        "risk_reason": "No authored module/role ownership was changed; reuse Step 15 diagnostic measurement instead of unnecessary regeneration",
+        "prior_measurement": {
+          "page_id": "step6-intent-6c120cf27450f495",
+          "status": "HIGH_REPETITION_RISK",
+          "heuristic_threshold": 0.4,
+          "google_rule": false,
+          "visible_unique_value": true,
+          "comparisons": [
+            {
+              "page_id": "pilot-20261030-08",
+              "shared_heading_ratio": 0.8333333333333334,
+              "module_text_five_word_overlap": 0.5337078651685393,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-cf4eee299f3fa0da",
+              "shared_heading_ratio": 0.8333333333333334,
+              "module_text_five_word_overlap": 0.5328947368421053,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-4da355cc66ea5c1d",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-6085f1a744639c46",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-6bdcc04808d5c3cf",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            }
+          ],
+          "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+          "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+        }
+      },
+      "quick_answer_needing_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "required_final_decision": "Actual named editor must record ACCEPT / REWORK / MERGE / HOLD with exact reviewed version, source scope, claims and actor/timestamp; source completion and production/duplicate roles precede candidate readiness.",
+      "ready_for_editor_gate": false,
+      "additional_sources_for_review": [
+        {
+          "action_id": "intent-guides",
+          "candidate_ids": [
+            "pilot-20261030-08",
+            "step6-intent-6c120cf27450f495",
+            "step6-intent-cf4eee299f3fa0da"
+          ],
+          "field": "guide_intent_admissibility",
+          "preferred_evidence_source": "Current exact-model manufacturer/manual, then official distributor, major retailer, reputable specialist; scoped primary research for outcome claims",
+          "sources_reviewed": [
+            "step16-sizing-faq",
+            "step16-puppy-faq",
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "result": "Official measuring/care/configuration instructions support real user tasks independent of keyword volume; useful article scope can be planned.",
+          "resolved": false,
+          "remaining_uncertainty": "SEO/editor admissibility decision, full instructional sources and production reconciliation remain; universal usefulness is not index approval.",
+          "status": "PARTIAL"
+        }
+      ],
+      "intake_status": "NOT_RECEIVED",
+      "decision_form": {
+        "editor_identity": null,
+        "reviewed_at": null,
+        "reviewed_artifact_sha256": null,
+        "decision": null,
+        "allowed_decisions": [
+          "APPROVED",
+          "APPROVED_WITH_CHANGES",
+          "REJECTED",
+          "MORE_RESEARCH_REQUIRED",
+          "DEFERRED"
+        ],
+        "quick_answer": null,
+        "tradeoffs": null,
+        "who_for": null,
+        "who_avoid": null,
+        "faq": null,
+        "duplicate_role": null,
+        "claims_modified": [],
+        "claims_rejected": [],
+        "additional_research": [],
+        "notes": null
+      },
+      "ready_for_editor_decision": false
+    },
+    {
+      "candidate_id": "step6-intent-cf4eee299f3fa0da",
+      "status": "PARTIAL",
+      "facts_allowed": [
+        {
+          "claim_id": "claim-8d938798016245fa503f",
+          "source_ids": [
+            "harness-source-front-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-f530b589df5d847d704f",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "front_attachment_available"
+          ]
+        },
+        {
+          "claim_id": "claim-57b892aaaed4ed88e5db",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "front_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-ab754b480b12896283d4",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "back_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-29fe6ff29c5d24e53259",
+          "source_ids": [
+            "harness-source-front-page"
+          ],
+          "fields": [
+            "leash_attachment_points"
+          ]
+        },
+        {
+          "claim_id": "claim-7101560e0a9183c81c61",
+          "source_ids": [
+            "harness-source-web-json"
+          ],
+          "fields": [
+            "model"
+          ]
+        },
+        {
+          "claim_id": "claim-a29cb6f508c860353e95",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "front_attachment_available"
+          ]
+        },
+        {
+          "claim_id": "claim-f4dedcff63a593005cfc",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "front_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-d20ffb83a707ddb219bf",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "back_attachment"
+          ]
+        },
+        {
+          "claim_id": "claim-d3242aff23bb3b67a0a7",
+          "source_ids": [
+            "harness-source-web-page"
+          ],
+          "fields": [
+            "leash_attachment_points"
+          ]
+        }
+      ],
+      "additional_scoped_research": [
+        {
+          "field": "attachment_definitions",
+          "source_ids": [
+            "step15-source-front",
+            "step15-source-web"
+          ],
+          "scope": "MODEL_CONFIGURATION_NOT_CONTROL_EFFECTIVENESS"
+        }
+      ],
+      "claims_blocked": [
+        {
+          "claim": "hands-on tested",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "hands_on_test_evidence"
+          ],
+          "required_review_type": "Actual testing evidence and editorial review"
+        },
+        {
+          "claim": "most durable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_durability_testing"
+          ],
+          "required_review_type": "Comparative test methodology review"
+        },
+        {
+          "claim": "safest",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comparative_safety_evidence"
+          ],
+          "required_review_type": "Qualified safety review"
+        },
+        {
+          "claim": "vet recommended",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "named_veterinary_endorsement"
+          ],
+          "required_review_type": "Named qualified veterinary review"
+        },
+        {
+          "claim": "prevents injury",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "injury_prevention_evidence"
+          ],
+          "required_review_type": "Qualified medical/safety review"
+        },
+        {
+          "claim": "best overall",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "approved_overall_ranking_method"
+          ],
+          "required_review_type": "Reviewed explicit overall framework"
+        },
+        {
+          "claim": "comfortable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "comfort_testing_evidence"
+          ],
+          "required_review_type": "Source-backed scoped comfort evaluation"
+        },
+        {
+          "claim": "escape-proof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "escape_resistance_evidence"
+          ],
+          "required_review_type": "Qualified design and evidence review"
+        },
+        {
+          "claim": "indestructible",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "destructive_testing_evidence"
+          ],
+          "required_review_type": "Source-backed durability review"
+        },
+        {
+          "claim": "waterproof",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "waterproof_performance_evidence"
+          ],
+          "required_review_type": "Scoped technical verification"
+        },
+        {
+          "claim": "machine washable",
+          "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+          "missing_evidence": [
+            "machine_wash_instructions"
+          ],
+          "required_review_type": "Exact manufacturer care-instruction verification"
+        }
+      ],
+      "unknowns": [
+        {
+          "candidate": "step6-intent-cf4eee299f3fa0da",
+          "field": "dual_attachment_use_protocol",
+          "required": "Actual manufacturer instructions for simultaneous/multiple connection use; do not invent routing",
+          "support": false,
+          "gap_id": "source15-10",
+          "before_gap": true,
+          "status": "STILL_HOLD",
+          "preferred_source_priority": "MANUFACTURER/MANUAL > OFFICIAL_DISTRIBUTOR > MAJOR_RETAILER > REPUTABLE_SPECIALIST > OTHER",
+          "existing_sources": [
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "scope": "Atomic research/evidence subgap, not a full Step 13 source or data gate",
+          "completion": "EXTERNAL_EVIDENCE_REQUIRED"
+        },
+        {
+          "candidate": "step6-intent-cf4eee299f3fa0da",
+          "field": "control_implication_limits",
+          "required": "Authoritative scoped mechanics/use evidence or omit claimed outcome; manufacturer marketing is not independent effectiveness testing",
+          "support": false,
+          "gap_id": "source15-11",
+          "before_gap": true,
+          "status": "STILL_HOLD",
+          "preferred_source_priority": "MANUFACTURER/MANUAL > OFFICIAL_DISTRIBUTOR > MAJOR_RETAILER > REPUTABLE_SPECIALIST > OTHER",
+          "existing_sources": [
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "scope": "Atomic research/evidence subgap, not a full Step 13 source or data gate",
+          "completion": "EXTERNAL_EVIDENCE_REQUIRED"
+        }
+      ],
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "How to explain the scoped method without universalizing model rules",
+        "Which unknowns are useful to readers versus internal-only"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "faq_requires_approval": [
+        "Editor selects genuinely useful questions only after source-backed answers exist"
+      ],
+      "existing_draft_references": [],
+      "final_approval": null,
+      "source_conflicts": [],
+      "page_intent": "UNDERSTAND_FEATURE",
+      "user_job": "front clip vs back clip harness",
+      "source_notes": [
+        {
+          "source_id": "harness-source-front-json",
+          "source": "Ruffwear Front Range exact variant catalog",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness.js",
+          "supporting_fields": [
+            "model"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-front-page",
+          "source": "Ruffwear Front Range current product specifications and sizing",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "supporting_fields": [
+            "front_attachment_available",
+            "front_attachment",
+            "back_attachment",
+            "leash_attachment_points"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-json",
+          "source": "Ruffwear Web Master exact variant catalog",
+          "url": "https://ruffwear.com/products/web-master-harness.js",
+          "supporting_fields": [
+            "model"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        },
+        {
+          "source_id": "harness-source-web-page",
+          "source": "Ruffwear Web Master current specifications and sizing",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "supporting_fields": [
+            "front_attachment_available",
+            "front_attachment",
+            "back_attachment",
+            "leash_attachment_points"
+          ],
+          "source_priority": 1,
+          "verified_at": "2026-10-30T00:00:00.000Z",
+          "limitations": "Direct first-party observation, day precision; no Petsmartinn hands-on testing or independent performance certification. Owner/editor approval pending."
+        }
+      ],
+      "unique_modules": [
+        {
+          "module": "Direct Answer",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Concept Definition",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Decision Steps",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Verified Criteria",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Mistakes to Avoid",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "When Product Choice Changes",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Related Product Categories",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Relevant Reviews/Comparisons",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "FAQ",
+          "status": "BLOCKED",
+          "claim_ids": [],
+          "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+        },
+        {
+          "module": "Sources",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-8d938798016245fa503f",
+            "claim-f530b589df5d847d704f",
+            "claim-57b892aaaed4ed88e5db",
+            "claim-ab754b480b12896283d4",
+            "claim-29fe6ff29c5d24e53259",
+            "claim-7101560e0a9183c81c61",
+            "claim-a29cb6f508c860353e95",
+            "claim-f4dedcff63a593005cfc",
+            "claim-d20ffb83a707ddb219bf",
+            "claim-d3242aff23bb3b67a0a7"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        },
+        {
+          "module": "Warnings",
+          "status": "AVAILABLE_DIAGNOSTIC",
+          "claim_ids": [
+            "claim-8d938798016245fa503f",
+            "claim-f530b589df5d847d704f",
+            "claim-57b892aaaed4ed88e5db",
+            "claim-ab754b480b12896283d4",
+            "claim-29fe6ff29c5d24e53259",
+            "claim-7101560e0a9183c81c61",
+            "claim-a29cb6f508c860353e95",
+            "claim-f4dedcff63a593005cfc",
+            "claim-d20ffb83a707ddb219bf",
+            "claim-d3242aff23bb3b67a0a7"
+          ],
+          "reason": "Scoped evidence only; final prose and publication not generated"
+        }
+      ],
+      "duplication_guidance": {
+        "candidate_id": "step6-intent-cf4eee299f3fa0da",
+        "required_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+        "module_to_create": "Attachment-point design/use-boundary matrix",
+        "acceptance_criterion": "Teach front/back attachment selection questions without promising pull control, safety or a winner; exclude duplicate product-versus-product summaries",
+        "owner": "EDITOR",
+        "dependencies": [
+          "production-library",
+          "repetition-shared"
+        ],
+        "status": "STILL_UNRESOLVED",
+        "responsibility_changed": false,
+        "risk_recomputed": false,
+        "risk_reason": "No authored module/role ownership was changed; reuse Step 15 diagnostic measurement instead of unnecessary regeneration",
+        "prior_measurement": {
+          "page_id": "step6-intent-cf4eee299f3fa0da",
+          "status": "HIGH_REPETITION_RISK",
+          "heuristic_threshold": 0.4,
+          "google_rule": false,
+          "visible_unique_value": true,
+          "comparisons": [
+            {
+              "page_id": "pilot-20261030-08",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": 0.5921052631578947,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-6c120cf27450f495",
+              "shared_heading_ratio": 0.8333333333333334,
+              "module_text_five_word_overlap": 0.5328947368421053,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-4da355cc66ea5c1d",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-6085f1a744639c46",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            },
+            {
+              "page_id": "step6-intent-6bdcc04808d5c3cf",
+              "shared_heading_ratio": 1,
+              "module_text_five_word_overlap": null,
+              "identical_table": false,
+              "identical_explanations": [],
+              "identical_faq": false,
+              "identical_conclusion": false
+            }
+          ],
+          "remedy": "Keep page held; require data-specific decision analysis, additional verified inputs or merge review. No synonym substitution.",
+          "scope": "Five-word overlap of visible factual/diagnostic modules, including data text; excludes shared identity/breadcrumb/source chrome. Heading/table/FAQ overlap reported separately. No new conclusion prose exists."
+        }
+      },
+      "quick_answer_needing_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "required_final_decision": "Actual named editor must record ACCEPT / REWORK / MERGE / HOLD with exact reviewed version, source scope, claims and actor/timestamp; source completion and production/duplicate roles precede candidate readiness.",
+      "ready_for_editor_gate": false,
+      "additional_sources_for_review": [
+        {
+          "action_id": "source15-10",
+          "candidate_ids": [
+            "step6-intent-cf4eee299f3fa0da"
+          ],
+          "field": "dual_attachment_protocol",
+          "preferred_evidence_source": "Current exact-model manufacturer/manual, then official distributor, major retailer, reputable specialist; scoped primary research for outcome claims",
+          "sources_reviewed": [
+            "step16-switchbak-context",
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "result": "Manufacturer 2021 leash-design article supplies historical double-clip examples/testimonials, not a current exact-model/variant attachment, load or routing protocol.",
+          "resolved": false,
+          "remaining_uncertainty": "Exact current model permission/setup/scope still unverified; do not generalize image/testimonial use.",
+          "status": "PARTIAL"
+        },
+        {
+          "action_id": "source15-11",
+          "candidate_ids": [
+            "step6-intent-cf4eee299f3fa0da"
+          ],
+          "field": "control_implication_limits",
+          "preferred_evidence_source": "Current exact-model manufacturer/manual, then official distributor, major retailer, reputable specialist; scoped primary research for outcome claims",
+          "sources_reviewed": [
+            "step16-avc-context",
+            "harness-source-front-page"
+          ],
+          "result": "Manufacturer front connection positioning and 2022 veterinary teaching handout provide attributed context; neither is an independent test of these exact current variants.",
+          "resolved": false,
+          "remaining_uncertainty": "Professional/editor review of any behavioral/safety/medical implications required; omit unsupported efficacy and never promise control.",
+          "status": "PARTIAL"
+        },
+        {
+          "action_id": "intent-guides",
+          "candidate_ids": [
+            "pilot-20261030-08",
+            "step6-intent-6c120cf27450f495",
+            "step6-intent-cf4eee299f3fa0da"
+          ],
+          "field": "guide_intent_admissibility",
+          "preferred_evidence_source": "Current exact-model manufacturer/manual, then official distributor, major retailer, reputable specialist; scoped primary research for outcome claims",
+          "sources_reviewed": [
+            "step16-sizing-faq",
+            "step16-puppy-faq",
+            "harness-source-front-page",
+            "harness-source-web-page"
+          ],
+          "result": "Official measuring/care/configuration instructions support real user tasks independent of keyword volume; useful article scope can be planned.",
+          "resolved": false,
+          "remaining_uncertainty": "SEO/editor admissibility decision, full instructional sources and production reconciliation remain; universal usefulness is not index approval.",
+          "status": "PARTIAL"
+        }
+      ],
+      "intake_status": "NOT_RECEIVED",
+      "decision_form": {
+        "editor_identity": null,
+        "reviewed_at": null,
+        "reviewed_artifact_sha256": null,
+        "decision": null,
+        "allowed_decisions": [
+          "APPROVED",
+          "APPROVED_WITH_CHANGES",
+          "REJECTED",
+          "MORE_RESEARCH_REQUIRED",
+          "DEFERRED"
+        ],
+        "quick_answer": null,
+        "tradeoffs": null,
+        "who_for": null,
+        "who_avoid": null,
+        "faq": null,
+        "duplicate_role": null,
+        "claims_modified": [],
+        "claims_rejected": [],
+        "additional_research": [],
+        "notes": null
+      },
+      "ready_for_editor_decision": false
+    }
+  ],
+  "repetition_decisions": [
+    {
+      "candidate_id": "pilot-20261030-08",
+      "current_topic_owner": "pilot-20261030-08",
+      "competing_pages": [
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "step6-intent-6c120cf27450f495",
+          "shared_heading_ratio": 0.8333333333333334,
+          "module_text_five_word_overlap": 0.5337078651685393,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-cf4eee299f3fa0da",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": 0.5921052631578947,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-4da355cc66ea5c1d",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6085f1a744639c46",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6bdcc04808d5c3cf",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Harness measurement landmarks and unit/between-size decision tree",
+      "user_job_difference": "Source actual measurement location, units, uncertainty and model-scoped chart instructions; teach a process rather than repeat two model girth cells",
+      "recommended_system_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "step6-intent-6c120cf27450f495",
+      "current_topic_owner": "step6-intent-6c120cf27450f495",
+      "competing_pages": [
+        "pilot-20261030-08",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "pilot-20261030-08",
+          "shared_heading_ratio": 0.8333333333333334,
+          "module_text_five_word_overlap": 0.5337078651685393,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-cf4eee299f3fa0da",
+          "shared_heading_ratio": 0.8333333333333334,
+          "module_text_five_word_overlap": 0.5328947368421053,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-4da355cc66ea5c1d",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6085f1a744639c46",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6bdcc04808d5c3cf",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Model/material-scoped care and inspection decision table",
+      "user_job_difference": "Separate verified washing/drying limits and documented inspection guidance by model; do not invent a universal cleaning protocol",
+      "recommended_system_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "step6-intent-cf4eee299f3fa0da",
+      "current_topic_owner": "step6-intent-cf4eee299f3fa0da",
+      "competing_pages": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "pilot-20261030-08",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": 0.5921052631578947,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6c120cf27450f495",
+          "shared_heading_ratio": 0.8333333333333334,
+          "module_text_five_word_overlap": 0.5328947368421053,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-4da355cc66ea5c1d",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6085f1a744639c46",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6bdcc04808d5c3cf",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Attachment-point design/use-boundary matrix",
+      "user_job_difference": "Teach front/back attachment selection questions without promising pull control, safety or a winner; exclude duplicate product-versus-product summaries",
+      "recommended_system_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "pilot-20261030-05",
+      "current_topic_owner": "pilot-20261030-05",
+      "competing_pages": [
+        "pilot-20261030-06"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "pilot-20261030-06",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": 0.773936170212766,
+          "identical_table": false,
+          "identical_explanations": [
+            "not_ideal",
+            "sizing"
+          ],
+          "identical_faq": true,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Exact Front Range variant sizing/attachment and limitation decision table",
+      "user_job_difference": "Distinguish its exact two-point attachment/variant boundaries using verified fields; original intended-user/tradeoff assessment, not recycled general fitting instructions",
+      "recommended_system_action": "SHORTEN_PRODUCT_PAGE_MODULE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "pilot-20261030-06",
+      "current_topic_owner": "pilot-20261030-06",
+      "competing_pages": [
+        "pilot-20261030-05"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "pilot-20261030-05",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": 0.773936170212766,
+          "identical_table": false,
+          "identical_explanations": [
+            "not_ideal",
+            "sizing"
+          ],
+          "identical_faq": true,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Exact Web Master handle/attachment/variant limitation decision table",
+      "user_job_difference": "Handle design does not establish lifting or safety performance; document exact verified use/limits and who should avoid the specific variant",
+      "recommended_system_action": "SHORTEN_PRODUCT_PAGE_MODULE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "step6-intent-6085f1a744639c46",
+      "current_topic_owner": "step6-intent-6085f1a744639c46",
+      "competing_pages": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "pilot-20261030-08",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6c120cf27450f495",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-cf4eee299f3fa0da",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-4da355cc66ea5c1d",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6bdcc04808d5c3cf",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Paw width/length landmark and exact brand-chart scope guide",
+      "user_job_difference": "Source actual paw measurement landmarks, measurement conditions and chart matching; do not infer paw fit from harness sizing",
+      "recommended_system_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "step6-intent-6bdcc04808d5c3cf",
+      "current_topic_owner": "step6-intent-6bdcc04808d5c3cf",
+      "competing_pages": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "pilot-20261030-08",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6c120cf27450f495",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-cf4eee299f3fa0da",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-4da355cc66ea5c1d",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6085f1a744639c46",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Sock fit/retention/supervision and removal-limit matrix",
+      "user_job_difference": "Exact sock manufacturer instructions and source-backed retention limits, with professional review only if medical claims are added",
+      "recommended_system_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "step6-intent-4da355cc66ea5c1d",
+      "current_topic_owner": "step6-intent-4da355cc66ea5c1d",
+      "competing_pages": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [
+        {
+          "page_id": "pilot-20261030-08",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6c120cf27450f495",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-cf4eee299f3fa0da",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6085f1a744639c46",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        },
+        {
+          "page_id": "step6-intent-6bdcc04808d5c3cf",
+          "shared_heading_ratio": 1,
+          "module_text_five_word_overlap": null,
+          "identical_table": false,
+          "identical_explanations": [],
+          "identical_faq": false,
+          "identical_conclusion": false
+        }
+      ],
+      "unique_module_proposal": "Leash type/use/fit/compatibility selection tree",
+      "user_job_difference": "Obtain leash-specific authoritative evidence and constraints; harness facts cannot establish leash suitability",
+      "recommended_system_action": "MOVE_DEEP_EXPLANATION_TO_GUIDE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    },
+    {
+      "candidate_id": "pilot-20261030-03",
+      "current_topic_owner": "pilot-20261030-03",
+      "competing_pages": [],
+      "repeated_modules": "See exact Step 15 comparisons: shared headings/module shingles and any identical explanation/table/FAQ/conclusion findings; diagnostic heuristics only",
+      "measured_overlap": [],
+      "unique_module_proposal": "Reviewed small-fit requirements, eligible candidate inventory and method",
+      "user_job_difference": "No shortlist until at least the specific provisional minimum and all method/fit/differentiation gates are actually satisfied; two Medium variants are not a small-dog selection set",
+      "recommended_system_action": "EDITOR_REWRITE_WITH_NEW_EVIDENCE",
+      "editor_choices": [
+        "KEEP_SEPARATE_WITH_ROLE",
+        "MOVE_DEEP_CONTENT_TO_GUIDE",
+        "MODULE_ONLY",
+        "MERGE",
+        "DROP",
+        "MORE_RESEARCH_REQUIRED"
+      ],
+      "human_choice": null,
+      "actor": null,
+      "decision_at": null
+    }
+  ],
+  "reentry_inputs": {
+    "longTerm": false,
+    "criticalResearchComplete": false,
+    "sourceSufficient": false,
+    "truthClean": false,
+    "intentDefined": false,
+    "rolePlanClear": false,
+    "packetComplete": false,
+    "productionRequired": true,
+    "productionComplete": false,
+    "editorApproved": false,
+    "duplicationResolved": false,
+    "ownerLaunchComplete": false,
+    "policyLaunchComplete": false,
+    "imagesRequired": false,
+    "imagesCleared": false,
+    "technicalPass": true,
+    "destinationPresent": false,
+    "merchantRelationshipConfirmed": false,
+    "commercialDisclosureApproved": false,
+    "policyMonetizationComplete": false
+  },
+  "candidates": [
+    {
+      "candidate_id": "pilot-20261030-07",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "pilot-20261030-07:INTENT_GATE",
+        "pilot-20261030-07:DATA_GATE",
+        "pilot-20261030-07:DUPLICATION_GATE",
+        "pilot-20261030-07:SOURCE_GATE",
+        "pilot-20261030-07:INTERNAL_LINK_GATE",
+        "pilot-20261030-07:UX_GATE",
+        "pilot-20261030-07:AFFILIATE_GATE",
+        "pilot-20261030-07:DISCLOSURE_GATE",
+        "pilot-20261030-07:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "pilot-20261030-08",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "pilot-20261030-08:INTENT_GATE",
+        "pilot-20261030-08:DATA_GATE",
+        "pilot-20261030-08:UNIQUE_VALUE_GATE",
+        "pilot-20261030-08:DUPLICATION_GATE",
+        "pilot-20261030-08:SOURCE_GATE",
+        "pilot-20261030-08:INTERNAL_LINK_GATE",
+        "pilot-20261030-08:UX_GATE",
+        "pilot-20261030-08:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "step6-intent-6c120cf27450f495",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "step6-intent-6c120cf27450f495:INTENT_GATE",
+        "step6-intent-6c120cf27450f495:DATA_GATE",
+        "step6-intent-6c120cf27450f495:UNIQUE_VALUE_GATE",
+        "step6-intent-6c120cf27450f495:DUPLICATION_GATE",
+        "step6-intent-6c120cf27450f495:SOURCE_GATE",
+        "step6-intent-6c120cf27450f495:INTERNAL_LINK_GATE",
+        "step6-intent-6c120cf27450f495:UX_GATE",
+        "step6-intent-6c120cf27450f495:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "step6-intent-cf4eee299f3fa0da",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "step6-intent-cf4eee299f3fa0da:INTENT_GATE",
+        "step6-intent-cf4eee299f3fa0da:DATA_GATE",
+        "step6-intent-cf4eee299f3fa0da:UNIQUE_VALUE_GATE",
+        "step6-intent-cf4eee299f3fa0da:DUPLICATION_GATE",
+        "step6-intent-cf4eee299f3fa0da:SOURCE_GATE",
+        "step6-intent-cf4eee299f3fa0da:INTERNAL_LINK_GATE",
+        "step6-intent-cf4eee299f3fa0da:UX_GATE",
+        "step6-intent-cf4eee299f3fa0da:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "pilot-20261030-05",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "pilot-20261030-05:INTENT_GATE",
+        "pilot-20261030-05:DATA_GATE",
+        "pilot-20261030-05:UNIQUE_VALUE_GATE",
+        "pilot-20261030-05:DUPLICATION_GATE",
+        "pilot-20261030-05:SOURCE_GATE",
+        "pilot-20261030-05:INTERNAL_LINK_GATE",
+        "pilot-20261030-05:UX_GATE",
+        "pilot-20261030-05:IMAGE_GATE",
+        "pilot-20261030-05:AFFILIATE_GATE",
+        "pilot-20261030-05:DISCLOSURE_GATE",
+        "pilot-20261030-05:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "pilot-20261030-06",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "pilot-20261030-06:INTENT_GATE",
+        "pilot-20261030-06:DATA_GATE",
+        "pilot-20261030-06:UNIQUE_VALUE_GATE",
+        "pilot-20261030-06:DUPLICATION_GATE",
+        "pilot-20261030-06:SOURCE_GATE",
+        "pilot-20261030-06:INTERNAL_LINK_GATE",
+        "pilot-20261030-06:UX_GATE",
+        "pilot-20261030-06:IMAGE_GATE",
+        "pilot-20261030-06:AFFILIATE_GATE",
+        "pilot-20261030-06:DISCLOSURE_GATE",
+        "pilot-20261030-06:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "step6-intent-6085f1a744639c46",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "step6-intent-6085f1a744639c46:INTENT_GATE",
+        "step6-intent-6085f1a744639c46:DATA_GATE",
+        "step6-intent-6085f1a744639c46:UNIQUE_VALUE_GATE",
+        "step6-intent-6085f1a744639c46:DUPLICATION_GATE",
+        "step6-intent-6085f1a744639c46:SOURCE_GATE",
+        "step6-intent-6085f1a744639c46:INTERNAL_LINK_GATE",
+        "step6-intent-6085f1a744639c46:UX_GATE",
+        "step6-intent-6085f1a744639c46:FRESHNESS_GATE",
+        "step6-intent-6085f1a744639c46:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "step6-intent-6bdcc04808d5c3cf",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "step6-intent-6bdcc04808d5c3cf:INTENT_GATE",
+        "step6-intent-6bdcc04808d5c3cf:DATA_GATE",
+        "step6-intent-6bdcc04808d5c3cf:UNIQUE_VALUE_GATE",
+        "step6-intent-6bdcc04808d5c3cf:DUPLICATION_GATE",
+        "step6-intent-6bdcc04808d5c3cf:SOURCE_GATE",
+        "step6-intent-6bdcc04808d5c3cf:INTERNAL_LINK_GATE",
+        "step6-intent-6bdcc04808d5c3cf:UX_GATE",
+        "step6-intent-6bdcc04808d5c3cf:FRESHNESS_GATE",
+        "step6-intent-6bdcc04808d5c3cf:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "step6-intent-4da355cc66ea5c1d",
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "step6-intent-4da355cc66ea5c1d:INTENT_GATE",
+        "step6-intent-4da355cc66ea5c1d:DATA_GATE",
+        "step6-intent-4da355cc66ea5c1d:UNIQUE_VALUE_GATE",
+        "step6-intent-4da355cc66ea5c1d:DUPLICATION_GATE",
+        "step6-intent-4da355cc66ea5c1d:SOURCE_GATE",
+        "step6-intent-4da355cc66ea5c1d:INTERNAL_LINK_GATE",
+        "step6-intent-4da355cc66ea5c1d:UX_GATE",
+        "step6-intent-4da355cc66ea5c1d:FRESHNESS_GATE",
+        "step6-intent-4da355cc66ea5c1d:EDITORIAL_GATE"
+      ]
+    },
+    {
+      "candidate_id": "pilot-20261030-03",
+      "state": "LONG_TERM_HOLD",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "step18_eligible": false,
+      "unchanged_blockers": [
+        "pilot-20261030-03:INTENT_GATE",
+        "pilot-20261030-03:DATA_GATE",
+        "pilot-20261030-03:UNIQUE_VALUE_GATE",
+        "pilot-20261030-03:DUPLICATION_GATE",
+        "pilot-20261030-03:SOURCE_GATE",
+        "pilot-20261030-03:INTERNAL_LINK_GATE",
+        "pilot-20261030-03:UX_GATE",
+        "pilot-20261030-03:FRESHNESS_GATE",
+        "pilot-20261030-03:AFFILIATE_GATE",
+        "pilot-20261030-03:DISCLOSURE_GATE",
+        "pilot-20261030-03:EDITORIAL_GATE"
+      ]
+    }
+  ],
+  "production_export_request": "READY",
+  "production_export_received": false,
+  "production_reconciliation_completed": false,
+  "global_pilot_state": "NO_GO_REMAINS",
+  "PILOT_COHORT_SIZE": 0,
+  "step18_eligible": 0,
+  "future_sitemap_families": [],
+  "source_evidence_policy": "Reuse preserved Step 16 receipts; no new external evidence received/retrieved; existing sizing conflict not relitigated."
+}

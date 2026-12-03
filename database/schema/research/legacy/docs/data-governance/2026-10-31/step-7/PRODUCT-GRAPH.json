@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "harness-20261030-front-range-30503-355m",
+      "type": "PRODUCT"
+    },
+    {
+      "id": "harness-20261030-web-master-30104-355m",
+      "type": "PRODUCT"
+    },
+    {
+      "id": "pilot-20261030-07",
+      "type": "COMPARISON"
+    },
+    {
+      "id": "hub:demo-harnesses",
+      "type": "CATEGORY"
+    },
+    {
+      "id": "pilot-20261030-03",
+      "type": "FUTURE_BEST_FOR"
+    },
+    {
+      "id": "pilot-20261030-08",
+      "type": "GUIDE"
+    },
+    {
+      "id": "step6-intent-6c120cf27450f495",
+      "type": "GUIDE"
+    }
+  ],
+  "edges": [
+    {
+      "from": "harness-20261030-front-range-30503-355m",
+      "to": "harness-20261030-web-master-30104-355m",
+      "type": "competes_with",
+      "status": "PROPOSED",
+      "relationship_id": "rel7-competitor-9ec29d671bd25334",
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-front-range-30503-355m",
+      "to": "harness-20261030-web-master-30104-355m",
+      "type": "alternative_to",
+      "status": "HOLD_DATA",
+      "relationship_id": "rel7-alternative-9ec29d671bd25334",
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-front-range-30503-355m",
+      "to": "pilot-20261030-07",
+      "type": "compared_with",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-front-range-30503-355m",
+      "to": "hub:demo-harnesses",
+      "type": "belongs_to_category",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-front-range-30503-355m",
+      "to": "pilot-20261030-08",
+      "type": "explained_by",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-front-range-30503-355m",
+      "to": "step6-intent-6c120cf27450f495",
+      "type": "explained_by",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-web-master-30104-355m",
+      "to": "pilot-20261030-07",
+      "type": "compared_with",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-web-master-30104-355m",
+      "to": "hub:demo-harnesses",
+      "type": "belongs_to_category",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-web-master-30104-355m",
+      "to": "pilot-20261030-08",
+      "type": "explained_by",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    },
+    {
+      "from": "harness-20261030-web-master-30104-355m",
+      "to": "step6-intent-6c120cf27450f495",
+      "type": "explained_by",
+      "status": "PROPOSED",
+      "relationship_id": null,
+      "public_usable": false
+    }
+  ]
+}

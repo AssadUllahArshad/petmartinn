@@ -1,0 +1,129 @@
+[
+  {
+    "query": "ruffwear front range harness review",
+    "future_family": "PRODUCT_REVIEW",
+    "original_data_status": "INTENT_VALID_HOLD_DATA",
+    "module_types": [
+      "FIT MODULE",
+      "ELIGIBILITY MODULE",
+      "NO SCORING REQUIRED"
+    ],
+    "source_inputs": [
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max"
+    ],
+    "blockers": [
+      "subject measurements where needed",
+      "missing fields remain NOT VERIFIED",
+      "images and actual editorial approval"
+    ],
+    "public_readiness": "INTENT_VALID_HOLD_DATA"
+  },
+  {
+    "query": "ruffwear web master dog harness with handle review",
+    "future_family": "PRODUCT_REVIEW",
+    "original_data_status": "INTENT_VALID_HOLD_DATA",
+    "module_types": [
+      "FIT MODULE",
+      "ELIGIBILITY MODULE",
+      "NO SCORING REQUIRED"
+    ],
+    "source_inputs": [
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max"
+    ],
+    "blockers": [
+      "subject measurements where needed",
+      "missing fields remain NOT VERIFIED",
+      "images and actual editorial approval"
+    ],
+    "public_readiness": "INTENT_VALID_HOLD_DATA"
+  },
+  {
+    "query": "ruffwear front range vs web master",
+    "future_family": "COMPARISON",
+    "original_data_status": "INTENT_VALID_HOLD_DATA",
+    "module_types": [
+      "COMPARISON INPUTS",
+      "NO SCORING REQUIRED"
+    ],
+    "source_inputs": [
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max"
+    ],
+    "blockers": [
+      "subject measurements where needed",
+      "missing fields remain NOT VERIFIED",
+      "images and actual editorial approval"
+    ],
+    "public_readiness": "INTENT_VALID_HOLD_DATA"
+  },
+  {
+    "query": "how to measure a dog for a harness",
+    "future_family": "GUIDE",
+    "original_data_status": "INTENT_VALID_HOLD_DATA",
+    "module_types": [
+      "FIT MODULE",
+      "NO SCORING REQUIRED"
+    ],
+    "source_inputs": [
+      "girth_min",
+      "girth_max",
+      "size_chart_in"
+    ],
+    "blockers": [
+      "actual dog measurements",
+      "manufacturer measurement instructions",
+      "editorial review"
+    ],
+    "public_readiness": "INTENT_VALID_HOLD_DATA"
+  },
+  {
+    "query": "how to clean a dog harness",
+    "future_family": "GUIDE",
+    "original_data_status": "INTENT_VALID_HOLD_DATA",
+    "module_types": [
+      "NO SCORING REQUIRED"
+    ],
+    "source_inputs": [
+      "care"
+    ],
+    "blockers": [
+      "source-reviewed care guidance",
+      "editorial review"
+    ],
+    "public_readiness": "INTENT_VALID_HOLD_DATA"
+  },
+  {
+    "query": "front clip vs back clip harness",
+    "future_family": "GUIDE",
+    "original_data_status": "INTENT_VALID_HOLD_DATA",
+    "module_types": [
+      "ELIGIBILITY MODULE",
+      "COMPARISON INPUTS",
+      "NO SCORING REQUIRED"
+    ],
+    "source_inputs": [
+      "front_attachment_available",
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max"
+    ],
+    "blockers": [
+      "subject measurements where needed",
+      "missing fields remain NOT VERIFIED",
+      "images and actual editorial approval"
+    ],
+    "public_readiness": "INTENT_VALID_HOLD_DATA"
+  }
+]

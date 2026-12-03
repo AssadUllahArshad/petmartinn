@@ -1,0 +1,47 @@
+{
+  "pilot-20261030-05": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Exact Front Range variant sizing/attachment and limitation decision table",
+    "criterion": "Distinguish its exact two-point attachment/variant boundaries using verified fields; original intended-user/tradeoff assessment, not recycled general fitting instructions"
+  },
+  "pilot-20261030-06": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Exact Web Master handle/attachment/variant limitation decision table",
+    "criterion": "Handle design does not establish lifting or safety performance; document exact verified use/limits and who should avoid the specific variant"
+  },
+  "pilot-20261030-08": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Harness measurement landmarks and unit/between-size decision tree",
+    "criterion": "Source actual measurement location, units, uncertainty and model-scoped chart instructions; teach a process rather than repeat two model girth cells"
+  },
+  "step6-intent-6c120cf27450f495": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Model/material-scoped care and inspection decision table",
+    "criterion": "Separate verified washing/drying limits and documented inspection guidance by model; do not invent a universal cleaning protocol"
+  },
+  "step6-intent-cf4eee299f3fa0da": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Attachment-point design/use-boundary matrix",
+    "criterion": "Teach front/back attachment selection questions without promising pull control, safety or a winner; exclude duplicate product-versus-product summaries"
+  },
+  "step6-intent-4da355cc66ea5c1d": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Leash type/use/fit/compatibility selection tree",
+    "criterion": "Obtain leash-specific authoritative evidence and constraints; harness facts cannot establish leash suitability"
+  },
+  "step6-intent-6085f1a744639c46": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Paw width/length landmark and exact brand-chart scope guide",
+    "criterion": "Source actual paw measurement landmarks, measurement conditions and chart matching; do not infer paw fit from harness sizing"
+  },
+  "step6-intent-6bdcc04808d5c3cf": {
+    "action": "KEEP_SEPARATE_REWORK",
+    "artifact": "Sock fit/retention/supervision and removal-limit matrix",
+    "criterion": "Exact sock manufacturer instructions and source-backed retention limits, with professional review only if medical claims are added"
+  },
+  "pilot-20261030-03": {
+    "action": "HOLD",
+    "artifact": "Reviewed small-fit requirements, eligible candidate inventory and method",
+    "criterion": "No shortlist until at least the specific provisional minimum and all method/fit/differentiation gates are actually satisfied; two Medium variants are not a small-dog selection set"
+  }
+}

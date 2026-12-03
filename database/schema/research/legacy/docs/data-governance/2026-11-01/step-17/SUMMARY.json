@@ -1,0 +1,67 @@
+{
+  "open_actions_entering": 29,
+  "new_real_evidence_received": 0,
+  "actions_resolved_with_real_evidence": 0,
+  "actions_still_open": 29,
+  "by_resolver": {
+    "CODE": 0,
+    "RESEARCH": 6,
+    "EDITOR": 6,
+    "OWNER": 6,
+    "POLICY": 4,
+    "IMAGE_RIGHTS": 2,
+    "PRODUCTION_LIBRARY": 1,
+    "EXTERNAL_EVIDENCE": 4,
+    "PROFESSIONAL_REVIEW": 0
+  },
+  "research_tasks": {
+    "dual_attachment": "PARTIAL",
+    "control_claim_limits": "PARTIAL",
+    "guide_intent": "EDITORIALLY_JUSTIFIED_USER_JOB / SEO_INTENT_UNCERTAIN / CONTENT_HOLD",
+    "comparison_demand": "UNCONFIRMED"
+  },
+  "sizing_conflict": "CONFLICT_REMAINS",
+  "editor_packets": {
+    "READY_FOR_EDITOR_DECISION": 0,
+    "PARTIAL": 4,
+    "BLOCKED": 0
+  },
+  "actionable_requests": {
+    "OWNER": "6/6",
+    "POLICY": "4/4",
+    "IMAGE_RIGHTS": "2/2",
+    "AFFILIATE_DESTINATION": "2/2"
+  },
+  "production_export_request": "READY",
+  "production_export_received": false,
+  "production_reconciled": false,
+  "candidate_states": {
+    "READY_FOR_EDITOR": 0,
+    "RESEARCH_COMPLETE_EDITOR_REQUIRED": 0,
+    "OWNER_ACTION_REQUIRED": 0,
+    "POLICY_ACTION_REQUIRED": 0,
+    "PRODUCTION_CONFIRMATION_REQUIRED": 0,
+    "READY_FOR_FINAL_QA": 0,
+    "EDITORIAL_READY_MONETIZATION_BLOCKED": 0,
+    "BLOCKED_CRITICAL": 9,
+    "LONG_TERM_HOLD": 1
+  },
+  "INDEX_READY": 0,
+  "MONETIZATION_READY": 0,
+  "pilot_state": "NO_GO_REMAINS",
+  "pilot_cohort": 0,
+  "step18_eligible": 0,
+  "checks": {
+    "lint": "PASS",
+    "unit_tests": 266,
+    "database_tests": 48,
+    "production_build": "PASS",
+    "preservation": "PASS"
+  },
+  "preserved": {
+    "original_rows": 4248,
+    "baseline_files": 982,
+    "original_clicks": 344
+  },
+  "step18_started": false
+}

@@ -1,0 +1,15 @@
+{
+  "isolatedLaravelBrowserDatabase": true,
+  "catitFluffyBedSubject": true,
+  "bedsurePendingWithoutGuessedAsinOrUrl": true,
+  "unverifiedActivationRejected": true,
+  "individualSyntheticApproval": true,
+  "separateLabeledPublicCta": true,
+  "exactTrackingBytesPreserved": true,
+  "disableImmediatelyRemovesCta": true,
+  "primaryUrlAndCtaUnchanged": true,
+  "csrf419": true,
+  "anonymous401": true,
+  "desktopMobile": true,
+  "pageErrors": []
+}

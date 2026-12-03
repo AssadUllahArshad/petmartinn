@@ -1,0 +1,1158 @@
+{
+  "docs/data-governance/2026-10-31/step-6/SUMMARY.json": {
+    "sha256": "de7770ab6a20db7da53ccd934a371ffd9c0e4a632b030ebbe1dbc4418a021791",
+    "bytes": 1168
+  },
+  "docs/data-governance/2026-10-31/step-6/SOURCE-HASHES.json": {
+    "sha256": "9d971b85a9f6c766bac3e0b749d389d266532aed140fec9e7f446b2af34f4955",
+    "bytes": 810
+  },
+  "docs/data-governance/2026-10-31/step-6/COMPARISON-INPUTS.json": {
+    "sha256": "8382b6b63944a54cc1d99b33943ec49c92db406174e855b422257da8ab308db8",
+    "bytes": 15552
+  },
+  "docs/data-governance/2026-10-31/step-6/DUPLICATION.json": {
+    "sha256": "343d09ba0aadde662b62b802cdb46c065b02a0cdf44f95e63127ad516a4ef991",
+    "bytes": 24083
+  },
+  "docs/data-governance/2026-10-31/step-6/ARTIFACT-VALIDATION.json": {
+    "sha256": "41faaaa7e9e9257c7c390ce29d1eac19d5fd479606fae53b16bc50e0d0517c34",
+    "bytes": 3672
+  },
+  "docs/data-governance/2026-10-31/step-6/HUB-AUDIT.json": {
+    "sha256": "da3a429db6ab110900e1301fd6aa511bae0bcb24eff0441db39e3247ac2a7495",
+    "bytes": 4837
+  },
+  "docs/data-governance/2026-10-31/step-6/PRESERVATION.json": {
+    "sha256": "41b71539644ba4237891058e7da988465700f7b0c3142b7f9e9dbc80519a388a",
+    "bytes": 5925
+  },
+  "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json": {
+    "sha256": "f72253c1404cb0475890a9867bd9c4a4dd1960f4456bbcbf08cc930d981901f1",
+    "bytes": 36813
+  },
+  "docs/data-governance/2026-10-31/step-6/EXPANSION-REVIEW.json": {
+    "sha256": "68568527a7c5150a7cde78ef4129a8eeb72992954f522dadbc8a24748808400f",
+    "bytes": 25046
+  },
+  "docs/data-governance/2026-10-31/step-6/LINK-EDGES.json": {
+    "sha256": "bab031aff569897ae74a83f3ae5b8824bfcc63a61ece722049be34911119426b",
+    "bytes": 14675
+  },
+  "docs/data-governance/2026-10-31/step-6/PRODUCT-PAGE-MAP.json": {
+    "sha256": "3950bc6e157bf339d5881d2947d9d74da8117e08aa62105bceb39f0ba38ba104",
+    "bytes": 942
+  },
+  "docs/data-governance/2026-10-31/step-6/EXECUTED-CHECKS.json": {
+    "sha256": "58ffab0e03bfdb6f864d6f27ca243141a98efbeef56bd99d056b8243d7aa2cc9",
+    "bytes": 1182
+  },
+  "docs/data-governance/2026-10-31/step-6/EXISTING-CORPUS.json": {
+    "sha256": "7b8f661b731d37dfabd97c2517102571dc6768de5f13d0890454085bba37f560",
+    "bytes": 78841
+  },
+  "docs/data-governance/2026-10-31/step-6/RUN.json": {
+    "sha256": "bf4b53c4cfe636579cd51f76f9c8090d79e7bb583f1522d10d630a9cb3913271",
+    "bytes": 343
+  },
+  "docs/data-governance/2026-10-31/step-6/CSV-VALIDATION.json": {
+    "sha256": "c290ca145b89fd16ad1cbacc63f98967ee3c2e0b3814efa2b86898b14bb25be3",
+    "bytes": 86
+  },
+  "docs/data-governance/2026-10-31/step-7/SUMMARY.json": {
+    "sha256": "35a9cf9e94223f6a7c9e441e70e343dd7a5ea2014f827f0caedb494319ec9bfd",
+    "bytes": 1303
+  },
+  "docs/data-governance/2026-10-31/step-7/ALTERNATIVES-PAGES.json": {
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3
+  },
+  "docs/data-governance/2026-10-31/step-7/PAIR-AUDIT.json": {
+    "sha256": "527b48b05d839958c26cbb8f8d5311efa83265426bdfbbe8a75a68a10b642ab1",
+    "bytes": 18654
+  },
+  "docs/data-governance/2026-10-31/step-7/EXPLANATION.json": {
+    "sha256": "93dcd5eccf577a9ec2d9e0269ae3350dc02f35a09504eb9b198635ce0df5c829",
+    "bytes": 1428
+  },
+  "docs/data-governance/2026-10-31/step-7/MANIFEST-RECONCILIATION.json": {
+    "sha256": "b776209cda959859f920f40eea70b6eaff653015d444db105510fe3e76e960eb",
+    "bytes": 582
+  },
+  "docs/data-governance/2026-10-31/step-7/ARTIFACT-VALIDATION.json": {
+    "sha256": "f0f18ba1bce4bfad1fe8720193f48701efc040d834ba3600bb6a20c4d8889da1",
+    "bytes": 4541
+  },
+  "docs/data-governance/2026-10-31/step-7/PRESERVATION.json": {
+    "sha256": "0cbd9c1f74a1f5e1dbf69d8cbc5d5cc931cb489e509b996e525219782903defb",
+    "bytes": 5960
+  },
+  "docs/data-governance/2026-10-31/step-7/MEMBERSHIPS.json": {
+    "sha256": "4a32b576fb1ce93f74ccc8a2c99ad031f1cea524c47a29257d289378e607238c",
+    "bytes": 1786
+  },
+  "docs/data-governance/2026-10-31/step-7/PRODUCT-GRAPH.json": {
+    "sha256": "66c7461dac395bdb9d4a399de294a7ae7812f6c16c487551fc26d94188214456",
+    "bytes": 2946
+  },
+  "docs/data-governance/2026-10-31/step-7/RELATIONSHIPS.json": {
+    "sha256": "e5bc4c84b0361d54dc692e0259340dc5b17c4277b7428d65253a954a1b222ac6",
+    "bytes": 5476
+  },
+  "docs/data-governance/2026-10-31/step-7/ASSESSMENTS.json": {
+    "sha256": "291e0fa8ef7c1be06912840fb21b6cfb6d09c6530f582cf8e2fe0f3ee86006ca",
+    "bytes": 97951
+  },
+  "docs/data-governance/2026-10-31/step-7/ALTERNATIVES-READINESS.json": {
+    "sha256": "eadf62697adf571a62edcc3bc574a2cf8aa0956f404ad0ff1b61b3e4ca1fa2d7",
+    "bytes": 490
+  },
+  "docs/data-governance/2026-10-31/step-7/REVIEW-RELATIONSHIPS.json": {
+    "sha256": "ff20048570d8b86d361157c64acb81938c02140d87f20df89c6db173d6353368",
+    "bytes": 4646
+  },
+  "docs/data-governance/2026-10-31/step-7/EDGE-UPDATES.json": {
+    "sha256": "43d89fd34e23511febc131e4f55233f81cef24aef683ffd34d158ce911c4c803",
+    "bytes": 3853
+  },
+  "docs/data-governance/2026-10-31/step-7/EXECUTED-CHECKS.json": {
+    "sha256": "efcf1d479c2df85bcfe01452b7f74a1288cbb5ca7b5df8ad3d38df60dfb1e84d",
+    "bytes": 1183
+  },
+  "docs/data-governance/2026-10-31/step-7/METHOD.json": {
+    "sha256": "12ace92b754904e843cfdf891c16833a321625f586d70d35a91c508104fbd476",
+    "bytes": 2906
+  },
+  "docs/data-governance/2026-10-31/step-7/RUN.json": {
+    "sha256": "10c55fe033463c0a02682bd8da71d9d2e279b3f5528d76e3668c0a1b6c5e01b0",
+    "bytes": 428
+  },
+  "docs/data-governance/2026-10-31/step-7/INPUT-SNAPSHOT.json": {
+    "sha256": "5a159f7e0c2632be93bcd315ea381334f28e78d9c809be85f759689d65fafd68",
+    "bytes": 37089
+  },
+  "docs/data-governance/2026-10-31/step-7/CSV-VALIDATION.json": {
+    "sha256": "c102322c50a47065b86d133e487889461beaac2d85e5fd401b29d923b6ae017e",
+    "bytes": 126
+  },
+  "docs/data-governance/2026-10-31/step-7/history/2026-10-31T16-11-13.576Z-v1.0.0.json": {
+    "sha256": "bd2b933b09d4fc50f5cbf0297f10196dc45c105886747c63b479ae8f16f184a7",
+    "bytes": 189425
+  },
+  "docs/data-governance/2026-10-31/step-5/BEST-FOR.json": {
+    "sha256": "d460c65f8a25b1d5bf776fde8fe944b54bb0878ee01a6fb0733563a251f235d8",
+    "bytes": 5546
+  },
+  "docs/data-governance/2026-10-31/step-5/REQUIREMENTS.json": {
+    "sha256": "2c0bf6850e57f9fee08451b9c44f8d761da37b87fee9cc0acc9db9d579736600",
+    "bytes": 13867
+  },
+  "docs/data-governance/2026-10-31/step-5/SUMMARY.json": {
+    "sha256": "f3dc352174092ec65c04451bfc5f281c6df08c07b9ac8f65d39a4b63870010f1",
+    "bytes": 1194
+  },
+  "docs/data-governance/2026-10-31/step-5/USE-CASES.json": {
+    "sha256": "85593c6163357f67f66e4395a2c701e6590beb5ecc6bc717ee334fc8e5a5f324",
+    "bytes": 13621
+  },
+  "docs/data-governance/2026-10-31/step-5/COMPARISON-INPUTS.json": {
+    "sha256": "51524271b9ee3fa32c5bae3172c1ebcb95038faa287927af24cf4aeb6dde7071",
+    "bytes": 15552
+  },
+  "docs/data-governance/2026-10-31/step-5/PROVENANCE.json": {
+    "sha256": "b000479a3e1a7b7b162aad76a91ec843454f4887bc623c2ef632a68738312a78",
+    "bytes": 23704
+  },
+  "docs/data-governance/2026-10-31/step-5/REPLAYS.json": {
+    "sha256": "787493a82088eea0a785f6b065d5d17fc9e7e6db1cac9a041854be6c9f5af4f9",
+    "bytes": 2704
+  },
+  "docs/data-governance/2026-10-31/step-5/ADMIN-SMOKE.json": {
+    "sha256": "1e196dcfbf908c2a12ca7dc2604f0d592694784dfb886c6041216e5d78918a72",
+    "bytes": 1042
+  },
+  "docs/data-governance/2026-10-31/step-5/ARTIFACT-VALIDATION.json": {
+    "sha256": "eee19431050c79b58821f75136e4200cb02de93d58e6f73b1acf6df8f77da6ea",
+    "bytes": 3805
+  },
+  "docs/data-governance/2026-10-31/step-5/PILOT-MAP.json": {
+    "sha256": "82351c60cda387b6ccc3a1d331e51dc6fe490e1f51e82addc8e0ae9597fedf6e",
+    "bytes": 3362
+  },
+  "docs/data-governance/2026-10-31/step-5/PRESERVATION.json": {
+    "sha256": "383f16668ddc51cfea95c24193f40453e08c54cd8bc6c19a4a5431af348ff790",
+    "bytes": 5631
+  },
+  "docs/data-governance/2026-10-31/step-5/METHODS.json": {
+    "sha256": "041667fa44ab1b0410e721eb4a9b4466ea75dd84500037d38d0ae2eb8601012b",
+    "bytes": 19415
+  },
+  "docs/data-governance/2026-10-31/step-5/TOP-TWO.json": {
+    "sha256": "456db416200b3ec251a974f41453288f903f6c2e1cdb805f8fd68db623965d84",
+    "bytes": 196
+  },
+  "docs/data-governance/2026-10-31/step-5/EVALUATIONS.json": {
+    "sha256": "78703e180e378085cffe88336e3cf928b2977a996b2f987540bd587fc27199d8",
+    "bytes": 89970
+  },
+  "docs/data-governance/2026-10-31/step-5/RELATIONSHIP-PROPOSALS.json": {
+    "sha256": "071cb230893e12c51986f68c229823c2ef7824435bc01ce62ace4d28e41f8362",
+    "bytes": 99
+  },
+  "docs/data-governance/2026-10-31/step-5/EXECUTED-CHECKS.json": {
+    "sha256": "ec6f68dc2724e1255f1ee9a5df96239bb8afa2755f28f5205013ffd06666c697",
+    "bytes": 1016
+  },
+  "docs/data-governance/2026-10-31/step-2/PRODUCT-TRUTH.json": {
+    "sha256": "3ec51921629b7c9c4be4b391017eb0c7adbb11ff8a477201873f5178b5fb889e",
+    "bytes": 157110
+  },
+  "docs/data-governance/2026-10-31/step-2/SUMMARY.json": {
+    "sha256": "116f5083e670d3140b630b08d5088ee1a82dd7f0d37f841f186b6ec34d37023e",
+    "bytes": 902
+  },
+  "docs/data-governance/2026-10-31/step-2/FIELD-OWNERSHIP.json": {
+    "sha256": "b59164d868959bb4fe777958c3d3245f09336a014546f9e9a5f690f2b5a5c7a3",
+    "bytes": 3814
+  },
+  "docs/data-governance/2026-10-31/step-2/REFERENCES.json": {
+    "sha256": "918df580aac41aa387073689e546cbf6ce02d1593864594b7cb4103683c0a70d",
+    "bytes": 585
+  },
+  "docs/data-governance/2026-10-31/step-2/RENDERING-AUDIT.json": {
+    "sha256": "bb8c5da9c4e8cf0f185cca256a1932c52836562cbfc57d31013a158ca8e4aa95",
+    "bytes": 2201
+  },
+  "docs/data-governance/2026-10-31/step-2/PRESERVATION.json": {
+    "sha256": "32805242166cc7bc624622fffba78dc0bc104eb592e817cfca38270a594c8aeb",
+    "bytes": 5348
+  },
+  "docs/data-governance/2026-10-31/step-2/PROFILES.json": {
+    "sha256": "91a1f010ab38a2eef7d3e2482e0aa8af41108fa54fbb3b23b79cb9f820eded02",
+    "bytes": 1091
+  },
+  "docs/data-governance/2026-10-31/step-2/POTENTIAL-DUPLICATES.json": {
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3
+  },
+  "docs/data-governance/2026-10-31/step-2/EXECUTED-CHECKS.json": {
+    "sha256": "6e544c077e5e5d9989cf51c1c7de0bdc6f2fc5f773183207a58b720cb8dba93a",
+    "bytes": 1641
+  },
+  "docs/data-governance/2026-10-31/step-2/EXPANDED-FIELD-CLASSIFICATION.json": {
+    "sha256": "868ca637ae4d218714892abcc3c7fa3816b5890ed77e44a71ad5625c91c22c00",
+    "bytes": 24221
+  },
+  "docs/data-governance/2026-10-31/step-2/AMBIGUITIES.json": {
+    "sha256": "15bdc6144ad697acbd7608644665adbc27abaac8eb86d77c5833f9e113347fef",
+    "bytes": 13721
+  },
+  "docs/data-governance/2026-10-31/step-2/RETRIEVAL.json": {
+    "sha256": "e78993df5ebb7b011bfe6cf9417e81a0d56e66f8f87f6761b8e7c25632b4b393",
+    "bytes": 275
+  },
+  "docs/data-governance/2026-10-31/step-3/SUMMARY.json": {
+    "sha256": "9511f898239afaed2109aa6b75a031340cbbe9fe16fa9c08f03a9a84e478450e",
+    "bytes": 10504
+  },
+  "docs/data-governance/2026-10-31/step-3/PROVENANCE.json": {
+    "sha256": "726893cb2e233054d4882795e496d71c9336a53ec9c58d68c3fe755a45d5399a",
+    "bytes": 1939
+  },
+  "docs/data-governance/2026-10-31/step-3/ARTIFACT-VALIDATION.json": {
+    "sha256": "8b68d840bba4aa330d132773dd67b7710bb12d2596cfc73052a0470b8fa5f36c",
+    "bytes": 502
+  },
+  "docs/data-governance/2026-10-31/step-3/PRESERVATION.json": {
+    "sha256": "14df4805e50a48bcb98789929e61744711cc2e27cf40355a414b23a53bd1fc59",
+    "bytes": 5167
+  },
+  "docs/data-governance/2026-10-31/step-3/RANKING.json": {
+    "sha256": "63602daa07d0ffcd262ced72f86bd188982c5c796f591a1633f682ba7fb6e990",
+    "bytes": 17122
+  },
+  "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json": {
+    "sha256": "2c5ed0d1aeb770444c2ffcd6fe396ca15787d0bff3e86e770520cdc13e729099",
+    "bytes": 1610037
+  },
+  "docs/data-governance/2026-10-31/step-3/GRAMMARS.json": {
+    "sha256": "ff52d48d9cb728496ffa4af145c784d94a9b2001c9c132f21415d239b0c17fb6",
+    "bytes": 29421
+  },
+  "docs/data-governance/2026-10-31/step-3/RULES.json": {
+    "sha256": "c5be778d6cc02e4fb80d2e59717023442a084f82c4fab7d214c77679f8dcd736",
+    "bytes": 1476
+  },
+  "docs/data-governance/2026-10-31/step-3/PRECLUSTERS.json": {
+    "sha256": "455436eb95e09c0dfa502315c2ba86a249d453dba49e5eccdbe30c62f3ddd042",
+    "bytes": 488008
+  },
+  "docs/data-governance/2026-10-31/step-3/KEYWORD-MAP.json": {
+    "sha256": "49dbb6782c8cdfcdb6645ecf58737ea1141189305b52785ef371327e634b8154",
+    "bytes": 1179018
+  },
+  "docs/data-governance/2026-10-31/step-3/VARIABLES.json": {
+    "sha256": "bc8eea76014845f7ecb0d846f24f1ba4ad417d1d66f1ce3c6424dd06c1f11b14",
+    "bytes": 1130286
+  },
+  "docs/data-governance/2026-10-31/step-3/EXECUTED-CHECKS.json": {
+    "sha256": "1fe00bde6ddbdee20a34edfea4cc679277c3077e42bdf94e8789f40aa56c12bc",
+    "bytes": 1166
+  },
+  "docs/data-governance/2026-10-31/step-4/SUMMARY.json": {
+    "sha256": "751280f089f140c1ecf785cb7ed7aa481e9c42af506956b65604588615224da6",
+    "bytes": 1506
+  },
+  "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json": {
+    "sha256": "e99b363443c42983657e32f4e2e2665ef72fea5eb1d709ebd98ed56ade25ea23",
+    "bytes": 37164
+  },
+  "docs/data-governance/2026-10-31/step-4/STABILITY.json": {
+    "sha256": "0cd7231dae688cfd6f9f2bc7caabeb047f39903ad760414f48bddd33c31d1cd2",
+    "bytes": 8192
+  },
+  "docs/data-governance/2026-10-31/step-4/ARTIFACT-VALIDATION.json": {
+    "sha256": "966d7ba93018964a98b134f44e77c59eada5b761ad754b622d38bc2af65b0496",
+    "bytes": 504
+  },
+  "docs/data-governance/2026-10-31/step-4/PRESERVATION.json": {
+    "sha256": "33dbed29c63af2c509bf8e86a0b5562572732291cac27a6f04040fc237df4c09",
+    "bytes": 5175
+  },
+  "docs/data-governance/2026-10-31/step-4/SAME-INTENT.json": {
+    "sha256": "4834d0f7b9d87bf286cf8a7d41cfeea0d0f3f1568d0872067aa4e766e35d644a",
+    "bytes": 33954
+  },
+  "docs/data-governance/2026-10-31/step-4/SUPPORT-TOPICS.json": {
+    "sha256": "3df2ea208a1702e311b509cb4b75199e474e838b65f2dc361591022d7d32b1b6",
+    "bytes": 71105
+  },
+  "docs/data-governance/2026-10-31/step-4/INTENT-MATRIX.json": {
+    "sha256": "b881d55a82d07cee188c5a1612703b08173f5bc4ef8ac632b84d75f26e167468",
+    "bytes": 684556
+  },
+  "docs/data-governance/2026-10-31/step-4/SAMPLE-COVERAGE.json": {
+    "sha256": "225d78c51daa552976bcd106a9f8b1066513fd3a3226c68f57500edab1a425cd",
+    "bytes": 1349
+  },
+  "docs/data-governance/2026-10-31/step-4/OVERLAP.json": {
+    "sha256": "e2ecb8bc4cb54675131fff4abdb5f277ba842d5ee50b3bf92aad34a117fe0760",
+    "bytes": 278492
+  },
+  "docs/data-governance/2026-10-31/step-4/QUERY-RESOLUTION.json": {
+    "sha256": "821470488a14b65f07813a8348f7d14ab78795767e84fd9b4e336b20afb9efa0",
+    "bytes": 136270
+  },
+  "docs/data-governance/2026-10-31/step-4/PILOT.json": {
+    "sha256": "2d5916e6eee9d4ac130d1b6f3bbf91c21bafa751a1fc4f9b0feeaa0f76ec6bb1",
+    "bytes": 8639
+  },
+  "docs/data-governance/2026-10-31/step-4/AMBIGUITY-REVIEW.json": {
+    "sha256": "e10916fc1aa42efcbd7da5c993aa8392216938cf7dd85ee505161f9fc6d394eb",
+    "bytes": 98777
+  },
+  "docs/data-governance/2026-10-31/step-4/PAGE-INSPECTIONS.json": {
+    "sha256": "4f20793ff3b7183e0e25e32b8cf45f832116127f086ec21b1f4d43abb7b9d7aa",
+    "bytes": 11222
+  },
+  "docs/data-governance/2026-10-31/step-4/EXECUTED-CHECKS.json": {
+    "sha256": "21287581e3df07c5e65cbdf8d08f647f5effa39b65e6e4e24304b905cc561579",
+    "bytes": 892
+  },
+  "docs/data-governance/2026-10-31/step-4/ACCESS-LIMITATIONS.json": {
+    "sha256": "3af8d462b1e6c29cf482b501440748bffa7103a005568586cba4d8ccd7ea2ca8",
+    "bytes": 400
+  },
+  "docs/data-governance/2026-10-31/step-4/SERP-OBSERVATIONS.json": {
+    "sha256": "75f3e0730c6109d5a317650be15afc49e9f18e0af2b2b8ed2155e27ee09471e0",
+    "bytes": 2552905
+  },
+  "docs/data-governance/2026-10-31/step-4/CURRENT-ASSETS.json": {
+    "sha256": "abb30e29fe1393cc52866afa98b12f8d5d35a1325f39016b549ebbce71141ee3",
+    "bytes": 17808
+  },
+  "docs/data-governance/2026-10-30/step-1/SUMMARY.json": {
+    "sha256": "e51959ab6d8465a1c1d0826fdd2ac09183bdcc71a73fcd170b74b2736510ced4",
+    "bytes": 745
+  },
+  "docs/data-governance/2026-10-30/step-1/FIELD-CLASSIFICATION.json": {
+    "sha256": "04cc7704a42aadbbd5e79f06ca4ef8a4d2ae2312f7247119d4b861d8f134769c",
+    "bytes": 66517
+  },
+  "docs/data-governance/2026-10-30/step-1/SOURCE-CONFLICTS.json": {
+    "sha256": "43cfc4d2be3fb0268de275d26c030e5580335a8e7c3a6e7513e861bd2c561d02",
+    "bytes": 729
+  },
+  "docs/data-governance/2026-10-30/step-1/SOURCE-INVENTORY.json": {
+    "sha256": "dfdd0c86839f3c3eef8496bba2c0b6631f03915012bb0553652039a6101aa417",
+    "bytes": 79644
+  },
+  "docs/data-governance/2026-10-30/step-1/ID-INTEGRITY.json": {
+    "sha256": "0214748bed7445d2213b603c5e683f0e9601e7045bbadbbbab8ed1ce6942fe97",
+    "bytes": 667
+  },
+  "docs/data-governance/2026-10-30/step-1/PRESERVATION.json": {
+    "sha256": "a84fe43fc44b8219c4a0de7591804b9f4e96329214a6afc2ce44829f00005628",
+    "bytes": 5174
+  },
+  "docs/data-governance/2026-10-30/step-1/NORMALIZATION-MANIFEST.json": {
+    "sha256": "0704dd64b2c1421004cd177dd4895edcd1839ed28f8e415b4dfe6785e87f4dec",
+    "bytes": 2928
+  },
+  "docs/data-governance/2026-10-30/step-1/PRODUCT-TYPE-MAPPING.json": {
+    "sha256": "7fcc208e21c3f60f785383f5b0cc233cb4fbdd249a718868e581d913b4fd69df",
+    "bytes": 539483
+  },
+  "docs/data-governance/2026-10-30/step-1/EXECUTED-CHECKS.json": {
+    "sha256": "1d9096f2c4a4fc673bba153e3f3c2c7123b22895e337cb20d434f94597d3d228",
+    "bytes": 1225
+  },
+  "docs/data-governance/2026-10-30/step-1/KEYWORDS.json": {
+    "sha256": "421048431440855534aeefa55b04430a3f055d2d4894376dae948456fa6d2f4e",
+    "bytes": 4566826
+  },
+  "docs/data-governance/2026-10-30/step-1/CLAIM-AUDIT.json": {
+    "sha256": "a1f62b159d1dab7595f93ebd7484203224044c4f6d5c702e57902062661e9da8",
+    "bytes": 7362
+  },
+  "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json": {
+    "sha256": "f2a23d15b429a8d60ef8fb1513b41046008472f670d139d934e87d629ab7eec0",
+    "bytes": 19565
+  },
+  "docs/data-governance/2026-11-01/step-13/BLOCKER-DEPENDENCIES.json": {
+    "sha256": "f24ef1bdefdd30ece6c33750182dfa0697ff1d56cf9e5bb3172e622a5a521acd",
+    "bytes": 72372
+  },
+  "docs/data-governance/2026-11-01/step-13/PRESERVATION.json": {
+    "sha256": "1c00e485aa93a3c7e7a4e1a5118c5edfbfe55ee28f13a894ede8a2395e68b5f6",
+    "bytes": 6011
+  },
+  "docs/data-governance/2026-11-01/step-13/PUBLIC-QA.json": {
+    "sha256": "064df3fd3802df0fc9eb72fa3dde7a4158e32a58605d2ceaea87d7b0ddea1e7c",
+    "bytes": 174275
+  },
+  "docs/data-governance/2026-11-01/step-13/EXECUTED-CHECKS.json": {
+    "sha256": "4c6f9418a69e598ad3fba7e7a5e4f17b82a655215c7a966855dc318730661ffc",
+    "bytes": 1576
+  },
+  "docs/data-governance/2026-11-01/step-13/MONETIZATION-MOBILE-CHECKS.json": {
+    "sha256": "5d78edbaf3e5dedf062f446eaecfcd518c7123dd009be9fdcf0da2cb7424cf2b",
+    "bytes": 885
+  },
+  "docs/data-governance/2026-11-01/step-13/RUN.json": {
+    "sha256": "7f8684f68ac49127e67a7ad29f2e7acb5e0893031c3fb1332d765f94a300e39a",
+    "bytes": 1341
+  },
+  "docs/data-governance/2026-11-01/step-13/history/2026-11-01T13-45-26-277Z-preindex-qa-1.0.0-230f1cf19d0d.json": {
+    "sha256": "230f1cf19d0d8ee534ea764f6f5e6b8b71718e2a9a6aca1647bfd13e59282b9b",
+    "bytes": 203115
+  },
+  "docs/data-governance/2026-11-01/step-13/history/2026-11-01T14-01-50-392Z-preindex-qa-1.0.1-66bb66bce168.json": {
+    "sha256": "66bb66bce1685949c3a6906213e32166ded3b4b4d2fa20810e47c4aa24623db3",
+    "bytes": 203261
+  },
+  "docs/data-governance/2026-11-01/step-13/history/2026-11-01T13-52-15-187Z-preindex-qa-1.0.1-9682bff961b1.json": {
+    "sha256": "9682bff961b1a7d74060e6866b82bfc3da863acea2463431bd4b2e0235688c19",
+    "bytes": 203261
+  },
+  "docs/data-governance/2026-11-01/step-14/PRESERVATION.json": {
+    "sha256": "15635b83015b40cec6621ef36853973ece89f8844adc36eaf07a9201d738b5e2",
+    "bytes": 6010
+  },
+  "docs/data-governance/2026-11-01/step-14/PUBLIC-QA.json": {
+    "sha256": "92f69d4ec8db708dcbce29c26e7ccc5e75e317f3289445cf5b28d5b214cb887d",
+    "bytes": 174275
+  },
+  "docs/data-governance/2026-11-01/step-14/EXECUTED-CHECKS.json": {
+    "sha256": "2f8056f891ac5342fa0d3e88c33df4629e0f77d524e8d9807818090add62ae99",
+    "bytes": 1428
+  },
+  "docs/data-governance/2026-11-01/step-14/RUN.json": {
+    "sha256": "c361833486f4427cfab7faf2308607e5a6105c6d3541ebf420cddba626165b9e",
+    "bytes": 588
+  },
+  "docs/data-governance/2026-11-01/step-14/history/2026-11-01T14-16-51-618Z-pilot-gate-1.0.0-3ce679a1c6b5.json": {
+    "sha256": "3ce679a1c6b504b13b2da0f0274c003106de7ed0335be4ded334137f606eb0f2",
+    "bytes": 252361
+  },
+  "docs/data-governance/2026-11-01/step-15/SOURCE-RETRIEVAL.json": {
+    "sha256": "e7c4a686a53f052459825df479a147f7fd89ef06f6a982d4a88fcb7c440b0055",
+    "bytes": 3315
+  },
+  "docs/data-governance/2026-11-01/step-15/SUMMARY.json": {
+    "sha256": "70807df17cf30a888a5494a6059618c80ca4ae164279f72ba79ed5fc9b98c949",
+    "bytes": 2123
+  },
+  "docs/data-governance/2026-11-01/step-15/WORK-AND-ACTIONS.json": {
+    "sha256": "d9d0bc7c9022b87b44d9bffae10909f74c7555f39048698ea583fec860d53227",
+    "bytes": 25582
+  },
+  "docs/data-governance/2026-11-01/step-15/BROWSER-QA.json": {
+    "sha256": "ad779def5654777084feafbe260e6d39d040d9792a34a163165dba8747bff52b",
+    "bytes": 8747
+  },
+  "docs/data-governance/2026-11-01/step-15/LOCAL-RECOVERY-INVENTORY.json": {
+    "sha256": "e912b0a6a453325cd277fab54d57343bb63004a2a077af183ca70bca800ce0dd",
+    "bytes": 247819
+  },
+  "docs/data-governance/2026-11-01/step-15/GATE-REVALIDATION.json": {
+    "sha256": "dc0b25e53e1b35ca12cc3c7761f097eccdccd74f4a9cdb90f3b43920922dc696",
+    "bytes": 59573
+  },
+  "docs/data-governance/2026-11-01/step-15/PRESERVATION.json": {
+    "sha256": "ba97d87f527c5950c4b8cffd6721eaf9ca74c074b3e66ed1940ab89a96b9c4f7",
+    "bytes": 5820
+  },
+  "docs/data-governance/2026-11-01/step-15/PUBLIC-QA.json": {
+    "sha256": "d144445b040278b59ae8a6aa01675f8690bd79c3991553b605f6b3a6fdc12185",
+    "bytes": 174275
+  },
+  "docs/data-governance/2026-11-01/step-15/RUN.json": {
+    "sha256": "eb3a1c3072c2531618c0d90385cfdc4fc0b3a3b3ce70c1f5cda4a386e120c6ba",
+    "bytes": 639
+  },
+  "docs/data-governance/2026-11-01/step-15/history/2026-11-01T15-06-08-476Z-blocker-repair-1.0.0-1cd7c8174c2d.json": {
+    "sha256": "1cd7c8174c2de1f46112d04b23dae2a21fb7db2084d2d0213365234778caadc3",
+    "bytes": 388885
+  },
+  "docs/data-governance/2026-11-01/step-15/history/2026-11-01T15-10-40-625Z-blocker-repair-1.0.1-ee5bfdf04b01.json": {
+    "sha256": "ee5bfdf04b01d2eac411066934a8c04b1b39ee1fb66a0b96c744df8e5d8f7455",
+    "bytes": 389104
+  },
+  "docs/data-governance/2026-11-01/step-15/history/2026-11-01T15-22-43-577Z-blocker-repair-1.0.2-851a8f0f969c.json": {
+    "sha256": "851a8f0f969cf1210cd257c9ddae464343e521a3423350d2ae1d428fa7ddccfe",
+    "bytes": 389883
+  },
+  "docs/data-governance/2026-11-01/step-12/HTTP-ASSERTIONS.json": {
+    "sha256": "62f819fbfb91371c2c4f1737efed7aefed03f66de98799a6fe8f15869a234527",
+    "bytes": 356
+  },
+  "docs/data-governance/2026-11-01/step-12/PRESERVATION.json": {
+    "sha256": "9f0453d73f26c62eb3322ac7363f7dd27f159bcaee2ab57b667bf8d1fea27eff",
+    "bytes": 6291
+  },
+  "docs/data-governance/2026-11-01/step-12/VALIDATION-RUN.json": {
+    "sha256": "d964b439cf0d82a2eb55e666f1c1fa57ed55167281ab28a93fb2d8a253d96ebb",
+    "bytes": 2421
+  },
+  "docs/data-governance/2026-11-01/step-12/PUBLIC-AFTER.json": {
+    "sha256": "b0dd26a3bb938017c8fb8617bb4b249a81f5afcfee0def1ed24e6a588a763c73",
+    "bytes": 1518023
+  },
+  "docs/data-governance/2026-11-01/step-12/PUBLIC-BEFORE.json": {
+    "sha256": "c20c44946312868077312abe5965c74ea1de880a6d440c6a4d24f02dfff84e00",
+    "bytes": 1518996
+  },
+  "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json": {
+    "sha256": "ff195f8b081e2f743663633e015cc1640f826fb9240d17eba1305ce040ef35ca",
+    "bytes": 85606
+  },
+  "docs/data-governance/2026-11-01/step-12/MOBILE-CHECKS.json": {
+    "sha256": "5d78edbaf3e5dedf062f446eaecfcd518c7123dd009be9fdcf0da2cb7424cf2b",
+    "bytes": 885
+  },
+  "docs/data-governance/2026-11-01/step-8/SUMMARY.json": {
+    "sha256": "fa77d6b3d46d7ce610e76968af25844c2d0cec3abd8424312e3dfded9bef55a4",
+    "bytes": 951
+  },
+  "docs/data-governance/2026-11-01/step-8/QA.json": {
+    "sha256": "22cc90b187942ee56e0c487318ab6f9ddd4d68246876ddd58e05af15ed16a6b1",
+    "bytes": 17909
+  },
+  "docs/data-governance/2026-11-01/step-8/ARTIFACT-VALIDATION.json": {
+    "sha256": "ab2d3ef395ec4062b32beaf1d73a9bf218b25af71d4b2cc1b55ef8709177b18d",
+    "bytes": 5755
+  },
+  "docs/data-governance/2026-11-01/step-8/PRESERVATION.json": {
+    "sha256": "bd9b10a0f8abcea15ad8ff3c0c2b8d091da09e51a2c1844dc0d7624a3b165816",
+    "bytes": 5961
+  },
+  "docs/data-governance/2026-11-01/step-8/INPUTS.json": {
+    "sha256": "e3b8db9f2040838d5f847e93c0ca7029712ac47dde12aeaee860418e5d47d543",
+    "bytes": 1614965
+  },
+  "docs/data-governance/2026-11-01/step-8/EXECUTED-CHECKS.json": {
+    "sha256": "38958a83b24967f198a05fac6f77e9c3cd90667bdaa536f700d6d01fadc6a940",
+    "bytes": 1223
+  },
+  "docs/data-governance/2026-11-01/step-8/RUN.json": {
+    "sha256": "446c07cf1cab30f75cf1a0227d1ae8e588202214db1e41a5cb7ef77bfb2152fc",
+    "bytes": 1163
+  },
+  "docs/data-governance/2026-11-01/step-8/history/2026-10-31T22-53-19.000Z-verified-brief-1.1.0.json": {
+    "sha256": "100ac33d16a048c507d7774d98731f9f17ce643c67eb0d6f2961b318125c1ac0",
+    "bytes": 2127194
+  },
+  "docs/data-governance/2026-11-01/step-8/history/2026-10-31T22-48-15.967Z-v1.0.0.json": {
+    "sha256": "8c78152081dc4528d80c4e1eb1acd39751df23e93b11c4b8473181df8c71ffd0",
+    "bytes": 2136145
+  },
+  "docs/data-governance/2026-11-01/step-8/history/2026-10-31T22-49-23.000Z-v1.0.0.json": {
+    "sha256": "c51861591a8b930b8722bbcccd529b5701cdddc0ea4452aae2d570121be310fc",
+    "bytes": 2134475
+  },
+  "docs/data-governance/2026-11-01/step-8/history/2026-10-31T22-51-08.000Z-v1.0.0.json": {
+    "sha256": "30410310c1f6224bb30a9a064d976894a88ec1910bae0ccfe7b3f3a7c8183cd5",
+    "bytes": 2123595
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-6085f1a744639c46.json": {
+    "sha256": "11b0098675de947d4733ef81373c7ff47206e43d3504981306ee8d1b482129c1",
+    "bytes": 13147
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-6bdcc04808d5c3cf.json": {
+    "sha256": "8e89fc1c2193fb60cd7a671479763029a8e879a7cf30b76fa5feb7c2088d5e76",
+    "bytes": 13138
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-6c120cf27450f495.json": {
+    "sha256": "5a14534fa9a6495b793180771a9030a5d3b2c03bc51218dc92e86ce6d1f5f29c",
+    "bytes": 29666
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-03.json": {
+    "sha256": "4eaadedbf578387673d268c185e4069bd17907b006a5af2f3a952d591ad60396",
+    "bytes": 15799
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-08.json": {
+    "sha256": "23908eda9ae44d88373842868ee839e0bd7c1e9f70e49c4762e663afeb736c88",
+    "bytes": 34243
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-05.json": {
+    "sha256": "4b11cbfa294b53a02c6deb04be53758f704c4061b0b054111b3ba9f955cfbde8",
+    "bytes": 68458
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-06.json": {
+    "sha256": "3b4a99b3c276b8d089f5a785cdb7cb6b78ceb431a41bc91182cce7aeb806481e",
+    "bytes": 67116
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/pilot-20261030-07.json": {
+    "sha256": "18a620ce5276e71c34a41c041b578555d0ee61d0f18780d65185a40838a1131f",
+    "bytes": 104448
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-4da355cc66ea5c1d.json": {
+    "sha256": "0f6b0a2366e9527ac9a1cdb8975683db5e7d0a9bc9aeba1a56023a55000ebb5a",
+    "bytes": 12747
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-53-19.000Z-verified-brief-1.1.0/step6-intent-cf4eee299f3fa0da.json": {
+    "sha256": "5017e724eea3ae2725b5fb2243e5dffe1dee4135304e0e8fab7fef71f8f2e475",
+    "bytes": 30216
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/step6-intent-6085f1a744639c46.json": {
+    "sha256": "d6da0eebbe21f1c0e7cb0b9f42f9061be9761352a4a38ebcd84ac5c093ef7423",
+    "bytes": 12816
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/step6-intent-6bdcc04808d5c3cf.json": {
+    "sha256": "f6fd0e7d12afa881ef4110e7e46f6442fad15f76898fac82778c0f4cb7711713",
+    "bytes": 12807
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/step6-intent-6c120cf27450f495.json": {
+    "sha256": "028d40a31b241232b83e01b08982bf50addff351cf164eeaa2edef6d7854fc7e",
+    "bytes": 29339
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/pilot-20261030-03.json": {
+    "sha256": "2b74ea2a3648cd672bcf755ca28d4c3c973022f4cae4ffcba10073b2477d28da",
+    "bytes": 15480
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/pilot-20261030-08.json": {
+    "sha256": "421972ca6a17f11a37c216c75d74e6495dc546870ca9ae49c1c8eb592cba898d",
+    "bytes": 33928
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/pilot-20261030-05.json": {
+    "sha256": "85cc14ab3215f04d925cd38361d9e6e51a8adc17788bbcdcb645a3069f1a93be",
+    "bytes": 68108
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/pilot-20261030-06.json": {
+    "sha256": "5daf4eb2ce1fcf1db9e2bb21caea47f70ae9db5320c7a2bfaba0be8fe9cbb97a",
+    "bytes": 66766
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/pilot-20261030-07.json": {
+    "sha256": "e38b95940bd968c7f336d3c124e493da0deebd7058671e9badd1d1cf59857b65",
+    "bytes": 104098
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/step6-intent-4da355cc66ea5c1d.json": {
+    "sha256": "03d6b003d6401b3b7b6c3735cd16ec4bd60a59135eaec3a993ebde9522714531",
+    "bytes": 12416
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-49-23.000Z/step6-intent-cf4eee299f3fa0da.json": {
+    "sha256": "a550104d840fb63f3c7f4e71612dd8d91774f2e2f38ea067780f683578eac6ee",
+    "bytes": 29889
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/step6-intent-6085f1a744639c46.json": {
+    "sha256": "a145045db98a8fc3c135922446f4d1ac1b3d6399cd0b82681c2236481ba3af7d",
+    "bytes": 12816
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/step6-intent-6bdcc04808d5c3cf.json": {
+    "sha256": "2c1dfa907149368fc79fb291491de9c0142c648f6f15cd5b084bef38a28f2b0e",
+    "bytes": 12807
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/step6-intent-6c120cf27450f495.json": {
+    "sha256": "99b3c1a84f5ed4aebd67955e04352c7cf5324ca4447605f86d8c04cbd352b91f",
+    "bytes": 29339
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/pilot-20261030-03.json": {
+    "sha256": "6a84988bcde7b68c34462e94f54b77a1424fb333d86d231502b511ef3ae340ff",
+    "bytes": 15480
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/pilot-20261030-08.json": {
+    "sha256": "eded50f96e639e3c1b0f47122b4b1766def3f92499ac3acbba32845c7fd0b8a2",
+    "bytes": 33928
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/pilot-20261030-05.json": {
+    "sha256": "41bb72a385607ef9175b9f7927af9e626e14e3407844eb3025b46379ab80ef79",
+    "bytes": 68108
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/pilot-20261030-06.json": {
+    "sha256": "15c28b4bb6b9c767f02a460b50e9c25bd14243e76fad77463fc8894e950d9799",
+    "bytes": 66766
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/pilot-20261030-07.json": {
+    "sha256": "dd78f67e7c0db85c72cc8f12f735ad60403dc62429364be06eb31241c2d551f0",
+    "bytes": 104098
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/step6-intent-4da355cc66ea5c1d.json": {
+    "sha256": "5469b704db3e4aaf3333d6e23946777981e538b3ba8558d165904a845d1a2234",
+    "bytes": 12416
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-51-08.000Z/step6-intent-cf4eee299f3fa0da.json": {
+    "sha256": "7ab276fa58a0923b2ef2e60105c4898cb7578ba8419ea8107b89e7485af17a74",
+    "bytes": 29889
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/step6-intent-6085f1a744639c46.json": {
+    "sha256": "bda1c77445cd41115b3f6d43c740198a911aaf70fe4856c97681c93eaedaf0be",
+    "bytes": 12786
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/step6-intent-6bdcc04808d5c3cf.json": {
+    "sha256": "c34f0c55a51e752a0dac7c18c4a922d95805eec8605f6e8db0cbc695a5d723e7",
+    "bytes": 12777
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/step6-intent-6c120cf27450f495.json": {
+    "sha256": "020d7082aec13c18b7a3cc7aa1bcec60204c47be931bfead6ad3d2e5e302b73e",
+    "bytes": 30024
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/pilot-20261030-03.json": {
+    "sha256": "6c0268bad5fbc824efb7d0653b22bcdc39fe41960303caf776e0ecb2dd78d527",
+    "bytes": 14022
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/pilot-20261030-08.json": {
+    "sha256": "fefa6d772c2af169336ba01aa8ea9e490f2f6389d04c33023f56e193d32e4bae",
+    "bytes": 34613
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/pilot-20261030-05.json": {
+    "sha256": "d299b6f27215e10933dc9f8e5f2ca9ea509bd909d6c49e59755b0c11d0c394db",
+    "bytes": 68078
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/pilot-20261030-06.json": {
+    "sha256": "6a586122eb1b63cf531318e1e19c61d02e0d39eaeb441c035398ebea2ee33657",
+    "bytes": 66736
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/pilot-20261030-07.json": {
+    "sha256": "14dbf4b751c94f221a60f47dbd443dad68a68f5c388568228f01aa9eb47fb7c7",
+    "bytes": 104254
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/step6-intent-4da355cc66ea5c1d.json": {
+    "sha256": "b73725175cc6c1fda6582adad16809fbc9cac522a18b2a6dceb52db123f78446",
+    "bytes": 12386
+  },
+  "docs/data-governance/2026-11-01/step-8/briefs/2026-10-31T22-48-15.967Z/step6-intent-cf4eee299f3fa0da.json": {
+    "sha256": "9f3e8720fd1c217220d29ecf2b4c25ae6e9fb63891d1e141ca0f71f62bcff9a0",
+    "bytes": 30574
+  },
+  "docs/data-governance/2026-11-01/step-9/SUMMARY.json": {
+    "sha256": "01c28519bdee9f3cd49458796d7e3a971872c83c64712f36bba8fbe246295c6a",
+    "bytes": 987
+  },
+  "docs/data-governance/2026-11-01/step-9/BROWSER-QA.json": {
+    "sha256": "4ffc288e8087eca0560c01d0b64a5b633aa45993941b6567ee58b4836c723ad5",
+    "bytes": 65145
+  },
+  "docs/data-governance/2026-11-01/step-9/COMPLETION-SUMMARY.json": {
+    "sha256": "db8f4e6536945bf54629b49971e27ad1b51db72c2e7a3cc8ac4341f80fe0d386",
+    "bytes": 1079
+  },
+  "docs/data-governance/2026-11-01/step-9/DUPLICATION.json": {
+    "sha256": "862f660f002824c0358aad2c7c9ec617dd97b28207d0c72958f125606edcf633",
+    "bytes": 15187
+  },
+  "docs/data-governance/2026-11-01/step-9/ARTIFACT-VALIDATION.json": {
+    "sha256": "c9c3709c7bd76a4e3b04051934fd94c41d5f1f26f5846335a676e6d2d72d827f",
+    "bytes": 6811
+  },
+  "docs/data-governance/2026-11-01/step-9/PRESERVATION.json": {
+    "sha256": "877d3d607d9565bcafbf8054e9e04cf522863b83ec500678ebd21ce21ce7b5f3",
+    "bytes": 5962
+  },
+  "docs/data-governance/2026-11-01/step-9/TEMPLATE-QA.json": {
+    "sha256": "f84826bf764fd9a492fb8f2b0da577a68bcbc70ce0f2ccd3fbff9170239ed222",
+    "bytes": 6433
+  },
+  "docs/data-governance/2026-11-01/step-9/PREVIEWS.json": {
+    "sha256": "91be2fcdcc286cf3f2abddd93fcf7564307774f96af6b3d8a2c7aa111429cefc",
+    "bytes": 183753
+  },
+  "docs/data-governance/2026-11-01/step-9/CONTEXTS.json": {
+    "sha256": "b579f8e00d3516921cf1dd2ecb7446ec8d81555c245d6f86e305be1640fdf0fb",
+    "bytes": 2201826
+  },
+  "docs/data-governance/2026-11-01/step-9/CONTRACTS.json": {
+    "sha256": "845ac29c9cf9236ad60dd438ceadf7ec31b96710fc649359f888764c0970d6c2",
+    "bytes": 50728
+  },
+  "docs/data-governance/2026-11-01/step-9/SCHEMA.json": {
+    "sha256": "edd7d320b714c0a4b368f44853ae5943e28ea9b70d66ab27bdcaad58721add75",
+    "bytes": 9393
+  },
+  "docs/data-governance/2026-11-01/step-9/EXECUTED-CHECKS.json": {
+    "sha256": "49a31c2ec7fbab72da53cea60951d03ac0f0f3a70b0927c8658a21872a9e231b",
+    "bytes": 1559
+  },
+  "docs/data-governance/2026-11-01/step-9/RUN.json": {
+    "sha256": "a759c5c62bd55cce65d612101e1ac47d7785d72c6ac6c339ee2ef89921e59b23",
+    "bytes": 1590
+  },
+  "docs/data-governance/2026-11-01/step-9/history/2026-10-31T23-38-16.000Z-private-template-1.0.0.json": {
+    "sha256": "1e065caf225a5f2dc1d1fdc7a0f6766776b3a014f03c3bb3d5758845ac9b745c",
+    "bytes": 2601430
+  },
+  "docs/data-governance/2026-11-01/step-9/history/2026-10-31T23-42-25.000Z-private-template-1.0.2.json": {
+    "sha256": "5572ca2acaeb22e964fb3d73e507a5016cb21375e09d7cfd1480382bcc5ceaf5",
+    "bytes": 2602494
+  },
+  "docs/data-governance/2026-11-01/step-9/history/2026-10-31T23-34-17.287Z-private-template-1.0.0.json": {
+    "sha256": "1fc312fad65674147af5992fba6a73dcfa4fd6542bde88e5b1fdf19295ad0ff8",
+    "bytes": 2601280
+  },
+  "docs/data-governance/2026-11-01/step-9/history/2026-10-31T23-41-04.000Z-private-template-1.0.1.json": {
+    "sha256": "25a145f53ccaacd20d81ea0a9e282ea266a852cb29acca4c776d15c38130a886",
+    "bytes": 2606440
+  },
+  "docs/data-governance/2026-11-01/step-17/SUMMARY.json": {
+    "sha256": "12e7d3e392159e6ebb07241fb638890d0886d27ab269b41f524f888362c858c4",
+    "bytes": 1714
+  },
+  "docs/data-governance/2026-11-01/step-17/PRESERVATION.json": {
+    "sha256": "f77948506d720fa804fe0cb5512a9aeeb625fc19bf418e4082d01ce5bc727683",
+    "bytes": 6013
+  },
+  "docs/data-governance/2026-11-01/step-17/SNAPSHOT.json": {
+    "sha256": "55153adfda2dbb2b2a504c8c5438b9f14a0354876252b52f3b9a3d6bf148b521",
+    "bytes": 187131
+  },
+  "docs/data-governance/2026-11-01/step-17/BLANK-REQUEST-FORMS.json": {
+    "sha256": "90fe2126154e094084f0452be108bed307c108c1643b3cb99cafcd4916c0f00c",
+    "bytes": 17457
+  },
+  "docs/data-governance/2026-11-01/step-17/IMPLEMENTATION-HASHES.json": {
+    "sha256": "124a0c536fd9b697d7588b6f9dcdadac32c137afbfe8b054474a15241c3ee811",
+    "bytes": 1059
+  },
+  "docs/data-governance/2026-11-01/step-17/RUN.json": {
+    "sha256": "bfc022617b0552e11ce287b811e5228e664ce2e9d92cd9af0cf7f6c76ecd06ba",
+    "bytes": 716
+  },
+  "docs/data-governance/2026-11-01/step-10/SUMMARY.json": {
+    "sha256": "5de670724672c40090289065c32ceaa91dd1e8e91d7c1b8037c54d24a52b5025",
+    "bytes": 1151
+  },
+  "docs/data-governance/2026-11-01/step-10/OWNERSHIP.json": {
+    "sha256": "e1c7dfcf2305c948ea695aab7bfac29416a892f2c38cb0302f659d70a7aefffa",
+    "bytes": 5614
+  },
+  "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json": {
+    "sha256": "bb857774761720177bc46e850b3e3b79e0ee281a5a6fb7e4e7258a8f31b63e4b",
+    "bytes": 1789
+  },
+  "docs/data-governance/2026-11-01/step-10/GUIDE-AUDIT.json": {
+    "sha256": "a701f6f184e108235a2b0d58f12433a5fba98b7a27c00132fec9b5b74493120e",
+    "bytes": 12886
+  },
+  "docs/data-governance/2026-11-01/step-10/BROWSER-QA.json": {
+    "sha256": "b1cd2b21ae1a8fb8aee0db99910576fa1bf8632cdc66adbb4767c460878b4fa6",
+    "bytes": 65353
+  },
+  "docs/data-governance/2026-11-01/step-10/EDGES.json": {
+    "sha256": "493b676544ef17314e7050e357e21e4bab125df91266bc3b913562bc2e93f73f",
+    "bytes": 51961
+  },
+  "docs/data-governance/2026-11-01/step-10/COMPLETION-SUMMARY.json": {
+    "sha256": "42cb9c05966b59015c035381da8a0f6ba3ac36523d823c6b9d28702d441b2988",
+    "bytes": 1362
+  },
+  "docs/data-governance/2026-11-01/step-10/ARTIFACT-VALIDATION.json": {
+    "sha256": "2eb1eaa0c1a206b4b4bbbb6e116c81c0c6c231a6a9cd061efef45661832be22f",
+    "bytes": 7107
+  },
+  "docs/data-governance/2026-11-01/step-10/PRESERVATION.json": {
+    "sha256": "3986baac1533bb428f3f0e7c0f1741f869a8c950953436213a47ea05fadf9f43",
+    "bytes": 5963
+  },
+  "docs/data-governance/2026-11-01/step-10/PREVIEWS.json": {
+    "sha256": "91be2fcdcc286cf3f2abddd93fcf7564307774f96af6b3d8a2c7aa111429cefc",
+    "bytes": 183753
+  },
+  "docs/data-governance/2026-11-01/step-10/P0-JOURNEYS.json": {
+    "sha256": "5c36997849491a06f4af78250924ea95e47f54ce081c8b4ac16548fb1d39cdbf",
+    "bytes": 7667
+  },
+  "docs/data-governance/2026-11-01/step-10/CONTEXTS.json": {
+    "sha256": "b579f8e00d3516921cf1dd2ecb7446ec8d81555c245d6f86e305be1640fdf0fb",
+    "bytes": 2201826
+  },
+  "docs/data-governance/2026-11-01/step-10/MERGED-OWNERS.json": {
+    "sha256": "ef09392a600c2631e61c92dd2466ac7ff1e36e19689366aebf057650101eda9c",
+    "bytes": 6754
+  },
+  "docs/data-governance/2026-11-01/step-10/COVERAGE.json": {
+    "sha256": "c1674f421e6b38d09c82a7173861c8eb0763e10ba7cb224ba4f5617b26fdafde",
+    "bytes": 5324
+  },
+  "docs/data-governance/2026-11-01/step-10/EXECUTED-CHECKS.json": {
+    "sha256": "33193ea0816bf8d90afffb679567da23b83906585eb4fb4304db36ff576991ee",
+    "bytes": 1547
+  },
+  "docs/data-governance/2026-11-01/step-10/CURRENT-SITE-CRAWL.json": {
+    "sha256": "d504b9decf355a8f831e343658891141326513c2338fbbf73228aec9ab62b95f",
+    "bytes": 2218983
+  },
+  "docs/data-governance/2026-11-01/step-10/SELECTIONS.json": {
+    "sha256": "617fd6e4327e38b5970b97c673dc62fad9ead9ffd8a025831c554045245086e4",
+    "bytes": 15600
+  },
+  "docs/data-governance/2026-11-01/step-10/RUN.json": {
+    "sha256": "0d8d6bdac91d047859a8f39ce06d08df4345a32b6581870cbb45cda5ad710ba6",
+    "bytes": 1181
+  },
+  "docs/data-governance/2026-11-01/step-10/NODES.json": {
+    "sha256": "8dbc66f1117329c0bafdbfdd82fe01e6c5fecee4b08d1a88b4bfa29ad8e38c1a",
+    "bytes": 10737
+  },
+  "docs/data-governance/2026-11-01/step-10/FUTURE-COHORT.json": {
+    "sha256": "1e130361dc4c75f157285a0c4c173c44bcfd58f4529feb8aa4a0160ede6672b0",
+    "bytes": 16627
+  },
+  "docs/data-governance/2026-11-01/step-10/history/2026-11-01T00-09-38.000Z-contextual-links-1.0.1.json": {
+    "sha256": "818a6eb1e066ef4d6e7f563ac5d17b61af5d62d572ea866a4b33f45148d3c0b6",
+    "bytes": 2746908
+  },
+  "docs/data-governance/2026-11-01/step-10/history/2026-11-01T00-07-39.397Z-contextual-links-1.0.0.json": {
+    "sha256": "a780cc337d282ee8a0c55e7f73b8b664329bc12d0cc5b0a300ead66a6c362ed5",
+    "bytes": 2746908
+  },
+  "docs/data-governance/2026-11-01/step-11/HTTP-ASSERTIONS.json": {
+    "sha256": "7a0e2ba2fc5a2642a54ee80f6b0f133d076318a42f12140ebe88a33883be4602",
+    "bytes": 607
+  },
+  "docs/data-governance/2026-11-01/step-11/URL-AUDIT-AFTER.json": {
+    "sha256": "b8efeb6dacd3ca28bfff97e459b678842fed34f2878c90d377fd6a02cf501dcd",
+    "bytes": 56336
+  },
+  "docs/data-governance/2026-11-01/step-11/INDEX-POLICY.json": {
+    "sha256": "e26d2a6d18e92d142922aa5c57d13ad8ab87e3d12d45503ffda134ac81dd6513",
+    "bytes": 43701
+  },
+  "docs/data-governance/2026-11-01/step-11/PRESERVATION.json": {
+    "sha256": "e107ebf364fb381141f13ba47de095d3f34efdcb0475efed7af2f79d5a42b737",
+    "bytes": 6112
+  },
+  "docs/data-governance/2026-11-01/step-11/VALIDATION-RUN.json": {
+    "sha256": "3a3679fdd36d6aa82b506f6080b80f7dbb7d82fc2d0f5e49b9eec889c9e586be",
+    "bytes": 1841
+  },
+  "docs/data-governance/2026-11-01/step-11/URL-AUDIT-BEFORE.json": {
+    "sha256": "29b911612f23919783487784175ba8de189e2395e566544bc74c0dfded661f0c",
+    "bytes": 55640
+  },
+  "docs/data-governance/2026-11-01/step-11/CRAWL-RISK-REGISTER.json": {
+    "sha256": "eae71c137569e7c896c1a810af02143e326a8569db71352dd43243b92a7052c9",
+    "bytes": 2259
+  },
+  "docs/data-governance/2026-11-01/step-11/CONTROLLED-URL-STATES.json": {
+    "sha256": "51505839a6194013b675b19193d8ba2b828b5ed7716ff28716e47191ee624af9",
+    "bytes": 64668
+  },
+  "docs/data-governance/2026-11-01/step-16/SUMMARY.json": {
+    "sha256": "7ab5b4752ed894f5ac2f2bed555ada78bce396780422c7fbeaf4d87fea956428",
+    "bytes": 1509
+  },
+  "docs/data-governance/2026-11-01/step-16/INPUT-HASHES.json": {
+    "sha256": "bcc32386751d5a8403682ff8d6226f61d3b10e3879f6c1a5823efa1f14936aac",
+    "bytes": 889
+  },
+  "docs/data-governance/2026-11-01/step-16/PRESERVATION.json": {
+    "sha256": "0dc5c13d8a3ee339bb687fe9aeb421870049af5cd7efaba9ed9214bf30b01c1e",
+    "bytes": 6010
+  },
+  "docs/data-governance/2026-11-01/step-16/ACTION-CONTROL.json": {
+    "sha256": "e4ed105e07cbd270247ce2e09874e2b0046873253dca79381a35370c124d41cd",
+    "bytes": 249746
+  },
+  "docs/data-governance/2026-11-01/step-16/SOURCE-RECHECK.json": {
+    "sha256": "cfb22f987e9d785ca2f1b75cedc0b171a762c5142b7ea574e7723c66f079ff18",
+    "bytes": 12194
+  },
+  "docs/data-governance/2026-11-01/step-16/RUN.json": {
+    "sha256": "a6d3aa1e3d621b3368d83ea44a25f6b28045a13246610234831e5d98c0737106",
+    "bytes": 380
+  },
+  "docs/research/2026-10-22/expansion-data.json": {
+    "sha256": "3efd0edf5a346399dd11f73a819a8696661e75124a3f1c090648b04902fcafba",
+    "bytes": 870555
+  },
+  "docs/research/2026-10-22/phase-1-roadmap.json": {
+    "sha256": "939cdec119eab4efdc4d73ab8ec1a99da6e7f719278add0784512f629ebe14df",
+    "bytes": 430633
+  },
+  "docs/research/2026-10-22/research-data.json": {
+    "sha256": "46975d40145cb3d6fd92c554ab8cc13db37bfe9682c9f655a71622725d5574d5",
+    "bytes": 1025916
+  },
+  "docs/research/2026-10-30/FINAL-PILOT.json": {
+    "sha256": "48d21d0a135cec40ebde41755846b55b296b88ec37dada7e5b52439e37829aef",
+    "bytes": 70655
+  },
+  "docs/research/2026-10-30/FINAL-VALIDATION.json": {
+    "sha256": "3d77a390e084aea1019efd70a5e5112a233cb588a7e22b2367eb2232388023f2",
+    "bytes": 1164
+  },
+  "docs/research/2026-10-30/PRESERVATION-HASHES.json": {
+    "sha256": "47e121614819d4bfe81c6f71c52d53522dd5e990f0b72ee917b9003ce6e38460",
+    "bytes": 2509
+  },
+  "docs/research/2026-10-30/recovery/FIRST-PRODUCT-OBSERVATIONS.json": {
+    "sha256": "e51adfb0e6c1133820dcea0e6e19cb7cdbf0929f48808465421e4be240d35107",
+    "bytes": 42453
+  },
+  "docs/research/2026-10-30/recovery/RECOVERED-LEGACY-REFERENCES.json": {
+    "sha256": "459a36f275618c37a07f90c9bf3efc5580b941852e9c71bb1d1c87f67fa8d1bc",
+    "bytes": 6485
+  },
+  "docs/research/2026-10-30/recovery/DATABASE-PRESERVATION.json": {
+    "sha256": "0bf929fc0ab3550dc7f8c0040e429b9cd69ac57ee6880a3c0bcf9499c7b6a0c1",
+    "bytes": 9815
+  },
+  "docs/research/2026-10-30/recovery/VISUAL-CORRECTIONS.json": {
+    "sha256": "28b1b484a2846564e42c5c5eb70b14e694a70ce52afbfc111f05af8839af116c",
+    "bytes": 64691
+  },
+  "docs/research/2026-10-30/recovery/RECOVERY-SUMMARY.json": {
+    "sha256": "57fb2ae10b200f128f69cddcb606043495d97bd6b3599d7b76ca3c9d75482c87",
+    "bytes": 888
+  },
+  "docs/research/2026-10-30/recovery/PRESERVATION-BASELINE.json": {
+    "sha256": "3ac59c73448953df8c7edcb96c55932f18f1ca1c556261fb3bb3ccffdec2534e",
+    "bytes": 2937
+  },
+  "docs/research/2026-10-30/recovery/RECOVERY-VALIDATION.json": {
+    "sha256": "b2afc47708ea4dc8a71a76c189a1d5c7b6ad99020d95a7e6a8ef49652d613094",
+    "bytes": 1789
+  },
+  "docs/research/2026-10-30/recovery/SCREENSHOT-TRANSCRIPTIONS.json": {
+    "sha256": "f6f1fb94b8367d74ac17f089391425c65165545285f5148761965482f467c1ff",
+    "bytes": 298709
+  },
+  "docs/research/2026-10-30/recovery/PILOT-RECONCILIATION.json": {
+    "sha256": "8b31860e629338c8f9e07d36ee140749a5aa428ca1a399fb150415db6779bb32",
+    "bytes": 115072
+  },
+  "docs/research/2026-10-30/recovery/SCREENSHOT-INVENTORY.json": {
+    "sha256": "352f0f6c97fa40e90ee80a2de4d86bc7cadc6a11b3c51c927c4975c222eda6db",
+    "bytes": 20035
+  },
+  "docs/research/2026-10-30/recovery/ARCHITECTURE-MAPPING.json": {
+    "sha256": "1011b0ae46426ce7d55c927f46772453ec1921349ccaa20f6c166477f4d414fe",
+    "bytes": 1612569
+  },
+  "docs/research/2026-10-30/harness-batch/30104-355M-CATALOG.json": {
+    "sha256": "1e29bd84af3c3dfbd7af3db0298c8d901fc7e725f269b4662d6af6c0b1fbd086",
+    "bytes": 951
+  },
+  "docs/research/2026-10-30/harness-batch/ISOLATED-INTEGRATION.json": {
+    "sha256": "c948123b3db84e7be339d27587dc7863603454acaeeb207fa6daade51ca1d470",
+    "bytes": 4065
+  },
+  "docs/research/2026-10-30/harness-batch/SERP-EVIDENCE.json": {
+    "sha256": "e7f6501b2fb8d8e49a75a2c787e6adab45e9aeea9461544584aa2da6b2b0dcbb",
+    "bytes": 12600
+  },
+  "docs/research/2026-10-30/harness-batch/BATCH-VALIDATION.json": {
+    "sha256": "431d2b44d1d200fd328aa7315a379744c7aa90d28a0511179b3d6ac6510277e4",
+    "bytes": 9192
+  },
+  "docs/research/2026-10-30/harness-batch/GATE-ASSESSMENTS.json": {
+    "sha256": "39bc10200a4db126e4df8946b48cbc40f83972a4f3da8125198feb5f717d87d7",
+    "bytes": 9103
+  },
+  "docs/research/2026-10-30/harness-batch/30503-355M-CATALOG.json": {
+    "sha256": "99829b6c70831971809cb28d3447dd994b41dc050fee640036d078858868a949",
+    "bytes": 1240
+  },
+  "docs/research/2026-10-30/harness-batch/VERIFIED-VARIANTS.json": {
+    "sha256": "8d6e31f6835e6a8d779bf634c82754cdfa94bf5a9ef387a1dc6e7e9d4911eed0",
+    "bytes": 49198
+  },
+  "docs/research/2026-10-30/harness-batch/BATCH-SUMMARY.json": {
+    "sha256": "0bf04f4da8b04f5fa53f8313aa801ca7d8ab46b1e61061fd9a00a7e6f6202362",
+    "bytes": 531
+  },
+  "docs/research/2026-10-30/harness-batch/ARTICLES.json": {
+    "sha256": "5a92c94b46f5074c5ea97696b03f8113c9b07c7bc24e59427ca63b158eefad0d",
+    "bytes": 54601
+  },
+  "docs/research/2026-10-30/harness-batch/EXECUTED-CHECKS.json": {
+    "sha256": "20a08b343c51e163948a61c5087bdbd43491db1310b76f0ea4e84280bd1a5160",
+    "bytes": 457
+  },
+  "docs/research/2026-10-30/harness-batch/clearance/PRESERVATION.json": {
+    "sha256": "786401c7cc2c3ae842be253fb8801fba703f6aa146e3b679cd8e55a4d280d002",
+    "bytes": 639
+  },
+  "docs/research/2026-10-30/harness-batch/clearance/PRIOR-BASELINE-VALIDATION.json": {
+    "sha256": "e9a069e7aa3590f54414496a9db5340a7f1fe749ca66a52e549cd4c2583833ee",
+    "bytes": 9193
+  },
+  "docs/research/2026-10-30/harness-batch/clearance/FINAL-CLEARANCE.json": {
+    "sha256": "e83de0e35a3f65880e50042d7abbfde968f3c66a079ae56646a10a6242fea321",
+    "bytes": 21799
+  },
+  "docs/research/2026-10-30/harness-batch/clearance/EXECUTED-CHECKS.json": {
+    "sha256": "cbea3fa25b362a818a9a9d1b653a5214dd793ade18cab500d8db06eee9840191",
+    "bytes": 1251
+  },
+  "docs/research/2026-10-30/harness-batch/clearance/USA-SERP-EVIDENCE.json": {
+    "sha256": "9e9bdc31b8be555bf95df20f8cfefb46d758ea336a03087da40260c7304be223",
+    "bytes": 4748
+  },
+  "docs/research/2026-10-30/harness-batch/local-readiness/RECONCILIATION.json": {
+    "sha256": "e24e69cf8f7e017b817eb8b88757ecd36129c0f8bb5b083a6262330d74f6879c",
+    "bytes": 8014
+  },
+  "docs/research/2026-10-30/harness-batch/local-readiness/PRESERVATION.json": {
+    "sha256": "ac947eec35b20573481d19e59b2529f01c6778c5722d54607424e7aa09201cec",
+    "bytes": 6847
+  },
+  "docs/research/2026-10-30/harness-batch/local-readiness/PRIOR-BASELINE-VALIDATION.json": {
+    "sha256": "9efea273604c984b385ed5f6bbca786bc2067386399f8b5adc2d491de5eaeb83",
+    "bytes": 9193
+  },
+  "docs/research/2026-10-30/harness-batch/local-readiness/READINESS.json": {
+    "sha256": "bc391ceebb60bc63f667a9e63c0642c3849351dccc54e0f61a0cc0f22703b8f6",
+    "bytes": 5820
+  },
+  "docs/research/2026-10-30/harness-batch/local-readiness/DUPLICATE-AUDIT.json": {
+    "sha256": "e50ae5946546e2f0be1f89b49dfbc8d0ac677cdb3480cd30329e74cd05eabb10",
+    "bytes": 331591
+  },
+  "docs/research/2026-10-30/harness-batch/local-readiness/EXECUTED-CHECKS.json": {
+    "sha256": "5c7269801a300df23793f61e8c586d9c13b070d4232f8d9451a4b53190f4663e",
+    "bytes": 1369
+  },
+  "docs/research/2026-10-30/harness-batch/local-readiness/KEYWORD-EVIDENCE.json": {
+    "sha256": "9372d8fa15d0dc0097a4d9cfaee7450837628230881f40f85c7ab0df097e6eb5",
+    "bytes": 18568
+  },
+  "STEP-8-BRIEFS.json": {
+    "sha256": "c35a80b98b1984711401b9b2d87e94b6d3bc7df4e6c2fd11802c1662ece10c44",
+    "bytes": 412329
+  },
+  "STEP-6-PAGE-MANIFEST.json": {
+    "sha256": "6d4f1335a3cef7c46157ecb301f96bb65f659f4765ca73b9cb81ec8a34188b68",
+    "bytes": 72339
+  }
+}

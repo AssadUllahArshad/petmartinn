@@ -1,0 +1,194 @@
+[
+  {
+    "use_case_id": "core5-var-0834ac2c95a7bdcd",
+    "name": "car travel",
+    "classification": "YMYL_REVIEW_REQUIRED",
+    "status": "HOLD_PROFESSIONAL_REVIEW",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "PROFESSIONAL_REVIEW_REQUIRED",
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-1acbcc8e37fbfa8d",
+    "name": "training",
+    "classification": "TOO_SUBJECTIVE",
+    "status": "HOLD_DEFINITION",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "REQUIREMENTS_NOT_DEFINED",
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-4484f955ce7ca3a3",
+    "name": "small spaces",
+    "classification": "DATA_INSUFFICIENT",
+    "status": "HOLD_DATA",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-50d15934468395ec",
+    "name": "hiking",
+    "classification": "DATA_INSUFFICIENT",
+    "status": "HOLD_DATA",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-53318ce2a3882016",
+    "name": "multi-cat household",
+    "classification": "DATA_INSUFFICIENT",
+    "status": "HOLD_DATA",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-593bec57c5cd03fb",
+    "name": "pulling control",
+    "classification": "REQUIREMENTS_DEFINABLE",
+    "status": "HOLD_DATA",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": 3,
+    "blockers": [
+      "INSUFFICIENT_DISTINCT_ELIGIBLE_PRODUCTS",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": [
+      "species",
+      "product_type",
+      "front_attachment_available",
+      "girth_min",
+      "girth_max",
+      "validated_control_requirement_evidence"
+    ]
+  },
+  {
+    "use_case_id": "core5-var-5c255bf6d82a3259",
+    "name": "portion control",
+    "classification": "YMYL_REVIEW_REQUIRED",
+    "status": "HOLD_PROFESSIONAL_REVIEW",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "PROFESSIONAL_REVIEW_REQUIRED",
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-6098ee624b056884",
+    "name": "winter / snow",
+    "classification": "DATA_INSUFFICIENT",
+    "status": "HOLD_DATA",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-b6fc08cc3fd76cec",
+    "name": "water play",
+    "classification": "DATA_INSUFFICIENT",
+    "status": "HOLD_DATA",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-c14ebf04b2a3cb56",
+    "name": "hot pavement",
+    "classification": "YMYL_REVIEW_REQUIRED",
+    "status": "HOLD_PROFESSIONAL_REVIEW",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "PROFESSIONAL_REVIEW_REQUIRED",
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-fb56fdcd8194451b",
+    "name": "indoor play",
+    "classification": "DATA_INSUFFICIENT",
+    "status": "HOLD_DATA",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  },
+  {
+    "use_case_id": "core5-var-fe248e79c6495020",
+    "name": "outdoor use",
+    "classification": "TOO_SUBJECTIVE",
+    "status": "HOLD_DEFINITION",
+    "qualified_distinct_products": 0,
+    "required_candidate_count": null,
+    "blockers": [
+      "REQUIREMENTS_NOT_DEFINED",
+      "SCOPED_MINIMUMS_NOT_DEFINED",
+      "MEANINGFUL_DIFFERENTIATION_NOT_VERIFIED"
+    ],
+    "public_page_ready": false,
+    "minimum_coverage": 1,
+    "required_fields": []
+  }
+]

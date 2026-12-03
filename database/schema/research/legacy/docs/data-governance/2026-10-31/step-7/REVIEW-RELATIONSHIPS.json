@@ -1,0 +1,120 @@
+[
+  {
+    "review_page_id": "pilot-20261030-05",
+    "product_id": "harness-20261030-front-range-30503-355m",
+    "primary_competitors": [
+      {
+        "relationship_id": "rel7-competitor-9ec29d671bd25334",
+        "other_product": "harness-20261030-web-master-30104-355m",
+        "status": "PROPOSED"
+      }
+    ],
+    "qualified_comparisons": [
+      {
+        "page_id": "pilot-20261030-07",
+        "planning_status": "HOLD_DATA",
+        "pair_qualified": true,
+        "page_ready": false
+      }
+    ],
+    "alternatives": [
+      {
+        "id": "rel7-alternative-9ec29d671bd25334",
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "status": "HOLD_DATA"
+      }
+    ],
+    "upgrade_relationships": [],
+    "budget_alternatives": [],
+    "premium_alternatives": [],
+    "related_guides": [
+      {
+        "page_id": "pilot-20261030-08",
+        "reason": "Consult measurement instructions before interpreting exact variant dimensions"
+      },
+      {
+        "page_id": "step6-intent-6c120cf27450f495",
+        "reason": "Separate model-specific care explanation from the product decision"
+      }
+    ],
+    "category_hub": "hub:demo-harnesses",
+    "best_for_membership_candidates": [
+      {
+        "page_id": "pilot-20261030-03",
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "status": "HOLD_DATA",
+        "qualified_member": false,
+        "currently_eligible": false,
+        "source": "docs/data-governance/2026-10-31/step-5/BEST-FOR.json",
+        "missing_evidence": [
+          "small_fit_requirements_defined",
+          "eligible_distinct_product_set",
+          "variant_size_ranges_verified",
+          "bulk_dimensions_verified",
+          "fit_exclusions_verified",
+          "approved_use_case_method",
+          "meaningful_differentiation_verified"
+        ],
+        "reason": "Only the stored Medium variant is verified; no approved small-fit method, bulk/fit exclusions or qualified small-fit product set. Front-attachment eligibility is not small-dog suitability.",
+        "future_relationship_needed": "Source-backed fits_use_case under the actual reviewed small-fit method; not created now"
+      }
+    ],
+    "next_decision_rationale": "Exact review → existing qualified comparison for a two-design decision; measurement/care guides explain scoped concepts. No arbitrary same-brand sibling or public link."
+  },
+  {
+    "review_page_id": "pilot-20261030-06",
+    "product_id": "harness-20261030-web-master-30104-355m",
+    "primary_competitors": [
+      {
+        "relationship_id": "rel7-competitor-9ec29d671bd25334",
+        "other_product": "harness-20261030-front-range-30503-355m",
+        "status": "PROPOSED"
+      }
+    ],
+    "qualified_comparisons": [
+      {
+        "page_id": "pilot-20261030-07",
+        "planning_status": "HOLD_DATA",
+        "pair_qualified": true,
+        "page_ready": false
+      }
+    ],
+    "alternatives": [],
+    "upgrade_relationships": [],
+    "budget_alternatives": [],
+    "premium_alternatives": [],
+    "related_guides": [
+      {
+        "page_id": "pilot-20261030-08",
+        "reason": "Consult measurement instructions before interpreting exact variant dimensions"
+      },
+      {
+        "page_id": "step6-intent-6c120cf27450f495",
+        "reason": "Separate model-specific care explanation from the product decision"
+      }
+    ],
+    "category_hub": "hub:demo-harnesses",
+    "best_for_membership_candidates": [
+      {
+        "page_id": "pilot-20261030-03",
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "status": "HOLD_DATA",
+        "qualified_member": false,
+        "currently_eligible": false,
+        "source": "docs/data-governance/2026-10-31/step-5/BEST-FOR.json",
+        "missing_evidence": [
+          "small_fit_requirements_defined",
+          "eligible_distinct_product_set",
+          "variant_size_ranges_verified",
+          "bulk_dimensions_verified",
+          "fit_exclusions_verified",
+          "approved_use_case_method",
+          "meaningful_differentiation_verified"
+        ],
+        "reason": "Only the stored Medium variant is verified; no approved small-fit method, bulk/fit exclusions or qualified small-fit product set. Front-attachment eligibility is not small-dog suitability.",
+        "future_relationship_needed": "Source-backed fits_use_case under the actual reviewed small-fit method; not created now"
+      }
+    ],
+    "next_decision_rationale": "Exact review → existing qualified comparison for a two-design decision; measurement/care guides explain scoped concepts. No arbitrary same-brand sibling or public link."
+  }
+]

@@ -1,0 +1,1483 @@
+[
+  {
+    "variable_id": "var-88f3877d64944f91",
+    "query": "how to put on harness dog",
+    "status": "HOLD",
+    "parent_context": [],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-a85ae6b34e2b49fb",
+    "query": "how to stop a dog from peeing in the house",
+    "status": "HOLD",
+    "parent_context": [],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-187f5d49dd7d53f8",
+    "query": "how to measure a dog for a harness",
+    "status": "SEPARATE_GUIDE",
+    "parent_context": [
+      "dog-harnesses"
+    ],
+    "live_evidence": [
+      "https://www.mypetguid.com/dogs/gear/how-to-measure-a-dog-for-a-harness",
+      "https://www.thatdog.com/guides/how-to-measure-a-dog-for-a-harness/",
+      "https://petsupplies.co/faq/how-do-i-measure-my-dog-for-a-harness",
+      "https://www.petmd.com/dog/general-health/how-to-measure-dog",
+      "https://oregontails.org/things-to-do/hiking/how-to-measure-a-dog-for-a-harness/",
+      "https://www.thatdog.com/guides/how-to-measure-your-dog-for-a-harness/",
+      "https://houndandfield.com/harnesses-leashes-collars/how-to-measure-a-dog-for-a-harness",
+      "https://breedfits.com/guides/how-to-measure-dog-for-harness-collar-crate/",
+      "https://nilosi.com/measure-a-dog-for-a-harness/",
+      "https://pupsizer.com/guides/how-to-measure-a-dog-for-a-harness/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Clear task and source-backed inputs; full editorial/instruction qualification still pending"
+  },
+  {
+    "variable_id": "var-cecc06f9b641c8c6",
+    "query": "how to clean a dog harness",
+    "status": "SEPARATE_GUIDE",
+    "parent_context": [
+      "dog-harnesses"
+    ],
+    "live_evidence": [
+      "https://www.akc.org/expert-advice/gear/choosing-the-right-dog-harness/",
+      "https://ruffwear.com/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-leashes-and-harnesses.html?fmt=png-alpha",
+      "https://www.petzl.com/sfc/servlet.shepherd/version/download/068Tx00000GXUhHIAX",
+      "https://www.wienerandco.com/en/dachshund-advice/washing-and-caring-for-a-harness",
+      "https://elvh.ca/wp-content/uploads/2023/10/ELVH-Handout-Help-Em-Up-Harness-1.pdf",
+      "https://bigandlittledogs.com/blogs/the-dog-park-big-little-dogs-blog/how-to-clean-a-dog-harness",
+      "https://dogsafer.com/resources/wash-inspect-dog-harness",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-clothes.html?fmt=png-alpha",
+      "https://julius-k9.com/harness-properties/harness-adjust-en.pdf"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Clear task and source-backed inputs; full editorial/instruction qualification still pending"
+  },
+  {
+    "variable_id": "var-133d6d9d2cb0add2",
+    "query": "how to choose a dog leash",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-leashes"
+    ],
+    "live_evidence": [
+      "https://www.akc.org/expert-advice/lifestyle/choosing-right-dog-leash/",
+      "https://www.akc.org/expert-advice/training/choosing-right-dog-leash/",
+      "https://www.four-paws.org.au/our-stories/publications-guides/which-leash-suits-which-dog",
+      "https://www.edmontonhumanesociety.com/wp-content/uploads/2024/05/2023-canine-collar-harness-selection-EHS-Resource2.pdf",
+      "https://spca.bc.ca/wp-content/uploads/dog-care-guide.pdf",
+      "https://www.mypetguid.com/dogs/gear/how-to-choose-a-dog-leash",
+      "https://www.preventivevet.com/dogs/how-to-choose-the-right-kind-of-dog-leash",
+      "https://www.petco.com/pet-education/dog/training-behavior/loosh-leash-training",
+      "https://www.petco.com/pet-education/dog/new-dog/choosing-the-best-dog-harness-collar-or-leash",
+      "https://www.consumerreports.org/home-garden/pet-supplies/best-dog-leashes-a3957057656/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-1474c476579723f6",
+    "query": "when to replace a dog leash",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-leashes"
+    ],
+    "live_evidence": [
+      "https://www.pawviso.com/blog/when-should-a-worn-dog-leash-be-replaced/",
+      "https://www.aosom.com/blog-how-to-choose-the-right-dog-leash-for-your-dog.html",
+      "https://nilosi.com/when-to-replace-dog-and-cat-gear/",
+      "https://www.gravipaw.com/blogs/news/how-to-choose-dog-leash",
+      "https://www.petful.com/pet-products/best-dog-leash/",
+      "https://www.minardipets.com/best-dog-leash-maintenance-and-safety-tips.html",
+      "https://petsandpuppy.com/pet-health-blogs/dog-leash-hardware-check-clip-webbing-handle-backup",
+      "https://www.stridepaw.com/blog/a-dog-leash-fixed-length-or-retractable-for-everyday-use/",
+      "https://paws-tales.com/health-wellbeing/best-dog-leash-buying-guide",
+      "https://happypaws.smartlifeitems.com/when-should-you-replace-a-dog-leash/"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-361b5259fc83de53",
+    "query": "how to measure a dog for a collar",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-collars"
+    ],
+    "live_evidence": [
+      "https://fitmypet.co.uk/dogs/guides/measuring/how-to-measure-a-dog-for-a-collar/",
+      "https://www.petmd.com/dog/general-health/how-to-measure-dog",
+      "https://ccecayuga.org/resources/proper-leash-and-collar-fitting",
+      "https://apnews.ca/how-tight-should-a-collar-be-on-a-dog/",
+      "https://iwct-uk.org/wp-content/uploads/2022/11/how-to-fit-a-collar.pdf",
+      "https://www.petsense.com/pages/harnesses-collars-leashes",
+      "https://greendog.pet/pages/measuring-guide",
+      "https://www.akc.org/expert-advice/lifestyle/measure-dog-gear/",
+      "https://iwct-uk.org/education/collar-fitting-guide/",
+      "https://breedfits.com/guides/how-to-measure-dog-for-harness-collar-crate/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-18b65c317012d00d",
+    "query": "how to clean a dog collar",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-collars"
+    ],
+    "live_evidence": [
+      "https://assets.ippc.int/static/media/uploads/resources/national_detector_dog_manual.pdf",
+      "https://www.ippc.int/static/media/uploads/resources/national_detector_dog_manual.pdf",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-collars.html",
+      "https://cdc.gov/healthy-pets/media/pdfs/Cleaning-pet-supplies_web-infographic-H.pdf",
+      "https://www.thevetshed.com.au/assets/brochures/PIG19-16413.pdf",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-collars.html?fmt=png-alpha",
+      "https://m.media-amazon.com/images/I/615Hz-3hjbL.pdf",
+      "https://m.media-amazon.com/images/I/D1YLtAmMPGL.pdf",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-leashes-and-harnesses.html?fmt=png-alpha",
+      "https://www.pawdalondon.com/blogs/pawdalondon-edit/how-to-clean-dog-harness-collar-lead"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-09658b44aedc813d",
+    "query": "how to secure a dog in a car",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-car-safety"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-d16ed8a4c0b8ccec",
+    "query": "how to inspect a dog car harness",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-car-safety"
+    ],
+    "live_evidence": [
+      "https://dogsafer.com/resources/dog-car-harness-fitting",
+      "https://camchinabridge.co.uk/guides/assess-dog-car-harness-carrier-crate/",
+      "https://dogtraveldigest.com/articles/how-to-check-a-car-harness-s-attachment-before-a-trip/",
+      "https://image.chewy.com/is/content/catalog/72112_UseAndCareInstructions._V1503503131_.pdf",
+      "https://betterdogspaces.co.uk/car-travel/measure-dog-for-car-harness/",
+      "https://www.petwareshop.com/images/virtuemart/manuals/montage_allsafe_comfort_en.pdf",
+      "https://www.pawpry.com/guides/how-to-check-dog-car-restraint-crash-test-claims/",
+      "https://dogsafer.com/resources/wash-inspect-dog-harness",
+      "https://caninejointscience.org/articles/best-crash-tested-dog-car-harnesses/",
+      "https://www.petsafe.net/media/downloads/400-2068_3_in_1_Use_Guide.pdf"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-fc66ac833d77dc5d",
+    "query": "how to fit a dog car seat cover",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-car-safety"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-19e530bd825fb5a8",
+    "query": "how to clean a dog car seat cover",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-car-safety"
+    ],
+    "live_evidence": [
+      "https://news.orvis.com/dogs/how-to-remove-dog-stains-and-smells-from-your-car",
+      "https://aiko-bg.com/pub/media/advancedbundles/download/3/4/34465070111_68b135220e20f.pdf",
+      "https://www.akc.org/expert-advice/home-living/how-to-remove-dog-hair-from-car/",
+      "https://consumercare.coscokids.com/sfsites/c/sfc/servlet.shepherd/document/download/0695G00000x8PNgQAM?operationContext=S1",
+      "https://www.otesse.com/articles/how-to-clean-a-dog-car-seat-cover",
+      "https://consumercare.safety1st.com/sfsites/c/sfc/servlet.shepherd/document/download/0695G00000ZmH6MQAV?operationContext=S1",
+      "https://assets.doityourself.com/stry/how-to-wash-dog-car-seat-covers",
+      "https://nilosi.com/how-to-clean-a-dog-car-seat-cover/",
+      "https://images.carid.com/canine-covers/cargo-liners/pdf/1320010-instruction-sheet.pdf",
+      "https://www.babyhillsthailand.com/wp-content/uploads/2018/09/alpha_-protect-NZ_-EU-instructions_8053-05-.pdf"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-c1651c6a00247044",
+    "query": "how to measure dog paws",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-paw-protection"
+    ],
+    "live_evidence": [
+      "https://noseypaws.pet/pages/how-to-measure-my-dogs-paw",
+      "https://www.denverdog.co/dog-paw-size-chart-a-guide-for-denver-hikers",
+      "https://www.chewy.com/education/dog/general/dog-shoes-boots",
+      "https://urbanpup.ca/pages/sizing-guide",
+      "https://tinychihuahuashop.com/pages/how-to-measure-your-dog-s-paws",
+      "https://www.reddogrehab.co.nz/uploads/1/1/8/8/118889065/thera-paw_boot_measurements.pdf",
+      "https://caninecultureuk.com/pages/dog-paw-sizes",
+      "https://cloud.motorsport.unibo.it/article/how-to-measure-dog-paws-the-science-tools-and-why-it-matters",
+      "https://www.mypetguid.com/dogs/gear/how-to-size-dog-boots",
+      "https://www.akc.org/expert-advice/health/dog-boots/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-fc3a31c540fe2699",
+    "query": "how to clean and dry dog boots",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-paw-protection"
+    ],
+    "live_evidence": [
+      "https://www.merck-animal-health.ca/downloads/heart-to-paws-instructions-sheet/",
+      "https://ruffwear.com/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+      "https://ruffwear.co.uk/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+      "https://stories.hanwag.com/wp-content/uploads/2022/07/HANWAG_shoe_care_guide.pdf",
+      "https://www.hurtta247.com/care-instructions",
+      "https://joessportinghouse.neto.com.au/assets/Sizing_Charts_X_Blades.pdf",
+      "https://www.mountaindesigns.com/medias/product-care-instructions-boots-footwear.pdf?context=bWFzdGVyfHJvb3R8MjUzMjkwfGFwcGxpY2F0aW9uL3BkZnxyb290L2g2Zi9oYzYvMTEzNzQxOTQwMzI2NzAvcHJvZHVjdC1jYXJlLWluc3RydWN0aW9ucy1ib290cy1mb290d2Vhci5wZGZ8OWJmYmY3OWZiZjM4ZjZlOTVmZmFiMTk2MzUzMDgxY2I3YWRjODVhMWRlNGFjNzNlM2IxZjM3ODZjMzY1NmFjNA",
+      "https://dogbreedguide.org/articles/how-to-clean-and-maintain-a-set-of-dog-boots/",
+      "https://www.fletcherstewart.com/amfile/file/download/file/98/product/3755/",
+      "https://www.bristol.ac.uk/media-library/sites/vetscience/documents/clinical-skills/Cleaning_Boots_and_Waterproofs.pdf"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-6e19eb025c80b17d",
+    "query": "how to measure a dog for a bed",
+    "status": "HOLD",
+    "parent_context": [
+      "orthopedic-dog-beds"
+    ],
+    "live_evidence": [
+      "https://fitmypet.co.uk/dogs/guides/measuring/how-to-measure-a-dog-for-a-bed/",
+      "https://www.eachpaw.com/pages/size-guide",
+      "https://pawlunova.co.uk/pages/size-guide",
+      "https://dogaspet.com/tools/dog-bed-size-calculator/",
+      "https://fitmypet.co.uk/dogs/how-to-measure/",
+      "https://thepetshopstudio.com/how-to-choose-the-right-dog-bed-size-a-simple-measuring-guide-for-every-breed/",
+      "https://www.wayfair.com/sca/ideas-and-advice/guides/dog-bed-sizes-choosing-the-right-bed-size-for-your-dog-T5791",
+      "https://www.earthbounduk.com/pages/how-to-measure-your-dog-beds",
+      "https://www.petsmart.com/learning-center/dog-care/how-to-choose-the-best-dog-bed/A0063.html",
+      "https://www.petmate.com/blogs/petmate-academy/dog-bed-guide-choose-the-best-for-size-age"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-7d961d2db148067f",
+    "query": "how to clean an orthopedic dog bed",
+    "status": "HOLD",
+    "parent_context": [
+      "orthopedic-dog-beds"
+    ],
+    "live_evidence": [
+      "https://www.petco.com/pet-education/dog/general/replacing-your-dogs-bed",
+      "https://pdf.lowes.com/productdocuments/d6030c94-405a-4989-a0b8-1edc592e5f32/41004782.pdf",
+      "https://www.bissell.com/en-us/blog/how-to-clean-a-dog-bed-or-cat-bed/",
+      "https://www.petmd.com/dog/care/evr_dg_guide-to-washing-dog-bed",
+      "https://help.k9ballistics.com/en-US/my-orthopedic-bed-is-starting-to-smell-how-do-i-clean-it-556885",
+      "https://furmatesusa.com/blogs/news/how-to-wash-and-care-for-an-orthopedic-dog-bed-cover",
+      "https://allearspetcare.com/how-to-wash-an-orthopedic-pet-bed/",
+      "https://vivaessencepet.com/blogs/pet-wellness/clean-orthopedic-dog-bed",
+      "https://www.eachpaw.com/blogs/the-latest/how-to-wash-a-dog-bed",
+      "https://www.akc.org/expert-advice/home-living/how-to-clean-a-dog-bed/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-29bf9a400d3d2457",
+    "query": "how to choose a calming dog bed size",
+    "status": "COMMERCIAL_PAGE_MODULE",
+    "parent_context": [
+      "calming-dog-beds"
+    ],
+    "live_evidence": [
+      "https://www.petco.com/pet-education/dog/general/dog-beds-bedding",
+      "https://www.petsmart.com/learning-center/dog-care/how-to-choose-the-best-dog-bed/A0063.html",
+      "https://www.eachpaw.com/pages/size-guide",
+      "https://thecozypaws.co.uk/blogs/news/calming-dog-bed-anxiety-guide",
+      "https://petcarecommunity.com.au/dogs/gear/dog-bed-size-guide/",
+      "https://mindiampets.com.au/how-to-choose-a-calming-pet-bed-in-2026-expert-advice/",
+      "https://captaincalm.co.uk/reviews/best-calming-beds-uk",
+      "https://visamomo.pet/blog/calming-dog-beds-uk-calming-anxiety-beds-for-dogs",
+      "https://animalsmatter.com/blogs/guides/best-calming-dog-beds-keep-your-canine-cozy-and-secure",
+      "https://animalsmatter.com/blogs/guides/orthopedic-vs-calming-dog-beds"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Observed results combine the task with broader selection/use content; standalone value not established"
+  },
+  {
+    "variable_id": "var-3a5b6f3075b7667b",
+    "query": "how to wash a donut dog bed",
+    "status": "HOLD",
+    "parent_context": [
+      "calming-dog-beds"
+    ],
+    "live_evidence": [
+      "https://www.bakerandbray.com/pages/product-care",
+      "https://cdn.reddingo.nz/media/catalog/category/RedDingo-Dog-DonutBed-Fact-Sheet.pdf",
+      "https://animalsmatter.com/blogs/guides/donut-dog-beds",
+      "https://cdn.reddingo.com/media/catalog/category/RedDingo-Dog-DonutBed-Fact-Sheet.pdf",
+      "https://www.earthbounduk.com/pages/donut-bed-care-instructions",
+      "https://www.bakerandbray.com/collections/eco-calming-beds",
+      "https://bestfriendsbysheri.com/blogs/news/best-friends-by-sheri-washing-instructions",
+      "https://www.criterion-uk.com/blogs/dog-beds/donut-dog-beds-benefits-sizes-cleaning-diy",
+      "https://www.dogsupplyfinder.com/blog/how-to-wash-a-dog-bed/",
+      "https://reddingo.lu/premium-dog-donut-bed-black-dn-nd-bb/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-4955b88ef737f09b",
+    "query": "how to choose a cooling dog bed",
+    "status": "HOLD",
+    "parent_context": [
+      "cooling-dog-beds"
+    ],
+    "live_evidence": [
+      "https://www.akc.org/expert-advice/health/cooling-mats-for-dogs/",
+      "https://www.nbcnews.com/select/shopping/best-cooling-dog-beds-rcna168150",
+      "https://www.news5cleveland.com/cooling-dog-beds",
+      "https://www.petz.uk/best-cooling-dog-bed/",
+      "https://media.tractorsupply.com/is/content/TractorSupplyCompany/tsc/product/documents/dog-housing-guide.pdf",
+      "https://www.livehappypet.com/blog/cooling-dog-bed",
+      "https://www.thepetbench.com/articles/best-cooling-dog-beds/",
+      "https://poochopolis.com/guides/best-cooling-dog-beds",
+      "https://paws-tales.com/health-wellbeing/cooling-dog-beds-review-guide",
+      "https://mypetexperts.com/best-dog-cooling-mats/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-5368a0d1831baeb9",
+    "query": "how to clean an elevated dog bed",
+    "status": "HOLD",
+    "parent_context": [
+      "cooling-dog-beds"
+    ],
+    "live_evidence": [
+      "https://www.akc.org/expert-advice/home-living/how-to-clean-a-dog-bed/",
+      "https://coolaroo.skyworld.com/userfiles/files/Care%20and%20Maintenance%20Docs/Coolaroo%20-%20Care%20and%20Maintenance%20-%20Elevated%20pet%20beds%20and%20replacement%20covers.pdf",
+      "https://talkbeds.com/dog-beds/how-do-you-clean-elevated-and-cooling/",
+      "https://manuals.plus/amazon-basics/b076vsdh8y-elevated-pet-bed-manual.pdf",
+      "https://www.chewy.com/education/dog/general/how-to-clean-dog-beds",
+      "https://www.petmd.com/dog/care/evr_dg_guide-to-washing-dog-bed",
+      "https://simplegreen.com/cleaning-tips/pets/bedding/",
+      "https://pawlunova.co.uk/pages/care-guide",
+      "https://manuals.plus/asin/B0091E7Q44.pdf",
+      "https://superclean.sg/blog/how-to-clean-dog-bed/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-5ec86ea1cd9f347f",
+    "query": "how to measure a dog for a crate",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-crates"
+    ],
+    "live_evidence": [
+      "https://pupsizer.com/guides/how-to-measure-a-dog-for-a-crate/",
+      "https://www.petsmart.com/learning-center/dog-care/dog-crate-size-chart-finding-the-perfect-fit",
+      "https://fitmypet.co.uk/dogs/guides/crate-size/",
+      "https://dogsafer.com/resources/measure-dog-for-crate-size",
+      "https://www.dogsizeguide.com/resources/how-to-measure-dog-for-crate",
+      "https://www.htanimalsupply.com/blogs/pet-home-lifestyle/how-to-measure-dog-for-a-crate",
+      "https://www.petsmart.ca/learning-center/dog-care/dog-crate-size-chart-finding-the-perfect-fit",
+      "https://airpets.com/knowledge-base/questions/measure-pet-for-crate/",
+      "https://www.preventivevet.com/dogs/how-to-measure-and-choose-a-dog-crate",
+      "https://www.petconnection.ie/blogs/pet-care-guides/what-size-dog-crate-do-i-need"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-c643efad5c3d4dd1",
+    "query": "how to clean a dog crate",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-crates"
+    ],
+    "live_evidence": [
+      "https://www.cdc.gov/healthy-pets/about/cleaning-and-disinfecting-pet-supplies.html",
+      "https://www.aspcapro.org/sites/default/files/Spot%20Cleaning%20In%20Dog%20Kennels_ASPCApro.pdf",
+      "https://www.zoetispetcare.com/blog/article/spring-cleaning-pet-owner",
+      "https://goea.la.gov/media/ijnii1qz/cohabitated-human-pet-sheltering-toolkit-v-19-07-23-2018.pdf",
+      "https://www.petco.com/pet-education/dog/pet-parenting/how-to-clean-pets-toys-bed-habitat",
+      "https://assets.kogan.com/files/usermanuals/PPCGMETLXLA_PPCGMETLMDA_UG_V1.1.pdf",
+      "https://www.calgaryhumane.ca/wp-content/uploads/2022/10/Crate-Training-2022.pdf",
+      "https://www.thule.com/en-us/articles/guides/how-to-clean-your-dog-crate",
+      "https://www.animalstart.com/article/how-to-clean-and-maintain-your-pets-travel-carriers-and-crates/",
+      "https://www.aosom.com/blog-how-to-clean-a-dog-crate-without-a-hose.html"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-942646049fef6c70",
+    "query": "how to choose a dog blanket size",
+    "status": "COMMERCIAL_PAGE_MODULE",
+    "parent_context": [
+      "dog-blankets"
+    ],
+    "live_evidence": [
+      "https://www.petsmart.com/learning-center/dog-care/how-to-choose-the-best-dog-bed/A0063.html",
+      "https://www.akc.org/expert-advice/home-living/dog-blankets/",
+      "https://mdspca.org/wp-content/uploads/2025/10/How-to-make-a-Snuggle-Blanket.pdf",
+      "https://www.petmd.com/dog/general-health/blanket-safety-for-pets",
+      "https://www.performancehorseblankets.com/pages/how-to-measure-your-dog-for-a-dog-blanket",
+      "https://www.midlandhumane.org/uploads/2/4/5/2/24522690/blanket_specifications_.pdf",
+      "https://www.chewy.com/education/dog/general/winter-blankets-dogs-cats",
+      "https://www.petco.com/pet-education/dog/general/dog-beds-bedding",
+      "https://paws-tales.com/life-with-your-dog/best-dog-blanket-for-bed-guide",
+      "https://mindiampets.com.au/dog-blanket/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Observed results combine the task with broader selection/use content; standalone value not established"
+  },
+  {
+    "variable_id": "var-c1f805f871d4b8ea",
+    "query": "how to remove hair from dog blankets",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-blankets"
+    ],
+    "live_evidence": [
+      "https://www.akc.org/expert-advice/home-living/how-to-remove-dog-hair/",
+      "https://bedsandspreads.com/how-to-remove-dog-hair-embedded-in-fabric/",
+      "https://www.fidofave.com/blogs/tips-and-guides/how-to-get-dog-hair-off-blankets-comforters-and-sheets",
+      "https://student-portal.uat.jackson.edu.gh/jks/remove-dog-hair-blanket-eypj",
+      "https://www.berryfinds.com/what-gets-dog-hair-off-a-fleece-blanket/",
+      "https://animalso.com/how-to-remove-pet-hair-from-every-part-of-your-home-a-surface-by-surface-guide/",
+      "https://puffy.com/blogs/best-sleep/how-to-get-dog-hair-out-of-wool-blanket",
+      "https://www.petlovers.com/blogs/advice-and-tips/how-to-get-dog-hair-out-of-blankets",
+      "https://www.theduvetadvisor.com/how-to-remove-pet-hair-from-comforter/",
+      "https://pupsgourmetkitchen.com/how-to-get-rid-of-dog-hair-on-blankets/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-3d549842732b8c86",
+    "query": "how to measure a dog for clothing",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-clothing"
+    ],
+    "live_evidence": [
+      "https://puppyunion.com/guides/how-to-measure-your-dog-for-clothes",
+      "https://www.chewy.com/education/dog/general/how-to-measure-your-dog-for-clothes-because-you-know-you-want-to-dress-up-your-pup",
+      "https://www.akc.org/expert-advice/lifestyle/measure-dog-gear/",
+      "https://nilosi.com/how-to-measure-a-dog-for-clothes/",
+      "https://www.petmd.com/dog/general-health/how-to-measure-dog",
+      "https://marketplacer.imgix.net/Zu/whPZq4j8bXIiRGMMseml5lWcY.pdf?s=48b9321a7ae791e72b1fd32b54f5cdd2",
+      "https://www.youtube.com/watch?v=rtMerivlg6U",
+      "https://diypetstudio.com/learn/how-to-measure-your-dog",
+      "https://vibranthound.com/blogs/news/how-to-measure-your-dog-for-clothes",
+      "https://www.pupsparadise.net/articles/how-to-measure-a-dog-for-a-coat"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-ebb857c0cbffaa4a",
+    "query": "how to wash dog clothing",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-clothing"
+    ],
+    "live_evidence": [
+      "https://cdc.gov/healthy-pets/media/pdfs/Cleaning-pet-supplies_web-infographic-H.pdf",
+      "https://feelwithfill.com/en/how-to-wash-dog-clothes/",
+      "https://ae01.alicdn.com/kf/S01dba3c552204b45846711ba89944b83F.pdf",
+      "https://qr.maytag.com/blog/washers-and-dryers/how-to-wash-dog-clothes.html",
+      "https://nilosi.com/how-to-wash-dog-clothes/",
+      "https://compavelle.com/care-guide/",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-clothes.html?fmt=png-alpha",
+      "https://www.parisianpet.com/blogs/news/caring-for-your-dogs-clothes-washing-and-maintenance-tips",
+      "https://www.washingtonpost.com/home/2025/04/23/how-to-do-your-pets-laundry/",
+      "https://speedqueen.com/scoop-blog/laundry-room/tips/how-to-wash-your-pets-items/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-67f497c47ee82178",
+    "query": "how to choose a dog chew toy size",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-chew-toys"
+    ],
+    "live_evidence": [
+      "https://www.aspca.org/about-us/aspca-policy-and-position-statements/position-statement-dog-chewstreats",
+      "https://vcahospitals.com/resources/lifestyle-dog/supplies/how-to-choose-the-best-chew-toy-for-your-dog",
+      "https://www.aaha.org/dont-chew-on-this/",
+      "https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/puppies-dogs/training-dogs-not-to-chew?awc=7028_1664961821_cb31667c5afb8e07a4e85b51017daf8e",
+      "https://www.nylabone.com/-/media/project/oneweb/nylabone/files/sales-support/sell-sheets/nylabone/how-to-choose-your-nylabone-chew.pdf",
+      "https://vbspca.com/wp-content/uploads/2021/03/Educational_SafePetToys_2020.pdf",
+      "https://humanesocietyofcharlotte.org/dog-toys-and-how-to-use-them-safely/",
+      "https://www.paws.org/resources/dog-toys/",
+      "https://www.webvet.com/safe-dog-chew-toys/",
+      "https://www.nylabone.com/-/media/project/oneweb/nylabone/files/sales-support/catalog/digital-nylabone-catalogcompressed-pdf.pdf"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-20663a75b25be4a8",
+    "query": "when to replace a dog chew toy",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-chew-toys"
+    ],
+    "live_evidence": [
+      "https://www.nylabone.com/copy-of-faq",
+      "https://www.nylabone.com/faq",
+      "https://www.benebone.com/pages/when-to-replace",
+      "https://www.aspca.org/about-us/aspca-policy-and-position-statements/position-statement-dog-chewstreats",
+      "https://vcahospitals.com/resources/lifestyle-dog/supplies/how-to-choose-the-best-chew-toy-for-your-dog",
+      "https://www.webvet.com/best-dog-chew-toys/",
+      "https://spca.bc.ca/wp-content/uploads/Bark-resources-youth-treat-puzzles-for-furry-friends.pdf",
+      "https://askavet.com/blogs/news/dog-chew-toys-choosing-the-right-strength-materials-and-safety-features",
+      "https://spca.bc.ca/wp-content/uploads/Bark-resources-youth-square-knot-fleece-toy.pdf",
+      "https://paws-tales.com/health-wellbeing/best-dog-chewing-toy-picks-guide"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-fc799c00fb82d90c",
+    "query": "how to choose a dog puzzle difficulty",
+    "status": "HOLD",
+    "parent_context": [
+      "interactive-dog-toys"
+    ],
+    "live_evidence": [
+      "https://caninegeardigest.com/articles/choosing-the-right-puzzle-toy-difficulty-level/",
+      "https://www.nina-ottosson.com/which-puzzle-game-suits-my-dogcatpet-best/",
+      "https://vmc.vet.osu.edu/sites/default/files/documents/behavioral-med-puzzle-toys-2024.pdf",
+      "https://dogsafer.com/resources/dog-puzzle-feeder-difficulty",
+      "https://daiyum.com/articles/puzzle-toy-difficulty-levels-explained/",
+      "https://www.mypetguid.com/dogs/gear/how-to-choose-a-puzzle-toy-for-your-dog",
+      "https://www.webvet.com/dog-puzzle-toys/",
+      "https://grazepet.com/blog/dog-puzzle-toy-levels-explained/",
+      "https://caninemobilityguide.com/articles/puzzle-toys-for-dogs-who-give-up-easily/",
+      "https://www.petdrugsonline.co.uk/pet-advice/best-dog-puzzle-toys"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-138ccf597492d5c3",
+    "query": "how to clean dog puzzle toys",
+    "status": "HOLD",
+    "parent_context": [
+      "interactive-dog-toys"
+    ],
+    "live_evidence": [
+      "https://www.petco.com/pet-education/dog/pet-parenting/how-to-clean-pets-toys-bed-habitat",
+      "https://vmc.vet.osu.edu/sites/default/files/documents/behavioral-med-puzzle-toys-2024.pdf",
+      "https://www.dutch.com/blogs/dogs/how-to-clean-dog-toys",
+      "https://image.chewy.com/is/content/catalog/1097350_UseAndCareInstructions._V1729285978_.pdf",
+      "https://image.chewy.com/is/content/catalog/1097382_UseAndCareInstructions._V1729286048_.pdf",
+      "https://indoorpet.osu.edu/sites/default/files/imce/IndoorPet_EnrichmentForDogs.pdf",
+      "https://useactive.com/how-to-clean-sanitize-dog-cat-toys/",
+      "https://www.animalstart.com/article/the-best-practices-for-washing-and-maintaining-your-dogs-bedding-and-toys/",
+      "https://petplaza.co.za/dog-puzzle-toys-for-boredom/",
+      "https://www.preventivevet.com/dogs/how-to-wash-dog-toys-safely"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-b3d7e80bc48af1b5",
+    "query": "how to choose a dog fetch ball size",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-fetch-toys"
+    ],
+    "live_evidence": [
+      "https://www.akc.org/wp-content/uploads/2024/09/Setting-Up-Your-Fetch-Course-Feb-2024.pdf",
+      "https://www.pdsa.org.uk/what-we-do/blog/how-to-choose-a-safe-ball-for-your-dog",
+      "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2024/02/15083944/Setting-Up-Your-Fetch-Course-Feb-2024-p-.pdf",
+      "https://www.petmate.com/blogs/petmate-academy/best-dogs-fetching-toy-outdoor-play",
+      "https://www.preventivevet.com/dogs/choosing-the-best-fetch-toys-for-your-dog",
+      "https://plooshy.com/articles/fetch-toys-balls-bumpers-and-launchers/",
+      "https://woopf.com/products/meteorbite-dog-fetch-ball?variant=50888268611880",
+      "https://petdirect.co.nz/blog/fetch-toys-for-dogs-nz-guide",
+      "https://petdirect.co.nz/blog/dog-ball-sizes-explained",
+      "https://www.doggytalks.com/dog-fetch-toys-dogs"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-cfe9196fbe5adcb6",
+    "query": "when to replace a dog fetch ball",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-fetch-toys"
+    ],
+    "live_evidence": [
+      "https://www.pdsa.org.uk/what-we-do/blog/how-to-choose-a-safe-ball-for-your-dog",
+      "https://wiki.cirius.pet/en/dog-toy-selection-guide/",
+      "https://www.akc.org/wp-content/uploads/2024/09/Setting-Up-Your-Fetch-Course-Feb-2024.pdf",
+      "https://images.akc.org/pdf/fetch-judge-guide.pdf",
+      "https://www.petmate.com/blogs/petmate-academy/best-fetch-toys-for-dogs-how-to-choose-the-right-one",
+      "https://www.ckc.ca/en/Files/Forms/Shows-Trials/Event-Rules-Regulations/Fetch-Rules-and-Regulations-339-01-05.aspx",
+      "https://everydaypetgear.com/dog-fetch-toys-guide/",
+      "https://pawcarecorner.com/best-outdoor-toys-for-fetch/",
+      "https://dogtoychoice.com/how-often-should-you-replace-dog-toys/",
+      "https://www.ckc.ca/en/Files/Forms/Shows-Trials/Event-Rules-Regulations/Fetch-Rules-and-Regulations-339-01-05"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-f063b99fc19cfd49",
+    "query": "how to choose a brush for a dog coat",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-grooming-brushes"
+    ],
+    "live_evidence": [
+      "https://vcahospitals.com/resources/lifestyle-dog/supplies/choose-the-best-brush-for-your-pet",
+      "https://www.aspca.org/pet-care/dog-care/dog-grooming-tips",
+      "https://www.akc.org/expert-advice/health/types-dog-brushes-shedding/",
+      "https://breedfits.com/guides/dog-brush-by-coat-type/",
+      "https://dakotaveterinarycenter.com/wp-content/uploads/2020/10/grooming-and-coat-care-for-your-dog.pdf",
+      "https://www.mypetguid.com/dogs/grooming/how-to-choose-a-dog-brush",
+      "https://www.chewy.com/education/dog/grooming/less-shedding-yes-please-your-guide-to-the-best-dog-brushes-to-groom-your-pet",
+      "https://www.hickorytreeveterinaryhospital.com/uploads/1/3/0/6/130643807/grooming_and_coat_care_for_your_dog_1.pdf",
+      "https://humanesocietyhbg.org/wp-content/uploads/2022/09/VRC-Grooming.pdf",
+      "https://www.dogsnsw.org.au/media/6217/essential-tips-for-effective-dog-brushing-april-2024.pdf"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-725115b90737dff4",
+    "query": "how to clean dog grooming brushes",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-grooming-brushes"
+    ],
+    "live_evidence": [
+      "https://www.wahl.co.uk/content-hub/product-guides/dog-grooming-tools-cleaning-hygiene-guide/",
+      "https://www.cfsph.iastate.edu/Assets/tipsheet-cd-grooming-equip.pdf",
+      "https://vcahospitals.com/resources/conditions-dog/skin-coat/pet-grooming-tips",
+      "https://www.oscarandzo.com.au/blogs/fresh-from-the-journal/how-to-clean-dog-grooming-brushes-and-combs",
+      "https://www.petbusinessinsurance.co.uk/news/how-to-clean-dog-grooming-equipment/",
+      "https://www.abkgrooming.com/blogs/grooming/dog-grooming-salon-hygiene-sop-daily-weekly-monthly-cleaning-checklist",
+      "https://www.petsradar.com/advice/how-to-clean-a-dog-brush-and-grooming-kit-equipment",
+      "https://www.akc.org/expert-advice/dog-care/how-to-groom-a-dog/",
+      "https://www.dogsafer.com/resources/dog-grooming-tool-cleaning-storage",
+      "https://www.otesse.com/articles/how-to-clean-a-pet-grooming-brush"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-9c619f5af798e7ec",
+    "query": "how to choose a dog nail grinder",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-nail-grinders"
+    ],
+    "live_evidence": [
+      "https://www.webvet.com/best-dog-nail-grinders/",
+      "https://www.whole-dog-journal.com/lifestyle/dog-gear/gear-and-products/the-best-dog-nail-grinders/",
+      "https://www.consumerreports.org/home-garden/pets/best-dog-nail-clippers-and-grinders-a9964782160",
+      "https://dogbreedguide.org/articles/best-nail-grinder-for-dogs/",
+      "https://caninegeardigest.com/articles/best-nail-grinder-for-dogs/",
+      "https://mypetexperts.com/best-dog-nail-clippers/",
+      "https://groomboard.com/blog/best-dog-nail-grinders",
+      "https://www.petsradar.com/buying-guides/best-nail-grinders-for-pets",
+      "https://s3.amazonaws.com/assets.prod.vetlearn.com/22/5ade00b79711e087120050568d3693/file/CareGuide_TrimmingYourDog%27sNails.pdf",
+      "https://kvcare.org/wp-content/uploads/sites/75/2021/06/TrimmingDogsNails_Presto.pdf"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-c306f1612084d3dd",
+    "query": "how to replace dog nail grinder bands",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-nail-grinders"
+    ],
+    "live_evidence": [
+      "https://www.furminator.com/products/tools/nail-care/replacement-grinding-bands",
+      "https://image.chewy.com/is/content/catalog/104486_UseAndCareInstructions._V1503495931_.pdf",
+      "https://cdn-andiswebcontent.azureedge.net/production/images_and_docs/pdf/65955-cordless-professional-nail-grinder-dng-1-use-care.pdf",
+      "https://www.wahlpro.com/amfile/file/download/file/3720/product/6651/",
+      "https://www.petedge.com/media/Product%20PDFs/Assorted/AD65880_INS.pdf",
+      "https://www.wahl.co.uk/app/uploads/2018/08/ZB041-Pet-Nail-Grinder-Instruction-ZX795X-Rev3-11-17_A6.pdf",
+      "https://m.media-amazon.com/images/I/A144XTZMYLL.pdf",
+      "https://manualsfile.com/product/p80da2aua7.html",
+      "https://bellecooper.com.au/dog-nail-grinder-maintenance-guide-how-to-clean-replace-and-sharpen-grinding-heads/",
+      "https://www.chewy.com/andis-pet-nail-grinder-replacement/dp/54013"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-625ce8a60c9b5c25",
+    "query": "how to choose a dog shampoo",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-shampoo"
+    ],
+    "live_evidence": [
+      "https://www.chewy.com/education/dog/grooming/dog-shampoo",
+      "https://vcahospitals.com/resources/conditions-dog/skin-coat/tailor-your-pet-s-shampoo-to-their-skin-care-needs",
+      "https://www.petmd.com/dog/vet-verified/best-dog-shampoos",
+      "https://www.petsmart.com/learning-center/dog-care/your-guide-to-choosing-the-right-dog-shampoo",
+      "https://www.preventivevet.com/pets/dog-and-cat-shampoo-which-to-use",
+      "https://www.betterpet.com/learn/best-dog-shampoos",
+      "https://vcahospitals.com/pediatric/puppy/prep-supplies/how-to-choose-a-puppy-shampoo",
+      "https://www.petmd.com/dog/general-health/can-you-use-human-shampoos-on-dogs",
+      "https://www.petcircle.com.au/discover/best-dog-shampoo",
+      "https://www.nbcnews.com/select/shopping/best-dog-shampoos-rcna101261"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-9b7180e7306c00e2",
+    "query": "how to rinse dog shampoo thoroughly",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-shampoo"
+    ],
+    "live_evidence": [
+      "https://vcahospitals.com/resources/conditions-dog/skin-coat/get-your-pet-bathing-routine-down",
+      "https://vth.vetmed.vt.edu/animal-care-tips/bathing-tips.html",
+      "https://vcahospitals.com/lakeline/know-your-pet/how-to-bathe-dogs-with-medicated-shampoo",
+      "https://www.merckvetmanual.com/dog-owners/skin-disorders-of-dogs/treatment-of-skin-disorders-in-dogs?content=summary",
+      "https://www.northvets.co.nz/wp-content/uploads/2015/07/PRACTICAL-TIPS-FOR-SHAMPOOING-DOGS.pdf",
+      "https://www.aspca.org/pet-care/dog-care/dog-grooming-tips",
+      "https://www.banfield.com/Wellness-at-banfield/Skin-and-coat-care/How-to-bathe-your-pet",
+      "https://www.animaldermatology.co.nz/uploads/7/1/2/1/7121976/medicated_shampooing_-_tips_for_dog__cat_owners.pdf",
+      "https://s3.amazonaws.com/assets.prod.vetlearn.com/09/d94710b78611e087120050568d3693/file/CareGuide_BathingYourDog.pdf",
+      "https://www.dechra-us.com/Files/Files/SupportMaterialDownloads/US/How-To-Shampoo-Your-Pet-English-FINAL-02CS-DER21007-0421.pdf"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-e5f4072ae067b639",
+    "query": "how to choose a cat bed size",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-beds"
+    ],
+    "live_evidence": [
+      "https://www.petsmart.com/learning-center/cat-care/how-to-choose-a-cat-bed",
+      "https://www.petcircle.com.au/discover/which-cat-bed-should-i-choose",
+      "https://www.wayfair.ca/sca/ideas-and-advice/guides/cat-beds-buying-guide-T21211",
+      "https://www.chewy.com/education/cat/general/catnap-approved-how-to-choose-the-best-cat-bed-for-your-pet",
+      "https://www.aosom.com/blog-how-to-choose-a-cat-bed-comfort-size-and-style-tips.html",
+      "https://thepetedithome.com/blogs/news/cat-bed-size-guide",
+      "https://mitodo.com.sg/blogs/nap-notes/best-cat-bed-singapore",
+      "https://petshopee.com.au/blogs/news/best-cat-beds-for-australian-cats-complete-buying-guide",
+      "https://www.petshopdirect.com.au/article/how-to-choose-a-cat-bed",
+      "https://whopets.co.uk/pages/complete-guide-to-choosing-a-cat-bed-uk"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-dfd4b5176dbf19e1",
+    "query": "how to clean a cat bed",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-beds"
+    ],
+    "live_evidence": [
+      "https://www.cdc.gov/healthy-pets/about/cleaning-and-disinfecting-pet-supplies.html",
+      "https://www.bissell.com/en-us/blog/how-to-clean-a-dog-bed-or-cat-bed/",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-a-cat-bed.html?fmt=png-alpha",
+      "https://www.zoetispetcare.com/blog/article/spring-cleaning-pet-owner",
+      "https://www.rspcasa.org.au/wp-content/uploads/2020/09/Cat-Care-Procedure.pdf",
+      "https://www.askteamclean.com/us/en/personalcare/how-to-wash-a-cat-bed.html",
+      "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-a-cat-bed.html",
+      "https://www-apigw-lb.petco.com/pet-education/dog/pet-parenting/how-to-clean-pets-toys-bed-habitat",
+      "https://www.aosom.com/blog-how-to-clean-cat-beds-safely-a-complete-care-guide.html",
+      "https://www.petco.com/pet-education/dog/pet-parenting/how-to-clean-pets-toys-bed-habitat"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-10230b9136d56747",
+    "query": "how to choose a cat tree for a room",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-trees"
+    ],
+    "live_evidence": [
+      "https://www.mypetguid.com/cats/gear/how-to-choose-a-cat-tree",
+      "https://www.petsmart.ca/learning-center/cat-care/a-guide-to-cat-furniture",
+      "https://honeyandpaw.com/blogs/care-guides/cat-tree-buying-guide",
+      "https://www.rspca.org.uk/documents/d/rspca/getting-ready-for-your-rescue-cat",
+      "https://www.wayfair.com/sca/ideas-and-advice/guides/cat-tree-buying-guide-T517",
+      "https://www.rspca.org.uk/documents/1494939/7712578/P93%2BPre-adoption_booklet_cats_2023_WEB.pdf/ea24f996-2fb5-2ba3-5d08-fbb58a2bd37e?t=1679481915168",
+      "https://www.wayfair.ca/sca/ideas-and-advice/guides/cat-tree-buying-guide-T2553",
+      "https://catsindubai.ae/a/blog/post/How-to-Choose-a-Cat-Tree-in-Dubai",
+      "https://www.chewy.com/education/cat/general/yes-your-kitty-needs-a-cat-tree-heres-how-to-choose-the-best-one",
+      "https://www.consumerreports.org/home-garden/expert-tips-to-help-you-find-the-right-cat-tree-a8477825976/"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-e8819193c74712e8",
+    "query": "how to check cat tree stability",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-trees"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-3dc30c068454dde2",
+    "query": "how to choose a cat scratcher height",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-scratchers"
+    ],
+    "live_evidence": [
+      "https://www.chewy.com/education/cat/training-and-behavior/cat-scratching-posts-to-match-your-kittys-scratching-style",
+      "https://www.safehavenforcats.org/wp-content/uploads/2018/08/Handout-Prevent-Cats-From-Scratching-Undesirable-Areas.pdf",
+      "https://pets.madabase.com/guides/cat-scratching-posts-buying-guide",
+      "https://www.mypetguid.com/cats/gear/how-tall-does-a-cat-scratching-post-need-to-be",
+      "https://catscompleteguide.com/buying-guides/scratching-post-buying-guide/",
+      "https://www.pawschicago.org/fileadmin/media/images/News_Resources/Cat_Resources/CatResource_InappropriateScratching_2019-web.pdf",
+      "https://catbasket.uk/buying-guides/best-cat-scratcher-uk.html",
+      "https://live.petremedy.co.uk/wp-content/uploads/2025/03/Daniel-Shaw-Science-of-Feline-Stress.pdf",
+      "https://michipedia.es/en/articles/how-to-choose-a-scratching-post",
+      "https://remews.com/articles/scratching-post-review"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-4b14bcbc974add92",
+    "query": "when to replace a cat scratcher",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-scratchers"
+    ],
+    "live_evidence": [
+      "https://www.petmate.com/blogs/petmate-academy/how-to-choose-the-best-cat-scratcher-for-your-cat",
+      "https://catbasket.uk/buying-guides/best-cat-scratcher-uk.html",
+      "https://www.nookaroo.com/blogs/cat-journal/how-to-clean-cardboard-cat-scratcher",
+      "https://www.gladwags.com/blog/2023/3/6/what-is-your-cats-scratching-preference",
+      "https://www.pawdwellpets.com/blogs/blog/how-often-should-you-replace-a-cat-scratcher",
+      "https://www.mypetguid.com/cats/gear/when-to-replace-a-worn-cat-scratching-post",
+      "https://www.pawkit.eu/guide-cat-scratcher-types.html",
+      "https://nilosi.com/when-to-replace-dog-and-cat-gear/",
+      "https://amouu.com/blogs/news/when-to-replace-cardboard-cat-scratcher",
+      "https://www.fairelapet.com/blogs/news/when-to-replace-cardboard-cat-scratcher"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-419de92084d0899a",
+    "query": "how to measure a cat for a carrier",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-carriers"
+    ],
+    "live_evidence": [
+      "https://abvc.ae/blog/measuring-pet-for-travel/",
+      "https://perchandpurr.com/daily-care/cat-carrier-sizing-guide",
+      "https://www.petmate.com/blogs/petmate-academy/cat-carrier-buyers-guide-soft-hard-sided-airline-approved",
+      "https://petproductauthority.com/blogs/guides/how-to-measure-pet-carrier",
+      "https://nilosi.com/how-to-measure-a-pet-for-a-carrier/",
+      "https://enviroliteracy.org/how-do-i-measure-my-cat-for-a-cat-carrier/",
+      "https://furfriendcares.com/blogs/pet-travel-guides/how-to-measure-a-cat-for-a-carrier",
+      "https://www.petco.com/pet-education/cat/vet-qa/measure-cat-carrier-size-fit",
+      "https://carryden.com/us/pet-carrier-size-guide/",
+      "https://food.ec.europa.eu/system/files/2020-11/aw_platform_plat-conc_guide_dog-cat_transport-land.pdf"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-ea795a250fe083a2",
+    "query": "how to clean a cat carrier",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-carriers"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-1c82d338d6603e38",
+    "query": "how to measure a window for a cat perch",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-window-perches"
+    ],
+    "live_evidence": [
+      "https://snouttech.com/best-cat-window-perch/",
+      "https://spca.bc.ca/wp-content/uploads/cat-care-guide.pdf",
+      "https://purrmint.com/pages/which-cat-window-perch-fits-my-window",
+      "https://assets.petco.com/petco/image/upload/2363438-instructions-1.pdf",
+      "https://www.bunnings.com.au/diy-advice/outdoor-living/pets-wildlife/how-to-build-a-cat-window-hammock",
+      "https://www.webvet.com/cat-window-perches/",
+      "https://store.svd.pet/products/cat-window-perch",
+      "https://www.hssv.org/wp-content/uploads/2020/06/UPDATED-Garden-Cat-Adoption-Guide-.pdf",
+      "https://catiospaces.com/wp-content/uploads/2017/03/How-To-Measure-Window-Box.pdf",
+      "https://mewswell.store/blogs/guides/window-cat-perches-hammocks-guide"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-8741d917e7c9be12",
+    "query": "how to inspect cat perch mounts",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-window-perches"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-3aa79cf34aba6063",
+    "query": "how to choose a cat litter box size",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-litter-boxes"
+    ],
+    "live_evidence": [
+      "https://www.petco.com/pet-education/cat/new-cat/choosing-a-new-litter-box-for-a-cat-or-kitten",
+      "https://www.torontohumanesociety.com/how-to-choose-a-litter-box-for-your-cat/",
+      "https://spca.bc.ca/wp-content/uploads/2026/02/PFH-Toolkit-Animal-Care-Resources-All.pdf",
+      "https://www.battersea.org.uk/pet-advice/cat-advice/best-litter-tray-set-up",
+      "https://www-sp-lb.petco.com/pet-education/cat/new-cat/choosing-a-new-litter-box-for-a-cat-or-kitten",
+      "https://www.sspca.org/sites/main/files/file-attachments/litterboxes.pdf?1723667309=",
+      "https://humanesocietyhbg.org/wp-content/uploads/2022/09/VRC-Litterbox-Care.pdf",
+      "https://www.louisacounty.gov/DocumentCenter/View/10311/Cat-Litter-box",
+      "https://felineering.com/guides/what-size-litter-box-does-a-cat-need/",
+      "https://www.anchoranimalhospital.com/services/cats/litter-box-training"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-84fad79857e061a0",
+    "query": "how to clean a cat litter box",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-litter-boxes"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-b63448b4b13bd822",
+    "query": "how to choose an interactive cat toy",
+    "status": "HOLD",
+    "parent_context": [
+      "interactive-cat-toys"
+    ],
+    "live_evidence": [
+      "https://animalso.com/the-12-best-interactive-cat-toys-of-2026/",
+      "https://www.chewy.com/education/cat/training-and-behavior/best-cat-toys",
+      "https://www.webvet.com/interactive-cat-toys/",
+      "https://www.petmd.com/cat/general-health/guide-to-buying-cat-toys",
+      "https://snouttech.com/best-interactive-cat-toys/",
+      "https://www.petsradar.com/buying-guides/best-interactive-cat-toys",
+      "https://www.petfectioncorner.com.au/blogs/news/how-to-choose-interactive-cat-toys-for-indoor-cats",
+      "https://askavet.com/blogs/news/guide-to-buying-cat-toys-a-vet-s-2025-tips-for-play-safety-bonding",
+      "https://humanepro.org/sites/default/files/documents/cat-behavior-counseling-guide-2025-final.pdf",
+      "https://sfhumanesociety.org/wp-content/uploads/2024/02/Cat-Toys-and-How-to-Use-Them.pdf"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-f6a53accdfb577f3",
+    "query": "how to inspect interactive cat toys",
+    "status": "HOLD",
+    "parent_context": [
+      "interactive-cat-toys"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-f99c379ca0118ccc",
+    "query": "how to choose a cat wand toy",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-wand-toys"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-347036f6f0a8f762",
+    "query": "when to replace cat wand attachments",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-wand-toys"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-11e5fe9b99b77d4f",
+    "query": "how to choose a catnip toy size",
+    "status": "HOLD",
+    "parent_context": [
+      "catnip-toys"
+    ],
+    "live_evidence": [
+      "https://www.paws.org/resources/cat-toys/",
+      "https://www.brindlepets.ca/collections/catnip-toys",
+      "https://humanesocietysoco.org/ar/wp-content/uploads/2018/12/cat-toys.pdf",
+      "https://sfhumanesociety.org/wp-content/uploads/2024/02/Cat-Toys-and-How-to-Use-Them.pdf",
+      "https://www.oregonhumane.org/safe-and-fun-cat-toys/",
+      "https://arlgp.org/content/uploads/2023/01/ARLGP-Foster-Manual-1.pdf",
+      "https://vcahospitals.com/arboretum-view/primary/know-your-pet/cat-behavior-and-training---play-and-play-toys",
+      "https://www.greatplainsspca.org/wp-content/uploads/2009/07/cat-toys.pdf",
+      "https://sahumane.org/wp-content/uploads/2016/03/cat_toys_and_how_to_use_them_2012.pdf",
+      "https://bestfriendsvet.com/library/how-to-choose-toys-treats-for-your-cat-or-kitten/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-bbf65f8cfb66ccd8",
+    "query": "how to store catnip toys",
+    "status": "HOLD",
+    "parent_context": [
+      "catnip-toys"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-3c76753fdd5fd490",
+    "query": "how to choose a cat water fountain capacity",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-water-fountains"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-4eb0f5f7bfb94829",
+    "query": "how to clean a cat water fountain pump",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-water-fountains"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-993ea22f8832f828",
+    "query": "how to choose a brush for a cat coat",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-grooming-brushes"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-a5434b4487f1f826",
+    "query": "how to clean cat grooming brushes",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-grooming-brushes"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-ef060b4113e032e4",
+    "query": "how to choose cat nail clippers",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-nail-clippers"
+    ],
+    "live_evidence": [
+      "https://vcahospitals.com/know-your-pet/how-to-trim-a-cats-nails",
+      "https://www.petsmart.com/learning-center/cat-care/cat-nail-clippers",
+      "https://vcahospitals.com/leon-springs/know-your-pet/how-to-trim-a-cats-nails",
+      "https://www.pdsa.org.uk/pet-help-and-advice/pet-health-hub/other-veterinary-advice/how-to-clip-your-cat-s-claws",
+      "https://vcacanada.com/know-your-pet/how-to-trim-a-cats-nails",
+      "https://www.petmd.com/cat/general-health/how-to-trim-cat-nails?ch=1",
+      "https://www.petsmart.ca/learning-center/cat-care/cat-nail-clippers",
+      "https://image.petmd.com/files/2026-02/cat%20nail%20care%20-%20PetMD%20ENGLISH.pdf?VersionId=A6EgMUck_Kb2n2cHcJNJLmbF40xAzWpA",
+      "https://www.petmd.com/news/view/how-often-should-you-trim-cats-nails-37807",
+      "https://www.nbcnews.com/select/shopping/best-cat-nail-clippers-rcna151137"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-d3bb36900f5461e3",
+    "query": "how to clean cat nail clippers",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-nail-clippers"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-c64f7344c57efe9f",
+    "query": "how to choose a dog slow feeder size",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-slow-feeders"
+    ],
+    "live_evidence": [
+      "https://www.ukpetfood.org/static/65de2abb-a72d-4d6f-8a4b638b53087fb9/25c59779-b16c-414a-8ed87b154cce6391/Choking-Hazards.pdf",
+      "https://niocs.com/articles/slow-feeder-bowl-size-chart-by-dog-weight",
+      "https://veterinaryevidence.org/index.php/ve/article/viewFile/71/93",
+      "https://sniffsettle.com/guides/slow-feeder-bowl-size-and-shape-guide",
+      "https://pawpry.com/guides/choose-and-test-dog-slow-feeder-bowl/",
+      "https://pawzevent.com/blog/slow-feeder-bowl-size/",
+      "https://allearspetcare.com/what-size-slow-feeder-bowl/",
+      "https://www.petsmart.com/learning-center/dog-care/the-dish-what-to-know-about-dog-bowls/A0106.html",
+      "https://www.azhumane.org/wp-content/uploads/Volunteer-Now-Packet.pdf",
+      "https://petdirect.co.nz/blog/how-to-choose-slow-feeder-bowl-for-dog"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-992a50827c9a820f",
+    "query": "how to clean dog slow feeder grooves",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-slow-feeders"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-8b8afd84ef4b9782",
+    "query": "how to choose a dog travel bowl capacity",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-travel-bowls"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-f816be8f6ef53a2c",
+    "query": "how to dry and store dog travel bowls",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-travel-bowls"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-13b7cf266f6907fb",
+    "query": "how to choose an automatic pet feeder",
+    "status": "HOLD",
+    "parent_context": [
+      "automatic-pet-feeders"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-d2f317a0fd6f2895",
+    "query": "how to clean an automatic pet feeder",
+    "status": "HOLD",
+    "parent_context": [
+      "automatic-pet-feeders"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-c2cfac953d7292ec",
+    "query": "how to choose a cat food bowl size",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-food-bowls"
+    ],
+    "live_evidence": [
+      "https://www.chewy.com/education/cat/food-and-nutrition/slow-feeder-cat-bowls",
+      "https://www.purina.com/articles/cat/feeding/guides/best-cat-bowl",
+      "https://vetfocus.royalcanin.com/pl/-/media/vet-focus/en-us-pdfs/veterinary-focus-2018-283en.pdf?rev=41c9b224f69e495a8f3e52aef98fee7e",
+      "https://miao.com.au/how-to-choose-a-cat-food-bowl/",
+      "https://www.preventivevet.com/cats/the-best-cat-bowls-and-water-fountains",
+      "https://www.vetprofessionals.com/site/downloads/free/Tips%20for%20encouraging%20your%20cat%20to%20drink.pdf",
+      "https://www.and-cat.com/en/blogs/journal/how-to-choose-cat-bowl",
+      "https://qtproducts.co.uk/pages/choosing-a-raised-bowl",
+      "https://thecatisinthebox.com/blogs/kitty-contemplations/what-kind-of-food-bowl-or-water-dish-should-i-buy-for-my-cat",
+      "https://monvet.com/wp-content/uploads/2025/10/002_guid_chaton_en_v05web.pdf"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-3226d49ce8d45adb",
+    "query": "how to clean cat food bowls",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-food-bowls"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-a87ea580507e0d30",
+    "query": "how to choose a pet food storage container size",
+    "status": "HOLD",
+    "parent_context": [
+      "pet-food-storage-containers"
+    ],
+    "live_evidence": [
+      "https://www.centerforpetsafety.org/wp-content/uploads/2025/03/Pet-Food-Container-Evaluation_CenterforPetSafety_2025.pdf",
+      "https://www.parl.ns.ca/newcomers/pdf/DisasterPreparednessChecklist_Animals.pdf",
+      "https://www.afcd.gov.hk/english/whatsnew/what_qua/files/PetFoodSafetyGuidelines_PetOwners_Draft_EN.pdf",
+      "https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/FST/fst-433/FST-433.pdf",
+      "https://ucanr.edu/sites/default/files/2020-03/322172.pdf",
+      "https://collarcreek.com/home-essentials/best-food-storage-container",
+      "https://www.bazpedia.com/pet-food-storage-containers/",
+      "https://www.thepetbench.com/articles/dogfooddb-dog-food-database-review/",
+      "https://petportioncalc.com/choosing-a-dog-food-storage-container",
+      "https://paws-tales.com/health-wellbeing/dog-food-storage-container-guide"
+    ],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-edc4e55d8d2db503",
+    "query": "how to clean pet food storage containers",
+    "status": "HOLD",
+    "parent_context": [
+      "pet-food-storage-containers"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-426d438ddbbbb1ea",
+    "query": "how to choose a pet camera placement",
+    "status": "HOLD",
+    "parent_context": [
+      "pet-cameras"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-dd18e2ced0d3d866",
+    "query": "how to secure a pet camera account",
+    "status": "HOLD",
+    "parent_context": [
+      "pet-cameras"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-01119bb5946e212b",
+    "query": "how to measure a doorway for a dog gate",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-containment-and-access"
+    ],
+    "live_evidence": [
+      "https://support.hakunapets.com/support/solutions/articles/51000485809-easy-fit-pet-gate-general-how-do-i-measure-my-space-for-the-easy-fit-pet-gate-",
+      "https://support.permachildsafety.com/support/solutions/articles/51000492912-how-do-i-measure-my-space-for-a-retractable-gate-",
+      "https://support.hakunapets.com/support/solutions/articles/51000485710-general-how-do-i-measure-my-space-for-a-retractable-gate-",
+      "https://support.petsafe.net/articles/how-to-measure-my-dog-to-determine-which-size-petsafe-wall-entry-pet-door-is-needed/",
+      "https://petway.com.au/pages/size-guide",
+      "https://www.peggyomara.com/best-dog-gates-for-wide-doorways/",
+      "https://petnest.co.nz/pet-door-guides/how-to-measure-your-dog-or-cat-for-a-pet-door/",
+      "https://www.petsgift.us/how-to-measure-a-stairway-or-doorway-correctly-for-a-pet-gate/",
+      "https://www.museumlink.com/best-pet-gates-for-doorways/",
+      "https://www.treasurevalleypetdoor.com/measuring-your-pet"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-33891f71e5345fae",
+    "query": "how to introduce a treat-dispensing dog toy",
+    "status": "HOLD",
+    "parent_context": [
+      "interactive-dog-toys"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-ba029685e698b044",
+    "query": "how to read a dog shampoo ingredient label",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-shampoo"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-d3dfdbcdfb28ca6c",
+    "query": "how to check an automatic feeder’s food compatibility",
+    "status": "HOLD",
+    "parent_context": [
+      "automatic-pet-feeders"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-e32d74a64209b5c8",
+    "query": "how to choose a pet hair remover for upholstery",
+    "status": "HOLD",
+    "parent_context": [
+      "dog-cleaning-and-potty"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-3bc35a636a262f6a",
+    "query": "how to plan a cat shelf route before installation",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-sleep-and-furniture"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-4e8850936811f466",
+    "query": "how to redirect cat scratching away from furniture",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-scratchers"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-77d5eedbd71243c3",
+    "query": "how to store cat wand and string toys between play sessions",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-wand-toys"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-f3d2e37ad07c277f",
+    "query": "how to check litter compatibility before changing boxes",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-litter-boxes"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-80ac81dbdb721bc9",
+    "query": "how to clean and store cat grooming tools",
+    "status": "HOLD",
+    "parent_context": [
+      "cat-grooming"
+    ],
+    "live_evidence": [],
+    "data_status": "INTENT_UNCLEAR",
+    "reason": "Insufficient independent source/module evidence; no guide created"
+  },
+  {
+    "variable_id": "var-523e2a684df487d5",
+    "query": "how to keep dog socks on",
+    "status": "COMMERCIAL_PAGE_MODULE",
+    "parent_context": [
+      "dog-paw-protection"
+    ],
+    "live_evidence": [
+      "https://www.fentonrivervet.com/wp-content/uploads/How_to_Prevent_Licking_or_Chewing_at_the_Skin.pdf",
+      "https://www.vetstreet.com/gear/dog-gear/best-dog-grip-socks",
+      "https://www.dogster.com/dog-health-care/can-i-put-socks-on-my-dog-to-stop-scratching/",
+      "https://greyandgentle.com/dog-traction/keep-socks-on",
+      "https://www.dialavet.com/vet-answers/post/dog-sock-stays-on-paw-9743",
+      "https://www.giddypets.co.uk/hub/anti-slip-floors-and-socks-for-old-dogs",
+      "https://www.dogstrust.org.uk/dog-advice/training/unwanted-behaviours/stop-your-dog-stealing",
+      "https://www.dialavet.com/vet-answers/dog-sock-stays-on-paw-9743",
+      "https://vitalvet.org/blogs/news/paw-problems-part-1-of-4-paw-pad-injuries-cracked-pads-paw-licking",
+      "https://dogbook.ca/2024/02/28/how-to-keep-socks-on-a-dog/"
+    ],
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "reason": "Observed results combine the task with broader selection/use content; standalone value not established"
+  }
+]

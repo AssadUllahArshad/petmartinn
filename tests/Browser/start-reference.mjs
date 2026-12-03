@@ -1,0 +1,10 @@
+// Runs an unchanged copy of the legacy source with the dedicated browser-test database.
+import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';import {spawn} from 'node:child_process';import {randomBytes} from 'node:crypto';
+const app=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),legacy=path.resolve(app,'..'),copy=path.join(app,'.runtime/legacy-reference');fs.mkdirSync(copy,{recursive:true,mode:0o700});
+for(const directory of ['app','components','lib','services','public','data','types','docs','prisma']){fs.cpSync(path.join(legacy,directory),path.join(copy,directory),{recursive:true,force:true,filter:p=>!p.endsWith('.DS_Store')});}
+for(const file of ['next.config.ts','tsconfig.json','next-env.d.ts','package.json','package-lock.json','postcss.config.mjs','proxy.ts']){fs.copyFileSync(path.join(legacy,file),path.join(copy,file));}
+if(!fs.existsSync(path.join(copy,'node_modules'))){fs.symlinkSync(path.join(legacy,'node_modules'),path.join(copy,'node_modules'),'dir');}
+const password=fs.readFileSync(path.join(app,'.runtime/postgres-password'),'utf8');
+const env={...process.env,DATABASE_URL:`postgresql://postgres:${password}@127.0.0.1:55440/petsmartinn_laravel_test_browser`,NEXTAUTH_URL:'http://127.0.0.1:3001',SITE_URL:'http://127.0.0.1:3001',NEXTAUTH_SECRET:randomBytes(32).toString('hex'),MEDIA_PROVIDER:'local',AMAZON_USE_MOCK_DATA:'true',AMAZON_ANALYSIS_APPROVED:'false'};
+const child=spawn(process.execPath,[path.join(legacy,'node_modules/next/dist/bin/next'),'dev','--webpack','--port','3001','--hostname','127.0.0.1'],{cwd:copy,env,stdio:['ignore','pipe','pipe']});
+const log=fs.createWriteStream(path.join(app,'.runtime/legacy-reference-server.log'),{flags:'a',mode:0o600});child.stdout.pipe(log);child.stderr.pipe(log);console.log('Unchanged legacy reference running against the isolated browser database on localhost:3001.');for(const signal of ['SIGINT','SIGTERM']){process.on(signal,()=>child.kill(signal));}child.on('exit',code=>{log.end();process.exitCode=code??1;});

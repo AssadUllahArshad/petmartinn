@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "unit_tests": {
+    "passed": 183,
+    "failed": 0
+  },
+  "database_integration_tests": {
+    "passed": 37,
+    "failed": 0
+  },
+  "dedicated_index_control_tests": {
+    "passed": 23,
+    "failed": 0
+  },
+  "lint": "PASS",
+  "typecheck": "PASS (also included in final production build)",
+  "production_build": "PASS",
+  "reports_completed": 9,
+  "source_sha256": {
+    "proxy.ts": "ddab7df9b333f3a266b0b2ee64a28e6b057a2367b35ffebd848c62ecd2d9c1bc",
+    "app/robots.ts": "3b19c14cd1726959e86412673ccb659b7522b52df05fa9e67743f91d3798e279",
+    "app/sitemap.ts": "c3ed3a607af6e88b925d546835da49488c7bba9550b2f047f384374c9a5d3c62",
+    "app/(public)/[...segments]/page.tsx": "c290ab9514a8f8cd884199036b890406e8e8c9c01907ce7cfd26373414ca22a1",
+    "lib/url-governance/prepare.ts": "68b2ccb916bb7867dcbbc93cf41e452cf750e6d3871c02476253eda40c295dc7",
+    "lib/url-governance/runtime.ts": "4b735724e9fc6bbfed001a442eb8bbbbc6e6680ec638fed595baac9012bae752",
+    "lib/url-governance/policy.ts": "20c91e9df9cb11ad2ddfeae5fd91b392aeb0ecc32adb122956e10cfae66e3192",
+    "lib/url-governance/public-resolver.ts": "cf15d35986a642b6a2e23991c82ffc2f9b62b2a38407ba8bed9e11a3a1721c85",
+    "scripts/audit-url-controls.ts": "a7eb6d14a5c0f8cb96fcc3259f258cd32bba5c86d62f0b842afb9533679e8501",
+    "scripts/verify-url-governance.ts": "2060c203c2ce7e27c00ed44355b0d53844c1c0b86cccf2d17994b9c50109bbf0",
+    "tests/url-governance.test.ts": "e59782b73a2471edd7a387afa481d1996aa78ac8d78408a25843ba8d87929300",
+    "tests/url-governance.integration.ts": "69607e1ba7b58ca2c3e5995d4e7b5239631dff41a4ea2f010824251f32e04aa8"
+  },
+  "temporary_audit_server_stopped": true,
+  "deployment_performed": false,
+  "step12_started": false,
+  "scope": "Isolated development database and loopback production build, original production database unavailable"
+}

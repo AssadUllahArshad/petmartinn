@@ -1,0 +1,733 @@
+{
+  "work_packages": [
+    {
+      "group_id": "G1",
+      "name": "Original intent and library reconciliation",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "INTENT_GATE"
+      ],
+      "owner": "SEO / OWNER",
+      "required_fix": "Close original-library overlap and preserve/resolve the localized U.S. evidence limitation without invented confidence.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:INTENT_GATE",
+        "pilot-20261030-06:INTENT_GATE",
+        "pilot-20261030-07:INTENT_GATE",
+        "pilot-20261030-08:INTENT_GATE",
+        "step6-intent-6c120cf27450f495:INTENT_GATE",
+        "step6-intent-cf4eee299f3fa0da:INTENT_GATE",
+        "pilot-20261030-03:INTENT_GATE",
+        "step6-intent-4da355cc66ea5c1d:INTENT_GATE",
+        "step6-intent-6085f1a744639c46:INTENT_GATE",
+        "step6-intent-6bdcc04808d5c3cf:INTENT_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "RESEARCH",
+        "OWNER"
+      ],
+      "human_required": true,
+      "code_or_research": true,
+      "status": "BLOCKED_EXTERNAL",
+      "step15_effect": "Local owners, documentary IDs and current drafts cross-referenced; original production confirmation still missing"
+    },
+    {
+      "group_id": "G2",
+      "name": "Harness sources and decision/teaching inputs",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "gates": [
+        "DATA_GATE",
+        "SOURCE_GATE",
+        "FRESHNESS_GATE"
+      ],
+      "owner": "DATA / EDITORIAL",
+      "required_fix": "Resolve exact measurement, care, attachment-point, tradeoff and scope gaps for the six P0 pages; each requirement still needs its own evidence.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:DATA_GATE",
+        "pilot-20261030-05:SOURCE_GATE",
+        "pilot-20261030-06:DATA_GATE",
+        "pilot-20261030-06:SOURCE_GATE",
+        "pilot-20261030-07:DATA_GATE",
+        "pilot-20261030-07:SOURCE_GATE",
+        "pilot-20261030-08:DATA_GATE",
+        "pilot-20261030-08:SOURCE_GATE",
+        "step6-intent-6c120cf27450f495:DATA_GATE",
+        "step6-intent-6c120cf27450f495:SOURCE_GATE",
+        "step6-intent-cf4eee299f3fa0da:DATA_GATE",
+        "step6-intent-cf4eee299f3fa0da:SOURCE_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "RESEARCH",
+        "EDITOR"
+      ],
+      "human_required": true,
+      "code_or_research": true,
+      "status": "PARTIAL",
+      "step15_effect": "Five source research subgaps closed; six remain plus a sizing-scope conflict"
+    },
+    {
+      "group_id": "G3",
+      "name": "Leash/paw/sock guide sources",
+      "candidate_ids": [
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "DATA_GATE",
+        "SOURCE_GATE",
+        "FRESHNESS_GATE"
+      ],
+      "owner": "DATA",
+      "required_fix": "Three separate authoritative guide-source packages; do not reuse harness data as substitute evidence.",
+      "covered_blocker_ids": [
+        "step6-intent-4da355cc66ea5c1d:DATA_GATE",
+        "step6-intent-4da355cc66ea5c1d:SOURCE_GATE",
+        "step6-intent-4da355cc66ea5c1d:FRESHNESS_GATE",
+        "step6-intent-6085f1a744639c46:DATA_GATE",
+        "step6-intent-6085f1a744639c46:SOURCE_GATE",
+        "step6-intent-6085f1a744639c46:FRESHNESS_GATE",
+        "step6-intent-6bdcc04808d5c3cf:DATA_GATE",
+        "step6-intent-6bdcc04808d5c3cf:SOURCE_GATE",
+        "step6-intent-6bdcc04808d5c3cf:FRESHNESS_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "RESEARCH",
+        "EDITOR"
+      ],
+      "human_required": true,
+      "code_or_research": true,
+      "status": "DEFERRED",
+      "step15_effect": "P2 sources not expanded in this sprint"
+    },
+    {
+      "group_id": "G4",
+      "name": "Original value and duplication roles",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "UNIQUE_VALUE_GATE",
+        "DUPLICATION_GATE",
+        "UX_GATE"
+      ],
+      "owner": "EDITORIAL",
+      "required_fix": "Create reviewed distinct teaching/decision value later; nine high-repetition cases need measured role/body review, not synonym edits.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:UNIQUE_VALUE_GATE",
+        "pilot-20261030-05:DUPLICATION_GATE",
+        "pilot-20261030-05:UX_GATE",
+        "pilot-20261030-06:UNIQUE_VALUE_GATE",
+        "pilot-20261030-06:DUPLICATION_GATE",
+        "pilot-20261030-06:UX_GATE",
+        "pilot-20261030-07:DUPLICATION_GATE",
+        "pilot-20261030-07:UX_GATE",
+        "pilot-20261030-08:UNIQUE_VALUE_GATE",
+        "pilot-20261030-08:DUPLICATION_GATE",
+        "pilot-20261030-08:UX_GATE",
+        "step6-intent-6c120cf27450f495:UNIQUE_VALUE_GATE",
+        "step6-intent-6c120cf27450f495:DUPLICATION_GATE",
+        "step6-intent-6c120cf27450f495:UX_GATE",
+        "step6-intent-cf4eee299f3fa0da:UNIQUE_VALUE_GATE",
+        "step6-intent-cf4eee299f3fa0da:DUPLICATION_GATE",
+        "step6-intent-cf4eee299f3fa0da:UX_GATE",
+        "pilot-20261030-03:UNIQUE_VALUE_GATE",
+        "pilot-20261030-03:DUPLICATION_GATE",
+        "pilot-20261030-03:UX_GATE",
+        "step6-intent-4da355cc66ea5c1d:UNIQUE_VALUE_GATE",
+        "step6-intent-4da355cc66ea5c1d:DUPLICATION_GATE",
+        "step6-intent-4da355cc66ea5c1d:UX_GATE",
+        "step6-intent-6085f1a744639c46:UNIQUE_VALUE_GATE",
+        "step6-intent-6085f1a744639c46:DUPLICATION_GATE",
+        "step6-intent-6085f1a744639c46:UX_GATE",
+        "step6-intent-6bdcc04808d5c3cf:UNIQUE_VALUE_GATE",
+        "step6-intent-6bdcc04808d5c3cf:DUPLICATION_GATE",
+        "step6-intent-6bdcc04808d5c3cf:UX_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "EDITOR"
+      ],
+      "human_required": true,
+      "code_or_research": false,
+      "status": "PARTIAL",
+      "step15_effect": "Four role-specific private evidence supplements; no final body repetition resolution"
+    },
+    {
+      "group_id": "G5",
+      "name": "Actual editorial signoff",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "EDITORIAL_GATE"
+      ],
+      "owner": "EDITORIAL",
+      "required_fix": "Genuine review after evidence/body completion; no automated approval.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:EDITORIAL_GATE",
+        "pilot-20261030-06:EDITORIAL_GATE",
+        "pilot-20261030-07:EDITORIAL_GATE",
+        "pilot-20261030-08:EDITORIAL_GATE",
+        "step6-intent-6c120cf27450f495:EDITORIAL_GATE",
+        "step6-intent-cf4eee299f3fa0da:EDITORIAL_GATE",
+        "pilot-20261030-03:EDITORIAL_GATE",
+        "step6-intent-4da355cc66ea5c1d:EDITORIAL_GATE",
+        "step6-intent-6085f1a744639c46:EDITORIAL_GATE",
+        "step6-intent-6bdcc04808d5c3cf:EDITORIAL_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "EDITOR"
+      ],
+      "human_required": true,
+      "code_or_research": false,
+      "status": "PARTIAL",
+      "step15_effect": "Four partial editor packets with explicit allowed/blocked/unknown fields; no approval"
+    },
+    {
+      "group_id": "G6",
+      "name": "Exact review image rights",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06"
+      ],
+      "gates": [
+        "IMAGE_GATE"
+      ],
+      "owner": "OWNER",
+      "required_fix": "Verify each exact model/variant image and permission separately; no automatic shared-license inference.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:IMAGE_GATE",
+        "pilot-20261030-06:IMAGE_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "OWNER",
+        "POLICY"
+      ],
+      "human_required": true,
+      "code_or_research": false,
+      "status": "BLOCKED_HUMAN",
+      "step15_effect": "Known catalog assets still lack exact pictured-size/rights verification"
+    },
+    {
+      "group_id": "G7",
+      "name": "Optional monetization and policy",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-03"
+      ],
+      "gates": [
+        "AFFILIATE_GATE",
+        "DISCLOSURE_GATE"
+      ],
+      "owner": "OWNER / LEGAL/POLICY",
+      "required_fix": "Two missing legitimate destinations, disclosure/placement and four Amazon policy-verification items. Optional to editorial/index launch without CTAs.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:AFFILIATE_GATE",
+        "pilot-20261030-05:DISCLOSURE_GATE",
+        "pilot-20261030-06:AFFILIATE_GATE",
+        "pilot-20261030-06:DISCLOSURE_GATE",
+        "pilot-20261030-07:AFFILIATE_GATE",
+        "pilot-20261030-07:DISCLOSURE_GATE",
+        "pilot-20261030-03:AFFILIATE_GATE",
+        "pilot-20261030-03:DISCLOSURE_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "OWNER",
+        "POLICY"
+      ],
+      "human_required": true,
+      "code_or_research": false,
+      "status": "BLOCKED_HUMAN",
+      "step15_effect": "Owner questions and missing URL mappings prepared; no owner/legal/program confirmation"
+    },
+    {
+      "group_id": "G8",
+      "name": "Best-for method and candidate set",
+      "candidate_ids": [
+        "pilot-20261030-03"
+      ],
+      "gates": [
+        "DATA_GATE",
+        "SOURCE_GATE",
+        "FRESHNESS_GATE"
+      ],
+      "owner": "DATA / EDITORIAL",
+      "required_fix": "Approved scope/method, actual minimum verified candidate set and meaningful selection data; no fake shortlist.",
+      "covered_blocker_ids": [
+        "pilot-20261030-03:DATA_GATE",
+        "pilot-20261030-03:SOURCE_GATE",
+        "pilot-20261030-03:FRESHNESS_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "CODE",
+        "RESEARCH",
+        "EDITOR"
+      ],
+      "human_required": true,
+      "code_or_research": true,
+      "status": "DEFERRED",
+      "step15_effect": "No small-fit method or new qualified shortlist manufactured"
+    },
+    {
+      "group_id": "G9",
+      "name": "Controlled link and final control review",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "INTERNAL_LINK_GATE",
+        "INDEX_CONTROL_GATE"
+      ],
+      "owner": "SEO / ENGINEERING",
+      "required_fix": "Prepare genuine inbound and next-decision dependencies, real route/index approval and final recheck after independent readiness; activate nothing in this task.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:INTERNAL_LINK_GATE",
+        "pilot-20261030-06:INTERNAL_LINK_GATE",
+        "pilot-20261030-07:INTERNAL_LINK_GATE",
+        "pilot-20261030-08:INTERNAL_LINK_GATE",
+        "step6-intent-6c120cf27450f495:INTERNAL_LINK_GATE",
+        "step6-intent-cf4eee299f3fa0da:INTERNAL_LINK_GATE",
+        "pilot-20261030-03:INTERNAL_LINK_GATE",
+        "step6-intent-4da355cc66ea5c1d:INTERNAL_LINK_GATE",
+        "step6-intent-6085f1a744639c46:INTERNAL_LINK_GATE",
+        "step6-intent-6bdcc04808d5c3cf:INTERNAL_LINK_GATE"
+      ],
+      "closure_verified": false,
+      "work_types": [
+        "CODE",
+        "OWNER"
+      ],
+      "human_required": true,
+      "code_or_research": true,
+      "status": "PARTIAL",
+      "step15_effect": "Private graph, claim, index and route safety rechecked; actual launch prerequisites remain held"
+    }
+  ],
+  "work_status_counts": {
+    "BLOCKED_EXTERNAL": 1,
+    "PARTIAL": 4,
+    "DEFERRED": 2,
+    "BLOCKED_HUMAN": 2
+  },
+  "shared_work_areas": [
+    {
+      "area": "A",
+      "work": "Original library/content reconciliation",
+      "source_packages": [
+        "G1"
+      ]
+    },
+    {
+      "area": "B",
+      "work": "Harness source completion",
+      "source_packages": [
+        "G2"
+      ]
+    },
+    {
+      "area": "C",
+      "work": "Topic ownership/repetition",
+      "source_packages": [
+        "G4"
+      ]
+    },
+    {
+      "area": "D",
+      "work": "Editorial review preparation",
+      "source_packages": [
+        "G5"
+      ]
+    },
+    {
+      "area": "E",
+      "work": "Image rights",
+      "source_packages": [
+        "G6"
+      ]
+    },
+    {
+      "area": "F",
+      "work": "Affiliate destination",
+      "source_packages": [
+        "G7"
+      ]
+    },
+    {
+      "area": "G",
+      "work": "Disclosure/policy",
+      "source_packages": [
+        "G7"
+      ]
+    },
+    {
+      "area": "H",
+      "work": "Intent/SERP limitations",
+      "source_packages": [
+        "G1"
+      ]
+    },
+    {
+      "area": "I",
+      "work": "Launch-control preparation",
+      "source_packages": [
+        "G9"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "production-library",
+      "classification": "PRODUCTION_LIBRARY_REQUIRED",
+      "question_or_required_evidence": "Supply/review actual original content/owner/slug/publication/canonical state; local exports do not replace production confirmation",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "editor-pilot-20261030-07",
+      "classification": "EDITOR_REQUIRED",
+      "question_or_required_evidence": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "candidate_ids": [
+        "pilot-20261030-07"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "editor-pilot-20261030-08",
+      "classification": "EDITOR_REQUIRED",
+      "question_or_required_evidence": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "candidate_ids": [
+        "pilot-20261030-08"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "editor-step6-intent-6c120cf27450f495",
+      "classification": "EDITOR_REQUIRED",
+      "question_or_required_evidence": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "candidate_ids": [
+        "step6-intent-6c120cf27450f495"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "editor-step6-intent-cf4eee299f3fa0da",
+      "classification": "EDITOR_REQUIRED",
+      "question_or_required_evidence": "Review packet facts, scoped interpretation, tradeoffs, approved quick answer, intended-user/avoid statements, FAQ and claim wording; no automatic author/testing claim",
+      "candidate_ids": [
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "owner-disclosure-1",
+      "classification": "OWNER_REQUIRED",
+      "question_or_required_evidence": "Does the owner confirm actual current Amazon Associates participation and applicable account/marketplaces?",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "owner-disclosure-2",
+      "classification": "OWNER_REQUIRED",
+      "question_or_required_evidence": "What exact factually accurate disclosure wording does the owner approve for current real merchant relationships?",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "owner-disclosure-3",
+      "classification": "OWNER_REQUIRED",
+      "question_or_required_evidence": "Which global/page-level/near-CTA placement and scope does the owner approve?",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "owner-disclosure-4",
+      "classification": "OWNER_REQUIRED",
+      "question_or_required_evidence": "Which merchant relationships and exact supplied destinations are currently active and verified?",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "destination-harness-20261030-front-range-30503-355m",
+      "classification": "OWNER_REQUIRED",
+      "question_or_required_evidence": "Supply exact legitimate destination for harness-20261030-front-range-30503-355m; do not modify encoding or infer account activity",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-07"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "rights-harness-20261030-front-range-30503-355m",
+      "classification": "IMAGE_RIGHTS_REQUIRED",
+      "question_or_required_evidence": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-front-range-30503-355m; known catalog URL is not a license",
+      "candidate_ids": [
+        "pilot-20261030-05"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "destination-harness-20261030-web-master-30104-355m",
+      "classification": "OWNER_REQUIRED",
+      "question_or_required_evidence": "Supply exact legitimate destination for harness-20261030-web-master-30104-355m; do not modify encoding or infer account activity",
+      "candidate_ids": [
+        "pilot-20261030-06",
+        "pilot-20261030-07"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "rights-harness-20261030-web-master-30104-355m",
+      "classification": "IMAGE_RIGHTS_REQUIRED",
+      "question_or_required_evidence": "Verify actual image source/model/color/physical-size scope and reuse permission for harness-20261030-web-master-30104-355m; known catalog URL is not a license",
+      "candidate_ids": [
+        "pilot-20261030-06"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "policy-AMAZON_ACCOUNT",
+      "classification": "POLICY_CONFIRMATION_REQUIRED",
+      "question_or_required_evidence": "Confirm AMAZON_ACCOUNT under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "policy-DISCLOSURE_COPY",
+      "classification": "POLICY_CONFIRMATION_REQUIRED",
+      "question_or_required_evidence": "Confirm DISCLOSURE_COPY under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "policy-CONTENT_LICENSE",
+      "classification": "POLICY_CONFIRMATION_REQUIRED",
+      "question_or_required_evidence": "Confirm CONTENT_LICENSE under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "policy-LINK_AND_REPORTING",
+      "classification": "POLICY_CONFIRMATION_REQUIRED",
+      "question_or_required_evidence": "Confirm LINK_AND_REPORTING under actual account/content use; retain POLICY_VERIFICATION_REQUIRED",
+      "candidate_ids": [
+        "pilot-20261030-07",
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-03"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "source15-1",
+      "classification": "EXTERNAL_EVIDENCE_REQUIRED",
+      "question_or_required_evidence": "Exact model/variant use limitations and actual fit boundaries; no inference from handle or material",
+      "candidate_ids": [
+        "pilot-20261030-07"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "source15-4",
+      "classification": "EXTERNAL_EVIDENCE_REQUIRED",
+      "question_or_required_evidence": "Model-specific fit check/uncertainty protocol; divergent size advice alone is not complete individual-fit instruction; also Manufacturer scope clarification or explicit source-backed audience restriction and editor review required",
+      "candidate_ids": [
+        "pilot-20261030-08"
+      ],
+      "approved": false,
+      "completed": false,
+      "related_conflict_id": "step15-growing-puppy-boundary"
+    },
+    {
+      "action_id": "source15-6",
+      "classification": "EXTERNAL_EVIDENCE_REQUIRED",
+      "question_or_required_evidence": "Applicable manufacturer inspection criteria for hardware/webbing; no fall-protection substitution",
+      "candidate_ids": [
+        "step6-intent-6c120cf27450f495"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "source15-7",
+      "classification": "EXTERNAL_EVIDENCE_REQUIRED",
+      "question_or_required_evidence": "Applicable source for when to stop using/replace damaged harness; warranty terms are not safety criteria",
+      "candidate_ids": [
+        "step6-intent-6c120cf27450f495"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "source15-10",
+      "classification": "RESEARCH_FIXABLE_NOW",
+      "question_or_required_evidence": "Actual manufacturer instructions for simultaneous/multiple connection use; do not invent routing",
+      "candidate_ids": [
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "source15-11",
+      "classification": "RESEARCH_FIXABLE_NOW",
+      "question_or_required_evidence": "Authoritative scoped mechanics/use evidence or omit claimed outcome; manufacturer marketing is not independent effectiveness testing",
+      "candidate_ids": [
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "intent-comparison",
+      "classification": "RESEARCH_FIXABLE_NOW",
+      "question_or_required_evidence": "Preserve SEARCH_DEMAND_UNCONFIRMED and LOCALE_NOT_CONFIRMED; obtain appropriate scoped evidence before any intent upgrade",
+      "candidate_ids": [
+        "pilot-20261030-07"
+      ],
+      "approved": false,
+      "completed": false
+    },
+    {
+      "action_id": "intent-guides",
+      "classification": "RESEARCH_FIXABLE_NOW",
+      "question_or_required_evidence": "SEO reviewer may assess universal teaching-job stability from preserved evidence; do not treat manufacturer country selector or local output as confirmed USA SERP",
+      "candidate_ids": [
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "approved": false,
+      "completed": false
+    }
+  ],
+  "action_counts": {
+    "PRODUCTION_LIBRARY_REQUIRED": 1,
+    "EDITOR_REQUIRED": 4,
+    "OWNER_REQUIRED": 6,
+    "IMAGE_RIGHTS_REQUIRED": 2,
+    "POLICY_CONFIRMATION_REQUIRED": 4,
+    "EXTERNAL_EVIDENCE_REQUIRED": 4,
+    "RESEARCH_FIXABLE_NOW": 4
+  },
+  "human_dependent_actions": 21,
+  "research_fixable_remaining": 4,
+  "scope": "Action counts are deduplicated requests, not gate-instance counts; no question was answered for the owner"
+}

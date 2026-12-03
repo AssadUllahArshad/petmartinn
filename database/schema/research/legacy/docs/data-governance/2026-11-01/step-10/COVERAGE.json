@@ -1,0 +1,131 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "parent": "hub:demo-harnesses",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-696fa543f4e687643964",
+      "edge10-657d66b89d766f1dc649",
+      "edge10-85fab9ecc69cb452f2c8",
+      "edge10-e1bb735fecce0116e841"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "parent": "hub:demo-harnesses",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-2d4c9738bfd078a97826",
+      "edge10-475a814dfaf256df029a",
+      "edge10-3cd653891d1e511b0c0a",
+      "edge10-9f16cb1191a4839ed2e4"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "parent": "hub:demo-harnesses",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-72716295cd9c8aae251e",
+      "edge10-83053ac6c392301d317e",
+      "edge10-6a4e6141f7e7feebd650",
+      "edge10-c9d0dd795fe47da0f0d3",
+      "edge10-0c647950ea80cb13cdf7"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "parent": "hub:demo-harnesses",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-f253220fbce9ad1ed5e1",
+      "edge10-f69d86dad73fbcaebeef",
+      "edge10-69fd577c4e53ffdddb58",
+      "edge10-8cb546ed78f198cf6ffe",
+      "edge10-0f4ee9c623ea62efa5c8"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "parent": "hub:demo-harnesses",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-426950b738c74d7e1443",
+      "edge10-c50882eaaf513298047f",
+      "edge10-d5a196205d7af57660a1"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "parent": "hub:demo-harnesses",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-49d844510fb4a8e31bf7",
+      "edge10-4dc1db11c943f793c255"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "parent": "hub:demo-harnesses",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-3c1dac1bf29ecf4dda04"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "parent": "hub:demo-leashes",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-076304e08426e70e2b17"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "parent": "hub:demo-paws",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-3f9a71b1e8ee4e40f679",
+      "edge10-16ab3783620de7ba6128"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "parent": "hub:demo-paws",
+    "classification": "MEANINGFUL_INBOUND_PASS",
+    "meaningful_planned_inbound": [
+      "edge10-6997bdfa0aa274de2a11",
+      "edge10-8395a6507150c0560b33"
+    ],
+    "current_live_crawlable_inbound": 0,
+    "orphan_launch_gate": "HOLD_UNTIL_REAL_LIVE_INBOUND",
+    "reason": "Planned semantic coverage is not an existing crawlable live link; publish-source/target and activation must be independently checked"
+  }
+]

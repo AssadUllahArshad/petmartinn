@@ -1,0 +1,771 @@
+[
+  {
+    "params": {},
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "q": " Keep exact ",
+      "brand": "Brand",
+      "sort": "price-asc",
+      "page": "2",
+      "rating": "4.5"
+    },
+    "expected": {
+      "q": " Keep exact ",
+      "brand": "Brand",
+      "rating": 4.5,
+      "sort": "price-asc",
+      "page": 2
+    }
+  },
+  {
+    "params": {
+      "page": ""
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": " "
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "0"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "-1"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "+2"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": ".5"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "1."
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "1e2"
+    },
+    "expected": {
+      "page": 100
+    }
+  },
+  {
+    "params": {
+      "page": "1e-2"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "0xff"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "Infinity"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "NaN"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "9007199254740991"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "9007199254740992"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": "178956971"
+    },
+    "expected": {
+      "page": 178956971
+    }
+  },
+  {
+    "params": {
+      "page": "178956972"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": [
+        "1",
+        "2"
+      ]
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": null
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": 2
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "page": " 3 "
+    },
+    "expected": {
+      "page": 3
+    }
+  },
+  {
+    "params": {
+      "min": ""
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": " "
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "0"
+    },
+    "expected": {
+      "min": 0,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "-1"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "+2"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": ".5"
+    },
+    "expected": {
+      "min": 0.5,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "1."
+    },
+    "expected": {
+      "min": 1,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "1e2"
+    },
+    "expected": {
+      "min": 100,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "1e-2"
+    },
+    "expected": {
+      "min": 0.01,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "0xff"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "Infinity"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "NaN"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "9007199254740991"
+    },
+    "expected": {
+      "min": 9007199254740991,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "9007199254740992"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "178956971"
+    },
+    "expected": {
+      "min": 178956971,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": "178956972"
+    },
+    "expected": {
+      "min": 178956972,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": [
+        "1",
+        "2"
+      ]
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": null
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": 2
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "min": " 3 "
+    },
+    "expected": {
+      "min": 3,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": ""
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": " "
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "0"
+    },
+    "expected": {
+      "max": 0,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "-1"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "+2"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": ".5"
+    },
+    "expected": {
+      "max": 0.5,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "1."
+    },
+    "expected": {
+      "max": 1,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "1e2"
+    },
+    "expected": {
+      "max": 100,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "1e-2"
+    },
+    "expected": {
+      "max": 0.01,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "0xff"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "Infinity"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "NaN"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "9007199254740991"
+    },
+    "expected": {
+      "max": 9007199254740991,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "9007199254740992"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "178956971"
+    },
+    "expected": {
+      "max": 178956971,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": "178956972"
+    },
+    "expected": {
+      "max": 178956972,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": [
+        "1",
+        "2"
+      ]
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": null
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": 2
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "max": " 3 "
+    },
+    "expected": {
+      "max": 3,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": ""
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": " "
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "0"
+    },
+    "expected": {
+      "rating": 0,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "-1"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "+2"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": ".5"
+    },
+    "expected": {
+      "rating": 0.5,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "1."
+    },
+    "expected": {
+      "rating": 1,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "1e2"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "1e-2"
+    },
+    "expected": {
+      "rating": 0.01,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "0xff"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "Infinity"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "NaN"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "9007199254740991"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "9007199254740992"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "178956971"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": "178956972"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": [
+        "1",
+        "2"
+      ]
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": null
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": 2
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "rating": " 3 "
+    },
+    "expected": {
+      "rating": 3,
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": "featured"
+    },
+    "expected": {
+      "sort": "featured",
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": "popular"
+    },
+    "expected": {
+      "sort": "popular",
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": "price-asc"
+    },
+    "expected": {
+      "sort": "price-asc",
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": "price-desc"
+    },
+    "expected": {
+      "sort": "price-desc",
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": "rating"
+    },
+    "expected": {
+      "sort": "rating",
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": "newest"
+    },
+    "expected": {
+      "sort": "newest",
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": "bad"
+    },
+    "expected": {
+      "page": 1
+    }
+  },
+  {
+    "params": {
+      "sort": [
+        "featured"
+      ]
+    },
+    "expected": {
+      "page": 1
+    }
+  }
+]

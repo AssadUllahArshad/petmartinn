@@ -1,0 +1,290 @@
+[
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r39",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Dog",
+      "category": "Dog",
+      "subcategory": "Toys & enrichment",
+      "product_type": "Treat-dispensing toys",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A39:D39",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "dog / toys & enrichment / treat-dispensing toys",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r39",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r66",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Dog",
+      "category": "Dog",
+      "subcategory": "Training & cleanup",
+      "product_type": "Pet gates",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A66:D66",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "dog / training & cleanup / pet gates",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r66",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r97",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cat",
+      "category": "Cat",
+      "subcategory": "Food",
+      "product_type": "Cat food toppers",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A97:D97",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cat / food / cat food toppers",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r97",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r104",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cat",
+      "category": "Cat",
+      "subcategory": "Treats",
+      "product_type": "Cat food toppers",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A104:D104",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cat / treats / cat food toppers",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r104",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r116",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cat",
+      "category": "Cat",
+      "subcategory": "Litter & litter accessories",
+      "product_type": "Litter scoops",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A116:D116",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cat / litter & litter accessories / litter scoops",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r116",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r204",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Fish & Aquariums",
+      "category": "Fish & Aquariums",
+      "subcategory": "Maintenance & specialty",
+      "product_type": "Aquarium cleaning tools",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A204:D204",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "fish & aquariums / maintenance & specialty / aquarium cleaning tools",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r204",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r287",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Small Pet",
+      "category": "Small Pet",
+      "subcategory": "Habitats & bedding",
+      "product_type": "Nesting materials",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A287:D287",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "small pet / habitats & bedding / nesting materials",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r287",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r314",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Farm & Backyard Pet",
+      "category": "Farm & Backyard Pet",
+      "subcategory": "Housing & equipment",
+      "product_type": "Nesting boxes",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A314:D314",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "farm & backyard pet / housing & equipment / nesting boxes",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r314",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r322",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Farm & Backyard Pet",
+      "category": "Farm & Backyard Pet",
+      "subcategory": "Care & maintenance",
+      "product_type": "Habitat cleaning products",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A322:D322",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "farm & backyard pet / care & maintenance / habitat cleaning products",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r322",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r337",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Wild Bird",
+      "category": "Wild Bird",
+      "subcategory": "Feeders & housing",
+      "product_type": "Nesting boxes",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A337:D337",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "wild bird / feeders & housing / nesting boxes",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r337",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r338",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Wild Bird",
+      "category": "Wild Bird",
+      "subcategory": "Feeders & housing",
+      "product_type": "Nesting materials",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A338:D338",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "wild bird / feeders & housing / nesting materials",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r338",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r349",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cross-category / unspecified",
+      "category": "Cross-Category / General",
+      "subcategory": "Cleaning & waste",
+      "product_type": "Litter scoops",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A349:D349",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cross-category / general / cleaning & waste / litter scoops",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r349",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r350",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cross-category / unspecified",
+      "category": "Cross-Category / General",
+      "subcategory": "Cleaning & waste",
+      "product_type": "Habitat cleaning products",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A350:D350",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cross-category / general / cleaning & waste / habitat cleaning products",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r350",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r351",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cross-category / unspecified",
+      "category": "Cross-Category / General",
+      "subcategory": "Cleaning & waste",
+      "product_type": "Aquarium cleaning tools",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A351:D351",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cross-category / general / cleaning & waste / aquarium cleaning tools",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r351",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r362",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cross-category / unspecified",
+      "category": "Cross-Category / General",
+      "subcategory": "Travel & containment",
+      "product_type": "Pet gates",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A362:D362",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cross-category / general / travel & containment / pet gates",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r362",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  },
+  {
+    "raw_label": {
+      "product_type_id": "xlsx:sheet1:r379",
+      "original_product_type_id": "MISSING SOURCE DATA",
+      "species": "Cross-category / unspecified",
+      "category": "Cross-Category / General",
+      "subcategory": "Training & enrichment",
+      "product_type": "Treat-dispensing toys",
+      "source": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx#sheet1!A379:D379",
+      "research_status": "Category-level research item; verify current live listing",
+      "normalized_key": "cross-category / general / training & enrichment / treat-dispensing toys",
+      "taxonomy_status": "RECOVERED SOURCE TAXONOMY; not verified live merchant inventory"
+    },
+    "candidate_normalized_type": "xlsx:sheet1:r379",
+    "candidate_species": null,
+    "ambiguity_reason": "Repeated contextual label; do not guess species or family",
+    "review_status": "UNRESOLVED"
+  }
+]

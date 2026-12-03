@@ -1,0 +1,1102 @@
+{
+  "reviewed_at": "2026-11-01T15:22:43.577Z",
+  "scope": "Fresh scoped research/browser and unchanged canonical inputs; no partial criterion promoted to gate pass",
+  "pages": [
+    {
+      "candidate_id": "pilot-20261030-07",
+      "status": "BLOCKED_CRITICAL",
+      "gates": [
+        {
+          "gate": "INTENT_GATE",
+          "status": "HOLD",
+          "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+          "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+          "owner": "SEO",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+            "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DATA_GATE",
+          "status": "FAIL",
+          "reason": "Decision-critical inputs remain unresolved: who_should_choose_each_reviewed; comparison_limitations_reviewed; original_library_reconciliation",
+          "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+            "STEP-8-BRIEFS.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "UNIQUE_VALUE_GATE",
+          "status": "PASS",
+          "reason": "Two source-backed comparative differences are visible; this limited value is not a complete reviewed choice recommendation.",
+          "required_fix": "Preserve scoped comparative facts; complete missing decision analysis separately",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-07",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-07"
+          ],
+          "detail": "COMPARATIVE",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DUPLICATION_GATE",
+          "status": "HOLD",
+          "reason": "Pair comparison has no high same-family overlap measurement, but non-data prose/conclusion and library overlap still require review.",
+          "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#pilot-20261030-07",
+            "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Fresh 4+6 preview comparison; STILL_HOLD; no final distinct body reviewed."
+        },
+        {
+          "gate": "TRUTH_GATE",
+          "status": "PASS",
+          "reason": "Current diagnostic claims replay from exact source records; unknowns remain explicit and unsupported claims/rankings are withheld.",
+          "required_fix": "Retain claim IDs and exact scoped sources; reject any unsupported decisive assertion",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-07",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "SOURCE_GATE",
+          "status": "HOLD",
+          "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+          "required_fix": "Verify REVIEW_REQUIRED: Both exact manufacturer identities; REVIEW_REQUIRED: Current normalized shared attributes and sourced differences; REVIEW_REQUIRED: Reviewed same-job tradeoffs and substitution limits",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+            "STEP-8-BRIEFS.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "INTERNAL_LINK_GATE",
+          "status": "HOLD",
+          "reason": "Meaningful planned inbound 5; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+          "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-10/COVERAGE.json#pilot-20261030-07",
+            "docs/data-governance/2026-11-01/step-10/EDGES.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "INDEX_CONTROL_GATE",
+          "status": "PASS",
+          "reason": "Private 404/noindex, no public canonical, absent sitemap and explicit future ownership are consistent with the intended current state. This is not index approval.",
+          "required_fix": "Rerun on any ownership, canonical, route, parameter, robots or sitemap change",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-11/INDEX-POLICY.json#pilot-20261030-07",
+            "STEP-11-VALIDATION.md",
+            "STEP-12-VALIDATION.md",
+            "docs/data-governance/2026-11-01/step-13/PUBLIC-QA.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh local candidate404, unchanged robots/sitemap/schema; PUBLIC/INDEX/SITEMAP false."
+        },
+        {
+          "gate": "SCHEMA_GATE",
+          "status": "PASS",
+          "reason": "No active schema is required in a private diagnostic; safe omission passes, independently of content/index readiness.",
+          "required_fix": "Recheck any actual schema activation against visible source-backed fields",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-07"
+          ],
+          "detail": "PASS_NOT_REQUIRED",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "UX_GATE",
+          "status": "FAIL",
+          "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+          "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Diagnostic layout passes; unpublished source-blocked/unfinished editorial decision modules still prevent full UX approval."
+        },
+        {
+          "gate": "MOBILE_GATE",
+          "status": "PASS",
+          "reason": "Measured current private layout at 375px and 768px: headings, tables, safe omitted CTA/images and links fit; table overflow is contained.",
+          "required_fix": "Rerun representative mobile layouts when final content/images/CTA change",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "ACCESSIBILITY_GATE",
+          "status": "PASS",
+          "reason": "Current headings, table headers, link names, skip-link keyboard focus, image omission/alt and tested design-token contrast pass sampled checks.",
+          "required_fix": "Verify final content and dynamic controls; sampled checks are not a complete WCAG certification",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "FRESHNESS_GATE",
+          "status": "PASS",
+          "reason": "Visible stable model facts have valid recent verification dates; no price/rating/availability state is rendered.",
+          "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "IMAGE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Product images are optional/not required for this family; no unlicensed image is rendered.",
+          "required_fix": "Verify exact image/model rights where required; leave guides independent of product images",
+          "owner": "OWNER",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-07"
+          ],
+          "detail": "NOT_APPLICABLE",
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "AFFILIATE_GATE",
+          "status": "HOLD",
+          "reason": "No active approved merchant action; two real product URLs remain missing, while Best-for has no eligible product set. Missing URL does not independently block editorial index readiness.",
+          "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+          "owner": "OWNER",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-07"
+          ],
+          "detail": "HOLD_LINK_NEEDED",
+          "applicable": true,
+          "criticality": "NONCRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DISCLOSURE_GATE",
+          "status": "HOLD",
+          "reason": "Owner-dependent disclosure/program wording remains under review; no CTA is proposed for current launch.",
+          "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+          "owner": "LEGAL/POLICY",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "NONCRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "EDITORIAL_GATE",
+          "status": "HOLD",
+          "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+          "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-07",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-07"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "YMYL_REVIEW_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Current scoped nonmedical equipment/guide plan does not require medical review; any new medical claims trigger recheck.",
+          "required_fix": "If professional review becomes applicable, require qualified real review and keep out of launch cohort",
+          "owner": "PROFESSIONAL_REVIEW",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07"
+          ],
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        }
+      ]
+    },
+    {
+      "candidate_id": "pilot-20261030-08",
+      "status": "BLOCKED_CRITICAL",
+      "gates": [
+        {
+          "gate": "INTENT_GATE",
+          "status": "HOLD",
+          "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+          "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+          "owner": "SEO",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+            "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DATA_GATE",
+          "status": "FAIL",
+          "reason": "Decision-critical inputs remain unresolved: manufacturer_measurement_instructions_reviewed; measurement_landmarks_verified; between_size_guidance_scoped; original_library_reconciliation",
+          "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+            "STEP-8-BRIEFS.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "UNIQUE_VALUE_GATE",
+          "status": "FAIL",
+          "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+          "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-08",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-08"
+          ],
+          "detail": "AVAILABLE_DIAGNOSTIC_ONLY",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DUPLICATION_GATE",
+          "status": "HOLD",
+          "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+          "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#pilot-20261030-08",
+            "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Fresh 4+6 preview comparison; STILL_HOLD; no final distinct body reviewed."
+        },
+        {
+          "gate": "TRUTH_GATE",
+          "status": "PASS",
+          "reason": "Current diagnostic claims replay from exact source records; unknowns remain explicit and unsupported claims/rankings are withheld.",
+          "required_fix": "Retain claim IDs and exact scoped sources; reject any unsupported decisive assertion",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-08",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "SOURCE_GATE",
+          "status": "HOLD",
+          "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+          "required_fix": "Verify REVIEW_REQUIRED: Authoritative measurement instructions with actual measurement location; REVIEW_REQUIRED: Model-specific chart and between-size instructions; REVIEW_REQUIRED: Editor review of units/boundaries and explanation",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+            "STEP-8-BRIEFS.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "INTERNAL_LINK_GATE",
+          "status": "HOLD",
+          "reason": "Meaningful planned inbound 5; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+          "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-10/COVERAGE.json#pilot-20261030-08",
+            "docs/data-governance/2026-11-01/step-10/EDGES.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "INDEX_CONTROL_GATE",
+          "status": "PASS",
+          "reason": "Private 404/noindex, no public canonical, absent sitemap and explicit future ownership are consistent with the intended current state. This is not index approval.",
+          "required_fix": "Rerun on any ownership, canonical, route, parameter, robots or sitemap change",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-11/INDEX-POLICY.json#pilot-20261030-08",
+            "STEP-11-VALIDATION.md",
+            "STEP-12-VALIDATION.md",
+            "docs/data-governance/2026-11-01/step-13/PUBLIC-QA.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh local candidate404, unchanged robots/sitemap/schema; PUBLIC/INDEX/SITEMAP false."
+        },
+        {
+          "gate": "SCHEMA_GATE",
+          "status": "PASS",
+          "reason": "No active schema is required in a private diagnostic; safe omission passes, independently of content/index readiness.",
+          "required_fix": "Recheck any actual schema activation against visible source-backed fields",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-08"
+          ],
+          "detail": "PASS_NOT_REQUIRED",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "UX_GATE",
+          "status": "FAIL",
+          "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+          "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Diagnostic layout passes; unpublished source-blocked/unfinished editorial decision modules still prevent full UX approval."
+        },
+        {
+          "gate": "MOBILE_GATE",
+          "status": "PASS",
+          "reason": "Measured current private layout at 375px and 768px: headings, tables, safe omitted CTA/images and links fit; table overflow is contained.",
+          "required_fix": "Rerun representative mobile layouts when final content/images/CTA change",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "ACCESSIBILITY_GATE",
+          "status": "PASS",
+          "reason": "Current headings, table headers, link names, skip-link keyboard focus, image omission/alt and tested design-token contrast pass sampled checks.",
+          "required_fix": "Verify final content and dynamic controls; sampled checks are not a complete WCAG certification",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "FRESHNESS_GATE",
+          "status": "PASS",
+          "reason": "Visible stable model facts have valid recent verification dates; no price/rating/availability state is rendered.",
+          "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "IMAGE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Product images are optional/not required for this family; no unlicensed image is rendered.",
+          "required_fix": "Verify exact image/model rights where required; leave guides independent of product images",
+          "owner": "OWNER",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-08"
+          ],
+          "detail": "NOT_APPLICABLE",
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "AFFILIATE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "This guide is not monetized; no affiliate URL is required.",
+          "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+          "owner": "OWNER",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-08"
+          ],
+          "detail": "PASS_NOT_REQUIRED",
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DISCLOSURE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "No paid action; affiliate disclosure is not applicable to this plan.",
+          "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+          "owner": "LEGAL/POLICY",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-08"
+          ],
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "EDITORIAL_GATE",
+          "status": "HOLD",
+          "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+          "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#pilot-20261030-08",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-08"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "YMYL_REVIEW_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Current scoped nonmedical equipment/guide plan does not require medical review; any new medical claims trigger recheck.",
+          "required_fix": "If professional review becomes applicable, require qualified real review and keep out of launch cohort",
+          "owner": "PROFESSIONAL_REVIEW",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08"
+          ],
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        }
+      ]
+    },
+    {
+      "candidate_id": "step6-intent-6c120cf27450f495",
+      "status": "BLOCKED_CRITICAL",
+      "gates": [
+        {
+          "gate": "INTENT_GATE",
+          "status": "HOLD",
+          "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+          "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+          "owner": "SEO",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+            "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DATA_GATE",
+          "status": "FAIL",
+          "reason": "Decision-critical inputs remain unresolved: care_instruction_scope_reviewed; hardware_inspection_guidance_sourced; drying_guidance_sourced; original_library_reconciliation",
+          "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+            "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "UNIQUE_VALUE_GATE",
+          "status": "FAIL",
+          "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+          "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6c120cf27450f495"
+          ],
+          "detail": "AVAILABLE_DIAGNOSTIC_ONLY",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DUPLICATION_GATE",
+          "status": "HOLD",
+          "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+          "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#step6-intent-6c120cf27450f495",
+            "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Fresh 4+6 preview comparison; STILL_HOLD; no final distinct body reviewed."
+        },
+        {
+          "gate": "TRUTH_GATE",
+          "status": "PASS",
+          "reason": "Current diagnostic claims replay from exact source records; unknowns remain explicit and unsupported claims/rankings are withheld.",
+          "required_fix": "Retain claim IDs and exact scoped sources; reject any unsupported decisive assertion",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "SOURCE_GATE",
+          "status": "HOLD",
+          "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+          "required_fix": "Verify REVIEW_REQUIRED: Exact model manufacturer care instructions; REVIEW_REQUIRED: Sourced hardware inspection/replacement guidance; REVIEW_REQUIRED: Review of material differences and warning scope",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+            "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "INTERNAL_LINK_GATE",
+          "status": "HOLD",
+          "reason": "Meaningful planned inbound 3; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+          "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-10/COVERAGE.json#step6-intent-6c120cf27450f495",
+            "docs/data-governance/2026-11-01/step-10/EDGES.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "INDEX_CONTROL_GATE",
+          "status": "PASS",
+          "reason": "Private 404/noindex, no public canonical, absent sitemap and explicit future ownership are consistent with the intended current state. This is not index approval.",
+          "required_fix": "Rerun on any ownership, canonical, route, parameter, robots or sitemap change",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-11/INDEX-POLICY.json#step6-intent-6c120cf27450f495",
+            "STEP-11-VALIDATION.md",
+            "STEP-12-VALIDATION.md",
+            "docs/data-governance/2026-11-01/step-13/PUBLIC-QA.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh local candidate404, unchanged robots/sitemap/schema; PUBLIC/INDEX/SITEMAP false."
+        },
+        {
+          "gate": "SCHEMA_GATE",
+          "status": "PASS",
+          "reason": "No active schema is required in a private diagnostic; safe omission passes, independently of content/index readiness.",
+          "required_fix": "Recheck any actual schema activation against visible source-backed fields",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-6c120cf27450f495"
+          ],
+          "detail": "PASS_NOT_REQUIRED",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "UX_GATE",
+          "status": "FAIL",
+          "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+          "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Diagnostic layout passes; unpublished source-blocked/unfinished editorial decision modules still prevent full UX approval."
+        },
+        {
+          "gate": "MOBILE_GATE",
+          "status": "PASS",
+          "reason": "Measured current private layout at 375px and 768px: headings, tables, safe omitted CTA/images and links fit; table overflow is contained.",
+          "required_fix": "Rerun representative mobile layouts when final content/images/CTA change",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "ACCESSIBILITY_GATE",
+          "status": "PASS",
+          "reason": "Current headings, table headers, link names, skip-link keyboard focus, image omission/alt and tested design-token contrast pass sampled checks.",
+          "required_fix": "Verify final content and dynamic controls; sampled checks are not a complete WCAG certification",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "FRESHNESS_GATE",
+          "status": "PASS",
+          "reason": "Visible stable model facts have valid recent verification dates; no price/rating/availability state is rendered.",
+          "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "IMAGE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Product images are optional/not required for this family; no unlicensed image is rendered.",
+          "required_fix": "Verify exact image/model rights where required; leave guides independent of product images",
+          "owner": "OWNER",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-6c120cf27450f495"
+          ],
+          "detail": "NOT_APPLICABLE",
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "AFFILIATE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "This guide is not monetized; no affiliate URL is required.",
+          "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+          "owner": "OWNER",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-6c120cf27450f495"
+          ],
+          "detail": "PASS_NOT_REQUIRED",
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DISCLOSURE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "No paid action; affiliate disclosure is not applicable to this plan.",
+          "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+          "owner": "LEGAL/POLICY",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "EDITORIAL_GATE",
+          "status": "HOLD",
+          "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+          "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "YMYL_REVIEW_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Current scoped nonmedical equipment/guide plan does not require medical review; any new medical claims trigger recheck.",
+          "required_fix": "If professional review becomes applicable, require qualified real review and keep out of launch cohort",
+          "owner": "PROFESSIONAL_REVIEW",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495"
+          ],
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        }
+      ]
+    },
+    {
+      "candidate_id": "step6-intent-cf4eee299f3fa0da",
+      "status": "BLOCKED_CRITICAL",
+      "gates": [
+        {
+          "gate": "INTENT_GATE",
+          "status": "HOLD",
+          "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+          "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+          "owner": "SEO",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+            "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DATA_GATE",
+          "status": "FAIL",
+          "reason": "Decision-critical inputs remain unresolved: attachment_definitions_sourced; mechanics_limits_reviewed; walking_use_scope_reviewed; original_library_reconciliation",
+          "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+            "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "UNIQUE_VALUE_GATE",
+          "status": "FAIL",
+          "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+          "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "detail": "AVAILABLE_DIAGNOSTIC_ONLY",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DUPLICATION_GATE",
+          "status": "HOLD",
+          "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+          "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#step6-intent-cf4eee299f3fa0da",
+            "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Fresh 4+6 preview comparison; STILL_HOLD; no final distinct body reviewed."
+        },
+        {
+          "gate": "TRUTH_GATE",
+          "status": "PASS",
+          "reason": "Current diagnostic claims replay from exact source records; unknowns remain explicit and unsupported claims/rankings are withheld.",
+          "required_fix": "Retain claim IDs and exact scoped sources; reject any unsupported decisive assertion",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "SOURCE_GATE",
+          "status": "HOLD",
+          "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+          "required_fix": "Verify REVIEW_REQUIRED: Manufacturer attachment diagrams and instructions; REVIEW_REQUIRED: Reliable educational source on configuration and use limits; REVIEW_REQUIRED: Editorial review separating design facts from untested effectiveness/safety",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+            "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Scoped research/matrix rechecked; unresolved fields retained. Partial source repair does not pass full data/source gate."
+        },
+        {
+          "gate": "INTERNAL_LINK_GATE",
+          "status": "HOLD",
+          "reason": "Meaningful planned inbound 2; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+          "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-10/COVERAGE.json#step6-intent-cf4eee299f3fa0da",
+            "docs/data-governance/2026-11-01/step-10/EDGES.json"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "INDEX_CONTROL_GATE",
+          "status": "PASS",
+          "reason": "Private 404/noindex, no public canonical, absent sitemap and explicit future ownership are consistent with the intended current state. This is not index approval.",
+          "required_fix": "Rerun on any ownership, canonical, route, parameter, robots or sitemap change",
+          "owner": "SEO",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-11/INDEX-POLICY.json#step6-intent-cf4eee299f3fa0da",
+            "STEP-11-VALIDATION.md",
+            "STEP-12-VALIDATION.md",
+            "docs/data-governance/2026-11-01/step-13/PUBLIC-QA.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh local candidate404, unchanged robots/sitemap/schema; PUBLIC/INDEX/SITEMAP false."
+        },
+        {
+          "gate": "SCHEMA_GATE",
+          "status": "PASS",
+          "reason": "No active schema is required in a private diagnostic; safe omission passes, independently of content/index readiness.",
+          "required_fix": "Recheck any actual schema activation against visible source-backed fields",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "detail": "PASS_NOT_REQUIRED",
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "UX_GATE",
+          "status": "FAIL",
+          "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+          "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "FAIL",
+          "step15_reassessment": "Diagnostic layout passes; unpublished source-blocked/unfinished editorial decision modules still prevent full UX approval."
+        },
+        {
+          "gate": "MOBILE_GATE",
+          "status": "PASS",
+          "reason": "Measured current private layout at 375px and 768px: headings, tables, safe omitted CTA/images and links fit; table overflow is contained.",
+          "required_fix": "Rerun representative mobile layouts when final content/images/CTA change",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "ACCESSIBILITY_GATE",
+          "status": "PASS",
+          "reason": "Current headings, table headers, link names, skip-link keyboard focus, image omission/alt and tested design-token contrast pass sampled checks.",
+          "required_fix": "Verify final content and dynamic controls; sampled checks are not a complete WCAG certification",
+          "owner": "ENGINEERING",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Fresh 375/768 browser checks PASS, subject to original limited diagnostic scope."
+        },
+        {
+          "gate": "FRESHNESS_GATE",
+          "status": "PASS",
+          "reason": "Visible stable model facts have valid recent verification dates; no price/rating/availability state is rendered.",
+          "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+          "owner": "DATA",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "PASS",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "IMAGE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Product images are optional/not required for this family; no unlicensed image is rendered.",
+          "required_fix": "Verify exact image/model rights where required; leave guides independent of product images",
+          "owner": "OWNER",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "detail": "NOT_APPLICABLE",
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "AFFILIATE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "This guide is not monetized; no affiliate URL is required.",
+          "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+          "owner": "OWNER",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "detail": "PASS_NOT_REQUIRED",
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "DISCLOSURE_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "No paid action; affiliate disclosure is not applicable to this plan.",
+          "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+          "owner": "LEGAL/POLICY",
+          "evidence": [
+            "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "EDITORIAL_GATE",
+          "status": "HOLD",
+          "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+          "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+          "owner": "EDITORIAL",
+          "evidence": [
+            "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da",
+            "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": true,
+          "criticality": "CRITICAL",
+          "step15_status": "HOLD",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        },
+        {
+          "gate": "YMYL_REVIEW_GATE",
+          "status": "NOT_APPLICABLE",
+          "reason": "Current scoped nonmedical equipment/guide plan does not require medical review; any new medical claims trigger recheck.",
+          "required_fix": "If professional review becomes applicable, require qualified real review and keep out of launch cohort",
+          "owner": "PROFESSIONAL_REVIEW",
+          "evidence": [
+            "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da"
+          ],
+          "applicable": false,
+          "criticality": "NONCRITICAL",
+          "step15_status": "NOT_APPLICABLE",
+          "step15_reassessment": "Relevant immutable inputs and unresolved requirements retained; no new approval/evidence satisfies the full gate."
+        }
+      ]
+    }
+  ]
+}

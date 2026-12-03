@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-30",
+  "version": "step-1-conservative-normalization-v1",
+  "inputs": {
+    "PRODUCT-TYPE-MASTER.csv": "da69be8318ba02e4342df5aa2381a8eba20a23c4f6b383930e3a7dfca1965310",
+    "CUMULATIVE-KEYWORD-INVENTORY.csv": "b69c0eb0611f09c3059b2d1033879507bd1ff5a7b6a1c1862a1b502cec43c7e1",
+    "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx": "e807dbbea137ecd6c1e4609a2552857d095d9dcc882b825c0815ee3bb9aeb9aa",
+    "docs/research/2026-10-22/research-data.json": "46975d40145cb3d6fd92c554ab8cc13db37bfe9682c9f655a71622725d5574d5",
+    "docs/research/2026-10-22/expansion-data.json": "3efd0edf5a346399dd11f73a819a8696661e75124a3f1c090648b04902fcafba",
+    "docs/research/2026-10-22/phase-1-roadmap.json": "939cdec119eab4efdc4d73ab8ec1a99da6e7f719278add0784512f629ebe14df",
+    "docs/research/2026-10-30/harness-batch/local-readiness/RECONCILIATION.json": "e24e69cf8f7e017b817eb8b88757ecd36129c0f8bb5b083a6262330d74f6879c"
+  },
+  "normalization": "Unicode NFKC, casefold, whitespace only; preserve source contexts and original IDs; retain complete observation payloads",
+  "normalizationIsNotPublication": true,
+  "originalDatabaseAvailable": false,
+  "runtimeAutoImport": false,
+  "newArticles": 0,
+  "newScores": 0,
+  "newProducts": 0,
+  "schemaChangesApplied": 0,
+  "outputs": {
+    "SUMMARY.json": "e51959ab6d8465a1c1d0826fdd2ac09183bdcc71a73fcd170b74b2736510ced4",
+    "FIELD-CLASSIFICATION.json": "04cc7704a42aadbbd5e79f06ca4ef8a4d2ae2312f7247119d4b861d8f134769c",
+    "SOURCE-CONFLICTS.json": "43cfc4d2be3fb0268de275d26c030e5580335a8e7c3a6e7513e861bd2c561d02",
+    "SOURCE-INVENTORY.json": "dfdd0c86839f3c3eef8496bba2c0b6631f03915012bb0553652039a6101aa417",
+    "ID-INTEGRITY.json": "0214748bed7445d2213b603c5e683f0e9601e7045bbadbbbab8ed1ce6942fe97",
+    "PRESERVATION.json": "a84fe43fc44b8219c4a0de7591804b9f4e96329214a6afc2ce44829f00005628",
+    "PRODUCT-TYPE-MAPPING.json": "7fcc208e21c3f60f785383f5b0cc233cb4fbdd249a718868e581d913b4fd69df",
+    "EXECUTED-CHECKS.json": "1d9096f2c4a4fc673bba153e3f3c2c7123b22895e337cb20d434f94597d3d228",
+    "KEYWORDS.json": "421048431440855534aeefa55b04430a3f055d2d4894376dae948456fa6d2f4e",
+    "CLAIM-AUDIT.json": "a1f62b159d1dab7595f93ebd7484203224044c4f6d5c702e57902062661e9da8"
+  },
+  "governanceReports": {
+    "FINAL-DATA-SOURCE-MAP.md": "67d97307a49d62f4e768e413e04f099ddc7993140408ca95d227d7e14ba32551",
+    "FINAL-TRUTH-MODEL.md": "ba530a345f958fd94350667726d0170f8eddc4066003e57183610a56d4e66a48",
+    "FINAL-SOURCE-PRIORITY.md": "f34cc2ccc01ca111c28a587d5ba89eee11a40a593626421f2de1240bef955ce4",
+    "FINAL-DATA-GAPS.md": "b66dca038ff50940e01a8e2ea314cb337ab2cf8b985907113805e52a8857713c",
+    "FINAL-PRODUCT-TYPE-NORMALIZATION.md": "bd99252fba7b4545a76cf515850941f4515662cdc8af16a6259d2046693e6b97",
+    "FINAL-KEYWORD-DATA-NORMALIZATION.md": "3e0ae425dbdbcc3af80df54478815f713af1d1f85aafd165f00789925e7c4699"
+  },
+  "step2Started": false
+}

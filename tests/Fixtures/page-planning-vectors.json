@@ -1,0 +1,4140 @@
+[
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "READY_FOR_BRIEF",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": true
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": null,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_REVIEW",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": null,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_DATA",
+      "data_readiness": "HOLD_DATA",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": null,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_REVIEW",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": null,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_REVIEW",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": null,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_DUPLICATE",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": null,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_REVIEW",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": null,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_SOURCE",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": null,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_SOURCE",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": null,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_REVIEW",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "MERGE",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "MERGE",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "CANONICAL_ONLY",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "CANONICAL_ONLY",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "NOINDEX_UTILITY",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "NOINDEX_UTILITY",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": false,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_IMAGE",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": true,
+        "comparison_qualified": null,
+        "image_required": true,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_REVIEW",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-05",
+      "page_type": "PRODUCT_REVIEW",
+      "status": "HOLD_DATA",
+      "priority": "P0",
+      "primary_query": "ruffwear front range harness review",
+      "secondary_queries": [],
+      "intent_group_id": "intent-9b7bd69302defcc2",
+      "intent": "VERIFY_PRODUCT",
+      "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": "harness-20261030-front-range-30503-355m",
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/reviews/ruffwear-front-range-harness",
+      "canonical_owner": "pilot-20261030-05",
+      "canonical_intent_owner": "pilot-20261030-05",
+      "provisional_canonical_query": "ruffwear front range harness review",
+      "preferred_page_family": "PRODUCT_REVIEW",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "available_data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed",
+        "original_library_reconciliation"
+      ],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "handle",
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "front-range-variant-fit-tradeoffs",
+          "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+          "input_fields": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care",
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ],
+          "available_inputs": [
+            "exact_product_name",
+            "brand",
+            "model",
+            "variant_title",
+            "product_type",
+            "girth_min",
+            "girth_max",
+            "size_chart_in",
+            "care"
+          ],
+          "missing_inputs": [
+            "editorial_tradeoffs_verified",
+            "fit_limitations_reviewed"
+          ]
+        }
+      ],
+      "template_family": "REVIEW_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Manufacturer exact variant identity and dimensions",
+        "Current care and sizing instructions",
+        "Sourced limits and independent editorial tradeoff review"
+      ],
+      "source_coverage": {
+        "available_source_ids": [
+          "harness-source-front-json",
+          "harness-source-front-page"
+        ],
+        "available_observation_ids": [
+          "cmvuz5dh50002lv48dyubj1k7",
+          "cmvuz5dhx001elv484p8n1nr1",
+          "cmvuz5dh90004lv48qb1av3ea",
+          "cmvuz5dhl000olv481kxbqcw9",
+          "cmvuz5dhk000mlv48yeleppjn",
+          "cmvuz5dhb0006lv485f6k04zb",
+          "core2-harness-20261030-front-range-30503-355m-product_type",
+          "cmvuz5dhz001ilv48fwmhj4xd",
+          "cmvuz5dhc0008lv48rlpqyel7"
+        ],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+          "REVIEW_REQUIRED: Current care and sizing instructions",
+          "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+        ],
+        "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses",
+        "pilot-20261030-07",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03"
+      ],
+      "comparison_candidates": [
+        "pilot-20261030-07"
+      ],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "Review"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims",
+        "Review subject identity and substantive sourced review; no invented rating"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": false,
+        "image_rights_pass": false,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:editorial_tradeoffs_verified",
+        "MISSING:fit_limitations_reviewed",
+        "MISSING:original_library_reconciliation",
+        "IMAGE RIGHTS UNRESOLVED"
+      ],
+      "image_requirement": "IMAGE_REQUIRED",
+      "image_status": "IMAGE RIGHTS UNRESOLVED",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-05",
+        "existing_content_id": "harness-draft-20261030-05",
+        "existing_url": "/reviews/ruffwear-front-range-harness",
+        "research_references": [
+          "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+        ],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+        "question": "ruffwear front range harness review",
+        "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "next_decision": "Measure dog girth, then compare documented Web Master differences"
+      },
+      "best_for": null,
+      "guide_plan": null,
+      "scope": "PILOT",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "READY_FOR_BRIEF",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": true
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-03",
+      "page_type": "BEST_FOR",
+      "status": "HOLD_DATA",
+      "priority": "P1",
+      "primary_query": "small dog harness",
+      "secondary_queries": [
+        "dog harness for small dogs"
+      ],
+      "intent_group_id": "intent-6112aa018804adc9",
+      "intent": "BUY_NOW",
+      "user_job": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": null,
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": null,
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/best/dog-harnesses/small-dogs",
+      "canonical_owner": "pilot-20261030-03",
+      "canonical_intent_owner": "pilot-20261030-03",
+      "provisional_canonical_query": "small dog harness",
+      "preferred_page_family": "BEST_FOR",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified",
+        "original_library_reconciliation"
+      ],
+      "available_data": [],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "SELECTION",
+        "CALCULATED",
+        "COMPARATIVE"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "measured-small-body-fit-eligibility",
+          "purpose": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+          "input_fields": [
+            "small_fit_requirements_defined",
+            "eligible_distinct_product_set",
+            "variant_size_ranges_verified",
+            "bulk_dimensions_verified",
+            "fit_exclusions_verified",
+            "approved_use_case_method",
+            "meaningful_differentiation_verified"
+          ],
+          "available_inputs": [],
+          "missing_inputs": [
+            "small_fit_requirements_defined",
+            "eligible_distinct_product_set",
+            "variant_size_ranges_verified",
+            "bulk_dimensions_verified",
+            "fit_exclusions_verified",
+            "approved_use_case_method",
+            "meaningful_differentiation_verified"
+          ]
+        }
+      ],
+      "template_family": "BEST_FOR_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Exact variant sizing/manual sources for a sufficient verified candidate set",
+        "Sourced bulk/fit exclusions",
+        "Explicit owner-reviewed measurable method; no performance or breed inference"
+      ],
+      "source_coverage": {
+        "available_source_ids": [],
+        "available_observation_ids": [],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Exact variant sizing/manual sources for a sufficient verified candidate set",
+          "REVIEW_REQUIRED: Sourced bulk/fit exclusions",
+          "REVIEW_REQUIRED: Explicit owner-reviewed measurable method; no performance or breed inference"
+        ],
+        "provenance_artifact": null
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-08"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "comparison_candidates": [],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "ItemList"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": false,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:small_fit_requirements_defined",
+        "MISSING:eligible_distinct_product_set",
+        "MISSING:variant_size_ranges_verified",
+        "MISSING:bulk_dimensions_verified",
+        "MISSING:fit_exclusions_verified",
+        "MISSING:approved_use_case_method",
+        "MISSING:meaningful_differentiation_verified",
+        "MISSING:original_library_reconciliation",
+        "NO_READY_SMALL_FIT_METHOD_OR_ELIGIBLE_PRODUCT_SET"
+      ],
+      "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+      "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-03",
+        "existing_content_id": null,
+        "existing_url": "/best/dog-harnesses/small-dogs",
+        "research_references": [],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+        "question": "small dog harness",
+        "distinct_data": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+        "next_decision": "Measure first and inspect exact product reviews when sufficient candidates are verified"
+      },
+      "best_for": {
+        "minimum_verified_products": 3,
+        "currently_verified_products": 2,
+        "currently_eligible_products": 0,
+        "minimum_required_fields": [
+          "small_fit_requirements_defined",
+          "eligible_distinct_product_set",
+          "variant_size_ranges_verified",
+          "bulk_dimensions_verified",
+          "fit_exclusions_verified",
+          "approved_use_case_method",
+          "meaningful_differentiation_verified"
+        ],
+        "field_coverage": null,
+        "use_case_method_status": "NOT_DEFINED_FOR_SMALL_FIT",
+        "eligibility_method_status": "FEATURE_ONLY_PENDING_REVIEW_NOT_SMALL_FIT",
+        "comparison_data_status": "PAIR_INPUTS_ONLY_NOT_SMALL_PRODUCT_SET",
+        "meaningful_differentiation_pass": null,
+        "conflict_pass": null,
+        "trigger": [
+          "At least three genuinely different eligible exact products under a reviewed small-fit definition",
+          "Measured size/bulk/compatibility requirements defined and 100% critical field coverage",
+          "Approved use-case and eligibility methods; no critical source conflicts",
+          "Meaningful small-fit differentiation and current shared comparison attributes",
+          "Source, freshness, duplicate, localized SERP and editorial gates pass"
+        ],
+        "minimum_basis": "Provisional editorial minimum for this multi-product measured-small-fit selection only; requires method review. Not a global product minimum, and the two Medium variants are not verified small-dog candidates."
+      },
+      "guide_plan": null,
+      "scope": "EXPANSION",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_DATA",
+      "data_readiness": "HOLD_DATA",
+      "eligible_for_brief": false
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-03",
+      "page_type": "BEST_FOR",
+      "status": "HOLD_DATA",
+      "priority": "P1",
+      "primary_query": "small dog harness",
+      "secondary_queries": [
+        "dog harness for small dogs"
+      ],
+      "intent_group_id": "intent-6112aa018804adc9",
+      "intent": "BUY_NOW",
+      "user_job": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": null,
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": null,
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/best/dog-harnesses/small-dogs",
+      "canonical_owner": "pilot-20261030-03",
+      "canonical_intent_owner": "pilot-20261030-03",
+      "provisional_canonical_query": "small dog harness",
+      "preferred_page_family": "BEST_FOR",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified",
+        "original_library_reconciliation"
+      ],
+      "available_data": [],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "SELECTION",
+        "CALCULATED",
+        "COMPARATIVE"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "measured-small-body-fit-eligibility",
+          "purpose": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+          "input_fields": [
+            "small_fit_requirements_defined",
+            "eligible_distinct_product_set",
+            "variant_size_ranges_verified",
+            "bulk_dimensions_verified",
+            "fit_exclusions_verified",
+            "approved_use_case_method",
+            "meaningful_differentiation_verified"
+          ],
+          "available_inputs": [],
+          "missing_inputs": [
+            "small_fit_requirements_defined",
+            "eligible_distinct_product_set",
+            "variant_size_ranges_verified",
+            "bulk_dimensions_verified",
+            "fit_exclusions_verified",
+            "approved_use_case_method",
+            "meaningful_differentiation_verified"
+          ]
+        }
+      ],
+      "template_family": "BEST_FOR_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Exact variant sizing/manual sources for a sufficient verified candidate set",
+        "Sourced bulk/fit exclusions",
+        "Explicit owner-reviewed measurable method; no performance or breed inference"
+      ],
+      "source_coverage": {
+        "available_source_ids": [],
+        "available_observation_ids": [],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Exact variant sizing/manual sources for a sufficient verified candidate set",
+          "REVIEW_REQUIRED: Sourced bulk/fit exclusions",
+          "REVIEW_REQUIRED: Explicit owner-reviewed measurable method; no performance or breed inference"
+        ],
+        "provenance_artifact": null
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-08"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "comparison_candidates": [],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "ItemList"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": false,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:small_fit_requirements_defined",
+        "MISSING:eligible_distinct_product_set",
+        "MISSING:variant_size_ranges_verified",
+        "MISSING:bulk_dimensions_verified",
+        "MISSING:fit_exclusions_verified",
+        "MISSING:approved_use_case_method",
+        "MISSING:meaningful_differentiation_verified",
+        "MISSING:original_library_reconciliation",
+        "NO_READY_SMALL_FIT_METHOD_OR_ELIGIBLE_PRODUCT_SET"
+      ],
+      "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+      "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-03",
+        "existing_content_id": null,
+        "existing_url": "/best/dog-harnesses/small-dogs",
+        "research_references": [],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+        "question": "small dog harness",
+        "distinct_data": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+        "next_decision": "Measure first and inspect exact product reviews when sufficient candidates are verified"
+      },
+      "best_for": {
+        "minimum_verified_products": 3,
+        "currently_verified_products": 3,
+        "currently_eligible_products": 3,
+        "minimum_required_fields": [
+          "small_fit_requirements_defined",
+          "eligible_distinct_product_set",
+          "variant_size_ranges_verified",
+          "bulk_dimensions_verified",
+          "fit_exclusions_verified",
+          "approved_use_case_method",
+          "meaningful_differentiation_verified"
+        ],
+        "field_coverage": 1,
+        "use_case_method_status": "APPROVED_READY",
+        "eligibility_method_status": "APPROVED_READY",
+        "comparison_data_status": "VERIFIED",
+        "meaningful_differentiation_pass": true,
+        "conflict_pass": true,
+        "trigger": [
+          "At least three genuinely different eligible exact products under a reviewed small-fit definition",
+          "Measured size/bulk/compatibility requirements defined and 100% critical field coverage",
+          "Approved use-case and eligibility methods; no critical source conflicts",
+          "Meaningful small-fit differentiation and current shared comparison attributes",
+          "Source, freshness, duplicate, localized SERP and editorial gates pass"
+        ],
+        "minimum_basis": "Provisional editorial minimum for this multi-product measured-small-fit selection only; requires method review. Not a global product minimum, and the two Medium variants are not verified small-dog candidates."
+      },
+      "guide_plan": null,
+      "scope": "EXPANSION",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "READY_FOR_BRIEF",
+      "data_readiness": "DATA_READY",
+      "eligible_for_brief": true
+    }
+  },
+  {
+    "input": {
+      "page_id": "pilot-20261030-03",
+      "page_type": "BEST_FOR",
+      "status": "HOLD_DATA",
+      "priority": "P1",
+      "primary_query": "small dog harness",
+      "secondary_queries": [
+        "dog harness for small dogs"
+      ],
+      "intent_group_id": "intent-6112aa018804adc9",
+      "intent": "BUY_NOW",
+      "user_job": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+      "species": "DOG",
+      "product_family": "DOG_HARNESS",
+      "entity_a": null,
+      "entity_b": null,
+      "use_case_id": null,
+      "feature_id": null,
+      "brand_id": null,
+      "parent_page_id": "hub:demo-harnesses",
+      "provisional_slug": "/best/dog-harnesses/small-dogs",
+      "canonical_owner": "pilot-20261030-03",
+      "canonical_intent_owner": "pilot-20261030-03",
+      "provisional_canonical_query": "small dog harness",
+      "preferred_page_family": "BEST_FOR",
+      "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+      "required_data": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified",
+        "original_library_reconciliation"
+      ],
+      "available_data": [],
+      "missing_critical_fields": [],
+      "missing_optional_fields": [
+        "weight_range"
+      ],
+      "data_readiness": "HOLD_DATA",
+      "unique_value_types": [
+        "SELECTION",
+        "CALCULATED",
+        "COMPARATIVE"
+      ],
+      "unique_modules": [
+        {
+          "module_id": "measured-small-body-fit-eligibility",
+          "purpose": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+          "input_fields": [
+            "small_fit_requirements_defined",
+            "eligible_distinct_product_set",
+            "variant_size_ranges_verified",
+            "bulk_dimensions_verified",
+            "fit_exclusions_verified",
+            "approved_use_case_method",
+            "meaningful_differentiation_verified"
+          ],
+          "available_inputs": [],
+          "missing_inputs": [
+            "small_fit_requirements_defined",
+            "eligible_distinct_product_set",
+            "variant_size_ranges_verified",
+            "bulk_dimensions_verified",
+            "fit_exclusions_verified",
+            "approved_use_case_method",
+            "meaningful_differentiation_verified"
+          ]
+        }
+      ],
+      "template_family": "BEST_FOR_TEMPLATE",
+      "template_version": "planned-v1",
+      "source_requirements": [
+        "Exact variant sizing/manual sources for a sufficient verified candidate set",
+        "Sourced bulk/fit exclusions",
+        "Explicit owner-reviewed measurable method; no performance or breed inference"
+      ],
+      "source_coverage": {
+        "available_source_ids": [],
+        "available_observation_ids": [],
+        "missing_requirements": [
+          "REVIEW_REQUIRED: Exact variant sizing/manual sources for a sufficient verified candidate set",
+          "REVIEW_REQUIRED: Sourced bulk/fit exclusions",
+          "REVIEW_REQUIRED: Explicit owner-reviewed measurable method; no performance or breed inference"
+        ],
+        "provenance_artifact": null
+      },
+      "internal_link_parents": [
+        "hub:demo-harnesses"
+      ],
+      "internal_link_children": [
+        "pilot-20261030-08"
+      ],
+      "sibling_candidates": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "comparison_candidates": [],
+      "schema_candidate_types": [
+        "BreadcrumbList",
+        "ItemList"
+      ],
+      "visible_content_requirements": [
+        "Actual author/reviewer and current source dates",
+        "Module inputs must be visible, sourced and scoped",
+        "No fake testing, prices, ratings, performance or safety claims"
+      ],
+      "quality_gate_state": {
+        "intent_valid": true,
+        "data_sufficient": true,
+        "entity_distinct": true,
+        "serp_supported": true,
+        "unique_value_possible": true,
+        "duplicate_pass": true,
+        "source_coverage_pass": true,
+        "freshness_pass": true,
+        "medical_review_required": false,
+        "comparison_qualified": null,
+        "image_required": false,
+        "image_rights_pass": true,
+        "editorial_review_pass": true,
+        "eligible_for_brief": false
+      },
+      "hold_reasons": [
+        "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+        "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+        "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+        "MISSING:small_fit_requirements_defined",
+        "MISSING:eligible_distinct_product_set",
+        "MISSING:variant_size_ranges_verified",
+        "MISSING:bulk_dimensions_verified",
+        "MISSING:fit_exclusions_verified",
+        "MISSING:approved_use_case_method",
+        "MISSING:meaningful_differentiation_verified",
+        "MISSING:original_library_reconciliation",
+        "NO_READY_SMALL_FIT_METHOD_OR_ELIGIBLE_PRODUCT_SET"
+      ],
+      "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+      "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+      "affiliate_status": "AFFILIATE_LINK_NEEDED",
+      "duplicate_risk": "LOW_RISK",
+      "medical_review_required": false,
+      "reconciliation": {
+        "action": "REWORK_EXISTING",
+        "existing_manifest_id": "pilot-20261030-03",
+        "existing_content_id": null,
+        "existing_url": "/best/dog-harnesses/small-dogs",
+        "research_references": [],
+        "decision": "HOLD",
+        "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+      },
+      "value_forecast": {
+        "why_exist": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+        "question": "small dog harness",
+        "distinct_data": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+        "next_decision": "Measure first and inspect exact product reviews when sufficient candidates are verified"
+      },
+      "best_for": {
+        "minimum_verified_products": 3,
+        "currently_verified_products": 3,
+        "currently_eligible_products": 3,
+        "minimum_required_fields": [
+          "small_fit_requirements_defined",
+          "eligible_distinct_product_set",
+          "variant_size_ranges_verified",
+          "bulk_dimensions_verified",
+          "fit_exclusions_verified",
+          "approved_use_case_method",
+          "meaningful_differentiation_verified"
+        ],
+        "field_coverage": null,
+        "use_case_method_status": "APPROVED_READY",
+        "eligibility_method_status": "APPROVED_READY",
+        "comparison_data_status": "VERIFIED",
+        "meaningful_differentiation_pass": true,
+        "conflict_pass": true,
+        "trigger": [
+          "At least three genuinely different eligible exact products under a reviewed small-fit definition",
+          "Measured size/bulk/compatibility requirements defined and 100% critical field coverage",
+          "Approved use-case and eligibility methods; no critical source conflicts",
+          "Meaningful small-fit differentiation and current shared comparison attributes",
+          "Source, freshness, duplicate, localized SERP and editorial gates pass"
+        ],
+        "minimum_basis": "Provisional editorial minimum for this multi-product measured-small-fit selection only; requires method review. Not a global product minimum, and the two Medium variants are not verified small-dog candidates."
+      },
+      "guide_plan": null,
+      "scope": "EXPANSION",
+      "method_version": "manifest-v1",
+      "created_at": "2026-11-28T12:00:00.000Z",
+      "updated_at": "2026-11-28T12:00:00.000Z",
+      "public_route_created": false,
+      "schema_rendered": false
+    },
+    "expected": {
+      "status": "HOLD_DATA",
+      "data_readiness": "HOLD_DATA",
+      "eligible_for_brief": false
+    }
+  }
+]

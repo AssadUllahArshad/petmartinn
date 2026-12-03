@@ -1,0 +1,240 @@
+[
+  {
+    "query": "ruffwear front range harness review",
+    "intent_group_id": "intent-9b7bd69302defcc2",
+    "future_page_family": "PRODUCT_REVIEW",
+    "user_job": "VERIFY_PRODUCT",
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "confidence": "MEDIUM",
+    "unique_value": [
+      "ORIGINAL",
+      "COMPARATIVE"
+    ],
+    "required_modules": [
+      "exact_product_name",
+      "model",
+      "variant_title",
+      "size_chart_in",
+      "care",
+      "editorial_tradeoffs",
+      "alternatives_relationships"
+    ],
+    "existing_assets": [
+      {
+        "id": "harness-draft-20261030-05",
+        "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "existing_slug": "ruffwear-front-range-harness",
+        "status": "NEEDS_REVIEW",
+        "type": "REVIEW",
+        "primary_keyword": "ruffwear front range harness review",
+        "product_ids": [
+          "harness-20261030-front-range-30503-355m",
+          "harness-20261030-web-master-30104-355m"
+        ],
+        "action": "USE_EXISTING_ASSET_NOT_NEW_DUPLICATE"
+      }
+    ],
+    "existing_brief_references": [
+      "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+    ],
+    "cannibalization_after_single_owner": "MEDIUM_RISK_PENDING_RANKED_SERP_RECAPTURE",
+    "selection_reason": "Clear live source-supported job with bounded harness graph value and available partial canonical inputs; one owner only",
+    "blockers": [
+      "ranked U.S. SERP/localization unconfirmed",
+      "image/editorial/instruction/data gaps as applicable"
+    ],
+    "new_url": null
+  },
+  {
+    "query": "ruffwear web master dog harness with handle review",
+    "intent_group_id": "intent-5ac7dc97882c79e4",
+    "future_page_family": "PRODUCT_REVIEW",
+    "user_job": "VERIFY_PRODUCT",
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "confidence": "MEDIUM",
+    "unique_value": [
+      "ORIGINAL",
+      "COMPARATIVE"
+    ],
+    "required_modules": [
+      "exact_product_name",
+      "model",
+      "variant_title",
+      "size_chart_in",
+      "care",
+      "editorial_tradeoffs",
+      "alternatives_relationships"
+    ],
+    "existing_assets": [
+      {
+        "id": "harness-draft-20261030-06",
+        "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "existing_slug": "ruffwear-web-master-harness",
+        "status": "NEEDS_REVIEW",
+        "type": "REVIEW",
+        "primary_keyword": "ruffwear web master harness review",
+        "product_ids": [
+          "harness-20261030-web-master-30104-355m",
+          "harness-20261030-front-range-30503-355m"
+        ],
+        "action": "USE_EXISTING_ASSET_NOT_NEW_DUPLICATE"
+      }
+    ],
+    "existing_brief_references": [
+      "docs/research/2026-10-22/research-data.json#/briefPlans/181/proposal/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/4/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/4/seoAeoGeo/primaryKeyword"
+    ],
+    "cannibalization_after_single_owner": "MEDIUM_RISK_PENDING_RANKED_SERP_RECAPTURE",
+    "selection_reason": "Clear live source-supported job with bounded harness graph value and available partial canonical inputs; one owner only",
+    "blockers": [
+      "ranked U.S. SERP/localization unconfirmed",
+      "image/editorial/instruction/data gaps as applicable"
+    ],
+    "new_url": null
+  },
+  {
+    "query": "ruffwear front range vs web master",
+    "intent_group_id": "intent-a81df4f499bee650",
+    "future_page_family": "COMPARISON",
+    "user_job": "COMPARE_PRODUCTS",
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "confidence": "MEDIUM",
+    "unique_value": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "required_modules": [
+      "leash_attachment_points",
+      "adjustment_points",
+      "handle",
+      "care",
+      "size_chart_in",
+      "shared_attribute_differences",
+      "buyer_substitution",
+      "who_should_choose_each"
+    ],
+    "existing_assets": [
+      {
+        "id": "harness-draft-20261030-07",
+        "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "existing_slug": "ruffwear-front-range-vs-web-master",
+        "status": "NEEDS_REVIEW",
+        "type": "COMPARISON",
+        "primary_keyword": "ruffwear front range vs web master",
+        "product_ids": [
+          "harness-20261030-front-range-30503-355m",
+          "harness-20261030-web-master-30104-355m"
+        ],
+        "action": "USE_EXISTING_ASSET_NOT_NEW_DUPLICATE"
+      }
+    ],
+    "existing_brief_references": [
+      "docs/research/2026-10-22/research-data.json#/briefPlans/187/proposal/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/5/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/5/seoAeoGeo/primaryKeyword"
+    ],
+    "cannibalization_after_single_owner": "MEDIUM_RISK_PENDING_RANKED_SERP_RECAPTURE",
+    "selection_reason": "Clear live source-supported job with bounded harness graph value and available partial canonical inputs; one owner only",
+    "blockers": [
+      "ranked U.S. SERP/localization unconfirmed",
+      "image/editorial/instruction/data gaps as applicable"
+    ],
+    "new_url": null
+  },
+  {
+    "query": "how to measure a dog for a harness",
+    "intent_group_id": "intent-5e2e39c6d14ff87f",
+    "future_page_family": "GUIDE",
+    "user_job": "SIZE_PRODUCT",
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "confidence": "MEDIUM",
+    "unique_value": [
+      "ORIGINAL",
+      "INTERACTIVE"
+    ],
+    "required_modules": [
+      "measurement_instructions",
+      "size_chart_in",
+      "girth_min",
+      "girth_max",
+      "fit_exclusions"
+    ],
+    "existing_assets": [],
+    "existing_brief_references": [
+      "docs/research/2026-10-22/research-data.json#/briefPlans/3/proposal/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/7/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/7/seoAeoGeo/primaryKeyword"
+    ],
+    "cannibalization_after_single_owner": "MEDIUM_RISK_PENDING_RANKED_SERP_RECAPTURE",
+    "selection_reason": "Clear live source-supported job with bounded harness graph value and available partial canonical inputs; one owner only",
+    "blockers": [
+      "ranked U.S. SERP/localization unconfirmed",
+      "image/editorial/instruction/data gaps as applicable"
+    ],
+    "new_url": null
+  },
+  {
+    "query": "how to clean a dog harness",
+    "intent_group_id": "intent-6c120cf27450f495",
+    "future_page_family": "GUIDE",
+    "user_job": "MAINTAIN_PRODUCT",
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "confidence": "MEDIUM",
+    "unique_value": [
+      "ORIGINAL",
+      "INTERACTIVE"
+    ],
+    "required_modules": [
+      "care",
+      "material",
+      "hardware_inspection",
+      "drying",
+      "replacement_signals"
+    ],
+    "existing_assets": [],
+    "existing_brief_references": [
+      "docs/research/2026-10-22/research-data.json#/briefPlans/4/proposal/primaryKeyword"
+    ],
+    "cannibalization_after_single_owner": "MEDIUM_RISK_PENDING_RANKED_SERP_RECAPTURE",
+    "selection_reason": "Clear live source-supported job with bounded harness graph value and available partial canonical inputs; one owner only",
+    "blockers": [
+      "ranked U.S. SERP/localization unconfirmed",
+      "image/editorial/instruction/data gaps as applicable"
+    ],
+    "new_url": null
+  },
+  {
+    "query": "front clip vs back clip harness",
+    "intent_group_id": "intent-cf4eee299f3fa0da",
+    "future_page_family": "GUIDE",
+    "user_job": "UNDERSTAND_FEATURE",
+    "data_status": "INTENT_VALID_HOLD_DATA",
+    "confidence": "MEDIUM",
+    "unique_value": [
+      "SELECTION",
+      "COMPARATIVE"
+    ],
+    "required_modules": [
+      "definitions",
+      "shared_job",
+      "design_differences",
+      "tradeoffs",
+      "safety_scope",
+      "leash_attachment_points"
+    ],
+    "existing_assets": [],
+    "existing_brief_references": [
+      "docs/research/2026-10-22/research-data.json#/briefPlans/2/proposal/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/6/primaryKeyword",
+      "docs/research/2026-10-22/phase-1-roadmap.json#/articles/6/seoAeoGeo/primaryKeyword"
+    ],
+    "cannibalization_after_single_owner": "MEDIUM_RISK_PENDING_RANKED_SERP_RECAPTURE",
+    "selection_reason": "Clear live source-supported job with bounded harness graph value and available partial canonical inputs; one owner only",
+    "blockers": [
+      "ranked U.S. SERP/localization unconfirmed",
+      "image/editorial/instruction/data gaps as applicable"
+    ],
+    "new_url": null
+  }
+]

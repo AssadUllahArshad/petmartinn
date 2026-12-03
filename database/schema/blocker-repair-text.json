@@ -1,0 +1,221 @@
+{
+  "supplemental": [
+    {
+      "field": "measurement_landmark",
+      "candidate": "pilot-20261030-08",
+      "source_ids": [
+        "step15-source-front",
+        "step15-source-web"
+      ],
+      "value": "Cited model charts locate girth at the broadest rib-cage section.",
+      "scope": "MODEL_CHART_INSTRUCTION"
+    },
+    {
+      "field": "measurement_method",
+      "candidate": "pilot-20261030-08",
+      "source_ids": [
+        "step15-source-measure"
+      ],
+      "value": "Manufacturer method permits flexible tape, or string measured afterwards.",
+      "scope": "MANUFACTURER_GENERAL_MEASURING_METHOD"
+    },
+    {
+      "field": "drying_guidance",
+      "candidate": "step6-intent-6c120cf27450f495",
+      "source_ids": [
+        "step15-source-front",
+        "step15-source-web"
+      ],
+      "value": "Air drying is specified for the two documented models.",
+      "scope": "TWO_MODELS_ONLY"
+    },
+    {
+      "field": "manufacturer_repair_route",
+      "candidate": "step6-intent-6c120cf27450f495",
+      "source_ids": [
+        "step15-source-repair"
+      ],
+      "value": "Manufacturer assistance requests identify product, size and photographed damage; eligibility is not guaranteed.",
+      "scope": "SUPPORT_CONTACT_NOT_RETIREMENT_CRITERIA"
+    },
+    {
+      "field": "attachment_definitions",
+      "candidate": "step6-intent-cf4eee299f3fa0da",
+      "source_ids": [
+        "step15-source-front",
+        "step15-source-web"
+      ],
+      "value": "For these documented models, front connection is chest-positioned; back connection is on the back.",
+      "scope": "MODEL_CONFIGURATION_NOT_CONTROL_EFFECTIVENESS"
+    }
+  ],
+  "gaps": [
+    {
+      "candidate": "pilot-20261030-07",
+      "field": "fit_use_limitations",
+      "required": "Exact model/variant use limitations and actual fit boundaries; no inference from handle or material"
+    },
+    {
+      "candidate": "pilot-20261030-08",
+      "field": "measurement_landmark",
+      "required": "Manufacturer chart names actual body measurement location"
+    },
+    {
+      "candidate": "pilot-20261030-08",
+      "field": "measurement_method",
+      "required": "Authoritative measuring tool and procedure, not guessed universal fit instructions"
+    },
+    {
+      "candidate": "pilot-20261030-08",
+      "field": "boundary_fit_verification",
+      "required": "Model-specific fit check/uncertainty protocol; divergent size advice alone is not complete individual-fit instruction"
+    },
+    {
+      "candidate": "step6-intent-6c120cf27450f495",
+      "field": "drying_guidance",
+      "required": "Exact manufacturer drying instruction"
+    },
+    {
+      "candidate": "step6-intent-6c120cf27450f495",
+      "field": "hardware_inspection_guidance",
+      "required": "Applicable manufacturer inspection criteria for hardware/webbing; no fall-protection substitution"
+    },
+    {
+      "candidate": "step6-intent-6c120cf27450f495",
+      "field": "damage_retirement_criteria",
+      "required": "Applicable source for when to stop using/replace damaged harness; warranty terms are not safety criteria"
+    },
+    {
+      "candidate": "step6-intent-6c120cf27450f495",
+      "field": "manufacturer_repair_route",
+      "required": "Verified manufacturer contact/diagnostic request pathway, not guaranteed repair or shipping"
+    },
+    {
+      "candidate": "step6-intent-cf4eee299f3fa0da",
+      "field": "attachment_definitions",
+      "required": "Documented actual front/back location and scope"
+    },
+    {
+      "candidate": "step6-intent-cf4eee299f3fa0da",
+      "field": "dual_attachment_use_protocol",
+      "required": "Actual manufacturer instructions for simultaneous/multiple connection use; do not invent routing"
+    },
+    {
+      "candidate": "step6-intent-cf4eee299f3fa0da",
+      "field": "control_implication_limits",
+      "required": "Authoritative scoped mechanics/use evidence or omit claimed outcome; manufacturer marketing is not independent effectiveness testing"
+    }
+  ],
+  "attributes": [
+    "exact_product_name",
+    "model",
+    "variant_title",
+    "sku",
+    "manufacturer_variant_id",
+    "girth_min",
+    "girth_max",
+    "size_chart_in",
+    "between_sizes_instruction",
+    "leash_attachment_points",
+    "front_attachment",
+    "back_attachment",
+    "adjustment_points",
+    "handle",
+    "neck_buckle",
+    "manufacturer_positioning",
+    "care",
+    "shell",
+    "padding",
+    "body_coverage_dimensions",
+    "fit_exclusions",
+    "comparative_pulling_performance"
+  ],
+  "packet": [
+    {
+      "candidate_id": "pilot-20261030-07",
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "Whether documented configuration matters to a specified user need",
+        "Who should choose each under verified constraints, without overall winner"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Summarize documented attachment-count and between-size differences; no performance ranking"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "existing_draft_references": [
+        "docs/research/2026-10-30/harness-batch/ruffwear-front-range-vs-web-master.md"
+      ]
+    },
+    {
+      "candidate_id": "pilot-20261030-08",
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "How to explain the scoped method without universalizing model rules",
+        "Which unknowns are useful to readers versus internal-only"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "existing_draft_references": []
+    },
+    {
+      "candidate_id": "step6-intent-6c120cf27450f495",
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "How to explain the scoped method without universalizing model rules",
+        "Which unknowns are useful to readers versus internal-only"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "existing_draft_references": []
+    },
+    {
+      "candidate_id": "step6-intent-cf4eee299f3fa0da",
+      "required_interpretation": "Actual editor must approve exact fact scope, source-backed distinctions, boundaries and useful instructions; no automatic winner/testing/fit claim",
+      "tradeoffs_requiring_human_judgment": [
+        "How to explain the scoped method without universalizing model rules",
+        "Which unknowns are useful to readers versus internal-only"
+      ],
+      "quick_answer_options_requiring_approval": [
+        "Answer only the guide-specific source-supported task, retaining model-specific scope"
+      ],
+      "who_for_requires_approval": [
+        "State the actual user need that the verified facts address; no inferred breed fit"
+      ],
+      "who_avoid_requires_approval": [
+        "Use actual documented exclusions; unknown is not a negative attribute"
+      ],
+      "existing_draft_references": []
+    }
+  ],
+  "conflict": {
+    "id": "step15-growing-puppy-boundary",
+    "status": "CONFLICT_OPEN",
+    "candidate_id": "pilot-20261030-08",
+    "sources": [
+      "step15-source-web",
+      "step15-source-measure"
+    ],
+    "issue": "Generic growing-puppy size-up guidance and model-specific Web Master size-down guidance overlap for a boundary-size growing dog; no universal rule selected",
+    "resolution": "Manufacturer scope clarification or explicit source-backed audience restriction and editor review required",
+    "canonical_model_rule_unchanged": true
+  }
+}

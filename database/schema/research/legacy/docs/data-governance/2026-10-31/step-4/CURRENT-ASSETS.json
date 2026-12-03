@@ -1,0 +1,638 @@
+{
+  "content": [
+    {
+      "id": "cmvu83z7x000glvjf95vqy3yx",
+      "title": "Hypoallergenic dogs: editorial planning guide",
+      "slug": "hypoallergenic-dogs",
+      "type": "DOG_BREED",
+      "status": "DRAFT",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z7z000hlvjf9of31clu",
+      "title": "Newfoundland dog breed profile",
+      "slug": "newfoundland-dog",
+      "type": "DOG_BREED",
+      "status": "DRAFT",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z81000ilvjf0yrigke5",
+      "title": "Persian cat breed profile",
+      "slug": "persian-cat",
+      "type": "CAT_BREED",
+      "status": "DRAFT",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z82000jlvjfekj9zz6g",
+      "title": "Hypoallergenic cats: editorial planning guide",
+      "slug": "hypoallergenic-cats",
+      "type": "CAT_BREED",
+      "status": "DRAFT",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z84000klvjfw0iqqj5e",
+      "title": "Kennel cough: veterinary review required",
+      "slug": "kennel-cough",
+      "type": "HEALTH",
+      "status": "DRAFT",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z86000llvjfduxv7qx1",
+      "title": "About Petsmartinn",
+      "slug": "about",
+      "type": "PAGE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z88000mlvjfp1y9anrj",
+      "title": "Contact",
+      "slug": "contact",
+      "type": "PAGE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z8a000nlvjfhlsm2jdd",
+      "title": "Affiliate disclosure",
+      "slug": "affiliate-disclosure",
+      "type": "PAGE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z8c000olvjfnjfrvs67",
+      "title": "Privacy policy",
+      "slug": "privacy-policy",
+      "type": "PAGE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z8e000plvjf2wlqxjg9",
+      "title": "Terms and conditions",
+      "slug": "terms",
+      "type": "PAGE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z8g000qlvjf5x8xqda7",
+      "title": "Editorial policy",
+      "slug": "editorial-policy",
+      "type": "PAGE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "cmvu83z8i000rlvjfy4xzgf7r",
+      "title": "Medical review policy",
+      "slug": "medical-review-policy",
+      "type": "PAGE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "demo-blog",
+      "title": "Small ways to make your everyday walk better",
+      "slug": "a-better-everyday-walk",
+      "type": "BLOG",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": []
+    },
+    {
+      "id": "demo-guide",
+      "title": "Find the right harness for your daily walks",
+      "slug": "choosing-an-everyday-dog-harness",
+      "type": "BUYING_GUIDE",
+      "status": "PUBLISHED",
+      "seo": {
+        "noindex": true
+      },
+      "products": [
+        {
+          "productId": "demo-product-0"
+        }
+      ]
+    },
+    {
+      "id": "harness-draft-20261030-05",
+      "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+      "slug": "ruffwear-front-range-harness",
+      "type": "REVIEW",
+      "status": "NEEDS_REVIEW",
+      "seo": {
+        "h1": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "cpc": null,
+        "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "http://localhost:3001/reviews/ruffwear-front-range-harness",
+        "description": "A source-backed review of the current Ruffwear Front Range variant, its fit choices, documented trade-offs and comparison with Web Master.",
+        "schemaTypes": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "searchIntent": "Commercial investigation",
+        "searchVolume": null,
+        "targetCountry": "US",
+        "primaryKeyword": "ruffwear front range harness review",
+        "keywordDifficulty": null,
+        "secondaryKeywords": [
+          "Ruffwear harness sizing",
+          "Front Range vs Web Master"
+        ]
+      },
+      "products": [
+        {
+          "productId": "harness-20261030-front-range-30503-355m"
+        },
+        {
+          "productId": "harness-20261030-web-master-30104-355m"
+        }
+      ]
+    },
+    {
+      "id": "harness-draft-20261030-06",
+      "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+      "slug": "ruffwear-web-master-harness",
+      "type": "REVIEW",
+      "status": "NEEDS_REVIEW",
+      "seo": {
+        "h1": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "cpc": null,
+        "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "http://localhost:3001/reviews/ruffwear-web-master-harness",
+        "description": "A research-based review of the exact current Ruffwear Web Master variant, neck buckle, handle, fit instructions and unresolved limits.",
+        "schemaTypes": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "searchIntent": "Commercial investigation",
+        "searchVolume": null,
+        "targetCountry": "US",
+        "primaryKeyword": "ruffwear web master harness review",
+        "keywordDifficulty": null,
+        "secondaryKeywords": [
+          "Ruffwear harness sizing",
+          "Front Range vs Web Master"
+        ]
+      },
+      "products": [
+        {
+          "productId": "harness-20261030-web-master-30104-355m"
+        },
+        {
+          "productId": "harness-20261030-front-range-30503-355m"
+        }
+      ]
+    },
+    {
+      "id": "harness-draft-20261030-07",
+      "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+      "slug": "ruffwear-front-range-vs-web-master",
+      "type": "COMPARISON",
+      "status": "NEEDS_REVIEW",
+      "seo": {
+        "h1": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "cpc": null,
+        "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "http://localhost:3001/compare/ruffwear-front-range-vs-web-master",
+        "description": "Compare exact current Ruffwear Front Range and Web Master variants by documented features, fit advice and the job you need the harness to do.",
+        "schemaTypes": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "searchIntent": "Commercial investigation",
+        "searchVolume": null,
+        "targetCountry": "US",
+        "primaryKeyword": "ruffwear front range vs web master",
+        "keywordDifficulty": null,
+        "secondaryKeywords": [
+          "Ruffwear harness sizing",
+          "Front Range vs Web Master"
+        ]
+      },
+      "products": [
+        {
+          "productId": "harness-20261030-front-range-30503-355m"
+        },
+        {
+          "productId": "harness-20261030-web-master-30104-355m"
+        }
+      ]
+    },
+    {
+      "id": "methodology-private-p27",
+      "title": "How Petsmartinn researches and compares products",
+      "slug": "how-we-review-products",
+      "type": "PAGE",
+      "status": "NEEDS_REVIEW",
+      "seo": {
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "https://petsmartinn.com/how-we-review-products"
+      },
+      "products": []
+    }
+  ],
+  "manifests": [
+    {
+      "id": "pilot-20261030-01",
+      "existing_slug": "/best/dog-harnesses",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-02",
+      "existing_slug": "/best/dog-harnesses/pullers",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-03",
+      "existing_slug": "/best/dog-harnesses/small-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-04",
+      "existing_slug": "/best/dog-harnesses/hiking",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-05",
+      "existing_slug": "/reviews/ruffwear-front-range-harness",
+      "entityId": "harness-20261030-front-range-30503-355m",
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-06",
+      "existing_slug": "/reviews/ruffwear-web-master-harness",
+      "entityId": "harness-20261030-web-master-30104-355m",
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-07",
+      "existing_slug": "/compare/ruffwear-front-range-vs-web-master",
+      "entityId": "harness-20261030-front-range-30503-355m",
+      "comparisonEntityId": "harness-20261030-web-master-30104-355m",
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-08",
+      "existing_slug": "/guides/how-to-measure-a-dog-for-a-harness",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-09",
+      "existing_slug": "/guides/how-to-adjust-a-dog-harness",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-10",
+      "existing_slug": "/alternatives/ruffwear-front-range-harness",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-11",
+      "existing_slug": "/best/dog-collars",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-12",
+      "existing_slug": "/best/dog-collars/puppies",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-13",
+      "existing_slug": "/best/dog-collars/large-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-14",
+      "existing_slug": "/best/dog-collars/training",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-15",
+      "existing_slug": "/reviews/unverified-dog-collar-candidate-a",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-16",
+      "existing_slug": "/reviews/unverified-dog-collar-candidate-b",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-17",
+      "existing_slug": "/compare/flat-vs-martingale-dog-collars",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-18",
+      "existing_slug": "/guides/how-to-measure-a-dog-for-a-collar",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-19",
+      "existing_slug": "/guides/how-to-clean-a-dog-collar",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-20",
+      "existing_slug": "/alternatives/unverified-dog-collar-candidate-a",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-21",
+      "existing_slug": "/best/dog-beds",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-22",
+      "existing_slug": "/best/dog-beds/senior-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-23",
+      "existing_slug": "/best/dog-beds/large-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-24",
+      "existing_slug": "/best/dog-beds/hot-weather",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-25",
+      "existing_slug": "/reviews/coolaroo-steel-framed-elevated-dog-bed",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-26",
+      "existing_slug": "/reviews/unverified-dog-bed-candidate-b",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-27",
+      "existing_slug": "/compare/elevated-vs-foam-dog-beds",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-28",
+      "existing_slug": "/guides/how-to-measure-a-dog-for-a-bed",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-29",
+      "existing_slug": "/guides/how-to-clean-a-dog-bed",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-30",
+      "existing_slug": "/alternatives/coolaroo-steel-framed-elevated-dog-bed",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-31",
+      "existing_slug": "/best/dog-dental-chews",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-32",
+      "existing_slug": "/best/dog-dental-chews/small-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-33",
+      "existing_slug": "/best/dog-dental-chews/large-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-34",
+      "existing_slug": "/best/dog-dental-chews/senior-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-35",
+      "existing_slug": "/reviews/unverified-dental-chew-candidate-a",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-36",
+      "existing_slug": "/reviews/unverified-dental-chew-candidate-b",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-37",
+      "existing_slug": "/compare/dental-chews-vs-dental-toys",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-38",
+      "existing_slug": "/guides/how-to-choose-the-correct-dental-chew-size",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-39",
+      "existing_slug": "/guides/how-to-read-dental-chew-feeding-instructions",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-40",
+      "existing_slug": "/alternatives/unverified-dental-chew-candidate-a",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-41",
+      "existing_slug": "/best/dog-car-safety",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-42",
+      "existing_slug": "/best/dog-car-safety/small-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-43",
+      "existing_slug": "/best/dog-car-safety/large-dogs",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-44",
+      "existing_slug": "/best/dog-car-safety/travel",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-45",
+      "existing_slug": "/reviews/unverified-car-harness-candidate-a",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-46",
+      "existing_slug": "/reviews/unverified-car-harness-candidate-b",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-47",
+      "existing_slug": "/compare/dog-seat-belt-vs-car-harness",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-48",
+      "existing_slug": "/guides/how-to-check-a-car-harness-compatibility-guide",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-49",
+      "existing_slug": "/guides/how-to-fit-a-dog-car-harness",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-50",
+      "existing_slug": "/alternatives/unverified-car-harness-candidate-a",
+      "entityId": null,
+      "comparisonEntityId": null,
+      "indexable": false
+    }
+  ]
+}

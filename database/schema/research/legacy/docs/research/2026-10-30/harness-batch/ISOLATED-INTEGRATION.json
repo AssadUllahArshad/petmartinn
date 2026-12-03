@@ -1,0 +1,140 @@
+{
+  "preparedAt": "2026-10-30T12:54:45.250Z",
+  "products": [
+    {
+      "id": "harness-20261030-front-range-30503-355m",
+      "sku": "30503-355M"
+    },
+    {
+      "id": "harness-20261030-web-master-30104-355m",
+      "sku": "30104-355M"
+    }
+  ],
+  "pages": [
+    {
+      "id": "harness-draft-20261030-05",
+      "manifestId": "pilot-20261030-05",
+      "path": "/reviews/ruffwear-front-range-harness"
+    },
+    {
+      "id": "harness-draft-20261030-06",
+      "manifestId": "pilot-20261030-06",
+      "path": "/reviews/ruffwear-web-master-harness"
+    },
+    {
+      "id": "harness-draft-20261030-07",
+      "manifestId": "pilot-20261030-07",
+      "path": "/compare/ruffwear-front-range-vs-web-master"
+    }
+  ],
+  "calculations": [
+    {
+      "productId": "harness-20261030-front-range-30503-355m",
+      "sku": "30503-355M",
+      "inputs": {
+        "variantVerified": true,
+        "frontAttachment": true,
+        "adjustmentPoints": 4,
+        "reflectiveTrim": true
+      },
+      "methodVersion": "front-clip-design-screen-v1",
+      "score": null,
+      "eligibilityStatus": "eligible",
+      "reasons": [
+        {
+          "field": "variantVerified",
+          "result": true
+        },
+        {
+          "field": "frontAttachment",
+          "result": true
+        },
+        {
+          "field": "adjustmentPoints",
+          "result": true
+        }
+      ],
+      "optionalPreference": "Reflective trim is optional and does not affect required eligibility.",
+      "scope": "Exact variant identity, chest attachment and adjustability only. Individual dog fit and pulling outcomes are not established.",
+      "weights": null,
+      "evidence": [
+        "cmvuz5dhe000clv480xhv1sl6",
+        "cmvuz5dhd000alv48qtcvmu8z",
+        "cmvuz5dhn000ulv48umn62kad",
+        "cmvuz5dhm000qlv48g1j9pafx"
+      ],
+      "individualDogFit": "insufficient_data"
+    },
+    {
+      "productId": "harness-20261030-web-master-30104-355m",
+      "sku": "30104-355M",
+      "inputs": {
+        "variantVerified": true,
+        "frontAttachment": true,
+        "adjustmentPoints": 4,
+        "reflectiveTrim": true
+      },
+      "methodVersion": "front-clip-design-screen-v1",
+      "score": null,
+      "eligibilityStatus": "eligible",
+      "reasons": [
+        {
+          "field": "variantVerified",
+          "result": true
+        },
+        {
+          "field": "frontAttachment",
+          "result": true
+        },
+        {
+          "field": "adjustmentPoints",
+          "result": true
+        }
+      ],
+      "optionalPreference": "Reflective trim is optional and does not affect required eligibility.",
+      "scope": "Exact variant identity, chest attachment and adjustability only. Individual dog fit and pulling outcomes are not established.",
+      "weights": null,
+      "evidence": [
+        "cmvuz5dig0020lv48xitj5xlc",
+        "cmvuz5dif001ylv48bez964fw",
+        "cmvuz5dio002ilv48d2c31xim",
+        "cmvuz5dim002elv48odv3uv8a"
+      ],
+      "individualDogFit": "insufficient_data"
+    }
+  ],
+  "overlaps": [
+    {
+      "a": "Ruffwear Front Range harness review",
+      "b": "Ruffwear Web Master harness review",
+      "percent": 10,
+      "common": [
+        "https://www.treelinereview.com/gearreviews/best-dog-harnesses"
+      ],
+      "decision": "USUALLY SEPARATE"
+    },
+    {
+      "a": "Ruffwear Front Range harness review",
+      "b": "Ruffwear Front Range vs Web Master",
+      "percent": 10,
+      "common": [
+        "https://barkinggoods.com/reviews/accessories/ruffwear-front-range-harness"
+      ],
+      "decision": "USUALLY SEPARATE"
+    },
+    {
+      "a": "Ruffwear Web Master harness review",
+      "b": "Ruffwear Front Range vs Web Master",
+      "percent": 20,
+      "common": [
+        "https://houndandfield.com/harnesses-leashes-collars/ruffwear-web-master-harness-review",
+        "https://spots.com/reviews/best-dog-harness"
+      ],
+      "decision": "USUALLY SEPARATE"
+    }
+  ],
+  "originalDatabaseTouched": false,
+  "productionIntegration": "PENDING",
+  "publication": false,
+  "indexable": false
+}

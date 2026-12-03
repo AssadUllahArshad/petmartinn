@@ -1,0 +1,74 @@
+{
+  "scope": "Bounded local canonical-data/runtime-call-site audit, not semantic clearance of all historical prose or an unavailable original library",
+  "runtimeFilesScanned": 125,
+  "runtimeGenerationMatches": [],
+  "demoChecks": [
+    {
+      "product_id": "demo-product-0",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    },
+    {
+      "product_id": "demo-product-1",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    },
+    {
+      "product_id": "demo-product-2",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    },
+    {
+      "product_id": "demo-product-3",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    },
+    {
+      "product_id": "demo-product-4",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    },
+    {
+      "product_id": "demo-product-5",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    },
+    {
+      "product_id": "demo-product-6",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    },
+    {
+      "product_id": "demo-product-7",
+      "canonical_excluded": true,
+      "discovery_policy_excluded": true,
+      "actual_discovery_excluded": true,
+      "legacy_detail_retired": true,
+      "sitemap_excluded": true
+    }
+  ],
+  "sitemapUrls": [],
+  "nullFactsRetainNull": true,
+  "noScoresCalculated": true
+}

@@ -1,0 +1,5 @@
+{
+  "password": "Legacy-test-vector-only-2026",
+  "hash": "$2b$12$wNZNhymTjy3rydGJY8Ivx.62HhGE1JMg5QBKl3fCuuZGLX4N4owJm",
+  "source": "bcryptjs 3.x, cost 12; synthetic migration fixture only"
+}

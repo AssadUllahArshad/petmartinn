@@ -1,0 +1,1730 @@
+{
+  "date": "2026-10-30",
+  "market": "USA",
+  "pages": [
+    {
+      "id": "pilot-20261030-01",
+      "order": 1,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "BEST_FEATURE",
+      "title": "Best Dog Harnesses",
+      "path": "/best/dog-harnesses",
+      "primaryKeyword": "best dog harnesses",
+      "intentKey": "dog-harnesses:best_feature:best-dog-harnesses",
+      "intent": "Proposed user job: Best Dog Harnesses. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": null,
+      "parentPath": "/dogs/harnesses",
+      "useCase": null,
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": "cmvjizcfd0000lvruu3s5i6xn",
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-02",
+      "order": 2,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Harnesses for Pullers",
+      "path": "/best/dog-harnesses/pullers",
+      "primaryKeyword": "best dog harnesses for pullers",
+      "intentKey": "dog-harnesses:best_use_case:best-dog-harnesses-for-pullers",
+      "intent": "Proposed user job: Best Dog Harnesses for Pullers. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": "pulling",
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-03",
+      "order": 3,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Harnesses for Small Dogs",
+      "path": "/best/dog-harnesses/small-dogs",
+      "primaryKeyword": "best dog harnesses for small dogs",
+      "intentKey": "dog-harnesses:best_use_case:best-dog-harnesses-for-small-dogs",
+      "intent": "Proposed user job: Best Dog Harnesses for Small Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": "small-dogs",
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-04",
+      "order": 4,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Harnesses for Hiking",
+      "path": "/best/dog-harnesses/hiking",
+      "primaryKeyword": "best dog harnesses for hiking",
+      "intentKey": "dog-harnesses:best_use_case:best-dog-harnesses-for-hiking",
+      "intent": "Proposed user job: Best Dog Harnesses for Hiking. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": "hiking",
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-05",
+      "order": 5,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Ruffwear Front Range Harness Review",
+      "path": "/reviews/ruffwear-front-range-harness",
+      "primaryKeyword": "ruffwear front range harness review",
+      "intentKey": "dog-harnesses:product_review:ruffwear-front-range-harness-review",
+      "intent": "Proposed user job: Ruffwear Front Range Harness Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": null,
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": "cmvjizcfr0003lvrul04oua0j",
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-06",
+      "order": 6,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Ruffwear Web Master Harness Review",
+      "path": "/reviews/ruffwear-web-master-harness",
+      "primaryKeyword": "ruffwear web master harness review",
+      "intentKey": "dog-harnesses:product_review:ruffwear-web-master-harness-review",
+      "intent": "Proposed user job: Ruffwear Web Master Harness Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": null,
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-07",
+      "order": 7,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "PRODUCT_VS_PRODUCT",
+      "title": "Ruffwear Front Range vs Web Master",
+      "path": "/compare/ruffwear-front-range-vs-web-master",
+      "primaryKeyword": "ruffwear front range vs web master",
+      "intentKey": "dog-harnesses:product_vs_product:ruffwear-front-range-vs-web-master",
+      "intent": "Proposed user job: Ruffwear Front Range vs Web Master. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": null,
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-08",
+      "order": 8,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "GUIDE",
+      "title": "How to Measure a Dog for a Harness",
+      "path": "/guides/how-to-measure-a-dog-for-a-harness",
+      "primaryKeyword": "how to measure a dog for a harness",
+      "intentKey": "dog-harnesses:guide:how-to-measure-a-dog-for-a-harness",
+      "intent": "Proposed user job: How to Measure a Dog for a Harness. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": null,
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": "cmvjizcg20006lvruqpm0zvj8",
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-09",
+      "order": 9,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "GUIDE",
+      "title": "How to Adjust a Dog Harness",
+      "path": "/guides/how-to-adjust-a-dog-harness",
+      "primaryKeyword": "how to adjust a dog harness",
+      "intentKey": "dog-harnesses:guide:how-to-adjust-a-dog-harness",
+      "intent": "Proposed user job: How to Adjust a Dog Harness. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": null,
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-10",
+      "order": 10,
+      "batch": 1,
+      "cluster": "dog-harnesses",
+      "pageType": "ALTERNATIVES",
+      "title": "Ruffwear Front Range Harness Alternatives",
+      "path": "/alternatives/ruffwear-front-range-harness",
+      "primaryKeyword": "ruffwear front range harness alternatives",
+      "intentKey": "dog-harnesses:alternatives:ruffwear-front-range-harness-alternatives",
+      "intent": "Proposed user job: Ruffwear Front Range Harness Alternatives. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-01",
+      "parentPath": "/dogs/harnesses",
+      "useCase": null,
+      "candidateIds": [
+        "existing-ruffwear-front-range-harness",
+        "existing-ruffwear-web-master-harness"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "existing-ruffwear-front-range-harness",
+          "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+          "status": "Partially Verified"
+        },
+        {
+          "id": "existing-ruffwear-web-master-harness",
+          "url": "https://ruffwear.com/products/web-master-harness",
+          "status": "Partially Verified"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-11",
+      "order": 11,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "BEST_FEATURE",
+      "title": "Best Dog Collars",
+      "path": "/best/dog-collars",
+      "primaryKeyword": "best dog collars",
+      "intentKey": "dog-collars:best_feature:best-dog-collars",
+      "intent": "Proposed user job: Best Dog Collars. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": null,
+      "parentPath": "/dogs/collars",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": "cmvjq5qnk0006lv69sncdp8ax",
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-12",
+      "order": 12,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Collars for Puppies",
+      "path": "/best/dog-collars/puppies",
+      "primaryKeyword": "best dog collars for puppies",
+      "intentKey": "dog-collars:best_use_case:best-dog-collars-for-puppies",
+      "intent": "Proposed user job: Best Dog Collars for Puppies. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": "puppies",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": "cmvjq5qnp0008lv69u9swgwru",
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-13",
+      "order": 13,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Collars for Large Dogs",
+      "path": "/best/dog-collars/large-dogs",
+      "primaryKeyword": "best dog collars for large dogs",
+      "intentKey": "dog-collars:best_use_case:best-dog-collars-for-large-dogs",
+      "intent": "Proposed user job: Best Dog Collars for Large Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": "large-dogs",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-14",
+      "order": 14,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Collars for Training",
+      "path": "/best/dog-collars/training",
+      "primaryKeyword": "best dog collars for training",
+      "intentKey": "dog-collars:best_use_case:best-dog-collars-for-training",
+      "intent": "Proposed user job: Best Dog Collars for Training. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": "training",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-15",
+      "order": 15,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Unverified Dog Collar Candidate A Review",
+      "path": "/reviews/unverified-dog-collar-candidate-a",
+      "primaryKeyword": "unverified dog collar candidate a review",
+      "intentKey": "dog-collars:product_review:unverified-dog-collar-candidate-a-review",
+      "intent": "Proposed user job: Unverified Dog Collar Candidate A Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-16",
+      "order": 16,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Unverified Dog Collar Candidate B Review",
+      "path": "/reviews/unverified-dog-collar-candidate-b",
+      "primaryKeyword": "unverified dog collar candidate b review",
+      "intentKey": "dog-collars:product_review:unverified-dog-collar-candidate-b-review",
+      "intent": "Proposed user job: Unverified Dog Collar Candidate B Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-17",
+      "order": 17,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "PRODUCT_TYPE_VS_PRODUCT_TYPE",
+      "title": "Flat vs Martingale Dog Collars",
+      "path": "/compare/flat-vs-martingale-dog-collars",
+      "primaryKeyword": "flat vs martingale dog collars",
+      "intentKey": "dog-collars:product_type_vs_product_type:flat-vs-martingale-dog-collars",
+      "intent": "Proposed user job: Flat vs Martingale Dog Collars. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": "cmvjq5qnt000alv69f6fctajq",
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-18",
+      "order": 18,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "GUIDE",
+      "title": "How to Measure a Dog for a Collar",
+      "path": "/guides/how-to-measure-a-dog-for-a-collar",
+      "primaryKeyword": "how to measure a dog for a collar",
+      "intentKey": "dog-collars:guide:how-to-measure-a-dog-for-a-collar",
+      "intent": "Proposed user job: How to Measure a Dog for a Collar. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": "cmvjq5qnx000clv69vao4x82v",
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-19",
+      "order": 19,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "GUIDE",
+      "title": "How to Clean a Dog Collar",
+      "path": "/guides/how-to-clean-a-dog-collar",
+      "primaryKeyword": "how to clean a dog collar",
+      "intentKey": "dog-collars:guide:how-to-clean-a-dog-collar",
+      "intent": "Proposed user job: How to Clean a Dog Collar. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": "cmvjq5qo1000elv69ngbako6l",
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-20",
+      "order": 20,
+      "batch": 2,
+      "cluster": "dog-collars",
+      "pageType": "ALTERNATIVES",
+      "title": "Dog Collar Candidate A Alternatives \u2014 Model Verification Required",
+      "path": "/alternatives/unverified-dog-collar-candidate-a",
+      "primaryKeyword": "dog collar candidate a alternatives",
+      "intentKey": "dog-collars:alternatives:dog-collar-candidate-a-alternatives-model-verification-required",
+      "intent": "Proposed user job: Dog Collar Candidate A Alternatives \u2014 Model Verification Required. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-11",
+      "parentPath": "/dogs/collars",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-21",
+      "order": 21,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "BEST_FEATURE",
+      "title": "Best Dog Beds",
+      "path": "/best/dog-beds",
+      "primaryKeyword": "best dog beds",
+      "intentKey": "dog-beds:best_feature:best-dog-beds",
+      "intent": "Proposed user job: Best Dog Beds. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": null,
+      "parentPath": "/dogs/beds",
+      "useCase": null,
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-22",
+      "order": 22,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Beds for Senior Dogs",
+      "path": "/best/dog-beds/senior-dogs",
+      "primaryKeyword": "best dog beds for senior dogs",
+      "intentKey": "dog-beds:best_use_case:best-dog-beds-for-senior-dogs",
+      "intent": "Proposed user job: Best Dog Beds for Senior Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": "senior-dogs",
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-23",
+      "order": 23,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Beds for Large Dogs",
+      "path": "/best/dog-beds/large-dogs",
+      "primaryKeyword": "best dog beds for large dogs",
+      "intentKey": "dog-beds:best_use_case:best-dog-beds-for-large-dogs",
+      "intent": "Proposed user job: Best Dog Beds for Large Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": "large-dogs",
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-24",
+      "order": 24,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Beds for Hot Weather",
+      "path": "/best/dog-beds/hot-weather",
+      "primaryKeyword": "best dog beds for hot weather",
+      "intentKey": "dog-beds:best_use_case:best-dog-beds-for-hot-weather",
+      "intent": "Proposed user job: Best Dog Beds for Hot Weather. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": "hot-weather",
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-25",
+      "order": 25,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Coolaroo Steel-Framed Elevated Dog Bed Review",
+      "path": "/reviews/coolaroo-steel-framed-elevated-dog-bed",
+      "primaryKeyword": "coolaroo steel-framed elevated dog bed review",
+      "intentKey": "dog-beds:product_review:coolaroo-steel-framed-elevated-dog-bed-review",
+      "intent": "Proposed user job: Coolaroo Steel-Framed Elevated Dog Bed Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": null,
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-26",
+      "order": 26,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Unverified Dog Bed Candidate B Review",
+      "path": "/reviews/unverified-dog-bed-candidate-b",
+      "primaryKeyword": "unverified dog bed candidate b review",
+      "intentKey": "dog-beds:product_review:unverified-dog-bed-candidate-b-review",
+      "intent": "Proposed user job: Unverified Dog Bed Candidate B Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": null,
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-27",
+      "order": 27,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "PRODUCT_TYPE_VS_PRODUCT_TYPE",
+      "title": "Elevated vs Foam Dog Beds",
+      "path": "/compare/elevated-vs-foam-dog-beds",
+      "primaryKeyword": "elevated vs foam dog beds",
+      "intentKey": "dog-beds:product_type_vs_product_type:elevated-vs-foam-dog-beds",
+      "intent": "Proposed user job: Elevated vs Foam Dog Beds. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": null,
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-28",
+      "order": 28,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "GUIDE",
+      "title": "How to Measure a Dog for a Bed",
+      "path": "/guides/how-to-measure-a-dog-for-a-bed",
+      "primaryKeyword": "how to measure a dog for a bed",
+      "intentKey": "dog-beds:guide:how-to-measure-a-dog-for-a-bed",
+      "intent": "Proposed user job: How to Measure a Dog for a Bed. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": null,
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": "cmvjq5qp70013lv69tc0l4ndl",
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-29",
+      "order": 29,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "GUIDE",
+      "title": "How to Clean a Dog Bed",
+      "path": "/guides/how-to-clean-a-dog-bed",
+      "primaryKeyword": "how to clean a dog bed",
+      "intentKey": "dog-beds:guide:how-to-clean-a-dog-bed",
+      "intent": "Proposed user job: How to Clean a Dog Bed. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": null,
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-30",
+      "order": 30,
+      "batch": 3,
+      "cluster": "dog-beds",
+      "pageType": "ALTERNATIVES",
+      "title": "Coolaroo Elevated Dog Bed Alternatives",
+      "path": "/alternatives/coolaroo-steel-framed-elevated-dog-bed",
+      "primaryKeyword": "coolaroo elevated dog bed alternatives",
+      "intentKey": "dog-beds:alternatives:coolaroo-elevated-dog-bed-alternatives",
+      "intent": "Proposed user job: Coolaroo Elevated Dog Bed Alternatives. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-21",
+      "parentPath": "/dogs/beds",
+      "useCase": null,
+      "candidateIds": [
+        "coolaroo-steel-framed-elevated-bed"
+      ],
+      "candidateEvidence": [
+        {
+          "id": "coolaroo-steel-framed-elevated-bed",
+          "url": "https://www.chewy.com/b/dog-beds-365",
+          "status": "Requires Verification"
+        }
+      ],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-31",
+      "order": 31,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "BEST_FEATURE",
+      "title": "Best Dental Chews",
+      "path": "/best/dog-dental-chews",
+      "primaryKeyword": "best dental chews",
+      "intentKey": "dog-dental-chews:best_feature:best-dental-chews",
+      "intent": "Proposed user job: Best Dental Chews. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": null,
+      "parentPath": "/dogs/dental-care",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-32",
+      "order": 32,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dental Chews for Small Dogs",
+      "path": "/best/dog-dental-chews/small-dogs",
+      "primaryKeyword": "best dental chews for small dogs",
+      "intentKey": "dog-dental-chews:best_use_case:best-dental-chews-for-small-dogs",
+      "intent": "Proposed user job: Best Dental Chews for Small Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": "small-dogs",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-33",
+      "order": 33,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dental Chews for Large Dogs",
+      "path": "/best/dog-dental-chews/large-dogs",
+      "primaryKeyword": "best dental chews for large dogs",
+      "intentKey": "dog-dental-chews:best_use_case:best-dental-chews-for-large-dogs",
+      "intent": "Proposed user job: Best Dental Chews for Large Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": "large-dogs",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-34",
+      "order": 34,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dental Chews for Senior Dogs",
+      "path": "/best/dog-dental-chews/senior-dogs",
+      "primaryKeyword": "best dental chews for senior dogs",
+      "intentKey": "dog-dental-chews:best_use_case:best-dental-chews-for-senior-dogs",
+      "intent": "Proposed user job: Best Dental Chews for Senior Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": "senior-dogs",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-35",
+      "order": 35,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Unverified Dental Chew Candidate A Review",
+      "path": "/reviews/unverified-dental-chew-candidate-a",
+      "primaryKeyword": "unverified dental chew candidate a review",
+      "intentKey": "dog-dental-chews:product_review:unverified-dental-chew-candidate-a-review",
+      "intent": "Proposed user job: Unverified Dental Chew Candidate A Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-36",
+      "order": 36,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Unverified Dental Chew Candidate B Review",
+      "path": "/reviews/unverified-dental-chew-candidate-b",
+      "primaryKeyword": "unverified dental chew candidate b review",
+      "intentKey": "dog-dental-chews:product_review:unverified-dental-chew-candidate-b-review",
+      "intent": "Proposed user job: Unverified Dental Chew Candidate B Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-37",
+      "order": 37,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "PRODUCT_TYPE_VS_PRODUCT_TYPE",
+      "title": "Dental Chews vs Dental Toys",
+      "path": "/compare/dental-chews-vs-dental-toys",
+      "primaryKeyword": "dental chews vs dental toys",
+      "intentKey": "dog-dental-chews:product_type_vs_product_type:dental-chews-vs-dental-toys",
+      "intent": "Proposed user job: Dental Chews vs Dental Toys. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-38",
+      "order": 38,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "GUIDE",
+      "title": "How to Choose the Correct Dental Chew Size",
+      "path": "/guides/how-to-choose-the-correct-dental-chew-size",
+      "primaryKeyword": "how to choose the correct dental chew size",
+      "intentKey": "dog-dental-chews:guide:how-to-choose-the-correct-dental-chew-size",
+      "intent": "Proposed user job: How to Choose the Correct Dental Chew Size. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-39",
+      "order": 39,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "GUIDE",
+      "title": "How to Read Dental Chew Feeding Instructions",
+      "path": "/guides/how-to-read-dental-chew-feeding-instructions",
+      "primaryKeyword": "how to read dental chew feeding instructions",
+      "intentKey": "dog-dental-chews:guide:how-to-read-dental-chew-feeding-instructions",
+      "intent": "Proposed user job: How to Read Dental Chew Feeding Instructions. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-40",
+      "order": 40,
+      "batch": 4,
+      "cluster": "dog-dental-chews",
+      "pageType": "ALTERNATIVES",
+      "title": "Dental Chew Candidate A Alternatives \u2014 Model Verification Required",
+      "path": "/alternatives/unverified-dental-chew-candidate-a",
+      "primaryKeyword": "dental chew candidate a alternatives",
+      "intentKey": "dog-dental-chews:alternatives:dental-chew-candidate-a-alternatives-model-verification-required",
+      "intent": "Proposed user job: Dental Chew Candidate A Alternatives \u2014 Model Verification Required. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-31",
+      "parentPath": "/dogs/dental-care",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-41",
+      "order": 41,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "BEST_FEATURE",
+      "title": "Best Dog Travel & Safety",
+      "path": "/best/dog-car-safety",
+      "primaryKeyword": "best dog travel & safety",
+      "intentKey": "dog-car-safety:best_feature:best-dog-travel-safety",
+      "intent": "Proposed user job: Best Dog Travel & Safety. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": null,
+      "parentPath": "/dogs/car-safety",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-42",
+      "order": 42,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Travel & Safety for Small Dogs",
+      "path": "/best/dog-car-safety/small-dogs",
+      "primaryKeyword": "best dog travel & safety for small dogs",
+      "intentKey": "dog-car-safety:best_use_case:best-dog-travel-safety-for-small-dogs",
+      "intent": "Proposed user job: Best Dog Travel & Safety for Small Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": "small-dogs",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-43",
+      "order": 43,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Travel & Safety for Large Dogs",
+      "path": "/best/dog-car-safety/large-dogs",
+      "primaryKeyword": "best dog travel & safety for large dogs",
+      "intentKey": "dog-car-safety:best_use_case:best-dog-travel-safety-for-large-dogs",
+      "intent": "Proposed user job: Best Dog Travel & Safety for Large Dogs. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": "large-dogs",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-44",
+      "order": 44,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "BEST_USE_CASE",
+      "title": "Best Dog Travel & Safety for Travel",
+      "path": "/best/dog-car-safety/travel",
+      "primaryKeyword": "best dog travel & safety for travel",
+      "intentKey": "dog-car-safety:best_use_case:best-dog-travel-safety-for-travel",
+      "intent": "Proposed user job: Best Dog Travel & Safety for Travel. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": "travel",
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-45",
+      "order": 45,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Unverified Car Harness Candidate A Review",
+      "path": "/reviews/unverified-car-harness-candidate-a",
+      "primaryKeyword": "unverified car harness candidate a review",
+      "intentKey": "dog-car-safety:product_review:unverified-car-harness-candidate-a-review",
+      "intent": "Proposed user job: Unverified Car Harness Candidate A Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-46",
+      "order": 46,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "PRODUCT_REVIEW",
+      "title": "Unverified Car Harness Candidate B Review",
+      "path": "/reviews/unverified-car-harness-candidate-b",
+      "primaryKeyword": "unverified car harness candidate b review",
+      "intentKey": "dog-car-safety:product_review:unverified-car-harness-candidate-b-review",
+      "intent": "Proposed user job: Unverified Car Harness Candidate B Review. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-47",
+      "order": 47,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "PRODUCT_TYPE_VS_PRODUCT_TYPE",
+      "title": "Dog Seat Belt vs Car Harness",
+      "path": "/compare/dog-seat-belt-vs-car-harness",
+      "primaryKeyword": "dog seat belt vs car harness",
+      "intentKey": "dog-car-safety:product_type_vs_product_type:dog-seat-belt-vs-car-harness",
+      "intent": "Proposed user job: Dog Seat Belt vs Car Harness. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": "cmvjngt220019lvrfu56vjl6l",
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    },
+    {
+      "id": "pilot-20261030-48",
+      "order": 48,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "GUIDE",
+      "title": "How to Check a Car Harness Compatibility Guide",
+      "path": "/guides/how-to-check-a-car-harness-compatibility-guide",
+      "primaryKeyword": "how to check a car harness compatibility guide",
+      "intentKey": "dog-car-safety:guide:how-to-check-a-car-harness-compatibility-guide",
+      "intent": "Proposed user job: How to Check a Car Harness Compatibility Guide. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-49",
+      "order": 49,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "GUIDE",
+      "title": "How to Fit a Dog Car Harness",
+      "path": "/guides/how-to-fit-a-dog-car-harness",
+      "primaryKeyword": "how to fit a dog car harness",
+      "intentKey": "dog-car-safety:guide:how-to-fit-a-dog-car-harness",
+      "intent": "Proposed user job: How to Fit a Dog Car Harness. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - SOURCE RESEARCH",
+      "indexable": false,
+      "pathProvisional": false,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links"
+      ]
+    },
+    {
+      "id": "pilot-20261030-50",
+      "order": 50,
+      "batch": 5,
+      "cluster": "dog-car-safety",
+      "pageType": "ALTERNATIVES",
+      "title": "Car Harness Candidate A Alternatives \u2014 Model Verification Required",
+      "path": "/alternatives/unverified-car-harness-candidate-a",
+      "primaryKeyword": "car harness candidate a alternatives",
+      "intentKey": "dog-car-safety:alternatives:car-harness-candidate-a-alternatives-model-verification-required",
+      "intent": "Proposed user job: Car Harness Candidate A Alternatives \u2014 Model Verification Required. Validate the USA SERP and qualifying product set before treating this as a distinct publishable intent.",
+      "parentId": "pilot-20261030-41",
+      "parentPath": "/dogs/car-safety",
+      "useCase": null,
+      "candidateIds": [],
+      "candidateEvidence": [],
+      "originalBriefId": null,
+      "status": "BLOCKED - PRODUCT VERIFICATION",
+      "indexable": false,
+      "pathProvisional": true,
+      "blockers": [
+        "USA SERP/intent verification",
+        "Named editorial author and source research",
+        "Source-backed distinct facts",
+        "Approved duplicate and content audit",
+        "Verified parent/sibling/child links",
+        "Exact product/variant, manufacturer specs and image provenance",
+        "Current merchant/affiliate destinations manually supplied later"
+      ]
+    }
+  ],
+  "useCases": [
+    "pulling",
+    "small dogs",
+    "large dogs",
+    "puppies",
+    "senior dogs",
+    "travel",
+    "hiking",
+    "training",
+    "odor control",
+    "heavy chewing",
+    "mobility",
+    "hot pavement",
+    "winter",
+    "multi-pet households",
+    "hot weather"
+  ],
+  "sourceInventory": {
+    "filesTypeRows": 101,
+    "claimed381InventoryAvailable": false,
+    "priorCandidates": 14,
+    "priorClusters": 46
+  },
+  "publishNothing": true
+}

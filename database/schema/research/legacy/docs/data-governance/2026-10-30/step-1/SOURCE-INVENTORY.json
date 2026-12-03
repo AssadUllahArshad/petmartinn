@@ -1,0 +1,1698 @@
+{
+  "date": "2026-10-30",
+  "originalLibrary": "UNAVAILABLE; all database counts are isolated, not original/live counts",
+  "ownership": {
+    "Product": "Product identity/base affiliate destination; research metadata is not higher-priority than immutable observations",
+    "ProductSpec": "Canonical immutable product attribute observations; Product legacy strings are display/input caches only",
+    "EvidenceSource": "Product factual evidence identity/type/verification; sourcePriority derived from type",
+    "Brand": "Brand entity identity; manufacturer name observations remain evidence, not a second entity store",
+    "Category": "Published site taxonomy; recovered product-type mapping is research taxonomy, not an automatic override",
+    "Content": "Authored article body/SEO/publication status; research JSONs are input/history, not publication authority",
+    "ContentCluster": "Canonical cluster registry on integrated original library; zero isolated rows does not erase 46 recovered plans",
+    "PageManifest": "Canonical private page candidate/index request registry, not a second article body",
+    "UseCase": "Versioned requirements/exclusions; method snapshots in EditorialRecord are historical audit evidence",
+    "ProductUseCaseScore": "Derived result with rule/evidence/version, not guessed sales/comfort/durability",
+    "ProductEvidenceRelation": "Evidence-backed competitor/alternative relationship owner",
+    "ProductRelation": "Legacy generic related-product joins, no evidence-backed competitor authority",
+    "PageMetric": "Source-identified observed search performance; not Semrush demand or affiliate clicks",
+    "ContentAudit": "Revision-bound append-only quality review; audit flags are not product evidence",
+    "AuditLog": "Authenticated operational mutation history; not editorial approval",
+    "AffiliateClick": "Outbound click event history; never conversions/sales/earnings",
+    "Author": "Actual author/reviewer identities; AdminUser role does not invent a byline",
+    "Media": "Stored asset identity/properties; current schema does not itself prove image rights",
+    "SourceReference": "Article citation occurrence/access date, not a verified ProductSpec observation",
+    "EditorialRecord": "Namespaced research/workflow/redirect/link review/merchant notes; must not override canonical typed records",
+    "ContentProduct": "Article product membership/order/reason; article overrides stored in Content.specialized are scoped editorial overrides",
+    "RelatedContent": "Actually stored related article links; suggestions/approvals are separate workflow",
+    "SiteSetting": "Site configuration, not product facts",
+    "AmazonSearchBatch": "Private expiring Finder result cache; never canonical Product entity or verified commission owner",
+    "AmazonImportRule": "Owner-configured category search/commission evidence rules; not proven Amazon earnings",
+    "AmazonLog": "Operational API/import logs; not sales data"
+  },
+  "inventory": [
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "AdminUser",
+      "recordCount": 1,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "AffiliateClick",
+      "recordCount": 18,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Outbound click event history; never conversions/sales/earnings",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "AmazonExclusion",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "AmazonImportRule",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Owner-configured category search/commission evidence rules; not proven Amazon earnings",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "AmazonLog",
+      "recordCount": 36,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Operational API/import logs; not sales data",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "AmazonSearchBatch",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Private expiring Finder result cache; never canonical Product entity or verified commission owner",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "AuditLog",
+      "recordCount": 937,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Authenticated operational mutation history; not editorial approval",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "Author",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Actual author/reviewer identities; AdminUser role does not invent a byline",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Incomplete original population",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "Brand",
+      "recordCount": 5,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Brand entity identity; manufacturer name observations remain evidence, not a second entity store",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "Category",
+      "recordCount": 15,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Published site taxonomy; recovered product-type mapping is research taxonomy, not an automatic override",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ClusterCategory",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ClusterProduct",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "Content",
+      "recordCount": 17,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Authored article body/SEO/publication status; research JSONs are input/history, not publication authority",
+      "duplicateRisk": "HIGH",
+      "dataQuality": "Incomplete original population",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ContentAudit",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Revision-bound append-only quality review; audit flags are not product evidence",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ContentCategory",
+      "recordCount": 3,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ContentCluster",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Canonical cluster registry on integrated original library; zero isolated rows does not erase 46 recovered plans",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Incomplete original population",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ContentProduct",
+      "recordCount": 7,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Article product membership/order/reason; article overrides stored in Content.specialized are scoped editorial overrides",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "EditorialRecord",
+      "recordCount": 3,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Namespaced research/workflow/redirect/link review/merchant notes; must not override canonical typed records",
+      "duplicateRisk": "HIGH",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "EvidenceSource",
+      "recordCount": 7,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Product factual evidence identity/type/verification; sourcePriority derived from type",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "FAQItem",
+      "recordCount": 9,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "Media",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Stored asset identity/properties; current schema does not itself prove image rights",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Incomplete original population",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "NavigationItem",
+      "recordCount": 50,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "PageManifest",
+      "recordCount": 50,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Canonical private page candidate/index request registry, not a second article body",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "PageMetric",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Source-identified observed search performance; not Semrush demand or affiliate clicks",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "Product",
+      "recordCount": 10,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Product identity/base affiliate destination; research metadata is not higher-priority than immutable observations",
+      "duplicateRisk": "HIGH",
+      "dataQuality": "Demo and real rows mixed",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ProductCategory",
+      "recordCount": 10,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ProductEvidenceRelation",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Evidence-backed competitor/alternative relationship owner",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ProductImage",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ProductRelation",
+      "recordCount": 0,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Legacy generic related-product joins, no evidence-backed competitor authority",
+      "duplicateRisk": "HIGH",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": true
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ProductSpec",
+      "recordCount": 60,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Canonical immutable product attribute observations; Product legacy strings are display/input caches only",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "ProductUseCaseScore",
+      "recordCount": 2,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Derived result with rule/evidence/version, not guessed sales/comfort/durability",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "RateLimit",
+      "recordCount": 1,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Typed relational/support/operational owner; see Prisma schema",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "RelatedContent",
+      "recordCount": 6,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Actually stored related article links; suggestions/approvals are separate workflow",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "SiteSetting",
+      "recordCount": 1,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Site configuration, not product facts",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "SourceReference",
+      "recordCount": 20,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Article citation occurrence/access date, not a verified ProductSpec observation",
+      "duplicateRisk": "HIGH",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Existing isolated validation PostgreSQL (not original production)",
+      "tableOrFile": "UseCase",
+      "recordCount": 16,
+      "countScope": "Current isolated rows only",
+      "canonicalOwnership": "Versioned requirements/exclusions; method snapshots in EditorialRecord are historical audit evidence",
+      "duplicateRisk": "REFERENTIAL / LOW",
+      "dataQuality": "Locally queryable; semantic evidence audit required",
+      "active": true,
+      "legacy": false
+    },
+    {
+      "sourceLocation": "ORIGINAL-DATA-RECOVERY.md",
+      "tableOrFile": "ORIGINAL-DATA-RECOVERY.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-50-PAGE-PILOT.md",
+      "tableOrFile": "FINAL-50-PAGE-PILOT.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "CUMULATIVE-KEYWORD-INVENTORY.csv",
+      "tableOrFile": "CUMULATIVE-KEYWORD-INVENTORY.csv",
+      "recordCount": 2359,
+      "countScope": {
+        "countUnit": "source observation rows"
+      },
+      "canonicalOwnership": "Immutable recovered keyword observations; new KEYWORDS.json owns normalized keyword identity/provenance projection",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-INTENT-CLUSTERS.md",
+      "tableOrFile": "FINAL-INTENT-CLUSTERS.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "HARNESS-EXTERNAL-EVIDENCE-CHECKLIST.md",
+      "tableOrFile": "HARNESS-EXTERNAL-EVIDENCE-CHECKLIST.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-PAGE-FAMILIES.md",
+      "tableOrFile": "FINAL-PAGE-FAMILIES.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-DATA-MODEL.md",
+      "tableOrFile": "FINAL-DATA-MODEL.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "README.md",
+      "tableOrFile": "README.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-VALIDATION.md",
+      "tableOrFile": "FINAL-VALIDATION.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "VERIFICATION.md",
+      "tableOrFile": "VERIFICATION.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-URL-CONTRACT.md",
+      "tableOrFile": "FINAL-URL-CONTRACT.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "PILOT-RECONCILIATION.md",
+      "tableOrFile": "PILOT-RECONCILIATION.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FIRST-INDEX-READY-HARNESS-BATCH.md",
+      "tableOrFile": "FIRST-INDEX-READY-HARNESS-BATCH.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "HARNESS-RESEARCH-ID-RECONCILIATION.md",
+      "tableOrFile": "HARNESS-RESEARCH-ID-RECONCILIATION.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "CUMULATIVE-KEYWORD-INVENTORY.md",
+      "tableOrFile": "CUMULATIVE-KEYWORD-INVENTORY.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "PRODUCT-TYPE-MASTER.md",
+      "tableOrFile": "PRODUCT-TYPE-MASTER.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "HARNESS-LOCAL-DUPLICATE-AUDIT.md",
+      "tableOrFile": "HARNESS-LOCAL-DUPLICATE-AUDIT.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-TRUTH-RULES.md",
+      "tableOrFile": "FINAL-TRUTH-RULES.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FINAL-ARCHITECTURE.md",
+      "tableOrFile": "FINAL-ARCHITECTURE.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "HARNESS-KEYWORD-EVIDENCE.md",
+      "tableOrFile": "HARNESS-KEYWORD-EVIDENCE.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "PRODUCT-TYPE-MASTER.csv",
+      "tableOrFile": "PRODUCT-TYPE-MASTER.csv",
+      "recordCount": 380,
+      "countScope": {
+        "countUnit": "source observation rows"
+      },
+      "canonicalOwnership": "Immutable recovered product-type observations; normalized mapping owns matching keys",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "FIRST-PRODUCT-VERIFICATION-BATCH.md",
+      "tableOrFile": "FIRST-PRODUCT-VERIFICATION-BATCH.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/EDITORIAL-PUBLICATION.md",
+      "tableOrFile": "docs/EDITORIAL-PUBLICATION.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/AMAZON-FINDER.md",
+      "tableOrFile": "docs/AMAZON-FINDER.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/PRODUCT-DISCOVERY-VALIDATION.json",
+      "tableOrFile": "docs/PRODUCT-DISCOVERY-VALIDATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "originalRecordChanges": 0,
+          "researchHashChanges": 0,
+          "brokenRoutes": 0,
+          "metadataChanges": 0,
+          "redirectFailures": 0,
+          "rows": 54,
+          "legacyProductRedirects": 8
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/retail-image-prompts.json",
+      "tableOrFile": "docs/retail-image-prompts.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "assets": 16
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/retail-verification.json",
+      "tableOrFile": "docs/retail-verification.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "routes": 52,
+          "interactions": 10,
+          "errors": 0
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/EDITORIAL-RESTRUCTURE.md",
+      "tableOrFile": "docs/EDITORIAL-RESTRUCTURE.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/EDITORIAL-RESTRUCTURE-VALIDATION.json",
+      "tableOrFile": "docs/EDITORIAL-RESTRUCTURE-VALIDATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/PRODUCT-DISCOVERY-REVIEWS.md",
+      "tableOrFile": "docs/PRODUCT-DISCOVERY-REVIEWS.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/STOREFRONT-REDESIGN.md",
+      "tableOrFile": "docs/STOREFRONT-REDESIGN.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/PUBLIC-DISCOVERY.md",
+      "tableOrFile": "docs/PUBLIC-DISCOVERY.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/EDITORIAL-ADMIN.md",
+      "tableOrFile": "docs/EDITORIAL-ADMIN.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/PUBLIC-DISCOVERY-AUDIT.json",
+      "tableOrFile": "docs/PUBLIC-DISCOVERY-AUDIT.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "rows": 23,
+          "remaining": 0,
+          "broken": 0,
+          "redirects": 0,
+          "originalRecordChanges": 0,
+          "researchFileChanges": 0,
+          "meta": 54
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/expansion-data.json",
+      "tableOrFile": "docs/research/2026-10-22/expansion-data.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "familyMatrix": 13,
+          "typeMatrix": 101,
+          "newClusterIds": 5,
+          "newBriefs": 129,
+          "reusedIntents": 40,
+          "productCandidates": 7,
+          "proposedLinks": 248,
+          "researchTasks": 4,
+          "brandOpportunities": 9,
+          "semanticConsolidations": 5,
+          "competitorEvidence": 21
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/phase-1-roadmap.json",
+      "tableOrFile": "docs/research/2026-10-22/phase-1-roadmap.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "scorecards": 46,
+          "selectedClusters": 5,
+          "articles": 34,
+          "candidates": 14,
+          "statuses": 9,
+          "qualitySources": 2,
+          "consolidatedIdeas": 2
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/REPORT.md",
+      "tableOrFile": "docs/research/2026-10-22/REPORT.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/PRODUCT-VERIFICATION-QUEUE.md",
+      "tableOrFile": "docs/research/2026-10-22/PRODUCT-VERIFICATION-QUEUE.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/PHASE-1-PUBLISHING-ROADMAP.md",
+      "tableOrFile": "docs/research/2026-10-22/PHASE-1-PUBLISHING-ROADMAP.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/COMPETITOR-PRODUCT-CLUSTER-EXPANSION.md",
+      "tableOrFile": "docs/research/2026-10-22/COMPETITOR-PRODUCT-CLUSTER-EXPANSION.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/ARTICLE-PRODUCTION-QUEUE.md",
+      "tableOrFile": "docs/research/2026-10-22/ARTICLE-PRODUCTION-QUEUE.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/research-data.json",
+      "tableOrFile": "docs/research/2026-10-22/research-data.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "sources": 9,
+          "coverage": 36,
+          "briefPlans": 188,
+          "candidates": 7,
+          "newDrafts": 170,
+          "proposedLinks": 201,
+          "prioritization": 3,
+          "canonicalPlans": 35
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-22/MASTER-MATRIX.md",
+      "tableOrFile": "docs/research/2026-10-22/MASTER-MATRIX.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/FINAL-PILOT.json",
+      "tableOrFile": "docs/research/2026-10-30/FINAL-PILOT.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "pages": 50,
+          "useCases": 15
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/FINAL-VALIDATION.json",
+      "tableOrFile": "docs/research/2026-10-30/FINAL-VALIDATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "originalClusterMissing": 3,
+          "fileChanges": 0,
+          "broken": 0,
+          "invalidSchema": 0,
+          "duplicateCanonicals": 0,
+          "redirectErrors": 0,
+          "publicDraftCandidates": 0
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/PRESERVATION-HASHES.json",
+      "tableOrFile": "docs/research/2026-10-30/PRESERVATION-HASHES.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/FIRST-PRODUCT-OBSERVATIONS.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/FIRST-PRODUCT-OBSERVATIONS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "sources": 5,
+          "product_specs": 46,
+          "products": 5
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/RECOVERED-LEGACY-REFERENCES.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/RECOVERED-LEGACY-REFERENCES.json",
+      "recordCount": 3,
+      "countScope": {
+        "countUnit": "top-level entries"
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/DATABASE-PRESERVATION.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/DATABASE-PRESERVATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/FINAL-VALIDATION-BEFORE-RECOVERY.md",
+      "tableOrFile": "docs/research/2026-10-30/recovery/FINAL-VALIDATION-BEFORE-RECOVERY.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/VISUAL-CORRECTIONS.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/VISUAL-CORRECTIONS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/RECOVERY-SUMMARY.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/RECOVERY-SUMMARY.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/PRESERVATION-BASELINE.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/PRESERVATION-BASELINE.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/RECOVERY-VALIDATION.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/RECOVERY-VALIDATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx",
+      "tableOrFile": "docs/research/2026-10-30/recovery/PetSmart_Product_Categories.xlsx",
+      "recordCount": 380,
+      "countScope": {
+        "countUnit": "source sheet1 entries, header excluded",
+        "reference": "PRODUCT-TYPE-MASTER.md; identical copied workbook"
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/SCREENSHOT-TRANSCRIPTIONS.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/SCREENSHOT-TRANSCRIPTIONS.json",
+      "recordCount": 561,
+      "countScope": {
+        "countUnit": "top-level entries"
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/PILOT-RECONCILIATION.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/PILOT-RECONCILIATION.json",
+      "recordCount": 50,
+      "countScope": {
+        "countUnit": "top-level entries"
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/SCREENSHOT-INVENTORY.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/SCREENSHOT-INVENTORY.json",
+      "recordCount": 58,
+      "countScope": {
+        "countUnit": "top-level entries"
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/recovery/ARCHITECTURE-MAPPING.json",
+      "tableOrFile": "docs/research/2026-10-30/recovery/ARCHITECTURE-MAPPING.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "sources": 5,
+          "use_cases": 15,
+          "product_use_case_scores": 0,
+          "product_relationships": 0,
+          "pages": 50,
+          "page_metrics": 0,
+          "content_audit": 0,
+          "original_brief_proposals": 317,
+          "original_cluster_references": 46,
+          "original_product_candidate_references": 14
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/30104-355M-CATALOG.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/30104-355M-CATALOG.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/ISOLATED-INTEGRATION.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/ISOLATED-INTEGRATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "products": 2,
+          "pages": 3,
+          "calculations": 2,
+          "overlaps": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/SERP-EVIDENCE.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/SERP-EVIDENCE.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "queries": 3,
+          "overlap": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/BATCH-VALIDATION.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/BATCH-VALIDATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "tables": 37,
+          "articles": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/GATE-ASSESSMENTS.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/GATE-ASSESSMENTS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "pages": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/30503-355M-CATALOG.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/30503-355M-CATALOG.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/ruffwear-front-range-harness.md",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/ruffwear-front-range-harness.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/VERIFIED-VARIANTS.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/VERIFIED-VARIANTS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "sources": 7,
+          "products": 2
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/ruffwear-front-range-vs-web-master.md",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/ruffwear-front-range-vs-web-master.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/ruffwear-web-master-harness.md",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/ruffwear-web-master-harness.md",
+      "recordCount": 1,
+      "countScope": {},
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/BATCH-SUMMARY.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/BATCH-SUMMARY.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/ARTICLES.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/ARTICLES.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "pages": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/EXECUTED-CHECKS.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/EXECUTED-CHECKS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/clearance/PRESERVATION.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/clearance/PRESERVATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {}
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/clearance/PRIOR-BASELINE-VALIDATION.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/clearance/PRIOR-BASELINE-VALIDATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "tables": 37,
+          "articles": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/clearance/FINAL-CLEARANCE.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/clearance/FINAL-CLEARANCE.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "images": 2,
+          "pages": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/clearance/EXECUTED-CHECKS.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/clearance/EXECUTED-CHECKS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "checks": 4
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/clearance/USA-SERP-EVIDENCE.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/clearance/USA-SERP-EVIDENCE.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "attempts": 9,
+          "historicalPairsPercent": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/local-readiness/RECONCILIATION.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/local-readiness/RECONCILIATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "primaryPageMappings": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/local-readiness/PRESERVATION.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/local-readiness/PRESERVATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "tables": 36
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/local-readiness/PRIOR-BASELINE-VALIDATION.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/local-readiness/PRIOR-BASELINE-VALIDATION.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "tables": 37,
+          "articles": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/local-readiness/READINESS.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/local-readiness/READINESS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "pages": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/local-readiness/DUPLICATE-AUDIT.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/local-readiness/DUPLICATE-AUDIT.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "recordInventory": 678,
+          "reportReferences": 12,
+          "pages": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/local-readiness/EXECUTED-CHECKS.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/local-readiness/EXECUTED-CHECKS.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "checks": 4
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "docs/research/2026-10-30/harness-batch/local-readiness/KEYWORD-EVIDENCE.json",
+      "tableOrFile": "docs/research/2026-10-30/harness-batch/local-readiness/KEYWORD-EVIDENCE.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "directModelOrComparisonSemrushObservations": 0,
+          "recoveredEditorialObservations": 9,
+          "categoryContextOnly": 7,
+          "pages": 3
+        }
+      },
+      "canonicalOwnership": "Current private handoff/evidence export; Content owns article and ProductSpec owns facts. Not an automatic canonical override.",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "CURRENT PRIVATE HANDOFF / SNAPSHOT",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "test-results/.last-run.json",
+      "tableOrFile": "test-results/.last-run.json",
+      "recordCount": 1,
+      "countScope": {
+        "topLevelArrays": {
+          "failedTests": 0
+        }
+      },
+      "canonicalOwnership": "Legacy immutable evidence / planning history; cannot override current typed data",
+      "duplicateRisk": "Repeated references/exports; reconcile by source ID, not file count",
+      "dataQuality": "Readable research/report evidence; not a database restoration",
+      "active": "REFERENCE ONLY",
+      "legacy": true
+    },
+    {
+      "sourceLocation": "lib/demo.ts",
+      "tableOrFile": "lib/demo.ts",
+      "recordCount": {
+        "demoProducts": 8,
+        "demoContent": 2,
+        "demoBrands": 3,
+        "demoCategories": 7
+      },
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "No-database development fallback only; never original production canonical data",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "Fictional demonstration data; not verified product claims",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "services/amazon/mock.ts",
+      "tableOrFile": "services/amazon/mock.ts",
+      "recordCount": {
+        "profiles": 18,
+        "resultCount": "dynamic; not invoked in Step 1"
+      },
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "Private mock Finder fixture definitions only",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "Simulated prices/ratings/commissions; not canonical Amazon observations",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "services/amazon/creators.ts",
+      "tableOrFile": "services/amazon/creators.ts",
+      "recordCount": null,
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "Official provider ingestion boundary; ProductSpec/cache policy owns accepted facts",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "Credentials not inspected/exposed; no API calls in this audit",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "lib/editorial.ts",
+      "tableOrFile": "lib/editorial.ts",
+      "recordCount": {
+        "topicLinkGroups": 2
+      },
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "Virtual topic labels/editorial field definitions; Category rows take precedence",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "Code navigation/UX taxonomy, not 380 new product types or approved clusters",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "lib/retirement.ts",
+      "tableOrFile": "lib/retirement.ts",
+      "recordCount": null,
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "Built-in retirement aliases; owner-authored redirects are namespaced EditorialRecord",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "Exact internal aliases; do not modify affiliate redirect destinations",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "lib/publication-settings.ts",
+      "tableOrFile": "lib/publication-settings.ts",
+      "recordCount": null,
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "SiteSetting defaults/projection, not article/fact owner",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "Configuration only; stored values retained",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "public/images",
+      "tableOrFile": "public/images",
+      "recordCount": 24,
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "Static asset files; Media owns uploaded asset metadata",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "Presence is not image licensing/variant verification",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": false
+    },
+    {
+      "sourceLocation": "Original production PostgreSQL library",
+      "tableOrFile": "Original production PostgreSQL library",
+      "recordCount": null,
+      "countScope": "Definition counts only; dynamic/unavailable count stays null",
+      "canonicalOwnership": "Authoritative original record population/IDs pending authorized integration",
+      "duplicateRisk": "Do not merge fallback/generated/legacy records into real canonical data",
+      "dataQuality": "UNAVAILABLE; count cannot be revalidated",
+      "active": "BOUNDED / CONDITIONAL",
+      "legacy": true
+    }
+  ],
+  "knownOriginalTotals": {
+    "productTypes": 380,
+    "semrushTerms": 480,
+    "clusters": 46,
+    "draftBriefs": 348,
+    "pilotCandidates": 50,
+    "historicalAffiliateClicks": 91
+  },
+  "noOriginalCountsRevalidated": true,
+  "countBasis": "Pre-validation isolated snapshot; integration suites retain appended audit/click events. See PRESERVATION.json for before/after counts. Not original/live counts."
+}

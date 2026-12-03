@@ -1,0 +1,352 @@
+[
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": null,
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {},
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "pros": []
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "cons": []
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "bestFor": ""
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original",
+      "bestFor": ""
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "cta": "0"
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "0",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "cta": ""
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "comparisonValues": "0"
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "0"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "comparisonValues": ""
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "affiliateUrl": ""
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "affiliateUrl": "https://example.test/alternate?tag=exact-20"
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/alternate?tag=exact-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    }
+  },
+  {
+    "product": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "original"
+      ],
+      "cons": [
+        "original"
+      ],
+      "buttonText": "Original",
+      "specifications": "Original"
+    },
+    "block": {
+      "pros": [
+        "New"
+      ],
+      "cons": [
+        "New"
+      ],
+      "bestFor": "Scope",
+      "cta": "Read documentation",
+      "comparisonValues": "Documented"
+    },
+    "expected": {
+      "id": "synthetic",
+      "affiliateUrl": "https://example.test/exact?tag=keep-20&tag=second-20",
+      "pros": [
+        "New"
+      ],
+      "cons": [
+        "New"
+      ],
+      "buttonText": "Read documentation",
+      "specifications": "Documented",
+      "bestFor": "Scope"
+    }
+  }
+]

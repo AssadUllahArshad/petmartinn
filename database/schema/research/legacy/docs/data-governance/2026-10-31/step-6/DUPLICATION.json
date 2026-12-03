@@ -1,0 +1,675 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "action": "REWORK_EXISTING",
+    "canonical_owner": "pilot-20261030-05",
+    "content_hits": [
+      {
+        "id": "harness-draft-20261030-05",
+        "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "url": "/reviews/ruffwear-front-range-harness",
+        "status": "NEEDS_REVIEW",
+        "action": "EXISTING_CANONICAL_PRIVATE_ASSET"
+      },
+      {
+        "id": "harness-draft-20261030-06",
+        "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "url": "/reviews/ruffwear-web-master-harness",
+        "status": "NEEDS_REVIEW",
+        "action": "MANUAL_SCOPE_REVIEW_NOT_AUTOMATIC_MERGE"
+      },
+      {
+        "id": "harness-draft-20261030-07",
+        "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "url": "/compare/ruffwear-front-range-vs-web-master",
+        "status": "NEEDS_REVIEW",
+        "action": "MANUAL_SCOPE_REVIEW_NOT_AUTOMATIC_MERGE"
+      }
+    ],
+    "manifest_hits": [
+      {
+        "id": "pilot-20261030-10",
+        "slug": "/alternatives/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness alternatives",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-45",
+        "slug": "/reviews/unverified-car-harness-candidate-a",
+        "query": "unverified car harness candidate a review",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-46",
+        "slug": "/reviews/unverified-car-harness-candidate-b",
+        "query": "unverified car harness candidate b review",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-05",
+        "slug": "/reviews/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness review",
+        "status": "EDITORIAL REVIEW",
+        "action": "RECONCILE_SAME_OWNER"
+      },
+      {
+        "id": "pilot-20261030-07",
+        "slug": "/compare/ruffwear-front-range-vs-web-master",
+        "query": "ruffwear front range vs web master",
+        "status": "EDITORIAL REVIEW",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-06",
+        "slug": "/reviews/ruffwear-web-master-harness",
+        "query": "ruffwear web master harness review",
+        "status": "EDITORIAL REVIEW",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      }
+    ],
+    "research_hits": [
+      {
+        "id": "cmvjngt0z000jlvrfxr3u9h0b",
+        "title": "Front Clip vs Back Clip Harness",
+        "keyword": "front clip vs back clip harness",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjizcfr0003lvrul04oua0j",
+        "title": "Ruffwear Front Range Harness Review",
+        "keyword": "ruffwear front range harness review",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjq5qwv009wlv694omqrv5h",
+        "title": "Ruffwear Web Master Dog Harness with Handle Review",
+        "keyword": "ruffwear web master dog harness with handle review",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjq89zl0001lv7ac67r6nw0",
+        "title": "Ruffwear Front Range vs Web Master Harness",
+        "keyword": "ruffwear front range vs web master",
+        "cluster": "dog-harnesses"
+      }
+    ],
+    "step4_related_groups": [
+      {
+        "id": "intent-cf4eee299f3fa0da",
+        "query": "front clip vs back clip harness",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-5ac7dc97882c79e4",
+        "query": "ruffwear web master dog harness with handle review",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-a81df4f499bee650",
+        "query": "ruffwear front range vs web master",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-7e69e654c72af194",
+        "query": "ruffwear front range harness",
+        "decision": "HOLD",
+        "data_status": "INTENT_UNCLEAR"
+      }
+    ],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": [
+        "harness-20261030-front-range-30503-355m"
+      ],
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed"
+      ],
+      "module": "front-range-variant-fit-tradeoffs"
+    },
+    "duplicate_pass": null,
+    "reason": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "action": "REWORK_EXISTING",
+    "canonical_owner": "pilot-20261030-06",
+    "content_hits": [
+      {
+        "id": "harness-draft-20261030-05",
+        "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "url": "/reviews/ruffwear-front-range-harness",
+        "status": "NEEDS_REVIEW",
+        "action": "MANUAL_SCOPE_REVIEW_NOT_AUTOMATIC_MERGE"
+      },
+      {
+        "id": "harness-draft-20261030-06",
+        "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "url": "/reviews/ruffwear-web-master-harness",
+        "status": "NEEDS_REVIEW",
+        "action": "EXISTING_CANONICAL_PRIVATE_ASSET"
+      },
+      {
+        "id": "harness-draft-20261030-07",
+        "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "url": "/compare/ruffwear-front-range-vs-web-master",
+        "status": "NEEDS_REVIEW",
+        "action": "MANUAL_SCOPE_REVIEW_NOT_AUTOMATIC_MERGE"
+      }
+    ],
+    "manifest_hits": [
+      {
+        "id": "pilot-20261030-10",
+        "slug": "/alternatives/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness alternatives",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-45",
+        "slug": "/reviews/unverified-car-harness-candidate-a",
+        "query": "unverified car harness candidate a review",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-46",
+        "slug": "/reviews/unverified-car-harness-candidate-b",
+        "query": "unverified car harness candidate b review",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-05",
+        "slug": "/reviews/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness review",
+        "status": "EDITORIAL REVIEW",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-07",
+        "slug": "/compare/ruffwear-front-range-vs-web-master",
+        "query": "ruffwear front range vs web master",
+        "status": "EDITORIAL REVIEW",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-06",
+        "slug": "/reviews/ruffwear-web-master-harness",
+        "query": "ruffwear web master harness review",
+        "status": "EDITORIAL REVIEW",
+        "action": "RECONCILE_SAME_OWNER"
+      }
+    ],
+    "research_hits": [
+      {
+        "id": "cmvjizcfr0003lvrul04oua0j",
+        "title": "Ruffwear Front Range Harness Review",
+        "keyword": "ruffwear front range harness review",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjq5qwv009wlv694omqrv5h",
+        "title": "Ruffwear Web Master Dog Harness with Handle Review",
+        "keyword": "ruffwear web master dog harness with handle review",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjq89zl0001lv7ac67r6nw0",
+        "title": "Ruffwear Front Range vs Web Master Harness",
+        "keyword": "ruffwear front range vs web master",
+        "cluster": "dog-harnesses"
+      }
+    ],
+    "step4_related_groups": [
+      {
+        "id": "intent-9b7bd69302defcc2",
+        "query": "ruffwear front range harness review",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-a81df4f499bee650",
+        "query": "ruffwear front range vs web master",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-7e69e654c72af194",
+        "query": "ruffwear front range harness",
+        "decision": "HOLD",
+        "data_status": "INTENT_UNCLEAR"
+      }
+    ],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": [
+        "harness-20261030-web-master-30104-355m"
+      ],
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "exact_product_name",
+        "brand",
+        "model",
+        "variant_title",
+        "product_type",
+        "handle",
+        "girth_min",
+        "girth_max",
+        "size_chart_in",
+        "care",
+        "editorial_tradeoffs_verified",
+        "fit_limitations_reviewed"
+      ],
+      "module": "web-master-handle-variant-fit"
+    },
+    "duplicate_pass": null,
+    "reason": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "action": "REWORK_EXISTING",
+    "canonical_owner": "pilot-20261030-07",
+    "content_hits": [
+      {
+        "id": "harness-draft-20261030-05",
+        "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "url": "/reviews/ruffwear-front-range-harness",
+        "status": "NEEDS_REVIEW",
+        "action": "MANUAL_SCOPE_REVIEW_NOT_AUTOMATIC_MERGE"
+      },
+      {
+        "id": "harness-draft-20261030-06",
+        "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "url": "/reviews/ruffwear-web-master-harness",
+        "status": "NEEDS_REVIEW",
+        "action": "MANUAL_SCOPE_REVIEW_NOT_AUTOMATIC_MERGE"
+      },
+      {
+        "id": "harness-draft-20261030-07",
+        "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "url": "/compare/ruffwear-front-range-vs-web-master",
+        "status": "NEEDS_REVIEW",
+        "action": "EXISTING_CANONICAL_PRIVATE_ASSET"
+      }
+    ],
+    "manifest_hits": [
+      {
+        "id": "pilot-20261030-10",
+        "slug": "/alternatives/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness alternatives",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-05",
+        "slug": "/reviews/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness review",
+        "status": "EDITORIAL REVIEW",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-07",
+        "slug": "/compare/ruffwear-front-range-vs-web-master",
+        "query": "ruffwear front range vs web master",
+        "status": "EDITORIAL REVIEW",
+        "action": "RECONCILE_SAME_OWNER"
+      },
+      {
+        "id": "pilot-20261030-06",
+        "slug": "/reviews/ruffwear-web-master-harness",
+        "query": "ruffwear web master harness review",
+        "status": "EDITORIAL REVIEW",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      }
+    ],
+    "research_hits": [
+      {
+        "id": "cmvjizcfr0003lvrul04oua0j",
+        "title": "Ruffwear Front Range Harness Review",
+        "keyword": "ruffwear front range harness review",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjq5qwv009wlv694omqrv5h",
+        "title": "Ruffwear Web Master Dog Harness with Handle Review",
+        "keyword": "ruffwear web master dog harness with handle review",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjq89zl0001lv7ac67r6nw0",
+        "title": "Ruffwear Front Range vs Web Master Harness",
+        "keyword": "ruffwear front range vs web master",
+        "cluster": "dog-harnesses"
+      }
+    ],
+    "step4_related_groups": [
+      {
+        "id": "intent-9b7bd69302defcc2",
+        "query": "ruffwear front range harness review",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-5ac7dc97882c79e4",
+        "query": "ruffwear web master dog harness with handle review",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-7e69e654c72af194",
+        "query": "ruffwear front range harness",
+        "decision": "HOLD",
+        "data_status": "INTENT_UNCLEAR"
+      }
+    ],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": [
+        "harness-20261030-front-range-30503-355m",
+        "harness-20261030-web-master-30104-355m"
+      ],
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "both_exact_entities",
+        "shared_attributes_verified",
+        "meaningful_differences_verified",
+        "who_should_choose_each_reviewed",
+        "comparison_limitations_reviewed"
+      ],
+      "module": "current-variant-difference-grid"
+    },
+    "duplicate_pass": null,
+    "reason": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "action": "REWORK_EXISTING",
+    "canonical_owner": "pilot-20261030-08",
+    "content_hits": [],
+    "manifest_hits": [
+      {
+        "id": "pilot-20261030-08",
+        "slug": "/guides/how-to-measure-a-dog-for-a-harness",
+        "query": "how to measure a dog for a harness",
+        "status": "BLOCKED - SOURCE RESEARCH",
+        "action": "RECONCILE_SAME_OWNER"
+      }
+    ],
+    "research_hits": [
+      {
+        "id": "cmvjizcg20006lvruqpm0zvj8",
+        "title": "How to Measure a Dog for a Harness",
+        "keyword": "how to measure a dog for a harness",
+        "cluster": "dog-harnesses"
+      }
+    ],
+    "step4_related_groups": [],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": "CONCEPT_SCOPE",
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "manufacturer_measurement_instructions_reviewed",
+        "measurement_landmarks_verified",
+        "between_size_guidance_scoped",
+        "size_chart_in"
+      ],
+      "module": "measurement-to-variant-checklist"
+    },
+    "duplicate_pass": null,
+    "reason": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "action": "NEW_CANDIDATE",
+    "canonical_owner": "step6-intent-6c120cf27450f495",
+    "content_hits": [],
+    "manifest_hits": [],
+    "research_hits": [
+      {
+        "id": "cmvjq5qn80001lv69dx265x3p",
+        "title": "How to Clean a Dog Harness",
+        "keyword": "how to clean a dog harness",
+        "cluster": "dog-harnesses"
+      }
+    ],
+    "step4_related_groups": [],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": "CONCEPT_SCOPE",
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "care",
+        "care_instruction_scope_reviewed",
+        "hardware_inspection_guidance_sourced",
+        "drying_guidance_sourced"
+      ],
+      "module": "care-by-material-instruction-matrix"
+    },
+    "duplicate_pass": null,
+    "reason": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "action": "NEW_CANDIDATE",
+    "canonical_owner": "step6-intent-cf4eee299f3fa0da",
+    "content_hits": [
+      {
+        "id": "harness-draft-20261030-05",
+        "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "url": "/reviews/ruffwear-front-range-harness",
+        "status": "NEEDS_REVIEW",
+        "action": "MANUAL_SCOPE_REVIEW_NOT_AUTOMATIC_MERGE"
+      }
+    ],
+    "manifest_hits": [
+      {
+        "id": "pilot-20261030-10",
+        "slug": "/alternatives/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness alternatives",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      },
+      {
+        "id": "pilot-20261030-05",
+        "slug": "/reviews/ruffwear-front-range-harness",
+        "query": "ruffwear front range harness review",
+        "status": "EDITORIAL REVIEW",
+        "action": "REVIEW_OVERLAP_NOT_NEW_PAGE_APPROVAL"
+      }
+    ],
+    "research_hits": [
+      {
+        "id": "cmvjngt0z000jlvrfxr3u9h0b",
+        "title": "Front Clip vs Back Clip Harness",
+        "keyword": "front clip vs back clip harness",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjizcfr0003lvrul04oua0j",
+        "title": "Ruffwear Front Range Harness Review",
+        "keyword": "ruffwear front range harness review",
+        "cluster": "dog-harnesses"
+      },
+      {
+        "id": "cmvjq89zl0001lv7ac67r6nw0",
+        "title": "Ruffwear Front Range vs Web Master Harness",
+        "keyword": "ruffwear front range vs web master",
+        "cluster": "dog-harnesses"
+      }
+    ],
+    "step4_related_groups": [
+      {
+        "id": "intent-9b7bd69302defcc2",
+        "query": "ruffwear front range harness review",
+        "decision": "SEPARATE",
+        "data_status": "INTENT_VALID_HOLD_DATA"
+      },
+      {
+        "id": "intent-7e69e654c72af194",
+        "query": "ruffwear front range harness",
+        "decision": "HOLD",
+        "data_status": "INTENT_UNCLEAR"
+      }
+    ],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": "CONCEPT_SCOPE",
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "front_attachment_available",
+        "leash_attachment_points",
+        "attachment_definitions_sourced",
+        "mechanics_limits_reviewed",
+        "walking_use_scope_reviewed"
+      ],
+      "module": "coexisting-attachment-design-map"
+    },
+    "duplicate_pass": null,
+    "reason": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "action": "REWORK_EXISTING",
+    "canonical_owner": "pilot-20261030-03",
+    "content_hits": [],
+    "manifest_hits": [
+      {
+        "id": "pilot-20261030-03",
+        "slug": "/best/dog-harnesses/small-dogs",
+        "query": "best dog harnesses for small dogs",
+        "status": "BLOCKED - PRODUCT VERIFICATION",
+        "action": "RECONCILE_SAME_OWNER"
+      }
+    ],
+    "research_hits": [],
+    "step4_related_groups": [],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": "CONCEPT_SCOPE",
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified"
+      ],
+      "module": "measured-small-body-fit-eligibility"
+    },
+    "duplicate_pass": null,
+    "reason": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "action": "NEW_CANDIDATE",
+    "canonical_owner": "step6-intent-4da355cc66ea5c1d",
+    "content_hits": [],
+    "manifest_hits": [],
+    "research_hits": [
+      {
+        "id": "cmvjngt1x0015lvrfwmqo3hsa",
+        "title": "How to Choose a Dog Leash",
+        "keyword": "how to choose a dog leash",
+        "cluster": "dog-leashes"
+      }
+    ],
+    "step4_related_groups": [],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": "CONCEPT_SCOPE",
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "leash_use_context_reviewed",
+        "length_options_sourced",
+        "hardware_compatibility_sourced",
+        "handling_limits_sourced"
+      ],
+      "module": "leash-length-hardware-use-checklist"
+    },
+    "duplicate_pass": null,
+    "reason": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "action": "NEW_CANDIDATE",
+    "canonical_owner": "step6-intent-6085f1a744639c46",
+    "content_hits": [],
+    "manifest_hits": [],
+    "research_hits": [
+      {
+        "id": "cmvjngt1h000vlvrfwxxceno5",
+        "title": "How to Measure Dog Paws",
+        "keyword": "how to measure dog paws",
+        "cluster": "dog-paw-protection"
+      }
+    ],
+    "step4_related_groups": [],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": "CONCEPT_SCOPE",
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "paw_measurement_protocol_sourced",
+        "paw_width_length_landmarks_sourced",
+        "brand_chart_scope_reviewed",
+        "between_size_rules_reviewed"
+      ],
+      "module": "loaded-paw-measurement-protocol"
+    },
+    "duplicate_pass": null,
+    "reason": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "action": "NEW_CANDIDATE",
+    "canonical_owner": "step6-intent-6bdcc04808d5c3cf",
+    "content_hits": [],
+    "manifest_hits": [],
+    "research_hits": [],
+    "step4_related_groups": [],
+    "cluster_hits": [],
+    "dimensions": {
+      "intent": "Distinct proposed job; full original-body reconciliation still pending",
+      "entity": "CONCEPT_SCOPE",
+      "recommendation": "No recommendation set or rank generated",
+      "data": [
+        "sock_fit_instructions_sourced",
+        "retention_methods_sourced",
+        "supervision_limits_sourced",
+        "removal_warning_scope_reviewed"
+      ],
+      "module": "sock-fit-retention-troubleshooting"
+    },
+    "duplicate_pass": null,
+    "reason": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+  }
+]

@@ -1,0 +1,1598 @@
+{
+  "groups": [
+    {
+      "group_id": "G1",
+      "name": "Original intent and library reconciliation",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "INTENT_GATE"
+      ],
+      "owner": "SEO / OWNER",
+      "required_fix": "Close original-library overlap and preserve/resolve the localized U.S. evidence limitation without invented confidence.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:INTENT_GATE",
+        "pilot-20261030-06:INTENT_GATE",
+        "pilot-20261030-07:INTENT_GATE",
+        "pilot-20261030-08:INTENT_GATE",
+        "step6-intent-6c120cf27450f495:INTENT_GATE",
+        "step6-intent-cf4eee299f3fa0da:INTENT_GATE",
+        "pilot-20261030-03:INTENT_GATE",
+        "step6-intent-4da355cc66ea5c1d:INTENT_GATE",
+        "step6-intent-6085f1a744639c46:INTENT_GATE",
+        "step6-intent-6bdcc04808d5c3cf:INTENT_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G2",
+      "name": "Harness sources and decision/teaching inputs",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da"
+      ],
+      "gates": [
+        "DATA_GATE",
+        "SOURCE_GATE",
+        "FRESHNESS_GATE"
+      ],
+      "owner": "DATA / EDITORIAL",
+      "required_fix": "Resolve exact measurement, care, attachment-point, tradeoff and scope gaps for the six P0 pages; each requirement still needs its own evidence.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:DATA_GATE",
+        "pilot-20261030-05:SOURCE_GATE",
+        "pilot-20261030-06:DATA_GATE",
+        "pilot-20261030-06:SOURCE_GATE",
+        "pilot-20261030-07:DATA_GATE",
+        "pilot-20261030-07:SOURCE_GATE",
+        "pilot-20261030-08:DATA_GATE",
+        "pilot-20261030-08:SOURCE_GATE",
+        "step6-intent-6c120cf27450f495:DATA_GATE",
+        "step6-intent-6c120cf27450f495:SOURCE_GATE",
+        "step6-intent-cf4eee299f3fa0da:DATA_GATE",
+        "step6-intent-cf4eee299f3fa0da:SOURCE_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G3",
+      "name": "Leash/paw/sock guide sources",
+      "candidate_ids": [
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "DATA_GATE",
+        "SOURCE_GATE",
+        "FRESHNESS_GATE"
+      ],
+      "owner": "DATA",
+      "required_fix": "Three separate authoritative guide-source packages; do not reuse harness data as substitute evidence.",
+      "covered_blocker_ids": [
+        "step6-intent-4da355cc66ea5c1d:DATA_GATE",
+        "step6-intent-4da355cc66ea5c1d:SOURCE_GATE",
+        "step6-intent-4da355cc66ea5c1d:FRESHNESS_GATE",
+        "step6-intent-6085f1a744639c46:DATA_GATE",
+        "step6-intent-6085f1a744639c46:SOURCE_GATE",
+        "step6-intent-6085f1a744639c46:FRESHNESS_GATE",
+        "step6-intent-6bdcc04808d5c3cf:DATA_GATE",
+        "step6-intent-6bdcc04808d5c3cf:SOURCE_GATE",
+        "step6-intent-6bdcc04808d5c3cf:FRESHNESS_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G4",
+      "name": "Original value and duplication roles",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "UNIQUE_VALUE_GATE",
+        "DUPLICATION_GATE",
+        "UX_GATE"
+      ],
+      "owner": "EDITORIAL",
+      "required_fix": "Create reviewed distinct teaching/decision value later; nine high-repetition cases need measured role/body review, not synonym edits.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:UNIQUE_VALUE_GATE",
+        "pilot-20261030-05:DUPLICATION_GATE",
+        "pilot-20261030-05:UX_GATE",
+        "pilot-20261030-06:UNIQUE_VALUE_GATE",
+        "pilot-20261030-06:DUPLICATION_GATE",
+        "pilot-20261030-06:UX_GATE",
+        "pilot-20261030-07:DUPLICATION_GATE",
+        "pilot-20261030-07:UX_GATE",
+        "pilot-20261030-08:UNIQUE_VALUE_GATE",
+        "pilot-20261030-08:DUPLICATION_GATE",
+        "pilot-20261030-08:UX_GATE",
+        "step6-intent-6c120cf27450f495:UNIQUE_VALUE_GATE",
+        "step6-intent-6c120cf27450f495:DUPLICATION_GATE",
+        "step6-intent-6c120cf27450f495:UX_GATE",
+        "step6-intent-cf4eee299f3fa0da:UNIQUE_VALUE_GATE",
+        "step6-intent-cf4eee299f3fa0da:DUPLICATION_GATE",
+        "step6-intent-cf4eee299f3fa0da:UX_GATE",
+        "pilot-20261030-03:UNIQUE_VALUE_GATE",
+        "pilot-20261030-03:DUPLICATION_GATE",
+        "pilot-20261030-03:UX_GATE",
+        "step6-intent-4da355cc66ea5c1d:UNIQUE_VALUE_GATE",
+        "step6-intent-4da355cc66ea5c1d:DUPLICATION_GATE",
+        "step6-intent-4da355cc66ea5c1d:UX_GATE",
+        "step6-intent-6085f1a744639c46:UNIQUE_VALUE_GATE",
+        "step6-intent-6085f1a744639c46:DUPLICATION_GATE",
+        "step6-intent-6085f1a744639c46:UX_GATE",
+        "step6-intent-6bdcc04808d5c3cf:UNIQUE_VALUE_GATE",
+        "step6-intent-6bdcc04808d5c3cf:DUPLICATION_GATE",
+        "step6-intent-6bdcc04808d5c3cf:UX_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G5",
+      "name": "Actual editorial signoff",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "EDITORIAL_GATE"
+      ],
+      "owner": "EDITORIAL",
+      "required_fix": "Genuine review after evidence/body completion; no automated approval.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:EDITORIAL_GATE",
+        "pilot-20261030-06:EDITORIAL_GATE",
+        "pilot-20261030-07:EDITORIAL_GATE",
+        "pilot-20261030-08:EDITORIAL_GATE",
+        "step6-intent-6c120cf27450f495:EDITORIAL_GATE",
+        "step6-intent-cf4eee299f3fa0da:EDITORIAL_GATE",
+        "pilot-20261030-03:EDITORIAL_GATE",
+        "step6-intent-4da355cc66ea5c1d:EDITORIAL_GATE",
+        "step6-intent-6085f1a744639c46:EDITORIAL_GATE",
+        "step6-intent-6bdcc04808d5c3cf:EDITORIAL_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G6",
+      "name": "Exact review image rights",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06"
+      ],
+      "gates": [
+        "IMAGE_GATE"
+      ],
+      "owner": "OWNER",
+      "required_fix": "Verify each exact model/variant image and permission separately; no automatic shared-license inference.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:IMAGE_GATE",
+        "pilot-20261030-06:IMAGE_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G7",
+      "name": "Optional monetization and policy",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-03"
+      ],
+      "gates": [
+        "AFFILIATE_GATE",
+        "DISCLOSURE_GATE"
+      ],
+      "owner": "OWNER / LEGAL/POLICY",
+      "required_fix": "Two missing legitimate destinations, disclosure/placement and four Amazon policy-verification items. Optional to editorial/index launch without CTAs.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:AFFILIATE_GATE",
+        "pilot-20261030-05:DISCLOSURE_GATE",
+        "pilot-20261030-06:AFFILIATE_GATE",
+        "pilot-20261030-06:DISCLOSURE_GATE",
+        "pilot-20261030-07:AFFILIATE_GATE",
+        "pilot-20261030-07:DISCLOSURE_GATE",
+        "pilot-20261030-03:AFFILIATE_GATE",
+        "pilot-20261030-03:DISCLOSURE_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G8",
+      "name": "Best-for method and candidate set",
+      "candidate_ids": [
+        "pilot-20261030-03"
+      ],
+      "gates": [
+        "DATA_GATE",
+        "SOURCE_GATE",
+        "FRESHNESS_GATE"
+      ],
+      "owner": "DATA / EDITORIAL",
+      "required_fix": "Approved scope/method, actual minimum verified candidate set and meaningful selection data; no fake shortlist.",
+      "covered_blocker_ids": [
+        "pilot-20261030-03:DATA_GATE",
+        "pilot-20261030-03:SOURCE_GATE",
+        "pilot-20261030-03:FRESHNESS_GATE"
+      ],
+      "closure_verified": false
+    },
+    {
+      "group_id": "G9",
+      "name": "Controlled link and final control review",
+      "candidate_ids": [
+        "pilot-20261030-05",
+        "pilot-20261030-06",
+        "pilot-20261030-07",
+        "pilot-20261030-08",
+        "step6-intent-6c120cf27450f495",
+        "step6-intent-cf4eee299f3fa0da",
+        "pilot-20261030-03",
+        "step6-intent-4da355cc66ea5c1d",
+        "step6-intent-6085f1a744639c46",
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "gates": [
+        "INTERNAL_LINK_GATE",
+        "INDEX_CONTROL_GATE"
+      ],
+      "owner": "SEO / ENGINEERING",
+      "required_fix": "Prepare genuine inbound and next-decision dependencies, real route/index approval and final recheck after independent readiness; activate nothing in this task.",
+      "covered_blocker_ids": [
+        "pilot-20261030-05:INTERNAL_LINK_GATE",
+        "pilot-20261030-06:INTERNAL_LINK_GATE",
+        "pilot-20261030-07:INTERNAL_LINK_GATE",
+        "pilot-20261030-08:INTERNAL_LINK_GATE",
+        "step6-intent-6c120cf27450f495:INTERNAL_LINK_GATE",
+        "step6-intent-cf4eee299f3fa0da:INTERNAL_LINK_GATE",
+        "pilot-20261030-03:INTERNAL_LINK_GATE",
+        "step6-intent-4da355cc66ea5c1d:INTERNAL_LINK_GATE",
+        "step6-intent-6085f1a744639c46:INTERNAL_LINK_GATE",
+        "step6-intent-6bdcc04808d5c3cf:INTERNAL_LINK_GATE"
+      ],
+      "closure_verified": false
+    }
+  ],
+  "blockers": [
+    {
+      "blocker_id": "pilot-20261030-05:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-05",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: editorial_tradeoffs_verified; fit_limitations_reviewed; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-05",
+        "STEP-8-BRIEFS.json#pilot-20261030-05"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "HOLD",
+      "reason": "Exact snapshot/sizing provide diagnostic value, but original review decision analysis/tradeoffs are absent.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-05",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-05"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#pilot-20261030-05",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "HOLD",
+      "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-05",
+        "STEP-8-BRIEFS.json#pilot-20261030-05"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions; REVIEW_REQUIRED: Current care and sizing instructions; REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 4; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#pilot-20261030-05",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-05"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:IMAGE_GATE",
+      "category": "IMAGE_RIGHTS",
+      "severity": "CRITICAL",
+      "gate": "IMAGE_GATE",
+      "status": "HOLD",
+      "reason": "Exact review image rights remain unresolved; do not substitute a photo.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-05",
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-05"
+      ],
+      "required_fix": "Verify exact image/model rights where required; leave guides independent of product images",
+      "owner": "OWNER"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:AFFILIATE_GATE",
+      "category": "AFFILIATE_LINK",
+      "severity": "MAJOR",
+      "gate": "AFFILIATE_GATE",
+      "status": "HOLD",
+      "reason": "No active approved merchant action; two real product URLs remain missing, while Best-for has no eligible product set. Missing URL does not independently block editorial index readiness.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-05"
+      ],
+      "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+      "owner": "OWNER"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:DISCLOSURE_GATE",
+      "category": "DISCLOSURE_APPROVAL",
+      "severity": "MAJOR",
+      "gate": "DISCLOSURE_GATE",
+      "status": "HOLD",
+      "reason": "Owner-dependent disclosure/program wording remains under review; no CTA is proposed for current launch.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-05"
+      ],
+      "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+      "owner": "LEGAL/POLICY"
+    },
+    {
+      "blocker_id": "pilot-20261030-05:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-05",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-05"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-06",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: editorial_tradeoffs_verified; fit_limitations_reviewed; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-06",
+        "STEP-8-BRIEFS.json#pilot-20261030-06"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "HOLD",
+      "reason": "Exact snapshot/sizing provide diagnostic value, but original review decision analysis/tradeoffs are absent.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-06",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-06"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#pilot-20261030-06",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "HOLD",
+      "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-06",
+        "STEP-8-BRIEFS.json#pilot-20261030-06"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Manufacturer identity and documented handle; REVIEW_REQUIRED: Current variant sizing and care instructions; REVIEW_REQUIRED: Sourced handling limits; editorial review without inferred lifting capability",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 4; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#pilot-20261030-06",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-06"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:IMAGE_GATE",
+      "category": "IMAGE_RIGHTS",
+      "severity": "CRITICAL",
+      "gate": "IMAGE_GATE",
+      "status": "HOLD",
+      "reason": "Exact review image rights remain unresolved; do not substitute a photo.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-06",
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-06"
+      ],
+      "required_fix": "Verify exact image/model rights where required; leave guides independent of product images",
+      "owner": "OWNER"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:AFFILIATE_GATE",
+      "category": "AFFILIATE_LINK",
+      "severity": "MAJOR",
+      "gate": "AFFILIATE_GATE",
+      "status": "HOLD",
+      "reason": "No active approved merchant action; two real product URLs remain missing, while Best-for has no eligible product set. Missing URL does not independently block editorial index readiness.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-06"
+      ],
+      "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+      "owner": "OWNER"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:DISCLOSURE_GATE",
+      "category": "DISCLOSURE_APPROVAL",
+      "severity": "MAJOR",
+      "gate": "DISCLOSURE_GATE",
+      "status": "HOLD",
+      "reason": "Owner-dependent disclosure/program wording remains under review; no CTA is proposed for current launch.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-06"
+      ],
+      "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+      "owner": "LEGAL/POLICY"
+    },
+    {
+      "blocker_id": "pilot-20261030-06:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-06",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-06"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: who_should_choose_each_reviewed; comparison_limitations_reviewed; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+        "STEP-8-BRIEFS.json#pilot-20261030-07"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Pair comparison has no high same-family overlap measurement, but non-data prose/conclusion and library overlap still require review.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#pilot-20261030-07",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "HOLD",
+      "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+        "STEP-8-BRIEFS.json#pilot-20261030-07"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Both exact manufacturer identities; REVIEW_REQUIRED: Current normalized shared attributes and sourced differences; REVIEW_REQUIRED: Reviewed same-job tradeoffs and substitution limits",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 5; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#pilot-20261030-07",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-07"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:AFFILIATE_GATE",
+      "category": "AFFILIATE_LINK",
+      "severity": "MAJOR",
+      "gate": "AFFILIATE_GATE",
+      "status": "HOLD",
+      "reason": "No active approved merchant action; two real product URLs remain missing, while Best-for has no eligible product set. Missing URL does not independently block editorial index readiness.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-07"
+      ],
+      "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+      "owner": "OWNER"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:DISCLOSURE_GATE",
+      "category": "DISCLOSURE_APPROVAL",
+      "severity": "MAJOR",
+      "gate": "DISCLOSURE_GATE",
+      "status": "HOLD",
+      "reason": "Owner-dependent disclosure/program wording remains under review; no CTA is proposed for current launch.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-07"
+      ],
+      "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+      "owner": "LEGAL/POLICY"
+    },
+    {
+      "blocker_id": "pilot-20261030-07:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-07",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-07"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: manufacturer_measurement_instructions_reviewed; measurement_landmarks_verified; between_size_guidance_scoped; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+        "STEP-8-BRIEFS.json#pilot-20261030-08"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "FAIL",
+      "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-08",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-08"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#pilot-20261030-08",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "HOLD",
+      "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-08",
+        "STEP-8-BRIEFS.json#pilot-20261030-08"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Authoritative measurement instructions with actual measurement location; REVIEW_REQUIRED: Model-specific chart and between-size instructions; REVIEW_REQUIRED: Editor review of units/boundaries and explanation",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 5; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#pilot-20261030-08",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-08"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-08:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-08",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-08"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: care_instruction_scope_reviewed; hardware_inspection_guidance_sourced; drying_guidance_sourced; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+        "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "FAIL",
+      "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6c120cf27450f495"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#step6-intent-6c120cf27450f495",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "HOLD",
+      "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6c120cf27450f495",
+        "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Exact model manufacturer care instructions; REVIEW_REQUIRED: Sourced hardware inspection/replacement guidance; REVIEW_REQUIRED: Review of material differences and warning scope",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 3; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#step6-intent-6c120cf27450f495",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6c120cf27450f495"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6c120cf27450f495:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6c120cf27450f495",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6c120cf27450f495"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: attachment_definitions_sourced; mechanics_limits_reviewed; walking_use_scope_reviewed; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+        "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "FAIL",
+      "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-cf4eee299f3fa0da"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#step6-intent-cf4eee299f3fa0da",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "HOLD",
+      "reason": "Exact-model sources support scoped facts, but launch coverage/variant-specific instruction and editorial requirements remain incomplete.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-cf4eee299f3fa0da",
+        "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Manufacturer attachment diagrams and instructions; REVIEW_REQUIRED: Reliable educational source on configuration and use limits; REVIEW_REQUIRED: Editorial review separating design facts from untested effectiveness/safety",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 2; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#step6-intent-cf4eee299f3fa0da",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-cf4eee299f3fa0da"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-cf4eee299f3fa0da:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-cf4eee299f3fa0da",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-cf4eee299f3fa0da"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-03",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: small_fit_requirements_defined; eligible_distinct_product_set; variant_size_ranges_verified; bulk_dimensions_verified; fit_exclusions_verified; approved_use_case_method; meaningful_differentiation_verified; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-03",
+        "STEP-8-BRIEFS.json#pilot-20261030-03"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "FAIL",
+      "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-03",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-03"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#pilot-20261030-03",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "FAIL",
+      "reason": "No applicable authoritative guide sources are attached.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#pilot-20261030-03",
+        "STEP-8-BRIEFS.json#pilot-20261030-03"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Exact variant sizing/manual sources for a sufficient verified candidate set; REVIEW_REQUIRED: Sourced bulk/fit exclusions; REVIEW_REQUIRED: Explicit owner-reviewed measurable method; no performance or breed inference",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 1; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#pilot-20261030-03",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-03"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:FRESHNESS_GATE",
+      "category": "FRESHNESS",
+      "severity": "CRITICAL",
+      "gate": "FRESHNESS_GATE",
+      "status": "HOLD",
+      "reason": "No applicable dated source evidence establishes freshness for the missing guide/selection data.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-03"
+      ],
+      "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:AFFILIATE_GATE",
+      "category": "AFFILIATE_LINK",
+      "severity": "MAJOR",
+      "gate": "AFFILIATE_GATE",
+      "status": "HOLD",
+      "reason": "No active approved merchant action; two real product URLs remain missing, while Best-for has no eligible product set. Missing URL does not independently block editorial index readiness.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-03"
+      ],
+      "required_fix": "Owner may supply exact legitimate URLs later; verify mapping/activity without changing suitability/rank",
+      "owner": "OWNER"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:DISCLOSURE_GATE",
+      "category": "DISCLOSURE_APPROVAL",
+      "severity": "MAJOR",
+      "gate": "DISCLOSURE_GATE",
+      "status": "HOLD",
+      "reason": "Owner-dependent disclosure/program wording remains under review; no CTA is proposed for current launch.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json#pilot-20261030-03"
+      ],
+      "required_fix": "Genuine owner/policy approval and near-action placement before monetized launch; never auto-approve",
+      "owner": "LEGAL/POLICY"
+    },
+    {
+      "blocker_id": "pilot-20261030-03:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#pilot-20261030-03",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#pilot-20261030-03"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-4da355cc66ea5c1d",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: leash_use_context_reviewed; length_options_sourced; hardware_compatibility_sourced; handling_limits_sourced; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-4da355cc66ea5c1d",
+        "STEP-8-BRIEFS.json#step6-intent-4da355cc66ea5c1d"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "FAIL",
+      "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-4da355cc66ea5c1d",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-4da355cc66ea5c1d"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#step6-intent-4da355cc66ea5c1d",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "FAIL",
+      "reason": "No applicable authoritative guide sources are attached.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-4da355cc66ea5c1d",
+        "STEP-8-BRIEFS.json#step6-intent-4da355cc66ea5c1d"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Manufacturer leash length and hardware instructions; REVIEW_REQUIRED: Authoritative handling/compatibility guidance; REVIEW_REQUIRED: Source-reviewed limits without strength or safety guarantees",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 1; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#step6-intent-4da355cc66ea5c1d",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-4da355cc66ea5c1d"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:FRESHNESS_GATE",
+      "category": "FRESHNESS",
+      "severity": "CRITICAL",
+      "gate": "FRESHNESS_GATE",
+      "status": "HOLD",
+      "reason": "No applicable dated source evidence establishes freshness for the missing guide/selection data.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-4da355cc66ea5c1d"
+      ],
+      "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-4da355cc66ea5c1d:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-4da355cc66ea5c1d",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-4da355cc66ea5c1d"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6085f1a744639c46",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: paw_measurement_protocol_sourced; paw_width_length_landmarks_sourced; brand_chart_scope_reviewed; between_size_rules_reviewed; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6085f1a744639c46",
+        "STEP-8-BRIEFS.json#step6-intent-6085f1a744639c46"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "FAIL",
+      "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6085f1a744639c46",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6085f1a744639c46"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#step6-intent-6085f1a744639c46",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "FAIL",
+      "reason": "No applicable authoritative guide sources are attached.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6085f1a744639c46",
+        "STEP-8-BRIEFS.json#step6-intent-6085f1a744639c46"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Manufacturer paw-product measurement instructions; REVIEW_REQUIRED: Exact length/width chart scope; REVIEW_REQUIRED: Editorial review of weight-bearing measurement and model-specific limits",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 2; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#step6-intent-6085f1a744639c46",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6085f1a744639c46"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:FRESHNESS_GATE",
+      "category": "FRESHNESS",
+      "severity": "CRITICAL",
+      "gate": "FRESHNESS_GATE",
+      "status": "HOLD",
+      "reason": "No applicable dated source evidence establishes freshness for the missing guide/selection data.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6085f1a744639c46"
+      ],
+      "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6085f1a744639c46:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6085f1a744639c46",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6085f1a744639c46"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:INTENT_GATE",
+      "category": "INTENT_EVIDENCE",
+      "severity": "CRITICAL",
+      "gate": "INTENT_GATE",
+      "status": "HOLD",
+      "reason": "Distinct teaching/decision job and provisional canonical owner are recorded, but localized U.S. SERP support and original-library reconciliation remain unconfirmed.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6bdcc04808d5c3cf",
+        "docs/data-governance/2026-10-31/step-4/SUMMARY.json"
+      ],
+      "required_fix": "Editorial/SEO reconciliation of actual intent evidence; preserve geographic confidence limitation",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:DATA_GATE",
+      "category": "DATA_MISSING",
+      "severity": "CRITICAL",
+      "gate": "DATA_GATE",
+      "status": "FAIL",
+      "reason": "Decision-critical inputs remain unresolved: sock_fit_instructions_sourced; retention_methods_sourced; supervision_limits_sourced; removal_warning_scope_reviewed; original_library_reconciliation",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6bdcc04808d5c3cf",
+        "STEP-8-BRIEFS.json#step6-intent-6bdcc04808d5c3cf"
+      ],
+      "required_fix": "Resolve this family's exact missing inputs; do not import irrelevant product fields into guides",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:UNIQUE_VALUE_GATE",
+      "category": "UNIQUE_VALUE_WEAK",
+      "severity": "CRITICAL",
+      "gate": "UNIQUE_VALUE_GATE",
+      "status": "FAIL",
+      "reason": "Distinct guide instructions or a qualified selection module are not rendered; model-source inputs alone do not answer the job.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6bdcc04808d5c3cf",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6bdcc04808d5c3cf"
+      ],
+      "required_fix": "Provide source-backed page-specific decision/teaching value without boilerplate",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:DUPLICATION_GATE",
+      "category": "DUPLICATION_HIGH",
+      "severity": "CRITICAL",
+      "gate": "DUPLICATION_GATE",
+      "status": "HOLD",
+      "reason": "Unresolved high-repetition case; role-separation planning is not measured resolution.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/DUPLICATION.json#step6-intent-6bdcc04808d5c3cf",
+        "docs/data-governance/2026-11-01/step-10/ROLE-SEPARATION.json"
+      ],
+      "required_fix": "Review data/non-data prose, table, FAQ and conclusion overlap; document separate roles or explicitly approve merge/module-only decision",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:SOURCE_GATE",
+      "category": "SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "gate": "SOURCE_GATE",
+      "status": "FAIL",
+      "reason": "No applicable authoritative guide sources are attached.",
+      "evidence": [
+        "STEP-6-PAGE-MANIFEST.json#step6-intent-6bdcc04808d5c3cf",
+        "STEP-8-BRIEFS.json#step6-intent-6bdcc04808d5c3cf"
+      ],
+      "required_fix": "Verify REVIEW_REQUIRED: Exact sock manufacturer fit/retention instructions; REVIEW_REQUIRED: Source-backed supervision and removal limitations; REVIEW_REQUIRED: Qualified review if any medical/skin concern is later introduced",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:INTERNAL_LINK_GATE",
+      "category": "LINK_GRAPH",
+      "severity": "CRITICAL",
+      "gate": "INTERNAL_LINK_GATE",
+      "status": "HOLD",
+      "reason": "Meaningful planned inbound 2; actual crawlable candidate inbound 0. Planned links are not live launch coverage.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-10/COVERAGE.json#step6-intent-6bdcc04808d5c3cf",
+        "docs/data-governance/2026-11-01/step-10/EDGES.json"
+      ],
+      "required_fix": "Prepare independently approved real inbound and next-decision activation after targets are publishable; do not activate now",
+      "owner": "SEO"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:UX_GATE",
+      "category": "UX",
+      "severity": "CRITICAL",
+      "gate": "UX_GATE",
+      "status": "FAIL",
+      "reason": "Safe diagnostic layout is not launch UX: an approved early answer/verdict and substantive teaching/decision body are absent.",
+      "evidence": [
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6bdcc04808d5c3cf"
+      ],
+      "required_fix": "Complete the actual answer and family decision modules; remove diagnostic/placeholder presentation only in a later approved launch build",
+      "owner": "EDITORIAL"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:FRESHNESS_GATE",
+      "category": "FRESHNESS",
+      "severity": "CRITICAL",
+      "gate": "FRESHNESS_GATE",
+      "status": "HOLD",
+      "reason": "No applicable dated source evidence establishes freshness for the missing guide/selection data.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6bdcc04808d5c3cf"
+      ],
+      "required_fix": "Recheck volatile data on expiry; obtain dates for required new sources without fake build freshness",
+      "owner": "DATA"
+    },
+    {
+      "blocker_id": "step6-intent-6bdcc04808d5c3cf:EDITORIAL_GATE",
+      "category": "EDITORIAL_REVIEW",
+      "severity": "CRITICAL",
+      "gate": "EDITORIAL_GATE",
+      "status": "HOLD",
+      "reason": "All ten briefs still require actual editorial review; no owner/editor approval is recorded.",
+      "evidence": [
+        "STEP-8-BRIEFS.json#step6-intent-6bdcc04808d5c3cf",
+        "docs/data-governance/2026-11-01/step-9/PREVIEWS.json#step6-intent-6bdcc04808d5c3cf"
+      ],
+      "required_fix": "Named editorial review of the finished source-backed content and documented approval",
+      "owner": "EDITORIAL"
+    }
+  ],
+  "highest_leverage_fix_order": [
+    "G1",
+    "G2",
+    "G4",
+    "G5",
+    "G9"
+  ],
+  "minimum_workstreams_to_cover_all_current_critical_blockers": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G8",
+    "G9"
+  ],
+  "five_workstream_potential_gate_coverage_candidates": [
+    "pilot-20261030-07",
+    "pilot-20261030-08",
+    "step6-intent-6c120cf27450f495",
+    "step6-intent-cf4eee299f3fa0da"
+  ],
+  "coverage_is_not_eligibility": true,
+  "actual_unlocked_candidates": 0,
+  "method": "Exact set coverage of current blocker IDs within the declared nine workstreams; not a price/duration estimate and not proof of future closure",
+  "global_policy_verification": "Four Step 12 Amazon items remain unapproved; included in G7, not added as new duplicate page-gate counts"
+}

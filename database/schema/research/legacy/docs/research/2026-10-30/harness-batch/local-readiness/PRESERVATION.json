@@ -1,0 +1,275 @@
+{
+  "date": "2026-10-30",
+  "passed": true,
+  "originalTablesChecked": 36,
+  "tables": [
+    {
+      "table": "AdminUser",
+      "originalRows": 1,
+      "currentRows": 1,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "AffiliateClick",
+      "originalRows": 12,
+      "currentRows": 18,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "AmazonExclusion",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "AmazonImportRule",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "AmazonLog",
+      "originalRows": 34,
+      "currentRows": 36,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "AmazonSearchBatch",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "AuditLog",
+      "originalRows": 888,
+      "currentRows": 937,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "Author",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "Brand",
+      "originalRows": 5,
+      "currentRows": 5,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "Category",
+      "originalRows": 15,
+      "currentRows": 15,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ClusterCategory",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ClusterProduct",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "Content",
+      "originalRows": 17,
+      "currentRows": 17,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 3
+    },
+    {
+      "table": "ContentAudit",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ContentCategory",
+      "originalRows": 3,
+      "currentRows": 3,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ContentCluster",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ContentProduct",
+      "originalRows": 7,
+      "currentRows": 7,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "EditorialRecord",
+      "originalRows": 3,
+      "currentRows": 3,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "EvidenceSource",
+      "originalRows": 7,
+      "currentRows": 7,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "FAQItem",
+      "originalRows": 9,
+      "currentRows": 9,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "Media",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "NavigationItem",
+      "originalRows": 50,
+      "currentRows": 50,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "PageManifest",
+      "originalRows": 50,
+      "currentRows": 50,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "PageMetric",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "Product",
+      "originalRows": 10,
+      "currentRows": 10,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ProductCategory",
+      "originalRows": 10,
+      "currentRows": 10,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ProductEvidenceRelation",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ProductImage",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ProductRelation",
+      "originalRows": 0,
+      "currentRows": 0,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ProductSpec",
+      "originalRows": 60,
+      "currentRows": 60,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "ProductUseCaseScore",
+      "originalRows": 2,
+      "currentRows": 2,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "RateLimit",
+      "originalRows": 1,
+      "currentRows": 1,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "RelatedContent",
+      "originalRows": 6,
+      "currentRows": 6,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "SiteSetting",
+      "originalRows": 1,
+      "currentRows": 1,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "SourceReference",
+      "originalRows": 20,
+      "currentRows": 20,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    },
+    {
+      "table": "UseCase",
+      "originalRows": 16,
+      "currentRows": 16,
+      "originalRowsPreserved": true,
+      "allowedPrivateDraftChanges": 0
+    }
+  ],
+  "preservedExistingResearchFiles": 56,
+  "allowedFileUpdates": "ARTICLES.json and the three existing draft Markdown exports only; four new root handoff documents and new local-readiness sidecars created; batch report updated.",
+  "newContentRows": 0,
+  "newClusters": 0,
+  "publicIndexFlagsEnabled": 0,
+  "newAuthorOrEditorApprovals": 0,
+  "privateDraftsUpdated": 3,
+  "localEditorialChecksPassed": 60,
+  "affiliateDestinationsUnchanged": true,
+  "allManifestsUnchanged": true,
+  "siteSettingValuesAndExactTimestampsPreserved": true,
+  "originalLibraryAccessed": false,
+  "USAWebSearchesAttempted": 0,
+  "imagesDownloadedOrInstalled": 0,
+  "published": 0,
+  "deployed": false
+}

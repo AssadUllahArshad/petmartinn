@@ -1,0 +1,39 @@
+{
+  "manifestCandidatesProcessed": 10,
+  "manifestTotal": 10,
+  "pilotP0BriefsGenerated": 6,
+  "pilotTotal": 6,
+  "statuses": {
+    "BRIEF_BLOCKED": 10
+  },
+  "families": {
+    "PRODUCT_REVIEW": 2,
+    "COMPARISON": 1,
+    "GUIDE": 6,
+    "BEST_FOR": 1
+  },
+  "claimsAllowed": 160,
+  "claimsBlocked": 110,
+  "factualWarnings": 53,
+  "unknownFieldsSurfaced": 72,
+  "sourceBackedTableRows": 108,
+  "unverifiedTableValuesPrevented": 28,
+  "internalLinkSuggestions": 25,
+  "publiclyRenderableNow": 0,
+  "plannedPrivateOnly": 25,
+  "uniqueValuePasses": 6,
+  "highBoilerplateRiskBriefs": 4,
+  "productReviewsReady": 0,
+  "comparisonBriefsReady": 0,
+  "guideBriefsReady": 0,
+  "bestForBriefsReady": 0,
+  "contentGenerationAllowed": 0,
+  "editorialReviewRequired": 10,
+  "remainingBlockerCategoriesForStep9": 5,
+  "manualOverrides": 0,
+  "newArticleBodies": 0,
+  "publicURLsCreated": 0,
+  "databaseWrites": 0,
+  "rankedProducts": 0,
+  "demoProductsUsed": 0
+}

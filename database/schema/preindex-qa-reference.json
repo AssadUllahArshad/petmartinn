@@ -1,0 +1,42 @@
+{
+  "qaVersion": "preindex-qa-1.0.1",
+  "gateNames": [
+    "INTENT_GATE",
+    "DATA_GATE",
+    "UNIQUE_VALUE_GATE",
+    "DUPLICATION_GATE",
+    "TRUTH_GATE",
+    "SOURCE_GATE",
+    "INTERNAL_LINK_GATE",
+    "INDEX_CONTROL_GATE",
+    "SCHEMA_GATE",
+    "UX_GATE",
+    "MOBILE_GATE",
+    "ACCESSIBILITY_GATE",
+    "FRESHNESS_GATE",
+    "IMAGE_GATE",
+    "AFFILIATE_GATE",
+    "DISCLOSURE_GATE",
+    "EDITORIAL_GATE",
+    "YMYL_REVIEW_GATE"
+  ],
+  "blockerTypes": [
+    "INTENT_EVIDENCE",
+    "DATA_MISSING",
+    "SOURCE_MISSING",
+    "SOURCE_CONFLICT",
+    "UNIQUE_VALUE_WEAK",
+    "DUPLICATION_HIGH",
+    "EDITORIAL_REVIEW",
+    "IMAGE_RIGHTS",
+    "AFFILIATE_LINK",
+    "DISCLOSURE_APPROVAL",
+    "POLICY_VERIFICATION",
+    "YMYL_REVIEW",
+    "CANONICAL_CONFLICT",
+    "LINK_GRAPH",
+    "UX",
+    "FRESHNESS",
+    "TECHNICAL"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "publicRoutesInspected": 378,
+  "uniqueProductsInspected": 110,
+  "renderedComponents": 696,
+  "allCurrentCtaVisibilityMatchesPolicy": true,
+  "primaryProductBindingCorrect": true,
+  "heldCardsRetainEditorialAction": true,
+  "heldCardsHaveNoUnavailableMessageOrEmptyPurchaseWrapper": true,
+  "allMerchantRequestsAvoided": true,
+  "desktopTabletMobile": true,
+  "noHorizontalOverflow": true,
+  "reportFiltersSearchAndExactUrlLinks": true,
+  "pageErrors": []
+}

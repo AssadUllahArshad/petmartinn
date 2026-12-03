@@ -1,0 +1,41 @@
+{
+  "scope": "Core Step 3; isolated existing local validation database only, private read-only grammar compiler",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "result": "PASS",
+      "passed": null,
+      "failed": 0,
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "result": "PASS",
+      "passed": 106,
+      "failed": 0,
+      "log_sha256": "467d0e239c51a628add9d6b0130a849462854731732f1dfef38f1a4850a13ed9"
+    },
+    {
+      "command": "npm run test:db",
+      "result": "PASS",
+      "passed": 19,
+      "failed": 0,
+      "log_sha256": "6129417ae187d44bd4a3b697fb0c52274f02d0680bb6c5022e447916d8f22d93"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS",
+      "passed": null,
+      "failed": 0,
+      "log_sha256": "0c4e13ff53c89bd7fc5fca5b739fb3001ad132675359ff736f39b6ebab3bd72d"
+    },
+    {
+      "command": "all-baseline-file / 36-table preservation",
+      "result": "PASS"
+    },
+    {
+      "command": "998-row CSV, dictionaries, groups, 2359 observation references and future-gate validation",
+      "result": "PASS"
+    }
+  ]
+}

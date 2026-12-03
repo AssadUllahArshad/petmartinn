@@ -1,0 +1,5288 @@
+[
+  {
+    "group": "full",
+    "function": "scopedSourceComplete",
+    "args": [
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "full",
+    "function": "scopedSourceComplete",
+    "args": [
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "full",
+    "function": "scopedSourceComplete",
+    "args": [
+      {
+        "fullContent": {
+          "sourceState": "SOURCE_COMPLETE_READY_FOR_EDITOR",
+          "identityState": "EXACT_VERIFIED"
+        }
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "full",
+    "function": "scopedSourceComplete",
+    "args": [
+      {
+        "fullContent": {
+          "sourceState": "SOURCE_COMPLETE_READY_FOR_EDITOR",
+          "identityState": "MODEL_FAMILY_VERIFIED"
+        }
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "full",
+    "function": "scopedSourceComplete",
+    "args": [
+      {
+        "fullContent": {
+          "sourceState": "SOURCE_PARTIAL",
+          "identityState": "EXACT_VERIFIED"
+        }
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {
+        "isDemo": true
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {
+        "isDemo": "true"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {
+        "source": "AMAZON_MOCK"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {
+        "source": "MOCK"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {
+        "source": "DEMO"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {
+        "source": "TEST"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "demo",
+    "function": "explicitlyDemoProduct",
+    "args": [
+      {
+        "source": "MANUAL",
+        "title": "Demo product"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": true,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "LONG_TERM_HOLD",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": false,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": false,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": false,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": false,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "BLOCKED_CRITICAL",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": false,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "RESEARCH_COMPLETE_EDITOR_REQUIRED",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": false,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "RESEARCH_COMPLETE_EDITOR_REQUIRED",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": false,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": true,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": true,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "EDITORIAL_READY_MONETIZATION_BLOCKED",
+      "INDEX_READY": true,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": false,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": false,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": false,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": false,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": false,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": false
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": false,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": true,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "DESTINATION_PRESENT",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": true,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": true,
+        "policyMonetizationComplete": false
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localReadiness",
+    "args": [
+      {
+        "longTerm": false,
+        "criticalResearchComplete": true,
+        "sourceSufficient": true,
+        "truthClean": true,
+        "intentDefined": true,
+        "rolePlanClear": true,
+        "packetComplete": true,
+        "productionRequired": true,
+        "productionComplete": false,
+        "editorApproved": false,
+        "duplicationResolved": true,
+        "ownerLaunchComplete": true,
+        "policyLaunchComplete": true,
+        "imagesRequired": true,
+        "imagesCleared": true,
+        "technicalPass": true,
+        "destinationPresent": false,
+        "merchantRelationshipConfirmed": false,
+        "commercialDisclosureApproved": false,
+        "policyMonetizationComplete": true
+      }
+    ],
+    "expected": {
+      "state": "READY_FOR_EDITOR",
+      "INDEX_READY": false,
+      "MONETIZATION_READY": false,
+      "PUBLIC": false,
+      "INDEX": false,
+      "SITEMAP": false,
+      "publication_authorized": false,
+      "mode": "LOCAL_DEVELOPMENT_COMPLETION",
+      "productionReconciliationStatus": "DEFERRED_UNTIL_DEPLOYMENT",
+      "draftingAllowed": true,
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "imageRenderingAllowed": true
+    },
+    "error": false
+  },
+  {
+    "group": "site",
+    "function": "localDependencies",
+    "args": [
+      [
+        "production-library",
+        "real-sources",
+        "editorial-review",
+        "production-library"
+      ]
+    ],
+    "expected": [
+      "real-sources",
+      "editorial-review"
+    ],
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "releaseEvidenceValid",
+    "args": [
+      "DRAFT_COMPLETE",
+      null
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "releaseEvidenceValid",
+    "args": [
+      "DRAFT_COMPLETE",
+      {
+        "actorId": "synthetic",
+        "approvedAt": "2026-11-28T12:00:00.000Z",
+        "evidenceId": "synthetic"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "releaseEvidenceValid",
+    "args": [
+      "DRAFT_COMPLETE",
+      {
+        "actorId": "synthetic",
+        "approvedAt": "2027-01-01T00:00:00Z",
+        "evidenceId": "synthetic"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "releaseEvidenceValid",
+    "args": [
+      "APPROVED_FOR_LOCAL_RELEASE",
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "releaseEvidenceValid",
+    "args": [
+      "APPROVED_FOR_LOCAL_RELEASE",
+      {
+        "actorId": "synthetic",
+        "approvedAt": "2026-11-28T12:00:00.000Z",
+        "evidenceId": "synthetic"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "releaseEvidenceValid",
+    "args": [
+      "APPROVED_FOR_LOCAL_RELEASE",
+      {
+        "actorId": "synthetic",
+        "approvedAt": "2027-01-01T00:00:00Z",
+        "evidenceId": "synthetic"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "finalSiteState",
+    "args": [
+      {
+        "technical": true,
+        "sections": true,
+        "research": true,
+        "duplicates": true,
+        "ownerInputs": 0,
+        "criticalConflicts": 0
+      }
+    ],
+    "expected": "SITE_READY_TO_DEPLOY",
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "finalSiteState",
+    "args": [
+      {
+        "technical": false,
+        "sections": true,
+        "research": true,
+        "duplicates": true,
+        "ownerInputs": 0,
+        "criticalConflicts": 0
+      }
+    ],
+    "expected": "NOT_READY_TO_DEPLOY",
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "finalSiteState",
+    "args": [
+      {
+        "technical": true,
+        "sections": false,
+        "research": true,
+        "duplicates": true,
+        "ownerInputs": 0,
+        "criticalConflicts": 0
+      }
+    ],
+    "expected": "NOT_READY_TO_DEPLOY",
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "finalSiteState",
+    "args": [
+      {
+        "technical": true,
+        "sections": true,
+        "research": false,
+        "duplicates": true,
+        "ownerInputs": 0,
+        "criticalConflicts": 0
+      }
+    ],
+    "expected": "NOT_READY_TO_DEPLOY",
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "finalSiteState",
+    "args": [
+      {
+        "technical": true,
+        "sections": true,
+        "research": true,
+        "duplicates": false,
+        "ownerInputs": 0,
+        "criticalConflicts": 0
+      }
+    ],
+    "expected": "NOT_READY_TO_DEPLOY",
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "finalSiteState",
+    "args": [
+      {
+        "technical": true,
+        "sections": true,
+        "research": true,
+        "duplicates": true,
+        "ownerInputs": 1,
+        "criticalConflicts": 0
+      }
+    ],
+    "expected": "SITE_READY_EXCEPT_OWNER_INPUT",
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "finalSiteState",
+    "args": [
+      {
+        "technical": true,
+        "sections": true,
+        "research": true,
+        "duplicates": true,
+        "ownerInputs": 0,
+        "criticalConflicts": 1
+      }
+    ],
+    "expected": "NOT_READY_TO_DEPLOY",
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "RIGHTS_VERIFIED",
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "RIGHTS_VERIFIED",
+      []
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "RIGHTS_VERIFIED",
+      [
+        "source-proof"
+      ]
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "RIGHTS_VERIFIED",
+      [
+        ""
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "RIGHTS_VERIFIED",
+      [
+        2
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "OWNER_PROVIDED",
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "OWNER_PROVIDED",
+      []
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "OWNER_PROVIDED",
+      [
+        "source-proof"
+      ]
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "OWNER_PROVIDED",
+      [
+        ""
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "OWNER_PROVIDED",
+      [
+        2
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "LICENSED",
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "LICENSED",
+      []
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "LICENSED",
+      [
+        "source-proof"
+      ]
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "LICENSED",
+      [
+        ""
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "LICENSED",
+      [
+        2
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "GENERIC_ALLOWED",
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "GENERIC_ALLOWED",
+      []
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "GENERIC_ALLOWED",
+      [
+        "source-proof"
+      ]
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "GENERIC_ALLOWED",
+      [
+        ""
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "GENERIC_ALLOWED",
+      [
+        2
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "UNKNOWN",
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "UNKNOWN",
+      []
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "UNKNOWN",
+      [
+        "source-proof"
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "UNKNOWN",
+      [
+        ""
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "master",
+    "function": "imagePermissionAllowsUse",
+    "args": [
+      "UNKNOWN",
+      [
+        2
+      ]
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {},
+      {}
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {},
+      {},
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {},
+      {
+        "x": null
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {},
+      {
+        "x": null
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {},
+      {
+        "x": 1
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {},
+      {
+        "x": 1
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {},
+      {
+        "x": false
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {},
+      {
+        "x": false
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {},
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {},
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": null
+      },
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": null
+      },
+      {},
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": null
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": null
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": 1
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": 1
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": false
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": false
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": null
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {},
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": null
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": null
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": 1
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": false
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": false
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {},
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": null
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": null
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": 1
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": false
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": false
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": 1
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": false
+      },
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": false
+      },
+      {},
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": null
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": null
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": 1
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": 1
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": false
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": false
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": false
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {},
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": null
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": null
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": 1
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": 1
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": false
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": false
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "a": 1,
+          "b": 2
+        }
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {}
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {},
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": null
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": null
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": 1
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": 1
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": false
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": false
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "protectedMeta",
+    "function": "metadataEqual",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "protectedMeta",
+    "function": "protectedMetadataUnchanged",
+    "args": [
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      {
+        "x": {
+          "b": 2,
+          "a": 1
+        }
+      },
+      [
+        "x"
+      ]
+    ],
+    "expected": null,
+    "error": false
+  },
+  {
+    "group": "readiness",
+    "function": "meaningfulArticle",
+    "args": [
+      {
+        "type": "REVIEW",
+        "authorId": "author",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+          }
+        ]
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "readiness",
+    "function": "meaningfulArticle",
+    "args": [
+      {
+        "type": "REVIEW",
+        "authorId": null,
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+          }
+        ]
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "readiness",
+    "function": "meaningfulArticle",
+    "args": [
+      {
+        "type": "PAGE",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+          }
+        ]
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "readiness",
+    "function": "meaningfulArticle",
+    "args": [
+      {
+        "type": "REVIEW",
+        "authorId": "author",
+        "specialized": {
+          "researchBrief": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+        }
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "readiness",
+    "function": "meaningfulArticle",
+    "args": [
+      {
+        "type": "REVIEW",
+        "authorId": "author",
+        "specialized": {
+          "quickVerdict": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word "
+        }
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "qualifiedWalkingPair",
+    "args": [
+      {
+        "id": "a",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": false
+      },
+      {
+        "id": "b",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": false
+      },
+      3,
+      1
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "qualifiedWalkingPair",
+    "args": [
+      {
+        "id": "a",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": false
+      },
+      {
+        "id": "b",
+        "type": "DOG_HARNESS",
+        "identity": "VARIANT_UNRESOLVED",
+        "job": "WALKING",
+        "conflict": false
+      },
+      3,
+      1
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "qualifiedWalkingPair",
+    "args": [
+      {
+        "id": "a",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": false
+      },
+      {
+        "id": "b",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "CHEWING",
+        "conflict": false
+      },
+      3,
+      1
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "qualifiedWalkingPair",
+    "args": [
+      {
+        "id": "a",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": false
+      },
+      {
+        "id": "b",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": true
+      },
+      3,
+      1
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "qualifiedWalkingPair",
+    "args": [
+      {
+        "id": "a",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": false
+      },
+      {
+        "id": "a",
+        "type": "DOG_HARNESS",
+        "identity": "VERIFIED_EXACT",
+        "job": "WALKING",
+        "conflict": false
+      },
+      3,
+      1
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": true,
+        "exactVariant": true,
+        "sourceConflict": true
+      }
+    ],
+    "expected": "SOURCE_PARTIAL",
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": true,
+        "exactVariant": true,
+        "sourceConflict": false
+      }
+    ],
+    "expected": "VERIFIED_EXACT",
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": true,
+        "exactVariant": false,
+        "sourceConflict": true
+      }
+    ],
+    "expected": "VARIANT_UNRESOLVED",
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": true,
+        "exactVariant": false,
+        "sourceConflict": false
+      }
+    ],
+    "expected": "VARIANT_UNRESOLVED",
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": false,
+        "exactVariant": true,
+        "sourceConflict": true
+      }
+    ],
+    "expected": "RESEARCH_DRAFT",
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": false,
+        "exactVariant": true,
+        "sourceConflict": false
+      }
+    ],
+    "expected": "RESEARCH_DRAFT",
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": false,
+        "exactVariant": false,
+        "sourceConflict": true
+      }
+    ],
+    "expected": "RESEARCH_DRAFT",
+    "error": false
+  },
+  {
+    "group": "walking",
+    "function": "walkingIdentityStatus",
+    "args": [
+      {
+        "modelVerified": false,
+        "exactVariant": false,
+        "sourceConflict": false
+      }
+    ],
+    "expected": "RESEARCH_DRAFT",
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "discoverySettings",
+    "args": [
+      {}
+    ],
+    "expected": {
+      "primaryReviewId": "",
+      "dogs": false,
+      "cats": false,
+      "homepage": false,
+      "category": "",
+      "order": 0,
+      "award": "",
+      "specialty": "",
+      "verdict": ""
+    },
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "discoverySettings",
+    "args": [
+      {
+        "displayOrder": "3",
+        "featuredOnDogs": "true",
+        "featuredCategory": "/dogs/harnesses"
+      }
+    ],
+    "expected": {
+      "primaryReviewId": "",
+      "dogs": true,
+      "cats": false,
+      "homepage": false,
+      "category": "/dogs/harnesses",
+      "order": 3,
+      "award": "",
+      "specialty": "",
+      "verdict": ""
+    },
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "discoverySettings",
+    "args": [
+      {
+        "displayOrder": "invalid",
+        "featuredOnHomepage": true
+      }
+    ],
+    "expected": {
+      "primaryReviewId": "",
+      "dogs": false,
+      "cats": false,
+      "homepage": false,
+      "category": "",
+      "order": 0,
+      "award": "",
+      "specialty": "",
+      "verdict": ""
+    },
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "discoverySettings",
+    "args": [
+      null
+    ],
+    "expected": {
+      "primaryReviewId": "",
+      "dogs": false,
+      "cats": false,
+      "homepage": false,
+      "category": "",
+      "order": 0,
+      "award": "",
+      "specialty": "",
+      "verdict": ""
+    },
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "discoverySettings",
+    "args": [
+      []
+    ],
+    "expected": {
+      "primaryReviewId": "",
+      "dogs": false,
+      "cats": false,
+      "homepage": false,
+      "category": "",
+      "order": 0,
+      "award": "",
+      "specialty": "",
+      "verdict": ""
+    },
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "PUBLISHED",
+        "isDemo": false,
+        "source": "MANUAL",
+        "mainImage": "https://example.test/photo.webp",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2026-11-28T12:00:00.000Z",
+          "sourceUrls": [
+            "https://manufacturer.example.test"
+          ],
+          "imageSource": "https://manufacturer.example.test/photo"
+        }
+      },
+      1795867200000
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "DRAFT",
+        "isDemo": false,
+        "source": "MANUAL",
+        "mainImage": "https://example.test/photo.webp",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2026-11-28T12:00:00.000Z",
+          "sourceUrls": [
+            "https://manufacturer.example.test"
+          ],
+          "imageSource": "https://manufacturer.example.test/photo"
+        }
+      },
+      1795867200000
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "PUBLISHED",
+        "isDemo": true,
+        "source": "MANUAL",
+        "mainImage": "https://example.test/photo.webp",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2026-11-28T12:00:00.000Z",
+          "sourceUrls": [
+            "https://manufacturer.example.test"
+          ],
+          "imageSource": "https://manufacturer.example.test/photo"
+        }
+      },
+      1795867200000
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "PUBLISHED",
+        "isDemo": false,
+        "source": "AMAZON_MOCK",
+        "mainImage": "https://example.test/photo.webp",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2026-11-28T12:00:00.000Z",
+          "sourceUrls": [
+            "https://manufacturer.example.test"
+          ],
+          "imageSource": "https://manufacturer.example.test/photo"
+        }
+      },
+      1795867200000
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "PUBLISHED",
+        "isDemo": false,
+        "source": "MANUAL",
+        "mainImage": "/images/product-harness.svg",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2026-11-28T12:00:00.000Z",
+          "sourceUrls": [
+            "https://manufacturer.example.test"
+          ],
+          "imageSource": "https://manufacturer.example.test/photo"
+        }
+      },
+      1795867200000
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "PUBLISHED",
+        "isDemo": false,
+        "source": "MANUAL",
+        "mainImage": "https://example.test/photo.webp",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2027-01-01T00:00:00Z",
+          "sourceUrls": [
+            "https://manufacturer.example.test"
+          ],
+          "imageSource": "https://manufacturer.example.test/photo"
+        }
+      },
+      1795867200000
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "PUBLISHED",
+        "isDemo": false,
+        "source": "MANUAL",
+        "mainImage": "https://example.test/photo.webp",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2026-11-28T12:00:00.000Z",
+          "sourceUrls": [],
+          "imageSource": "https://manufacturer.example.test/photo"
+        }
+      },
+      1795867200000
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "discovery",
+    "function": "verifiedDiscoveryProduct",
+    "args": [
+      {
+        "status": "PUBLISHED",
+        "isDemo": false,
+        "source": "MANUAL",
+        "mainImage": "",
+        "slug": "synthetic",
+        "research": {
+          "verificationStatus": "VERIFIED",
+          "lastVerified": "2026-11-28T12:00:00.000Z",
+          "sourceUrls": [
+            "https://manufacturer.example.test"
+          ],
+          "imageSource": "https://manufacturer.example.test/photo",
+          "imagePresentation": "NO_IMAGE_CARD"
+        }
+      },
+      1795867200000
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "isBundledArtwork",
+    "args": [
+      null
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "heroPhoto",
+    "args": [
+      null
+    ],
+    "expected": "/images/retail/walk.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "contentPhoto",
+    "args": [
+      {
+        "image": null
+      }
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "media",
+    "function": "isBundledArtwork",
+    "args": [
+      ""
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "heroPhoto",
+    "args": [
+      ""
+    ],
+    "expected": "/images/retail/walk.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "contentPhoto",
+    "args": [
+      {
+        "image": ""
+      }
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "media",
+    "function": "isBundledArtwork",
+    "args": [
+      "/images/product-harness.svg"
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "heroPhoto",
+    "args": [
+      "/images/product-harness.svg"
+    ],
+    "expected": "/images/retail/walk.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "contentPhoto",
+    "args": [
+      {
+        "image": "/images/product-harness.svg"
+      }
+    ],
+    "expected": null,
+    "error": true
+  },
+  {
+    "group": "media",
+    "function": "isBundledArtwork",
+    "args": [
+      "https://example.test/photo.webp"
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "heroPhoto",
+    "args": [
+      "https://example.test/photo.webp"
+    ],
+    "expected": "https://example.test/photo.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "contentPhoto",
+    "args": [
+      {
+        "image": "https://example.test/photo.webp"
+      }
+    ],
+    "expected": "https://example.test/photo.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "categoryPhoto",
+    "args": [
+      {
+        "path": "/cats",
+        "image": null
+      }
+    ],
+    "expected": "/images/retail/cat.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "categoryPhoto",
+    "args": [
+      {
+        "path": "/dogs/harnesses",
+        "image": null
+      }
+    ],
+    "expected": "/images/retail/walk.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "categoryPhoto",
+    "args": [
+      {
+        "path": "/dogs/leashes",
+        "image": null
+      }
+    ],
+    "expected": "/images/retail/leash.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "categoryPhoto",
+    "args": [
+      {
+        "path": "/dogs/paw-protection",
+        "image": null
+      }
+    ],
+    "expected": "/images/retail/paws.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "categoryPhoto",
+    "args": [
+      {
+        "path": "/dogs/clothing",
+        "image": null
+      }
+    ],
+    "expected": "/images/retail/clothing.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "categoryPhoto",
+    "args": [
+      {
+        "path": "/dogs/car-safety",
+        "image": null
+      }
+    ],
+    "expected": "/images/retail/car.webp",
+    "error": false
+  },
+  {
+    "group": "media",
+    "function": "categoryPhoto",
+    "args": [
+      {
+        "path": "/dogs/beds",
+        "image": null
+      }
+    ],
+    "expected": "/images/retail/dog.webp",
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "method",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "method",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "dog-products",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "dog-products",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "cat-products",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "cat-products",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "editor-picks",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "editor-picks",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "categories",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "categories",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "pets",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "pets",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "brands",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "brands",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "journal",
+      {
+        "dogs": 0,
+        "cats": 0,
+        "picks": 0,
+        "articles": 0,
+        "categories": 0,
+        "brands": 0
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "visibleHomeSection",
+    "args": [
+      "journal",
+      {
+        "dogs": 1,
+        "cats": 1,
+        "picks": 1,
+        "articles": 1,
+        "categories": 1,
+        "brands": 1
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "categories",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "categories",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "categories",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "categories",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-products",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-products",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-products",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-products",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-products",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-products",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-products",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-products",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "editor-picks",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "editor-picks",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "editor-picks",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "editor-picks",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "best",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "best",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "best",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "best",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "reviews",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "reviews",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "reviews",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "reviews",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "comparisons",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "comparisons",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "comparisons",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "comparisons",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-guides",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-guides",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-guides",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-guides",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-guides",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-guides",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-guides",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-guides",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "health",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "health",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "health",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "health",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "updated",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "updated",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "updated",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "updated",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "journal",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "journal",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "journal",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "journal",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-food",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-food",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-food",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-food",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-breeds",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-breeds",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-breeds",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "dog-breeds",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-breeds",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-breeds",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-breeds",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "cat-breeds",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "advice",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "advice",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "advice",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "advice",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "method",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "method",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "method",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "method",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "latest",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "latest",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "latest",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "latest",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "guides",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "guides",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "guides",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "guides",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": false,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "pets",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "pets",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "pets",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "pets",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "brands",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "brands",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "brands",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "brands",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "newsletter",
+      {
+        "type": "REVIEW",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "newsletter",
+      {
+        "type": "BUYING_GUIDE",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "newsletter",
+      {
+        "type": "HOW_TO",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "matchesHomeSection",
+    "args": [
+      "newsletter",
+      {
+        "type": "HEALTH",
+        "species": "dogs"
+      }
+    ],
+    "expected": true,
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "withDiscoverySections",
+    "args": [
+      []
+    ],
+    "expected": [
+      {
+        "id": "dog-products",
+        "title": "Popular Dog Products",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "cat-products",
+        "title": "Popular Cat Products",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "editor-picks",
+        "title": "Editor’s Picks",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      }
+    ],
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "withDiscoverySections",
+    "args": [
+      [
+        {
+          "id": "categories",
+          "title": "Topics",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "id": "categories",
+        "title": "Topics",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "dog-products",
+        "title": "Popular Dog Products",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "cat-products",
+        "title": "Popular Cat Products",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "editor-picks",
+        "title": "Editor’s Picks",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      }
+    ],
+    "error": false
+  },
+  {
+    "group": "home",
+    "function": "withDiscoverySections",
+    "args": [
+      [
+        {
+          "id": "categories",
+          "title": "What are you looking for?",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "id": "categories",
+        "title": "What are you looking for?",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "dog-products",
+        "title": "Popular Dog Products",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "cat-products",
+        "title": "Popular Cat Products",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "editor-picks",
+        "title": "Editor’s Picks",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "best",
+        "title": "Our Best Pet Product Picks",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "reviews",
+        "title": "Popular Reviews",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "comparisons",
+        "title": "Popular Comparisons",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "dog-guides",
+        "title": "Dog Product Guides",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "cat-guides",
+        "title": "Cat Product Guides",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "health",
+        "title": "Pet Health & Care",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "updated",
+        "title": "Recently Updated Guides",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "journal",
+        "title": "Latest From The Pet Journal",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "dog-food",
+        "title": "Dog Food Guides",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "dog-breeds",
+        "title": "Dog Breed Guides",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "cat-breeds",
+        "title": "Cat Breed Guides",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "advice",
+        "title": "Pet Advice",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "method",
+        "title": "How We Choose Products",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "latest",
+        "title": "Latest Articles",
+        "enabled": true,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "guides",
+        "title": "Popular Buying Guides",
+        "enabled": false,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "pets",
+        "title": "Dog and Cat Topics",
+        "enabled": false,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "brands",
+        "title": "Brands We Cover",
+        "enabled": false,
+        "contentIds": [],
+        "categoryIds": []
+      },
+      {
+        "id": "newsletter",
+        "title": "Explore More Guides",
+        "enabled": false,
+        "contentIds": [],
+        "categoryIds": []
+      }
+    ],
+    "error": false
+  }
+]

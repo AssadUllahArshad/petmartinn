@@ -1,0 +1,120 @@
+{
+  "status": "PASS",
+  "recorded_at": "2026-10-31T14:59:34.374Z",
+  "candidate_pool_exact_match": true,
+  "unique_candidates": 12,
+  "methods": 3,
+  "requirements": 18,
+  "evaluations": 6,
+  "reproducible_snapshots": 6,
+  "real_products": 2,
+  "numeric_scores": 0,
+  "method_reviews": 0,
+  "public_ranked_positions": 0,
+  "comparison_shared_verified_fields": 31,
+  "unknown_front_range_handle_preserved": true,
+  "pilot_queries_preserved": 6,
+  "all_best_for_candidates_held": 12,
+  "report_files": 9,
+  "relative_report_links_checked": 22,
+  "artifact_hashes": [
+    {
+      "file": "ADMIN-SMOKE.json",
+      "sha256": "1e196dcfbf908c2a12ca7dc2604f0d592694784dfb886c6041216e5d78918a72"
+    },
+    {
+      "file": "BEST-FOR.json",
+      "sha256": "d460c65f8a25b1d5bf776fde8fe944b54bb0878ee01a6fb0733563a251f235d8"
+    },
+    {
+      "file": "COMPARISON-INPUTS.json",
+      "sha256": "51524271b9ee3fa32c5bae3172c1ebcb95038faa287927af24cf4aeb6dde7071"
+    },
+    {
+      "file": "EVALUATIONS.json",
+      "sha256": "78703e180e378085cffe88336e3cf928b2977a996b2f987540bd587fc27199d8"
+    },
+    {
+      "file": "EXECUTED-CHECKS.json",
+      "sha256": "ec6f68dc2724e1255f1ee9a5df96239bb8afa2755f28f5205013ffd06666c697"
+    },
+    {
+      "file": "METHODS.json",
+      "sha256": "041667fa44ab1b0410e721eb4a9b4466ea75dd84500037d38d0ae2eb8601012b"
+    },
+    {
+      "file": "PILOT-MAP.json",
+      "sha256": "82351c60cda387b6ccc3a1d331e51dc6fe490e1f51e82addc8e0ae9597fedf6e"
+    },
+    {
+      "file": "PRESERVATION.json",
+      "sha256": "383f16668ddc51cfea95c24193f40453e08c54cd8bc6c19a4a5431af348ff790"
+    },
+    {
+      "file": "PROVENANCE.json",
+      "sha256": "b000479a3e1a7b7b162aad76a91ec843454f4887bc623c2ef632a68738312a78"
+    },
+    {
+      "file": "RELATIONSHIP-PROPOSALS.json",
+      "sha256": "071cb230893e12c51986f68c229823c2ef7824435bc01ce62ace4d28e41f8362"
+    },
+    {
+      "file": "REPLAYS.json",
+      "sha256": "787493a82088eea0a785f6b065d5d17fc9e7e6db1cac9a041854be6c9f5af4f9"
+    },
+    {
+      "file": "REQUIREMENTS.json",
+      "sha256": "2c0bf6850e57f9fee08451b9c44f8d761da37b87fee9cc0acc9db9d579736600"
+    },
+    {
+      "file": "SUMMARY.json",
+      "sha256": "f3dc352174092ec65c04451bfc5f281c6df08c07b9ac8f65d39a4b63870010f1"
+    },
+    {
+      "file": "TOP-TWO.json",
+      "sha256": "456db416200b3ec251a974f41453288f903f6c2e1cdb805f8fd68db623965d84"
+    },
+    {
+      "file": "USE-CASES.json",
+      "sha256": "85593c6163357f67f66e4395a2c701e6590beb5ecc6bc717ee334fc8e5a5f324"
+    }
+  ],
+  "report_hashes": [
+    {
+      "file": "STEP-5-USE-CASE-MODEL.md",
+      "sha256": "7eb6e642bb401b82228c19ada597b2ec1bc59c00b8cc16f26210bba270fe90c2"
+    },
+    {
+      "file": "STEP-5-REQUIREMENT-MATRIX.md",
+      "sha256": "ea3041c7415b68344bf51edae1708ec6847c079612018524d8527122e862ea97"
+    },
+    {
+      "file": "STEP-5-SCORING-METHODS.md",
+      "sha256": "d90a52aa5f5bceb5bbbb9789cab49ff8ea1a7eb8487c657f12f14176c6dda96a"
+    },
+    {
+      "file": "STEP-5-DISQUALIFIER-RULES.md",
+      "sha256": "3b2f4d053feb619fea15bc11ea9e2b38cc41b1c39c23b708c4a2dfb7b433e8e6"
+    },
+    {
+      "file": "STEP-5-EVIDENCE-PROVENANCE.md",
+      "sha256": "c4a73042435643cd3702bf0fc79742e2354dbff4b083ddd0a05180357747f756"
+    },
+    {
+      "file": "STEP-5-PRODUCT-ELIGIBILITY.md",
+      "sha256": "20c0e6618b5f975dfc72025858aa570a1dd3e0f2ed540136466a8fbbe5696815"
+    },
+    {
+      "file": "STEP-5-BEST-FOR-READINESS.md",
+      "sha256": "ddab2a07f1eef82f85b3765ab30726e3a0e36eae7ba945a4f3c2a90046ff31d0"
+    },
+    {
+      "file": "STEP-5-PILOT-DATA-MAP.md",
+      "sha256": "499b2e65be6845b6e60386fc630f920af7788363339d344ad57d3c3dabe82d3a"
+    },
+    {
+      "file": "STEP-5-VALIDATION.md",
+      "sha256": "000150a04a0642272d5660ebd1f71a2d931c0b6c6b6ae9a64627da90abe90519"
+    }
+  ]
+}

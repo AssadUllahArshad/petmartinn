@@ -1,0 +1,342 @@
+{
+  "submission": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "intake_id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+      },
+      "action_id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+      },
+      "candidate_ids": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+        }
+      },
+      "submitted_by": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 12000
+      },
+      "submitter_role": {
+        "type": "string",
+        "enum": [
+          "OWNER",
+          "EDITOR",
+          "POLICY",
+          "IMAGE_RIGHTS",
+          "PRODUCTION_LIBRARY",
+          "RESEARCH",
+          "EXTERNAL_EVIDENCE",
+          "AUTHORIZED_REPRESENTATIVE"
+        ]
+      },
+      "evidence_type": {
+        "type": "string",
+        "enum": [
+          "PRODUCTION_EXPORT",
+          "EDITOR_DECISION",
+          "OWNER_APPROVAL",
+          "POLICY_CONFIRMATION",
+          "IMAGE_PERMISSION",
+          "AFFILIATE_DESTINATION",
+          "MANUFACTURER_DOCUMENTATION",
+          "EXTERNAL_SERP_EVIDENCE",
+          "SOURCE_CLARIFICATION",
+          "OTHER_DOCUMENTED_EVIDENCE"
+        ]
+      },
+      "evidence_source": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 12000
+      },
+      "evidence_location": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 12000
+      },
+      "submitted_at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+      },
+      "scope": {
+        "type": "object",
+        "properties": {
+          "action_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+          },
+          "candidate_ids": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+            }
+          },
+          "product_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+            }
+          },
+          "page_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+            }
+          },
+          "artifact_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "gate_ids": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12000
+            }
+          }
+        },
+        "required": [
+          "action_id",
+          "candidate_ids",
+          "product_ids",
+          "page_ids",
+          "artifact_sha256",
+          "gate_ids"
+        ],
+        "additionalProperties": false
+      },
+      "decision": {
+        "anyOf": [
+          {
+            "type": "string",
+            "enum": [
+              "APPROVED",
+              "APPROVED_WITH_CHANGES",
+              "REJECTED",
+              "MORE_RESEARCH_REQUIRED",
+              "DEFERRED"
+            ]
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "approval_text": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 12000
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "supporting_files": {
+        "minItems": 1,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "reference": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 12000
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "format": {
+              "type": "string",
+              "enum": [
+                "PDF",
+                "CSV",
+                "JSON",
+                "DOCX",
+                "IMAGE",
+                "EMAIL_EXPORT",
+                "TEXT",
+                "DATABASE_DUMP"
+              ]
+            }
+          },
+          "required": [
+            "reference",
+            "sha256",
+            "format"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "related_product_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+        }
+      },
+      "related_page_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,160}$"
+        }
+      },
+      "notes": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 12000
+      },
+      "details": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {}
+      }
+    },
+    "required": [
+      "intake_id",
+      "action_id",
+      "candidate_ids",
+      "submitted_by",
+      "submitter_role",
+      "evidence_type",
+      "evidence_source",
+      "evidence_location",
+      "submitted_at",
+      "scope",
+      "decision",
+      "approval_text",
+      "supporting_files",
+      "related_product_ids",
+      "related_page_ids",
+      "notes",
+      "details"
+    ],
+    "additionalProperties": false
+  },
+  "export": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "environment": {
+        "type": "string",
+        "minLength": 1
+      },
+      "exported_at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+      },
+      "authorization_reference": {
+        "type": "string",
+        "minLength": 1
+      },
+      "completeness": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {
+          "type": "boolean"
+        }
+      },
+      "records": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string"
+            },
+            "slug": {
+              "type": "string"
+            },
+            "productIdentity": {
+              "type": "string"
+            },
+            "brandModel": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "query": {
+              "type": "string"
+            },
+            "intentGroup": {
+              "type": "string"
+            },
+            "sourceIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "legacyIds": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "status": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "inventories": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string"
+            },
+            "additionalProperties": {}
+          }
+        }
+      }
+    },
+    "required": [
+      "environment",
+      "exported_at",
+      "authorization_reference",
+      "completeness",
+      "records",
+      "inventories"
+    ],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "date": "2026-10-30",
+  "scope": "Only existing three private harness drafts; no new Content, publication, deployment or indexability changes.",
+  "summary": {
+    "pagesReviewed": 3,
+    "contentIndexReady": 0,
+    "editorialReviewRemaining": 3,
+    "imageBlocked": 3,
+    "intentBlocked": 3,
+    "duplicateCheckBlocked": 3,
+    "affiliateLinksNeeded": 2,
+    "articlesAffectedByMissingAffiliateLinks": 3,
+    "overallExistingDestinationBacklog": 5,
+    "productionIntegrationPending": 3,
+    "readyToPublish": 0,
+    "blockingCountsOverlap": true
+  },
+  "existingAuthorRecordCount": 0,
+  "matchingMediaRecordCount": 0,
+  "images": [
+    {
+      "productId": "harness-20261030-front-range-30503-355m",
+      "sku": "30503-355M",
+      "model": "Front Range® Harness",
+      "selectedVariant": "Medium / River Rock Green (355) / New",
+      "catalogVariantId": 41207349608531,
+      "sourcePage": "https://ruffwear.com/products/front-range-everyday-dog-harness?variant=41207349608531",
+      "asset": "https://cdn.shopify.com/s/files/1/1577/4333/files/30503_Front-Range-Harness-River-Rock-Green-Right_SMALL_11a5d119-bdc3-4264-964b-14df6aa2c09d.png?v=1774910472",
+      "variantAssociationVerified": true,
+      "matchScope": "Model/color catalog association verified; shared across sizes; physical photographed size not verified.",
+      "usageRights": "BLOCKED - IMAGE RIGHTS",
+      "rightsSource": "https://ruffwear.com/pages/terms-of-use",
+      "rightsRecheckedAt": "2026-10-30",
+      "permissionEvidence": null,
+      "installed": false,
+      "altText": "Ruffwear Front Range harness in River Rock Green; manufacturer model photo, pictured size unverified",
+      "verificationStatus": "MODEL/COLOR ASSOCIATION VERIFIED; RIGHTS AND PHOTOGRAPHED SIZE UNVERIFIED"
+    },
+    {
+      "productId": "harness-20261030-web-master-30104-355m",
+      "sku": "30104-355M",
+      "model": "Web Master™ Dog Harness with Handle",
+      "selectedVariant": "Medium / River Rock Green (355) / New",
+      "catalogVariantId": 42352466067539,
+      "sourcePage": "https://ruffwear.com/products/web-master-harness?variant=42352466067539",
+      "asset": "https://cdn.shopify.com/s/files/1/1577/4333/files/CompressedPNG-30104_Web-Master-Harness_River_Rock_Green_3_4-Left-STUDIO.png?v=1737653710",
+      "variantAssociationVerified": true,
+      "matchScope": "Model/color catalog association verified; shared across sizes; physical photographed size not verified.",
+      "usageRights": "BLOCKED - IMAGE RIGHTS",
+      "rightsSource": "https://ruffwear.com/pages/terms-of-use",
+      "rightsRecheckedAt": "2026-10-30",
+      "permissionEvidence": null,
+      "installed": false,
+      "altText": "Ruffwear Web Master harness in River Rock Green; manufacturer model photo, pictured size unverified",
+      "verificationStatus": "MODEL/COLOR ASSOCIATION VERIFIED; RIGHTS AND PHOTOGRAPHED SIZE UNVERIFIED"
+    }
+  ],
+  "pages": [
+    {
+      "id": "harness-draft-20261030-05",
+      "manifestId": "pilot-20261030-05",
+      "page": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+      "path": "/reviews/ruffwear-front-range-harness",
+      "primaryKeyword": "ruffwear front range harness review",
+      "secondaryVariants": [
+        "ruffwear front range review",
+        "ruffwear front range dog harness review"
+      ],
+      "secondaryVariantStatus": "Proposed lexical variants from existing research; not separately USA SERP verified.",
+      "intendedIntent": "Commercial investigation with informational decision support",
+      "readerJob": "Assess Front Range fit, attachment choices and limitations before considering this model.",
+      "dominantUSASERPPageType": null,
+      "historicalUnlocalizedPageTypes": "Editorial product reviews",
+      "USAIntentConfirmed": false,
+      "USAOverlapWithSiblings": null,
+      "plannedPageSatisfiesIntendedJob": "Yes on draft assessment, conditional on actual USA SERP confirmation.",
+      "separateURLDecision": "PROVISIONAL - distinct reader job and historical <40% overlap; final USA intent decision blocked. No new URL created or merge approved.",
+      "authorId": null,
+      "reviewerId": null,
+      "approvalTimestamp": null,
+      "sourceReviewConfirmedByEditor": false,
+      "sourceReviewConfirmedAt": null,
+      "reviewMethod": "Editorial Research",
+      "editorialStatus": "EDITORIAL REVIEW",
+      "exactVariantsVerified": [
+        "30503-355M",
+        "30104-355M"
+      ],
+      "imageStatus": "BLOCKED - IMAGE RIGHTS",
+      "duplicateChecks": {
+        "isolatedDatabase": {
+          "status": "PASS - bounded check",
+          "contentRowsChecked": 17,
+          "otherMatchingTypeSlugOrTitleRows": 0,
+          "scope": "All 17 available Content records: identity/title scan plus harness-context review; current three are mutually distinct jobs."
+        },
+        "researchFiles": {
+          "status": "MATCH FOUND - continuation / reconciliation required",
+          "originalContentId": "cmvjizcfr0003lvrul04oua0j",
+          "briefPointer": "docs/research/2026-10-22/research-data.json#/briefPlans/180",
+          "roadmapPointer": "docs/research/2026-10-22/phase-1-roadmap.json#/articles/3",
+          "originalResearchTitle": "Ruffwear Front Range Harness Review",
+          "originalResearchKeyword": "ruffwear front range harness review",
+          "legacyProposedURL": "/reviews/ruffwear-front-range-harness",
+          "decision": "Use existing original brief identity when integrated; do not create a parallel page or automatically rewrite a legacy URL. Research match is not a second published article."
+        },
+        "knownPublishedContent": {
+          "status": "NO MATCH IN AVAILABLE SUBSET",
+          "rowsChecked": 9,
+          "scope": "9 published isolated records (2 editorial articles and 7 policies); PUBLIC-DISCOVERY-AUDIT.json has no matching Ruffwear/model entry. This is not a complete production-library check."
+        },
+        "originalLibrary": {
+          "status": "PRODUCTION DUPLICATE CHECK PENDING",
+          "available": false,
+          "cleared": false
+        }
+      },
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "activeMerchantCTA": false,
+      "gates": {
+        "factual_pass": {
+          "status": "PENDING",
+          "evidence": "Exact-model first-party fields cross-checked; unknown outcome/testing, price, rating and stock claims omitted. Named editorial factual signoff absent."
+        },
+        "duplicate_pass": {
+          "status": "PENDING",
+          "evidence": "No additional isolated matching page; matching original research briefs found. Reconcile original IDs against unavailable production library before release."
+        },
+        "value_pass": {
+          "status": "PASS",
+          "evidence": "Draft decision support includes fit limits, conditional use-case guidance, exclusions and sourced comparisons rather than a generic product summary. Editorial approval remains separate."
+        },
+        "intent_pass": {
+          "status": "PENDING",
+          "evidence": "BLOCKED - INTENT: USA/English organic results unavailable from usable locale-confirmed samples. Prior unlocalized samples cannot clear this gate."
+        },
+        "source_pass": {
+          "status": "PASS",
+          "evidence": "Asserted design facts trace to first-party specifications/catalog evidence. Current product, warranty and rights pages rechecked 2026-10-30. This is documentary coverage, not human source-review approval."
+        },
+        "freshness_pass": {
+          "status": "PASS",
+          "evidence": "Dated 2026-10-30 current-model first-party checks; no current price, ratings, earnings or availability asserted. Recheck volatile facts at eventual release."
+        },
+        "comparison_pass": {
+          "status": "PASS",
+          "evidence": "Applicable to named comparison and alternative sections of reviews: normalized documented attributes and model-specific sizing advice; no measured performance winner."
+        },
+        "schema_pass": {
+          "status": "PENDING",
+          "evidence": "Article/BreadcrumbList planned; existing projection has no fabricated offers/ratings. Named author, integrated canonical and actual release-render audit remain pending."
+        },
+        "editorial_pass": {
+          "status": "PENDING",
+          "evidence": "EDITORIAL REVIEW: isolated Author table has zero records; no authorized existing author/editor assignment, source-review confirmation or approval timestamp."
+        },
+        "image_pass": {
+          "status": "PENDING",
+          "evidence": "BLOCKED - IMAGE RIGHTS: no installed image or matching Media record; manufacturer model/color assets identified but reuse permission absent, physical photographed size unknown."
+        }
+      },
+      "contentIndexStatus": "NOT CONTENT INDEX READY",
+      "productionStatus": "PRODUCTION INTEGRATION PENDING",
+      "blockingStatuses": [
+        "EDITORIAL REVIEW",
+        "BLOCKED - IMAGE RIGHTS",
+        "BLOCKED - INTENT",
+        "BLOCKED - DUPLICATE CHECK"
+      ],
+      "readyToPublish": false
+    },
+    {
+      "id": "harness-draft-20261030-06",
+      "manifestId": "pilot-20261030-06",
+      "page": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+      "path": "/reviews/ruffwear-web-master-harness",
+      "primaryKeyword": "ruffwear web master harness review",
+      "secondaryVariants": [
+        "ruffwear web master dog harness with handle review",
+        "ruffwear webmaster harness review"
+      ],
+      "secondaryVariantStatus": "Proposed lexical variants from existing research; not separately USA SERP verified.",
+      "intendedIntent": "Commercial investigation with informational decision support",
+      "readerJob": "Assess current Web Master handle/neck-access design, fit and limitations before considering this model.",
+      "dominantUSASERPPageType": null,
+      "historicalUnlocalizedPageTypes": "Editorial product reviews",
+      "USAIntentConfirmed": false,
+      "USAOverlapWithSiblings": null,
+      "plannedPageSatisfiesIntendedJob": "Yes on draft assessment, conditional on actual USA SERP confirmation.",
+      "separateURLDecision": "PROVISIONAL - distinct reader job and historical <40% overlap; final USA intent decision blocked. No new URL created or merge approved.",
+      "authorId": null,
+      "reviewerId": null,
+      "approvalTimestamp": null,
+      "sourceReviewConfirmedByEditor": false,
+      "sourceReviewConfirmedAt": null,
+      "reviewMethod": "Editorial Research",
+      "editorialStatus": "EDITORIAL REVIEW",
+      "exactVariantsVerified": [
+        "30503-355M",
+        "30104-355M"
+      ],
+      "imageStatus": "BLOCKED - IMAGE RIGHTS",
+      "duplicateChecks": {
+        "isolatedDatabase": {
+          "status": "PASS - bounded check",
+          "contentRowsChecked": 17,
+          "otherMatchingTypeSlugOrTitleRows": 0,
+          "scope": "All 17 available Content records: identity/title scan plus harness-context review; current three are mutually distinct jobs."
+        },
+        "researchFiles": {
+          "status": "MATCH FOUND - continuation / reconciliation required",
+          "originalContentId": "cmvjq5qwv009wlv694omqrv5h",
+          "briefPointer": "docs/research/2026-10-22/research-data.json#/briefPlans/181",
+          "roadmapPointer": "docs/research/2026-10-22/phase-1-roadmap.json#/articles/4",
+          "originalResearchTitle": "Ruffwear Web Master Dog Harness with Handle Review",
+          "originalResearchKeyword": "ruffwear web master dog harness with handle review",
+          "legacyProposedURL": "/reviews/ruffwear-web-master-harness",
+          "decision": "Use existing original brief identity when integrated; do not create a parallel page or automatically rewrite a legacy URL. Research match is not a second published article."
+        },
+        "knownPublishedContent": {
+          "status": "NO MATCH IN AVAILABLE SUBSET",
+          "rowsChecked": 9,
+          "scope": "9 published isolated records (2 editorial articles and 7 policies); PUBLIC-DISCOVERY-AUDIT.json has no matching Ruffwear/model entry. This is not a complete production-library check."
+        },
+        "originalLibrary": {
+          "status": "PRODUCTION DUPLICATE CHECK PENDING",
+          "available": false,
+          "cleared": false
+        }
+      },
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "activeMerchantCTA": false,
+      "gates": {
+        "factual_pass": {
+          "status": "PENDING",
+          "evidence": "Exact-model first-party fields cross-checked; unknown outcome/testing, price, rating and stock claims omitted. Named editorial factual signoff absent."
+        },
+        "duplicate_pass": {
+          "status": "PENDING",
+          "evidence": "No additional isolated matching page; matching original research briefs found. Reconcile original IDs against unavailable production library before release."
+        },
+        "value_pass": {
+          "status": "PASS",
+          "evidence": "Draft decision support includes fit limits, conditional use-case guidance, exclusions and sourced comparisons rather than a generic product summary. Editorial approval remains separate."
+        },
+        "intent_pass": {
+          "status": "PENDING",
+          "evidence": "BLOCKED - INTENT: USA/English organic results unavailable from usable locale-confirmed samples. Prior unlocalized samples cannot clear this gate."
+        },
+        "source_pass": {
+          "status": "PASS",
+          "evidence": "Asserted design facts trace to first-party specifications/catalog evidence. Current product, warranty and rights pages rechecked 2026-10-30. This is documentary coverage, not human source-review approval."
+        },
+        "freshness_pass": {
+          "status": "PASS",
+          "evidence": "Dated 2026-10-30 current-model first-party checks; no current price, ratings, earnings or availability asserted. Recheck volatile facts at eventual release."
+        },
+        "comparison_pass": {
+          "status": "PASS",
+          "evidence": "Applicable to named comparison and alternative sections of reviews: normalized documented attributes and model-specific sizing advice; no measured performance winner."
+        },
+        "schema_pass": {
+          "status": "PENDING",
+          "evidence": "Article/BreadcrumbList planned; existing projection has no fabricated offers/ratings. Named author, integrated canonical and actual release-render audit remain pending."
+        },
+        "editorial_pass": {
+          "status": "PENDING",
+          "evidence": "EDITORIAL REVIEW: isolated Author table has zero records; no authorized existing author/editor assignment, source-review confirmation or approval timestamp."
+        },
+        "image_pass": {
+          "status": "PENDING",
+          "evidence": "BLOCKED - IMAGE RIGHTS: no installed image or matching Media record; manufacturer model/color assets identified but reuse permission absent, physical photographed size unknown."
+        }
+      },
+      "contentIndexStatus": "NOT CONTENT INDEX READY",
+      "productionStatus": "PRODUCTION INTEGRATION PENDING",
+      "blockingStatuses": [
+        "EDITORIAL REVIEW",
+        "BLOCKED - IMAGE RIGHTS",
+        "BLOCKED - INTENT",
+        "BLOCKED - DUPLICATE CHECK"
+      ],
+      "readyToPublish": false
+    },
+    {
+      "id": "harness-draft-20261030-07",
+      "manifestId": "pilot-20261030-07",
+      "page": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+      "path": "/compare/ruffwear-front-range-vs-web-master",
+      "primaryKeyword": "ruffwear front range vs web master",
+      "secondaryVariants": [
+        "ruffwear front range vs web master harness",
+        "ruffwear web master vs front range"
+      ],
+      "secondaryVariantStatus": "Proposed lexical variants from existing research; not separately USA SERP verified.",
+      "intendedIntent": "Commercial investigation with informational decision support",
+      "readerJob": "Choose which of the two current designs to investigate for an explicit requirement; no unsupported performance winner.",
+      "dominantUSASERPPageType": null,
+      "historicalUnlocalizedPageTypes": "Mixed comparisons, reviews and roundups; no confirmed USA dominant type",
+      "USAIntentConfirmed": false,
+      "USAOverlapWithSiblings": null,
+      "plannedPageSatisfiesIntendedJob": "Yes on draft assessment, conditional on actual USA SERP confirmation.",
+      "separateURLDecision": "PROVISIONAL - distinct reader job and historical <40% overlap; final USA intent decision blocked. No new URL created or merge approved.",
+      "authorId": null,
+      "reviewerId": null,
+      "approvalTimestamp": null,
+      "sourceReviewConfirmedByEditor": false,
+      "sourceReviewConfirmedAt": null,
+      "reviewMethod": "Editorial Research",
+      "editorialStatus": "EDITORIAL REVIEW",
+      "exactVariantsVerified": [
+        "30503-355M",
+        "30104-355M"
+      ],
+      "imageStatus": "BLOCKED - IMAGE RIGHTS",
+      "duplicateChecks": {
+        "isolatedDatabase": {
+          "status": "PASS - bounded check",
+          "contentRowsChecked": 17,
+          "otherMatchingTypeSlugOrTitleRows": 0,
+          "scope": "All 17 available Content records: identity/title scan plus harness-context review; current three are mutually distinct jobs."
+        },
+        "researchFiles": {
+          "status": "MATCH FOUND - continuation / reconciliation required",
+          "originalContentId": "cmvjq89zl0001lv7ac67r6nw0",
+          "briefPointer": "docs/research/2026-10-22/research-data.json#/briefPlans/187",
+          "roadmapPointer": "docs/research/2026-10-22/phase-1-roadmap.json#/articles/5",
+          "originalResearchTitle": "Ruffwear Front Range vs Web Master Harness",
+          "originalResearchKeyword": "ruffwear front range vs web master",
+          "legacyProposedURL": "/compare/ruffwear-front-range-vs-web-master-harness",
+          "decision": "Use existing original brief identity when integrated; do not create a parallel page or automatically rewrite a legacy URL. Research match is not a second published article."
+        },
+        "knownPublishedContent": {
+          "status": "NO MATCH IN AVAILABLE SUBSET",
+          "rowsChecked": 9,
+          "scope": "9 published isolated records (2 editorial articles and 7 policies); PUBLIC-DISCOVERY-AUDIT.json has no matching Ruffwear/model entry. This is not a complete production-library check."
+        },
+        "originalLibrary": {
+          "status": "PRODUCTION DUPLICATE CHECK PENDING",
+          "available": false,
+          "cleared": false
+        }
+      },
+      "affiliateStatus": "AFFILIATE LINK NEEDED",
+      "activeMerchantCTA": false,
+      "gates": {
+        "factual_pass": {
+          "status": "PENDING",
+          "evidence": "Exact-model first-party fields cross-checked; unknown outcome/testing, price, rating and stock claims omitted. Named editorial factual signoff absent."
+        },
+        "duplicate_pass": {
+          "status": "PENDING",
+          "evidence": "No additional isolated matching page; matching original research briefs found. Reconcile original IDs against unavailable production library before release."
+        },
+        "value_pass": {
+          "status": "PASS",
+          "evidence": "Draft decision support includes fit limits, conditional use-case guidance, exclusions and sourced comparisons rather than a generic product summary. Editorial approval remains separate."
+        },
+        "intent_pass": {
+          "status": "PENDING",
+          "evidence": "BLOCKED - INTENT: USA/English organic results unavailable from usable locale-confirmed samples. Prior unlocalized samples cannot clear this gate."
+        },
+        "source_pass": {
+          "status": "PASS",
+          "evidence": "Asserted design facts trace to first-party specifications/catalog evidence. Current product, warranty and rights pages rechecked 2026-10-30. This is documentary coverage, not human source-review approval."
+        },
+        "freshness_pass": {
+          "status": "PASS",
+          "evidence": "Dated 2026-10-30 current-model first-party checks; no current price, ratings, earnings or availability asserted. Recheck volatile facts at eventual release."
+        },
+        "comparison_pass": {
+          "status": "PASS",
+          "evidence": "Applicable to named comparison and alternative sections of reviews: normalized documented attributes and model-specific sizing advice; no measured performance winner."
+        },
+        "schema_pass": {
+          "status": "PENDING",
+          "evidence": "Article/BreadcrumbList planned; existing projection has no fabricated offers/ratings. Named author, integrated canonical and actual release-render audit remain pending."
+        },
+        "editorial_pass": {
+          "status": "PENDING",
+          "evidence": "EDITORIAL REVIEW: isolated Author table has zero records; no authorized existing author/editor assignment, source-review confirmation or approval timestamp."
+        },
+        "image_pass": {
+          "status": "PENDING",
+          "evidence": "BLOCKED - IMAGE RIGHTS: no installed image or matching Media record; manufacturer model/color assets identified but reuse permission absent, physical photographed size unknown."
+        }
+      },
+      "contentIndexStatus": "NOT CONTENT INDEX READY",
+      "productionStatus": "PRODUCTION INTEGRATION PENDING",
+      "blockingStatuses": [
+        "EDITORIAL REVIEW",
+        "BLOCKED - IMAGE RIGHTS",
+        "BLOCKED - INTENT",
+        "BLOCKED - DUPLICATE CHECK"
+      ],
+      "readyToPublish": false
+    }
+  ],
+  "originalLibraryAvailable": false,
+  "checks": "EXECUTED-CHECKS.json and PRESERVATION.json (this clearance folder)"
+}

@@ -1,0 +1,29 @@
+@import './legacy.css';
+@import './release-preview.css';
+@import './retail.css';
+@import './editorial.css';
+@source '../views/**/*.blade.php';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+.admin-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.admin-form-grid label{display:grid;gap:6px}.admin-form-grid textarea{min-height:120px}.cms-wide{grid-column:1/-1}.cms-editor-toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.cms-block{border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px;background:var(--paper)}.cms-block textarea,.cms-block input,.cms-block select{width:100%}.cms-block-actions{display:flex;gap:8px;justify-content:flex-end}.cms-error{color:#a22b20}.cms-json{font-family:ui-monospace,monospace;min-height:180px}.cms-sticky-save{position:sticky;bottom:0;padding:16px;background:var(--cream);border-top:1px solid var(--line);display:flex;align-items:center;gap:20px}.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.admin-tabs button{padding:10px 18px;border:1px solid var(--line);border-radius:6px}.admin-tabs button[aria-selected=true]{background:var(--ink);color:white}.cms-check{display:flex!important;align-items:center;gap:8px!important}.cms-check input{width:auto}.cms-record-status{font-size:12px;padding:4px 8px;background:var(--mint);border-radius:6px}@media(max-width:760px){.admin-form-grid{grid-template-columns:1fr}.cms-sticky-save{flex-wrap:wrap}.admin-sidebar{position:static}.admin-shell{display:block}}
+
+.cms-editor-toolbar button,.cms-block-actions button,.cms-block button,.admin-form-grid button{padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:13px}.cms-block-actions{margin:8px 0}.cms-sticky-save label{display:flex;align-items:center;gap:8px}.cms-sticky-save label input{width:auto}
+
+.mobile-admin-session{display:none}@media(max-width:760px){.mobile-admin-session{display:block}}
+.admin-table-wrap{width:100%;max-width:100%;overflow-x:auto}.admin-table{width:100%}.admin-card{min-width:0}.admin-form{display:grid;gap:16px}.admin-form label{display:grid;gap:6px;min-width:0}.admin-form label:has(input[type=checkbox]){display:flex;align-items:flex-start}.admin-form input:not([type=checkbox]),.admin-form textarea,.admin-form select{width:100%;min-width:0;max-width:100%}
+
+.admin-main .list-filters label{min-width:0;max-width:100%}.admin-main .list-filters select{min-width:0;max-width:100%;width:100%}.admin-main .table-scroll{max-width:100%;overflow-x:auto}.admin-main .truth-data{max-width:100%}
+
+/* Scoped affiliate form usability; public storefront styles are unchanged. */
+.affiliate-workspace label:has(input[type=checkbox]){display:flex;flex-direction:row;align-items:flex-start;gap:9px}
+.affiliate-workspace input[type=checkbox]{width:16px;height:16px;flex-shrink:0;margin-top:4px}
+.affiliate-workspace fieldset{display:grid;gap:12px;padding:16px;border:1px solid var(--line);border-radius:8px;min-width:0}
+.affiliate-workspace button:not(.button){padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit;text-align:left;justify-self:start}
+.affiliate-workspace [role=alert]{color:#a22b20;margin:0}
+
+/* Product discovery keeps its editorial action even when purchasing is held. */
+.rp-grid .rp-card{display:flex;flex-direction:column;min-width:0}
+.rp-grid .rp-card>.rp-card-copy{display:flex;flex-direction:column;flex:1;min-width:0}
+.rp-grid .rp-card-copy>.rp-read{margin-top:.4rem;padding-top:.2rem}
+.rp-grid .rp-card[data-card="PRODUCT"]:not(:has(.purchase-compact)){align-self:start}
+.rp-grid .purchase-compact{width:100%;margin-top:.9rem}
+.rp-grid .purchase-compact .purchase-button{width:100%;box-sizing:border-box}

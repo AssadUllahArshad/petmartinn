@@ -1,0 +1,964 @@
+{
+  "status": "PRIVATE_EDITORIAL_REVIEW",
+  "deployment": "Local isolated validation database only; original unavailable endpoint untouched",
+  "drafts": [
+    {
+      "id": "methodology-private-p27",
+      "type": "PAGE",
+      "title": "How Petsmartinn researches and compares products",
+      "slug": "how-we-review-products",
+      "status": "NEEDS_REVIEW",
+      "publishedAt": null,
+      "seo": {
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "https://petsmartinn.com/how-we-review-products"
+      },
+      "aeo": {
+        "directAnswer": "A source-based editorial workflow separates exact product facts, editorial judgments and unknowns. It does not imply hands-on testing."
+      },
+      "blocks": [
+        {
+          "text": "How we research products",
+          "type": "h2"
+        },
+        {
+          "text": "This draft documents the source-based workflow used for the three private harness articles. It remains subject to owner/editor review. Documentary research is not a report of personal ownership, product use or testing.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Source priority",
+          "type": "h2"
+        },
+        {
+          "text": "For product identity and specifications, start with manufacturer pages and technical documents, then distributor and retailer evidence. Specialist sources can add context. Record the exact model, variant, source and verification date. Medical claims require a separate qualified review; this page does not claim global veterinary oversight.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Verified facts and unknown data",
+          "type": "h2"
+        },
+        {
+          "text": "Keep source-bound observations separate from editorial judgments. Omit or label unknown ratings, prices, availability and performance rather than replacing them with estimates. When sources disagree, preserve the conflicting evidence and resolve the conflict before relying on it.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Editorial Research",
+          "type": "h2"
+        },
+        {
+          "text": "Explain the reader’s task using current documented features and limitations. A published feature is evidence of a design description, not proof of comfort, durability, pulling reduction, safety or individual fit.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Specification Comparison",
+          "type": "h2"
+        },
+        {
+          "text": "Compare exact documented models using the same attribute definitions and units. Label a manufacturer specification as such. Do not turn a larger material number or more attachment points into a performance winner.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Best-for selection",
+          "type": "h2"
+        },
+        {
+          "text": "Use a defined reader job, required features and explicit exclusions. Unknown or ineligible products must not receive invented scores. Commission estimates are not a reason for an editorial recommendation.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Comparisons and independent value",
+          "type": "h2"
+        },
+        {
+          "text": "A comparison should help a reader choose between actual requirements and tradeoffs, rather than repeat marketing. Shared factual attributes need sources; differences in intended use remain editorial judgments with stated limitations.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Hands-on testing policy",
+          "type": "h2"
+        },
+        {
+          "text": "Use Hands-on Tested only when genuine test records identify who tested which exact item, when, how and with what limitations. The three current harness drafts are documentary research, not hands-on or laboratory tests. No laboratory testing is claimed.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Affiliate relationships",
+          "type": "h2"
+        },
+        {
+          "text": "Petsmartinn may earn a commission from qualifying purchases through affiliate links. Missing affiliate links do not prevent research or drafting; no button should imply a working merchant destination when one is absent. Specific program participation must be verified before claiming it.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Updates",
+          "type": "h2"
+        },
+        {
+          "text": "Use actual source and editorial review dates. Recheck volatile information before relying on it; do not display an invented review schedule, update date or fresh price. An automated save timestamp is not proof of a factual recheck.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Corrections and conflicts",
+          "type": "h2"
+        },
+        {
+          "text": "Before publication, the owner must approve an actual correction contact, accountable editorial process and handling of source conflicts. This private draft describes review requirements, not an already staffed service or a legal guarantee.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Current limits",
+          "type": "h2"
+        },
+        {
+          "text": "Author identities, editor sign-off, image rights and public publication approval are separate from factual documentation. This methodology remains PRIVATE_EDITORIAL_REVIEW; no public page is published by changing a readiness label.",
+          "type": "paragraph"
+        }
+      ],
+      "production": {
+        "editorApproval": "EDITOR_APPROVAL_PENDING",
+        "productionStatus": "EDITORIAL REVIEW",
+        "methodologyStatus": "PRIVATE_EDITORIAL_REVIEW"
+      },
+      "authorId": null,
+      "reviewerId": null
+    },
+    {
+      "id": "harness-draft-20261030-05",
+      "type": "REVIEW",
+      "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+      "slug": "ruffwear-front-range-harness",
+      "status": "NEEDS_REVIEW",
+      "publishedAt": null,
+      "seo": {
+        "h1": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "cpc": null,
+        "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "http://localhost:3001/reviews/ruffwear-front-range-harness",
+        "description": "A source-backed review of the current Ruffwear Front Range variant, its fit choices, documented trade-offs and comparison with Web Master.",
+        "schemaTypes": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "searchIntent": "Commercial investigation",
+        "searchVolume": null,
+        "targetCountry": "US",
+        "primaryKeyword": "ruffwear front range harness review",
+        "keywordDifficulty": null,
+        "secondaryKeywords": [
+          "Ruffwear harness sizing",
+          "Front Range vs Web Master"
+        ]
+      },
+      "aeo": {
+        "takeaways": [
+          "Identify the exact model and SKU before applying a recommendation.",
+          "Choose by the documented features you need, not a presumed performance score.",
+          "Recheck manufacturer sizing and merchant availability before ordering."
+        ],
+        "directAnswer": "A documentary review for a buyer choosing everyday leash attachment options. Check the exact size chart and care instructions; this is not a hands-on test or a claim of pulling reduction.",
+        "lastVerified": "2026-10-30"
+      },
+      "blocks": [
+        {
+          "text": "This article is based on documentary research and source-bound specifications, not hands-on testing.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Verified Product Snapshot",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Field",
+              "Checked scope"
+            ],
+            [
+              "Model and exact SKU",
+              "Front Range Harness; 30503-355M"
+            ],
+            [
+              "Variant",
+              "Medium, River Rock Green (355), New"
+            ],
+            [
+              "Evidence scope",
+              "Manufacturer specifications and catalog identity; no dog tested"
+            ],
+            [
+              "Price, ratings and pulling reduction",
+              "Not used or claimed"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Primary Specialty",
+          "type": "h2"
+        },
+        {
+          "text": "A documented everyday walking design with a choice of leash position. That is its useful distinction in this review: a buyer can compare attachment options and fit instructions without treating a “no-pull” label as a measured training result.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Best For",
+          "type": "h2"
+        },
+        {
+          "text": "Consider this model when the decision is about ordinary leash walking and whether you want to change between chest and back attachment. Start with the required feature rather than selecting a harness because it appears near the top of a generic ranking. A household using different walking routes may value that choice; this is a scenario judgment, not an observed outcome.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Not Ideal For",
+          "type": "h2"
+        },
+        {
+          "text": "Skip this recommendation if your actual question is vehicle restraint certification, quantified lifting capacity or proven pulling reduction. Those answers are not established here. A buyer needing a documented assistance handle should investigate the Web Master instead of assuming that every Ruffwear harness serves the same purpose.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Pros",
+          "type": "h2"
+        },
+        {
+          "text": "The current model gives a meaningful attachment choice and a published fitting path. Its named construction details make the intended product easier to check against a retailer listing. These are documentation/design advantages; they do not demonstrate freedom from rubbing, durability over time or suitability for every body shape.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Cons",
+          "type": "h2"
+        },
+        {
+          "text": "Hand-care requirements matter if your routine depends on machine laundering. The chest connection is textile rather than a metal ring, which is a real design distinction for buyers who specifically require metal hardware. Neither distinction proves a safety or longevity disadvantage. Actual comfort, rotation and drying time are unmeasured.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Detailed Review",
+          "type": "h2"
+        },
+        {
+          "text": "The selected catalog entry is a new Medium harness, not a used condition, the Front Range Flex or a neighboring model. Check the SKU on a listing before transferring these findings to it. Different product names are not interchangeable merely because they share the Front Range family name.",
+          "type": "paragraph"
+        },
+        {
+          "text": "The manufacturer specifies a 300D coated polyester shell, PE foam and mesh lining. Treat these as construction descriptions, not a wear-test result. Fabric denier alone cannot establish finished-harness abrasion life, cooling ability or strength. A useful buying question is whether the documented attachment and care approach fits your routine, not whether a single material number is larger.",
+          "type": "paragraph"
+        },
+        {
+          "text": "For fitting, measure the widest rib-cage area and use the current chart; the selected Medium interval is 27–32 inches. The official adjustment sheet illustrates separate shoulder and girth adjustments. Its instructions are a setup reference, not evidence that we fitted this harness to a dog. Boundary measurements deserve a manufacturer fit check rather than a guessed breed-to-size conversion.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Use-Case Fit",
+          "type": "h2"
+        },
+        {
+          "text": "The accompanying design screen checks a verified chest connection and the existence of adjustment points. This SKU passes that limited feature screen. Individual fit remains insufficient_data until the actual dog is measured; pulling effectiveness remains unknown. No percentage fit or control score is assigned.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Comparison with Meaningful Alternatives",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Attribute",
+              "Front Range: 30503-355M",
+              "Web Master: 30104-355M"
+            ],
+            [
+              "Exact sample variant",
+              "Medium / River Rock Green / New",
+              "Medium / River Rock Green / New"
+            ],
+            [
+              "Medium chest chart",
+              "27–32 in",
+              "27–32 in"
+            ],
+            [
+              "Adjustment points",
+              "4",
+              "4"
+            ],
+            [
+              "Leash connections",
+              "2",
+              "3"
+            ],
+            [
+              "Chest connection",
+              "Textile/TPU",
+              "Textile/TPU"
+            ],
+            [
+              "Handle in current specifications",
+              "Not documented; not treated as a load-rated aid",
+              "Padded handle documented; load rating unknown"
+            ],
+            [
+              "Neck buckle in current specifications",
+              "Not established in this research",
+              "Documented"
+            ],
+            [
+              "Between-size advice",
+              "Larger size",
+              "Smaller size"
+            ],
+            [
+              "Care",
+              "Hand wash; mild detergent; air dry",
+              "Hand wash; mild detergent; air dry"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Where This Product Is Stronger",
+          "type": "h2"
+        },
+        {
+          "text": "As an editorial choice, its everyday-walking scope is the more direct match when a shopper wants attachment choice and has no identified need for the other model’s assistance features. “Stronger” here means a closer match to that stated task; it is not a physical-strength ranking.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Where the Competitor Is Stronger",
+          "type": "h2"
+        },
+        {
+          "text": "The Web Master has a documented neck buckle and handle. If either is a requirement, that is a concrete reason to assess it first. Do not translate handle presence into permission for unsupported lifting or treat a third connection as evidence of better pulling results.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Who Should Buy / Who Should Skip",
+          "type": "h2"
+        },
+        {
+          "text": "Buy only after confirming the SKU, fit and return conditions against your own needs. Skip a size whose chart does not cover the measurement, and stop the choice process if your required capability is absent from the evidence. We do not recommend replacing unresolved fit questions with a higher review score.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Alternatives",
+          "type": "h2"
+        },
+        {
+          "text": "The Web Master is the meaningful alternative within this verified batch when neck opening or an assistance handle is the deciding requirement. Its separate review addresses those limits; the comparison addresses the two-product choice. Flagline, Hi & Light and Kurgo are excluded from this article’s recommendation set because their exact variants were not verified for this page.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Final Verdict",
+          "type": "h2"
+        },
+        {
+          "text": "Keep the Front Range on a walking shortlist when its documented choices answer your need. Recheck sizing at purchase, inspect the actual item and do not infer untested outcomes. The brand guarantee covers defined defects rather than every form of wear; review the official conditions and seller eligibility. An affiliate purchase link is not available in this draft.",
+          "type": "paragraph"
+        },
+        {
+          "url": "/dogs/harnesses",
+          "text": "Explore the harness topic hub",
+          "type": "link",
+          "linkRelationship": "EDITORIAL"
+        }
+      ],
+      "production": {
+        "batch": "first-harness-20261030",
+        "factQa": "FACT_PASS",
+        "status": "EDITORIAL REVIEW",
+        "blockers": [
+          "Named accountable author and editorial signoff",
+          "Product image reuse rights and usable exact-model assets",
+          "Target-USA intent confirmation and restored-library duplicate review",
+          "Publish a substantive parent and validate actual contextual relationships in a separate authorized release"
+        ],
+        "mobileQa": "MOBILE_PASS",
+        "imageRights": "OFFICIAL IMAGE - RIGHTS REVIEW REQUIRED",
+        "imageStatus": "IMAGE_OPTIONAL",
+        "integration": "PRODUCTION INTEGRATION PENDING",
+        "intent_pass": false,
+        "editorApproval": "EDITOR_APPROVAL_PENDING",
+        "intentEvidence": "INTENT EVIDENCE PENDING - EXTERNAL USA SERP REQUIRED",
+        "affiliateStatus": "AFFILIATE LINK NEEDED",
+        "contentComplete": true,
+        "authorAssignment": "AUTHOR_UNASSIGNED",
+        "blockingStatuses": [
+          "EDITOR APPROVAL PENDING",
+          "INTENT EVIDENCE PENDING - EXTERNAL USA SERP REQUIRED",
+          "BLOCKED - IMAGE RIGHTS",
+          "PENDING - ORIGINAL LIBRARY UNAVAILABLE"
+        ],
+        "productionStatus": "EDITORIAL REVIEW",
+        "clearanceEvidence": "docs/research/2026-10-30/harness-batch/clearance/FINAL-CLEARANCE.json",
+        "referralReadiness": "BLOCKED_POLICY_APPROVAL",
+        "contentIndexStatus": "NOT CONTENT INDEX READY",
+        "usaIntentConfirmed": false,
+        "clearanceAssessedAt": "2026-10-30",
+        "editorialApprovedAt": null,
+        "local_duplicate_pass": true,
+        "localReadinessEvidence": "docs/research/2026-10-30/harness-batch/local-readiness/READINESS.json",
+        "sourceReviewConfirmedAt": null,
+        "localReadinessAssessedAt": "2026-10-30",
+        "originalResearchContentId": "cmvjizcfr0003lvrul04oua0j",
+        "originalLibraryDuplicateStatus": "PRODUCTION DUPLICATE CHECK PENDING",
+        "production_duplicate_check_status": "PENDING - ORIGINAL LIBRARY UNAVAILABLE"
+      },
+      "authorId": null,
+      "reviewerId": null
+    },
+    {
+      "id": "harness-draft-20261030-06",
+      "type": "REVIEW",
+      "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+      "slug": "ruffwear-web-master-harness",
+      "status": "NEEDS_REVIEW",
+      "publishedAt": null,
+      "seo": {
+        "h1": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "cpc": null,
+        "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "http://localhost:3001/reviews/ruffwear-web-master-harness",
+        "description": "A research-based review of the exact current Ruffwear Web Master variant, neck buckle, handle, fit instructions and unresolved limits.",
+        "schemaTypes": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "searchIntent": "Commercial investigation",
+        "searchVolume": null,
+        "targetCountry": "US",
+        "primaryKeyword": "ruffwear web master harness review",
+        "keywordDifficulty": null,
+        "secondaryKeywords": [
+          "Ruffwear harness sizing",
+          "Front Range vs Web Master"
+        ]
+      },
+      "aeo": {
+        "takeaways": [
+          "Identify the exact model and SKU before applying a recommendation.",
+          "Choose by the documented features you need, not a presumed performance score.",
+          "Recheck manufacturer sizing and merchant availability before ordering."
+        ],
+        "directAnswer": "A documentary review for a buyer who specifically needs to investigate a neck buckle or assistance handle. The published specifications do not establish a lifting load rating, escape prevention or a particular dog’s fit.",
+        "lastVerified": "2026-10-30"
+      },
+      "blocks": [
+        {
+          "text": "This article is based on documentary research and source-bound specifications, not hands-on testing.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Verified Product Snapshot",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Field",
+              "Checked scope"
+            ],
+            [
+              "Model and exact SKU",
+              "Web Master Dog Harness with Handle; 30104-355M"
+            ],
+            [
+              "Variant",
+              "Medium, River Rock Green (355), New"
+            ],
+            [
+              "Current model distinction",
+              "Neck buckle and four adjustment points documented"
+            ],
+            [
+              "Testing and stock",
+              "No Petsmartinn use test; stock not resolved from mixed-scope displays"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Primary Specialty",
+          "type": "h2"
+        },
+        {
+          "text": "The reason to investigate this model is its documented handle-and-neck-opening design. That gives the review a different purpose from an everyday harness review: decide whether those features solve an actual handling requirement, then identify what the documents still cannot answer.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Best For",
+          "type": "h2"
+        },
+        {
+          "text": "Consider the Web Master when you need to assess a harness with a neck buckle or an assistance handle. Write down that requirement before shopping; otherwise it is easy to choose more features without a reason to use them. Suitability for a particular dog or handler still requires a fit check and, where assistance is involved, appropriate professional guidance.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Not Ideal For",
+          "type": "h2"
+        },
+        {
+          "text": "This research cannot recommend it as an independently load-rated lifting device, a guaranteed escape-prevention solution or a certified car restraint. The presence of a handle does not establish those capabilities. If the only task is straightforward leash walking, read the Front Range review before treating this design as an automatic upgrade.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Pros",
+          "type": "h2"
+        },
+        {
+          "text": "The current documentation makes the neck buckle and handle explicit, so a shopper can ask concrete questions about handling rather than rely on an undefined “support” label. Multiple connections create a choice of position. These advantages describe the design; no connection arrangement has been tested against another here.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Cons",
+          "type": "h2"
+        },
+        {
+          "text": "There is no verified lift-load figure in this research. Without it, a buyer cannot turn a handle into a quantified lifting recommendation. Washing requires a hand-care routine. Older reviews may describe another revision, so matching the product name alone is insufficient when checking adjustment counts and neck access.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Detailed Review",
+          "type": "h2"
+        },
+        {
+          "text": "The exact catalog record checked here is SKU 30104-355M. Keep it separate from an older Web Master, a different size or a used condition. This current specification lists four adjustment points and three leash connections. Some returned search results describe older versions; their experience cannot silently become evidence for this item.",
+          "type": "paragraph"
+        },
+        {
+          "text": "The construction list names a 150D coated shell, closed-cell padding, mesh lining and polypropylene webbing. These details do not tell us whether one dog will find the harness comfortable or how long it will last. We do not infer lower durability than Front Range from a smaller denier number. Finished performance requires evidence beyond a material label.",
+          "type": "paragraph"
+        },
+        {
+          "text": "The Medium chart covers 27–32 inches around the rib cage. Web Master’s between-size direction differs from Front Range’s, so do not carry one model’s instruction into the other. Ask for a model-specific fit check when a measurement sits on a boundary or the chosen size cannot be adjusted appropriately.",
+          "type": "paragraph"
+        },
+        {
+          "text": "The product page and exact-variant catalog showed different stock scopes during research. We retained that discrepancy and made no availability claim. Confirm the chosen SKU with the merchant rather than accepting a generic color-level label as stock for every size.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Use-Case Fit",
+          "type": "h2"
+        },
+        {
+          "text": "The design screen finds a documented chest attachment and adjustment points, so this exact SKU is eligible for that limited feature set. It is not ranked above Front Range. Individual sizing, handling outcomes and actual pulling reduction remain unverified until relevant evidence exists.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Comparison with Meaningful Alternatives",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Attribute",
+              "Front Range: 30503-355M",
+              "Web Master: 30104-355M"
+            ],
+            [
+              "Exact sample variant",
+              "Medium / River Rock Green / New",
+              "Medium / River Rock Green / New"
+            ],
+            [
+              "Medium chest chart",
+              "27–32 in",
+              "27–32 in"
+            ],
+            [
+              "Adjustment points",
+              "4",
+              "4"
+            ],
+            [
+              "Leash connections",
+              "2",
+              "3"
+            ],
+            [
+              "Chest connection",
+              "Textile/TPU",
+              "Textile/TPU"
+            ],
+            [
+              "Handle in current specifications",
+              "Not documented; not treated as a load-rated aid",
+              "Padded handle documented; load rating unknown"
+            ],
+            [
+              "Neck buckle in current specifications",
+              "Not established in this research",
+              "Documented"
+            ],
+            [
+              "Between-size advice",
+              "Larger size",
+              "Smaller size"
+            ],
+            [
+              "Care",
+              "Hand wash; mild detergent; air dry",
+              "Hand wash; mild detergent; air dry"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Where This Product Is Stronger",
+          "type": "h2"
+        },
+        {
+          "text": "Choose to investigate Web Master first when a documented neck buckle or handle is the decisive feature. That is an explicit requirement-to-design match. It does not establish that the harness is universally better or that a dog can safely be lifted in any circumstance.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Where the Competitor Is Stronger",
+          "type": "h2"
+        },
+        {
+          "text": "Front Range deserves the first look when the job is an everyday walking choice without a documented need for these assistance features. The competing review focuses on that task rather than declaring a winner from connection count, fabric denier or an unverified price gap.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Who Should Buy / Who Should Skip",
+          "type": "h2"
+        },
+        {
+          "text": "A buyer with a specific neck-access or assistance-feature requirement has a reason to continue the investigation. A buyer who needs proven escape prevention, a load rating or medical mobility advice should skip this recommendation until the necessary evidence and guidance are obtained. Do not equate marketing positioning with those outcomes.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Alternatives",
+          "type": "h2"
+        },
+        {
+          "text": "Front Range is the directly compared alternative for ordinary walking. Other earlier research candidates are not inserted just to lengthen a list: this page does not verify their exact variants. The separate A-versus-B article helps a reader who has already narrowed the shortlist to these two models.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Final Verdict",
+          "type": "h2"
+        },
+        {
+          "text": "The Web Master merits attention for its documented handling design, with unresolved performance and individual-fit limits kept visible. Verify the exact SKU before buying, follow its current instructions and review the manufacturer guarantee’s exclusions and seller conditions. No affiliate destination is supplied in this draft.",
+          "type": "paragraph"
+        },
+        {
+          "url": "/dogs/harnesses",
+          "text": "Explore the harness topic hub",
+          "type": "link",
+          "linkRelationship": "EDITORIAL"
+        }
+      ],
+      "production": {
+        "batch": "first-harness-20261030",
+        "factQa": "FACT_PASS",
+        "status": "EDITORIAL REVIEW",
+        "blockers": [
+          "Named accountable author and editorial signoff",
+          "Product image reuse rights and usable exact-model assets",
+          "Target-USA intent confirmation and restored-library duplicate review",
+          "Publish a substantive parent and validate actual contextual relationships in a separate authorized release"
+        ],
+        "mobileQa": "MOBILE_PASS",
+        "imageRights": "OFFICIAL IMAGE - RIGHTS REVIEW REQUIRED",
+        "imageStatus": "IMAGE_OPTIONAL",
+        "integration": "PRODUCTION INTEGRATION PENDING",
+        "intent_pass": false,
+        "editorApproval": "EDITOR_APPROVAL_PENDING",
+        "intentEvidence": "INTENT EVIDENCE PENDING - EXTERNAL USA SERP REQUIRED",
+        "affiliateStatus": "AFFILIATE LINK NEEDED",
+        "contentComplete": true,
+        "authorAssignment": "AUTHOR_UNASSIGNED",
+        "blockingStatuses": [
+          "EDITOR APPROVAL PENDING",
+          "INTENT EVIDENCE PENDING - EXTERNAL USA SERP REQUIRED",
+          "BLOCKED - IMAGE RIGHTS",
+          "PENDING - ORIGINAL LIBRARY UNAVAILABLE"
+        ],
+        "productionStatus": "EDITORIAL REVIEW",
+        "clearanceEvidence": "docs/research/2026-10-30/harness-batch/clearance/FINAL-CLEARANCE.json",
+        "referralReadiness": "BLOCKED_POLICY_APPROVAL",
+        "contentIndexStatus": "NOT CONTENT INDEX READY",
+        "usaIntentConfirmed": false,
+        "clearanceAssessedAt": "2026-10-30",
+        "editorialApprovedAt": null,
+        "local_duplicate_pass": true,
+        "localReadinessEvidence": "docs/research/2026-10-30/harness-batch/local-readiness/READINESS.json",
+        "sourceReviewConfirmedAt": null,
+        "localReadinessAssessedAt": "2026-10-30",
+        "originalResearchContentId": "cmvjq5qwv009wlv694omqrv5h",
+        "originalLibraryDuplicateStatus": "PRODUCTION DUPLICATE CHECK PENDING",
+        "production_duplicate_check_status": "PENDING - ORIGINAL LIBRARY UNAVAILABLE"
+      },
+      "authorId": null,
+      "reviewerId": null
+    },
+    {
+      "id": "harness-draft-20261030-07",
+      "type": "COMPARISON",
+      "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+      "slug": "ruffwear-front-range-vs-web-master",
+      "status": "NEEDS_REVIEW",
+      "publishedAt": null,
+      "seo": {
+        "h1": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "cpc": null,
+        "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "noindex": true,
+        "nofollow": false,
+        "canonical": "http://localhost:3001/compare/ruffwear-front-range-vs-web-master",
+        "description": "Compare exact current Ruffwear Front Range and Web Master variants by documented features, fit advice and the job you need the harness to do.",
+        "schemaTypes": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "searchIntent": "Commercial investigation",
+        "searchVolume": null,
+        "targetCountry": "US",
+        "primaryKeyword": "ruffwear front range vs web master",
+        "keywordDifficulty": null,
+        "secondaryKeywords": [
+          "Ruffwear harness sizing",
+          "Front Range vs Web Master"
+        ]
+      },
+      "aeo": {
+        "takeaways": [
+          "Identify the exact model and SKU before applying a recommendation.",
+          "Choose by the documented features you need, not a presumed performance score.",
+          "Recheck manufacturer sizing and merchant availability before ordering."
+        ],
+        "directAnswer": "Compare the documented features you actually need: everyday leash attachment options, a neck buckle or a handle. This source comparison does not establish fit, pulling reduction, lifting capacity or crash protection.",
+        "lastVerified": "2026-10-30"
+      },
+      "blocks": [
+        {
+          "text": "This article is based on documentary research and source-bound specifications, not hands-on testing.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Quick Decision",
+          "type": "h2"
+        },
+        {
+          "text": "Start with Front Range if you are investigating an everyday walking design and have no identified need for a handle or neck buckle. Investigate Web Master first when one of those documented features is a requirement. That is a conditional choice by task, not an overall performance winner.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Verified Shared Attributes and Key Differences",
+          "type": "h2"
+        },
+        {
+          "rows": [
+            [
+              "Attribute",
+              "Front Range: 30503-355M",
+              "Web Master: 30104-355M"
+            ],
+            [
+              "Exact sample variant",
+              "Medium / River Rock Green / New",
+              "Medium / River Rock Green / New"
+            ],
+            [
+              "Medium chest chart",
+              "27–32 in",
+              "27–32 in"
+            ],
+            [
+              "Adjustment points",
+              "4",
+              "4"
+            ],
+            [
+              "Leash connections",
+              "2",
+              "3"
+            ],
+            [
+              "Chest connection",
+              "Textile/TPU",
+              "Textile/TPU"
+            ],
+            [
+              "Handle in current specifications",
+              "Not documented; not treated as a load-rated aid",
+              "Padded handle documented; load rating unknown"
+            ],
+            [
+              "Neck buckle in current specifications",
+              "Not established in this research",
+              "Documented"
+            ],
+            [
+              "Between-size advice",
+              "Larger size",
+              "Smaller size"
+            ],
+            [
+              "Care",
+              "Hand wash; mild detergent; air dry",
+              "Hand wash; mild detergent; air dry"
+            ]
+          ],
+          "type": "table"
+        },
+        {
+          "text": "Exact Models Compared",
+          "type": "h2"
+        },
+        {
+          "text": "The comparison uses new Medium River Rock Green variants: Front Range 30503-355M and Web Master 30104-355M. The manufacturer catalog ties each SKU to a different product and variant ID. We did not merge an older Web Master, Front Range Flex, a used item or another size into either record.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Where Front Range Wins",
+          "type": "h2"
+        },
+        {
+          "text": "It is the closer editorial match to the plain everyday-walking question when no assistance feature is required. Its design supplies attachment choice without making an unverified handling need the reason to buy. This is a scenario preference, not a statement that fewer connections improve comfort or control.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Where Web Master Wins",
+          "type": "h2"
+        },
+        {
+          "text": "It is the clearer documented answer to a requirement for a neck buckle or assistance handle. A shopper with that requirement should assess this design before assuming the two harnesses do the same job. Whether it works comfortably for a particular dog remains a separate question.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Best User for Each",
+          "type": "h2"
+        },
+        {
+          "text": "Front Range: someone comparing everyday leash options who will check fit and does not require a documented assistance feature. Web Master: someone with a defined neck-access or assistance-design requirement who will verify appropriate use. Neither recommendation applies automatically from a dog’s breed, age or weight.",
+          "type": "paragraph"
+        },
+        {
+          "text": "If your question is “which stops pulling more?”, this evidence cannot choose a winner. Both pass the documented front-attachment design screen, but that screen measures no pulling outcome. Do not turn two eligible feature sets into different performance scores merely to order a table.",
+          "type": "paragraph"
+        },
+        {
+          "text": "A Sizing Decision That Actually Changes",
+          "type": "h2"
+        },
+        {
+          "text": "Both selected Medium variants use a 27–32-inch chart interval, yet the manufacturers’ between-size advice differs: Front Range points larger and Web Master smaller. Follow the chosen model’s instruction and seek a fit check if a measurement is at a shared chart boundary. A single brand-wide size shortcut would lose this distinction.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Compare the requirement before the feature count: if neither neck access nor assistance is needed, those additions may not answer your buying question. If one is essential, an everyday-walking verdict should not override it. This decision path is the original editorial value of the comparison.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Primary Specialty",
+          "type": "h2"
+        },
+        {
+          "text": "This comparison separates attachment choice for everyday walking from a documented handle or neck-opening requirement. It compares the two named current designs, not every Ruffwear harness or an untested promise of pulling control.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Pros",
+          "type": "h2"
+        },
+        {
+          "text": "Front Range documents two attachment positions and an everyday-walking design. Web Master documents a neck buckle, a handle and three attachment positions. The useful advantage depends on which documented feature your task requires; a longer feature list is not evidence of better overall performance.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Cons",
+          "type": "h2"
+        },
+        {
+          "text": "Neither model has comparative pulling, comfort, escape-resistance or lifting-capacity evidence in this research. Their Medium chart ranges match, but their between-size instructions differ. Buyers still need to check the exact model and fit rather than reuse one brand-wide sizing shortcut.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Not Ideal For",
+          "type": "h2"
+        },
+        {
+          "text": "Neither recommendation answers a crash-restraint or medical-support decision. This evidence also cannot choose for a reader who needs a proven pulling-reduction result or a quantified lifting limit. Seek the relevant verified instructions and qualified advice before applying either design to those jobs.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Limitations",
+          "type": "h2"
+        },
+        {
+          "text": "This is Editorial Research, not a side-by-side wear trial. No comparative comfort, abrasion life, heat performance, escape prevention or lifting capacity was measured. Different shell-denier descriptions do not establish which complete harness lasts longer. We did not use prices, ratings or merchant review counts to manufacture an overall winner.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Catalog identity is not evidence that every size/color is in stock. Manufacturer photos match model/color but are shared across sizes; the pictured physical size and commercial reuse permission are not verified. No photo is installed. The guarantee is conditional, including seller eligibility and exclusions, rather than a promise of replacement for every kind of damage.",
+          "type": "paragraph"
+        },
+        {
+          "text": "Final Recommendation",
+          "type": "h2"
+        },
+        {
+          "text": "Choose which review to read first by the required design feature, then verify the selected model’s fit and instructions. If the evidence does not cover your need, keep the purchase decision open. A comparison is useful when it explains the remaining uncertainty; it does not need a forced overall winner.",
+          "type": "paragraph"
+        },
+        {
+          "url": "/dogs/harnesses",
+          "text": "Explore the harness topic hub",
+          "type": "link",
+          "linkRelationship": "EDITORIAL"
+        }
+      ],
+      "production": {
+        "batch": "first-harness-20261030",
+        "factQa": "FACT_PASS",
+        "status": "EDITORIAL REVIEW",
+        "blockers": [
+          "Named accountable author and editorial signoff",
+          "Product image reuse rights and usable exact-model assets",
+          "Target-USA intent confirmation and restored-library duplicate review",
+          "Publish a substantive parent and validate actual contextual relationships in a separate authorized release"
+        ],
+        "mobileQa": "MOBILE_PASS",
+        "imageRights": "OFFICIAL IMAGE - RIGHTS REVIEW REQUIRED",
+        "imageStatus": "IMAGE_OPTIONAL",
+        "integration": "PRODUCTION INTEGRATION PENDING",
+        "intent_pass": false,
+        "editorApproval": "EDITOR_APPROVAL_PENDING",
+        "intentEvidence": "INTENT EVIDENCE PENDING - EXTERNAL USA SERP REQUIRED",
+        "affiliateStatus": "AFFILIATE LINK NEEDED",
+        "contentComplete": true,
+        "authorAssignment": "AUTHOR_UNASSIGNED",
+        "blockingStatuses": [
+          "EDITOR APPROVAL PENDING",
+          "INTENT EVIDENCE PENDING - EXTERNAL USA SERP REQUIRED",
+          "BLOCKED - IMAGE RIGHTS",
+          "PENDING - ORIGINAL LIBRARY UNAVAILABLE"
+        ],
+        "productionStatus": "EDITORIAL REVIEW",
+        "clearanceEvidence": "docs/research/2026-10-30/harness-batch/clearance/FINAL-CLEARANCE.json",
+        "referralReadiness": "BLOCKED_POLICY_APPROVAL",
+        "contentIndexStatus": "NOT CONTENT INDEX READY",
+        "usaIntentConfirmed": false,
+        "clearanceAssessedAt": "2026-10-30",
+        "editorialApprovedAt": null,
+        "local_duplicate_pass": true,
+        "localReadinessEvidence": "docs/research/2026-10-30/harness-batch/local-readiness/READINESS.json",
+        "sourceReviewConfirmedAt": null,
+        "localReadinessAssessedAt": "2026-10-30",
+        "originalResearchContentId": "cmvjq89zl0001lv7ac67r6nw0",
+        "originalLibraryDuplicateStatus": "PRODUCTION DUPLICATE CHECK PENDING",
+        "production_duplicate_check_status": "PENDING - ORIGINAL LIBRARY UNAVAILABLE"
+      },
+      "authorId": null,
+      "reviewerId": null
+    }
+  ]
+}

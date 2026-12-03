@@ -1,0 +1,429 @@
+{
+  "nodes": [
+    "site:home",
+    "hub:demo-dogs",
+    "hub:demo-harnesses",
+    "pilot-20261030-05",
+    "pilot-20261030-06",
+    "pilot-20261030-07",
+    "pilot-20261030-08"
+  ],
+  "edges": [
+    {
+      "from_page_id": "site:home",
+      "to_page_id": "hub:demo-dogs",
+      "existing_live_link_observed": true,
+      "sourcePath": "/",
+      "targetPath": "/dogs",
+      "status": "EXISTING_CRAWL_EVIDENCE_NOT_NEW_ACTIVATION"
+    },
+    {
+      "from_page_id": "hub:demo-dogs",
+      "to_page_id": "hub:demo-harnesses",
+      "existing_live_link_observed": true,
+      "sourcePath": "/dogs",
+      "targetPath": "/dogs/harnesses",
+      "status": "EXISTING_CRAWL_EVIDENCE_NOT_NEW_ACTIVATION"
+    },
+    {
+      "edge_id": "edge10-696fa543f4e687643964",
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": "pilot-20261030-05",
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "user_journey_role": "Find a distinct useful decision from its real topic hub",
+      "anchor_type": "CATEGORY_CONTEXT",
+      "suggested_anchor": "ruffwear front range harness review",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#hub:demo-harnesses→pilot-20261030-05"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DECLARED_REAL_PARENT_ROUTE"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-2d4c9738bfd078a97826",
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": "pilot-20261030-06",
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "user_journey_role": "Find a distinct useful decision from its real topic hub",
+      "anchor_type": "CATEGORY_CONTEXT",
+      "suggested_anchor": "ruffwear web master Harness Review",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#hub:demo-harnesses→pilot-20261030-06"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DECLARED_REAL_PARENT_ROUTE"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-72716295cd9c8aae251e",
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": "pilot-20261030-07",
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "user_journey_role": "Find a distinct useful decision from its real topic hub",
+      "anchor_type": "CATEGORY_CONTEXT",
+      "suggested_anchor": "compare Front Range with Web Master",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#hub:demo-harnesses→pilot-20261030-07"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DECLARED_REAL_PARENT_ROUTE"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-f253220fbce9ad1ed5e1",
+      "from_page_id": "hub:demo-harnesses",
+      "to_page_id": "pilot-20261030-08",
+      "relationship_type": "CHILD",
+      "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+      "user_journey_role": "Find a distinct useful decision from its real topic hub",
+      "anchor_type": "CATEGORY_CONTEXT",
+      "suggested_anchor": "our dog harness sizing guide",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#hub:demo-harnesses→pilot-20261030-08"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DECLARED_REAL_PARENT_ROUTE"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-83053ac6c392301d317e",
+      "from_page_id": "pilot-20261030-05",
+      "to_page_id": "pilot-20261030-07",
+      "relationship_type": "COMPARISON",
+      "reason": "Move from one exact variant to the source-backed two-product choice",
+      "user_journey_role": "Move from one exact variant to the source-backed two-product choice",
+      "anchor_type": "DECISION_ACTION",
+      "suggested_anchor": "compare Front Range with Web Master",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#pilot-20261030-05→pilot-20261030-07",
+        "Step7 current qualified pair"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "STEP7_QUALIFIED_EXACT_PAIR_AND_MENTION"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-f69d86dad73fbcaebeef",
+      "from_page_id": "pilot-20261030-05",
+      "to_page_id": "pilot-20261030-08",
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+      "user_journey_role": "Consult measurement instructions before interpreting exact variant dimensions",
+      "anchor_type": "GUIDE_REFERENCE",
+      "suggested_anchor": "our dog harness sizing guide",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#pilot-20261030-05→pilot-20261030-08"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DISTINCT_TASK_RESPONSIBILITY_AND_NEXT_DECISION"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-6a4e6141f7e7feebd650",
+      "from_page_id": "pilot-20261030-06",
+      "to_page_id": "pilot-20261030-07",
+      "relationship_type": "COMPARISON",
+      "reason": "Move from one exact variant to the source-backed two-product choice",
+      "user_journey_role": "Move from one exact variant to the source-backed two-product choice",
+      "anchor_type": "DECISION_ACTION",
+      "suggested_anchor": "compare Front Range with Web Master",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#pilot-20261030-06→pilot-20261030-07",
+        "Step7 current qualified pair"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "STEP7_QUALIFIED_EXACT_PAIR_AND_MENTION"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-69fd577c4e53ffdddb58",
+      "from_page_id": "pilot-20261030-06",
+      "to_page_id": "pilot-20261030-08",
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+      "user_journey_role": "Consult measurement instructions before interpreting exact variant dimensions",
+      "anchor_type": "GUIDE_REFERENCE",
+      "suggested_anchor": "our dog harness sizing guide",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#pilot-20261030-06→pilot-20261030-08"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DISTINCT_TASK_RESPONSIBILITY_AND_NEXT_DECISION"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-657d66b89d766f1dc649",
+      "from_page_id": "pilot-20261030-07",
+      "to_page_id": "pilot-20261030-05",
+      "relationship_type": "ENTITY_REFERENCE",
+      "reason": "Read the Front Range exact entity context before a model-specific decision",
+      "user_journey_role": "Read the Front Range exact entity context before a model-specific decision",
+      "anchor_type": "ENTITY_NAME",
+      "suggested_anchor": "ruffwear front range harness review",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#pilot-20261030-07→pilot-20261030-05"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "EXPLICIT_ENTITY_TO_PRIMARY_REVIEW"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-475a814dfaf256df029a",
+      "from_page_id": "pilot-20261030-07",
+      "to_page_id": "pilot-20261030-06",
+      "relationship_type": "ENTITY_REFERENCE",
+      "reason": "Read the Web Master exact entity context before a model-specific decision",
+      "user_journey_role": "Read the Web Master exact entity context before a model-specific decision",
+      "anchor_type": "ENTITY_NAME",
+      "suggested_anchor": "ruffwear web master Harness Review",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#pilot-20261030-07→pilot-20261030-06"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "EXPLICIT_ENTITY_TO_PRIMARY_REVIEW"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-c9d0dd795fe47da0f0d3",
+      "from_page_id": "pilot-20261030-08",
+      "to_page_id": "pilot-20261030-07",
+      "relationship_type": "NEXT_DECISION",
+      "reason": "Apply measured size context to the actual two-variant decision",
+      "user_journey_role": "Apply measured size context to the actual two-variant decision",
+      "anchor_type": "DECISION_ACTION",
+      "suggested_anchor": "compare Front Range with Web Master",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step6 LINK-EDGES#pilot-20261030-08→pilot-20261030-07"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DISTINCT_TASK_RESPONSIBILITY_AND_NEXT_DECISION"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    },
+    {
+      "edge_id": "edge10-0f4ee9c623ea62efa5c8",
+      "from_page_id": "pilot-20261030-07",
+      "to_page_id": "pilot-20261030-08",
+      "relationship_type": "SUPPORTING_GUIDE",
+      "reason": "The exact two-variant choice requires actual dog measurements and scoped chart interpretation before choosing a size",
+      "user_journey_role": "The exact two-variant choice requires actual dog measurements and scoped chart interpretation before choosing a size",
+      "anchor_type": "GUIDE_REFERENCE",
+      "suggested_anchor": "our dog harness sizing guide",
+      "priority": "P0",
+      "target_status": "PRIVATE_PARTIAL",
+      "render_state": "PLANNED_PRIVATE",
+      "created_from": [
+        "Step8 verified comparison/interval inputs",
+        "Topic responsibility: general measurement"
+      ],
+      "method_version": "contextual-links-1.0.1",
+      "edge_created_at": "2026-11-01T00:09:38.000Z",
+      "edge_last_checked": "2026-11-01T00:09:38.000Z",
+      "broken": null,
+      "redirected": null,
+      "noindex_target": true,
+      "orphan_contribution": "MEANINGFUL_PLANNED",
+      "context_score": null,
+      "context_strength": "MEANINGFUL",
+      "context_rules": [
+        "DISTINCT_TASK_RESPONSIBILITY_AND_NEXT_DECISION"
+      ],
+      "PUBLIC_LINK_ELIGIBLE": false,
+      "anchor_approved": false,
+      "relationship_still_valid": true,
+      "rejection_reasons": []
+    }
+  ],
+  "status": "FUTURE_DEPENDENCY_COHORT_ONLY",
+  "candidate_pages": 4,
+  "existing_ancestors": 3,
+  "active": false,
+  "publication_ready": false,
+  "depth_target": "Existing home→Dogs→Harnesses spine, then contextual decision pages around depth 3; not all in main menu",
+  "gates": [
+    "Original production/library and source hub readiness",
+    "All source/target publication and brief gates",
+    "Relationship still valid; actual anchor approval",
+    "No redirect/demo/private leakage",
+    "At least one real relevant live inbound link per newly public page"
+  ]
+}

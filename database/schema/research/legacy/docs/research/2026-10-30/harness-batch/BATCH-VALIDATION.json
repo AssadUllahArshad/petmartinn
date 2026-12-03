@@ -1,0 +1,331 @@
+{
+  "date": "2026-10-30",
+  "passed": true,
+  "tables": [
+    {
+      "table": "AdminUser",
+      "originalRows": 1,
+      "currentRows": 1,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "AffiliateClick",
+      "originalRows": 0,
+      "currentRows": 6,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "AmazonExclusion",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "AmazonImportRule",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "AmazonLog",
+      "originalRows": 30,
+      "currentRows": 32,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "AmazonSearchBatch",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "AuditLog",
+      "originalRows": 789,
+      "currentRows": 839,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "Author",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "Brand",
+      "originalRows": 4,
+      "currentRows": 5,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "Category",
+      "originalRows": 15,
+      "currentRows": 15,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ClusterCategory",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ClusterProduct",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "Content",
+      "originalRows": 14,
+      "currentRows": 17,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ContentAudit",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ContentCategory",
+      "originalRows": 0,
+      "currentRows": 3,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ContentCluster",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ContentProduct",
+      "originalRows": 1,
+      "currentRows": 7,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "EditorialRecord",
+      "originalRows": 0,
+      "currentRows": 3,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "EvidenceSource",
+      "originalRows": 0,
+      "currentRows": 7,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "FAQItem",
+      "originalRows": 0,
+      "currentRows": 9,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "Media",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "NavigationItem",
+      "originalRows": 50,
+      "currentRows": 50,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "PageManifest",
+      "originalRows": 50,
+      "currentRows": 50,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "PageMetric",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "Product",
+      "originalRows": 8,
+      "currentRows": 10,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ProductCategory",
+      "originalRows": 8,
+      "currentRows": 10,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ProductEvidenceRelation",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ProductImage",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ProductRelation",
+      "originalRows": 0,
+      "currentRows": 0,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ProductSpec",
+      "originalRows": 0,
+      "currentRows": 60,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "ProductUseCaseScore",
+      "originalRows": 0,
+      "currentRows": 2,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "RateLimit",
+      "originalRows": 1,
+      "currentRows": 1,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "RelatedContent",
+      "originalRows": 0,
+      "currentRows": 6,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "SiteSetting",
+      "originalRows": 1,
+      "currentRows": 1,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "SourceReference",
+      "originalRows": 0,
+      "currentRows": 20,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "UseCase",
+      "originalRows": 15,
+      "currentRows": 16,
+      "existingRowsPreserved": true
+    },
+    {
+      "table": "_prisma_migrations",
+      "originalRows": 8,
+      "currentRows": 8,
+      "existingRowsPreserved": true
+    }
+  ],
+  "originalResearchMigrationPilotHashesChecked": 23,
+  "articles": [
+    {
+      "id": "harness-draft-20261030-05",
+      "path": "/reviews/ruffwear-front-range-harness",
+      "status": "NEEDS_REVIEW",
+      "indexable": false,
+      "sourceCount": 7,
+      "relatedDrafts": 2,
+      "publicCatalogExcluded": true,
+      "publicRoute": {
+        "checked": true,
+        "status": 404
+      },
+      "approvalAudits": 0,
+      "blockers": [
+        "Production review must be ready to publish before indexing",
+        "All eight evidence-backed page eligibility gates must pass",
+        "Link a substantive published authored article",
+        "All declared products must be published, real and referenced by this article",
+        "Not enough real published products for this page family",
+        "Publish a qualified parent before indexing the child",
+        "A current named quality audit must pass every required gate"
+      ],
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+        "description": "A source-backed review of the current Ruffwear Front Range variant, its fit choices, documented trade-offs and comparison with Web Master.",
+        "url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+        "dateModified": "2026-10-30T12:54:45.187Z"
+      }
+    },
+    {
+      "id": "harness-draft-20261030-06",
+      "path": "/reviews/ruffwear-web-master-harness",
+      "status": "NEEDS_REVIEW",
+      "indexable": false,
+      "sourceCount": 6,
+      "relatedDrafts": 2,
+      "publicCatalogExcluded": true,
+      "publicRoute": {
+        "checked": true,
+        "status": 404
+      },
+      "approvalAudits": 0,
+      "blockers": [
+        "Production review must be ready to publish before indexing",
+        "All eight evidence-backed page eligibility gates must pass",
+        "Link a substantive published authored article",
+        "All declared products must be published, real and referenced by this article",
+        "Not enough real published products for this page family",
+        "Publish a qualified parent before indexing the child",
+        "A current named quality audit must pass every required gate"
+      ],
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+        "description": "A research-based review of the exact current Ruffwear Web Master variant, neck buckle, handle, fit instructions and unresolved limits.",
+        "url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+        "dateModified": "2026-10-30T12:54:45.220Z"
+      }
+    },
+    {
+      "id": "harness-draft-20261030-07",
+      "path": "/compare/ruffwear-front-range-vs-web-master",
+      "status": "NEEDS_REVIEW",
+      "indexable": false,
+      "sourceCount": 7,
+      "relatedDrafts": 2,
+      "publicCatalogExcluded": true,
+      "publicRoute": {
+        "checked": true,
+        "status": 404
+      },
+      "approvalAudits": 0,
+      "blockers": [
+        "Production review must be ready to publish before indexing",
+        "All eight evidence-backed page eligibility gates must pass",
+        "Link a substantive published authored article",
+        "All declared products must be published, real and referenced by this article",
+        "Not enough real published products for this page family",
+        "Publish a qualified parent before indexing the child",
+        "A current named quality audit must pass every required gate"
+      ],
+      "schema": {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+        "description": "Compare exact current Ruffwear Front Range and Web Master variants by documented features, fit advice and the job you need the harness to do.",
+        "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+        "dateModified": "2026-10-30T12:54:45.234Z"
+      }
+    }
+  ],
+  "eligibilityRecords": 2,
+  "scoresNull": true,
+  "globalIndexableCount": 0,
+  "publishedByBatch": 0,
+  "contentAuditApprovalsCreated": 0,
+  "originalDatabaseTouched": false,
+  "deployed": false
+}

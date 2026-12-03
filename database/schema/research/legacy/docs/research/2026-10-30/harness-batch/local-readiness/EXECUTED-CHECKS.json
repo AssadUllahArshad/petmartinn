@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-30",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": null,
+      "log": "lint.log",
+      "sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": 57,
+      "log": "tests.log",
+      "sha256": "1b15836ec1c549d555cfc8cba70b8369b0e179d0ad3be6f6f2abafc80162c09c"
+    },
+    {
+      "command": "npm run test:db",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": 14,
+      "log": "test-db.log",
+      "sha256": "7bac48ded6297e5991c01074213c87ee915c2fce02c16971125a052b1ce99d0f"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "pass": true,
+      "testsPassed": null,
+      "log": "build.log",
+      "sha256": "cdfd6e06be63ac6b109917988879211b756f6218b8443f20ee9f0ffd3a9c4714"
+    }
+  ],
+  "newArticles": 0,
+  "databaseScope": "Established isolated validation database only; original library untouched.",
+  "editorialCompletenessChecks": 60,
+  "localDuplicatePass": 3,
+  "productionDuplicateCheckPending": 3,
+  "USAWebSearchesAttempted": 0,
+  "imagesFetchedOrInstalled": 0,
+  "preservation": "PRESERVATION.json",
+  "previousBaselineAndPublicChecks": "PRIOR-BASELINE-VALIDATION.json",
+  "deployed": false,
+  "published": 0
+}

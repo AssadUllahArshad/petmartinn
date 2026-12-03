@@ -1,0 +1,40 @@
+[
+  {
+    "page_id": "pilot-20261030-03",
+    "product_id": "harness-20261030-front-range-30503-355m",
+    "status": "HOLD_DATA",
+    "qualified_member": false,
+    "currently_eligible": false,
+    "source": "docs/data-governance/2026-10-31/step-5/BEST-FOR.json",
+    "missing_evidence": [
+      "small_fit_requirements_defined",
+      "eligible_distinct_product_set",
+      "variant_size_ranges_verified",
+      "bulk_dimensions_verified",
+      "fit_exclusions_verified",
+      "approved_use_case_method",
+      "meaningful_differentiation_verified"
+    ],
+    "reason": "Only the stored Medium variant is verified; no approved small-fit method, bulk/fit exclusions or qualified small-fit product set. Front-attachment eligibility is not small-dog suitability.",
+    "future_relationship_needed": "Source-backed fits_use_case under the actual reviewed small-fit method; not created now"
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "product_id": "harness-20261030-web-master-30104-355m",
+    "status": "HOLD_DATA",
+    "qualified_member": false,
+    "currently_eligible": false,
+    "source": "docs/data-governance/2026-10-31/step-5/BEST-FOR.json",
+    "missing_evidence": [
+      "small_fit_requirements_defined",
+      "eligible_distinct_product_set",
+      "variant_size_ranges_verified",
+      "bulk_dimensions_verified",
+      "fit_exclusions_verified",
+      "approved_use_case_method",
+      "meaningful_differentiation_verified"
+    ],
+    "reason": "Only the stored Medium variant is verified; no approved small-fit method, bulk/fit exclusions or qualified small-fit product set. Front-attachment eligibility is not small-dog suitability.",
+    "future_relationship_needed": "Source-backed fits_use_case under the actual reviewed small-fit method; not created now"
+  }
+]

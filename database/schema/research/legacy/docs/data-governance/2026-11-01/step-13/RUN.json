@@ -1,0 +1,17 @@
+{
+  "qa_version": "preindex-qa-1.0.1",
+  "reviewed_at": "2026-11-01T14:01:50.392Z",
+  "history_file": "docs/data-governance/2026-11-01/step-13/history/2026-11-01T14-01-50-392Z-preindex-qa-1.0.1-66bb66bce168.json",
+  "snapshot_sha256": "66bb66bce1685949c3a6906213e32166ded3b4b4d2fa20810e47c4aa24623db3",
+  "input_sha256": {
+    "STEP-6-PAGE-MANIFEST.json": "6d4f1335a3cef7c46157ecb301f96bb65f659f4765ca73b9cb81ec8a34188b68",
+    "STEP-8-BRIEFS.json": "c35a80b98b1984711401b9b2d87e94b6d3bc7df4e6c2fd11802c1662ece10c44",
+    "docs/data-governance/2026-11-01/step-9/RUN.json": "a759c5c62bd55cce65d612101e1ac47d7785d72c6ac6c339ee2ef89921e59b23",
+    "docs/data-governance/2026-11-01/step-9/DUPLICATION.json": "862f660f002824c0358aad2c7c9ec617dd97b28207d0c72958f125606edcf633",
+    "docs/data-governance/2026-11-01/step-10/COVERAGE.json": "c1674f421e6b38d09c82a7173861c8eb0763e10ba7cb224ba4f5617b26fdafde",
+    "docs/data-governance/2026-11-01/step-12/SCHEMA-AFFILIATE-POLICY.json": "ff195f8b081e2f743663633e015cc1640f826fb9240d17eba1305ce040ef35ca",
+    "docs/data-governance/2026-11-01/step-13/BROWSER-QA.json": "f2a23d15b429a8d60ef8fb1513b41046008472f670d139d934e87d629ab7eec0",
+    "docs/data-governance/2026-11-01/step-13/PUBLIC-QA.json": "064df3fd3802df0fc9eb72fa3dde7a4158e32a58605d2ceaea87d7b0ddea1e7c"
+  },
+  "public_activation": false
+}

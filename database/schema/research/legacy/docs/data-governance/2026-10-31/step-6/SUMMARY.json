@@ -1,0 +1,48 @@
+{
+  "intentGroupsConsidered": 519,
+  "intentValidHoldGroupsConsidered": 86,
+  "manifestCandidates": 10,
+  "priority": {
+    "P0": 6,
+    "P1": 2,
+    "P2": 2
+  },
+  "families": {
+    "PRODUCT_REVIEW": 2,
+    "COMPARISON": 1,
+    "GUIDE": 6,
+    "BEST_FOR": 1
+  },
+  "statuses": {
+    "HOLD_DATA": 10
+  },
+  "pilotRecords": 6,
+  "expansionCandidates": 4,
+  "expansionMaximum": 20,
+  "existingUrlsReused": 0,
+  "existingUrlsReworked": 5,
+  "newFutureCandidates": 5,
+  "plannedEdges": 25,
+  "futureIndexableCandidates": 10,
+  "withInboundEdge": 10,
+  "orphanCandidates": 0,
+  "bestForCandidates": 1,
+  "bestForReady": 0,
+  "bestForHold": 1,
+  "dataReady": 0,
+  "eligibleForBrief": 0,
+  "remainingBlockerCategoriesForStep7": 5,
+  "existingApplicationPageManifestRows": 50,
+  "applicationRowsCreated": 0,
+  "applicationRowsModified": 0,
+  "briefsHistoricalReported": 348,
+  "distinctAccessibleBriefReferences": 322,
+  "clusterScorecardsReviewed": 46,
+  "allOriginalBriefBodiesAvailable": false,
+  "originalDatabaseAvailable": false,
+  "rankedUSLocaleConfirmed": false,
+  "publicUrlsCreated": 0,
+  "newArticles": 0,
+  "publicLinksRendered": 0,
+  "publicSchemaRendered": 0
+}

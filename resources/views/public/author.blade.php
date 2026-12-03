@@ -1,0 +1,2 @@
+@extends('layouts.public')
+@section('content')<div class="rp-article"><span class="eyebrow">Meet the writer</span><h1>{{ $profileAuthor->name }}</h1><p>{{ $profileAuthor->jobTitle }}</p>@if($profileAuthor->credentials)<p>{{ $profileAuthor->credentials }}</p>@endif<div class="prose"><p>{{ $profileAuthor->bio }}</p></div><h2>Published work</h2><div class="link-cards">@foreach($profileAuthor->articles as $work)<a href="{{ app(\App\Domain\Seo\ContentPath::class)->path($work) }}">{{ $work->title }}</a>@endforeach</div></div>@endsection

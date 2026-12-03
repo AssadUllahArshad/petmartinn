@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-31",
+  "direct_google": "No usable organic result capture",
+  "direct_bing": "Requested query appeared in HTML but organic blocks were unrelated YouTube/OBS results; rejected for integrity",
+  "used_for_overlap": false,
+  "confirmed_usa_locale": false,
+  "ranked_top10_available": false,
+  "method": "Use live connector source subsets only; no widgets/Google ranking inferred"
+}

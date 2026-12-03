@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-30",
+  "checks": [
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "passed": true,
+      "testsPassed": null,
+      "log": "lint.log",
+      "sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "passed": true,
+      "testsPassed": 57,
+      "log": "tests.log",
+      "sha256": "f83e6f0189d3ef3aec7bed34429c7b94fd9c605d3806ddbe48da8bd845a1265c"
+    },
+    {
+      "command": "npm run test:db",
+      "exitCode": 0,
+      "passed": true,
+      "testsPassed": 14,
+      "log": "test-db.log",
+      "sha256": "6e697fd4b9b120cff780eaf8dcc13c83899f18e1a00d8287559868eb7415ce42"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "passed": true,
+      "testsPassed": null,
+      "log": "build.log",
+      "sha256": "352135c6771618f0554f7de83aa82cbeef3bd43c08dc606d32c7167b9d630445"
+    }
+  ],
+  "databaseScope": "Established isolated validation database only; original library unavailable and untouched.",
+  "databaseTestSettingTimestampRestored": true,
+  "preservation": "PRESERVATION.json",
+  "priorRecordHashAndPublicChecks": "PRIOR-BASELINE-VALIDATION.json",
+  "deployed": false,
+  "published": 0
+}

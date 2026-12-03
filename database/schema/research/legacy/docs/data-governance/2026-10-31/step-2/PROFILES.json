@@ -1,0 +1,63 @@
+{
+  "DOG_HARNESS": {
+    "required": [
+      "leash_attachment_points",
+      "adjustment_points",
+      "girth_min",
+      "girth_max",
+      "care"
+    ],
+    "optional": [
+      "size_options",
+      "weight_range",
+      "handle",
+      "padding",
+      "reflective_trim",
+      "washability",
+      "closure",
+      "manufacturer_positioning"
+    ]
+  },
+  "DOG_BED": {
+    "required": [
+      "dimensions",
+      "bed_style",
+      "care"
+    ],
+    "optional": [
+      "thickness",
+      "material",
+      "foam",
+      "removable_cover",
+      "waterproof_liner",
+      "size_options",
+      "washability"
+    ]
+  },
+  "DOG_TREATS": {
+    "required": [
+      "ingredients",
+      "feeding_form",
+      "feeding_guidance"
+    ],
+    "optional": [
+      "package_size",
+      "life_stage",
+      "official_calories",
+      "texture"
+    ]
+  },
+  "CAT_LITTER": {
+    "required": [
+      "material",
+      "clumping",
+      "disposal_guidance"
+    ],
+    "optional": [
+      "scent",
+      "package_size",
+      "manufacturer_dust_claim",
+      "manufacturer_multi_cat_claim"
+    ]
+  }
+}

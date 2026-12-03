@@ -1,0 +1,1719 @@
+[
+  {
+    "module_id": "breadcrumbs",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "existing_category_paths"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Existing route-bearing parent hierarchy only; no provisional URL",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "BreadcrumbList"
+    ],
+    "unique_value_role": "Information architecture"
+  },
+  {
+    "module_id": "identity",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "title",
+      "h1",
+      "claims_allowed"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Verified brief identity/intent and safe claim text; private metadata only",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "Product",
+      "Review"
+    ],
+    "unique_value_role": "Exact entity or distinct validated teaching job"
+  },
+  {
+    "module_id": "image",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "image_source",
+      "variant_match",
+      "rights_evidence",
+      "verification"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Exact matched verified variant with cleared source-backed image rights",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Exact product identification"
+  },
+  {
+    "module_id": "quick_verdict",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "snapshot",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "table_rows",
+      "claims_allowed"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "At least one verified cell; conflict blocks decisive fields; unknown cells stay explicit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Source-backed product specification matrix"
+  },
+  {
+    "module_id": "specialty",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "best_for",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "not_ideal",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "pros",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "cons",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "dimensions",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "use_case_fit",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "step5_evaluations"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Reproducible Step 5 evidence; label historical/feature scope, show unknown inputs, no missing numeric score",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Transparent eligibility diagnostics"
+  },
+  {
+    "module_id": "sizing",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "NUMERIC_GIRTH_INTERVAL"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Verified same-unit interval; never breed fit or a full individual fit verdict",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Explicit variant interval and limitations"
+  },
+  {
+    "module_id": "differences",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "key_differences"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Only verified nontrivial differences already present in the brief",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Documented decision-specific difference"
+  },
+  {
+    "module_id": "comparison_opportunity",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "internal_links"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Target LIVE or explicitly available PRIVATE fixture; planned/blocked links never activate",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Useful next product decision"
+  },
+  {
+    "module_id": "who_should_buy",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "who_should_skip",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "alternatives",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "faq",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "faq",
+      "claim_ids"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "All answers exist in the brief and point to source-backed allowed claims",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "FAQPage"
+    ],
+    "unique_value_role": "Actually answered decision questions"
+  },
+  {
+    "module_id": "sources",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "source_notes"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Visible factual modules reference these actual sources",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Traceable verification and scope"
+  },
+  {
+    "module_id": "disclosure",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "active_cta",
+      "approved_disclosure"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Only with an actual active commercial CTA and provided disclosure",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Transparent commercial link context"
+  },
+  {
+    "module_id": "cta",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "mapped_product",
+      "active_destination",
+      "published_go_product",
+      "disclosure"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Current product mapping/status and active valid exact destination plus supplied disclosure",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Existing tracked affiliate redirect only"
+  },
+  {
+    "module_id": "final_verdict",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "breadcrumbs",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "existing_category_paths"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Existing route-bearing parent hierarchy only; no provisional URL",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "BreadcrumbList"
+    ],
+    "unique_value_role": "Information architecture"
+  },
+  {
+    "module_id": "identity",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "title",
+      "h1",
+      "claims_allowed"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Verified brief identity/intent and safe claim text; private metadata only",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "Product",
+      "Review"
+    ],
+    "unique_value_role": "Exact entity or distinct validated teaching job"
+  },
+  {
+    "module_id": "image",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "image_source",
+      "variant_match",
+      "rights_evidence",
+      "verification"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Exact matched verified variant with cleared source-backed image rights",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Exact product identification"
+  },
+  {
+    "module_id": "quick_decision",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "product_summaries",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "shared_attributes",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "table_rows",
+      "claims_allowed"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Exact qualified pair and current shared verified cells",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Two-entity source-backed decision matrix"
+  },
+  {
+    "module_id": "differences",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "key_differences"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Only verified nontrivial differences already present in the brief",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Documented decision-specific difference"
+  },
+  {
+    "module_id": "advantage_a",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "advantage_b",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "best_user_a",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "best_user_b",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "limitations",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "alternative_paths",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "faq",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "faq",
+      "claim_ids"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "All answers exist in the brief and point to source-backed allowed claims",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "FAQPage"
+    ],
+    "unique_value_role": "Actually answered decision questions"
+  },
+  {
+    "module_id": "sources",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "source_notes"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Visible factual modules reference these actual sources",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Traceable verification and scope"
+  },
+  {
+    "module_id": "disclosure",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "active_cta",
+      "approved_disclosure"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Only with an actual active commercial CTA and provided disclosure",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Transparent commercial link context"
+  },
+  {
+    "module_id": "cta",
+    "template_family": "COMPARISON_TEMPLATE",
+    "required_fields": [
+      "mapped_product",
+      "active_destination",
+      "published_go_product",
+      "disclosure"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Current product mapping/status and active valid exact destination plus supplied disclosure",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Existing tracked affiliate redirect only"
+  },
+  {
+    "module_id": "breadcrumbs",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "existing_category_paths"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Existing route-bearing parent hierarchy only; no provisional URL",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "BreadcrumbList"
+    ],
+    "unique_value_role": "Information architecture"
+  },
+  {
+    "module_id": "identity",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "title",
+      "h1",
+      "claims_allowed"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Verified brief identity/intent and safe claim text; private metadata only",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "Product",
+      "Review"
+    ],
+    "unique_value_role": "Exact entity or distinct validated teaching job"
+  },
+  {
+    "module_id": "direct_answer",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "definition",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "decision_steps",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "verified_criteria",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "sizing",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "NUMERIC_GIRTH_INTERVAL"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Verified same-unit interval; never breed fit or a full individual fit verdict",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Explicit variant interval and limitations"
+  },
+  {
+    "module_id": "mistakes",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "choice_changes",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "related_reviews",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "relevant_comparisons",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "commercial_pages",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "faq",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "faq",
+      "claim_ids"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "All answers exist in the brief and point to source-backed allowed claims",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "FAQPage"
+    ],
+    "unique_value_role": "Actually answered decision questions"
+  },
+  {
+    "module_id": "source_context",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "table_rows",
+      "source_notes"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Scoped model facts only; not complete teaching instructions",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Source-backed inputs to the distinct guide task"
+  },
+  {
+    "module_id": "sources",
+    "template_family": "GUIDE_TEMPLATE",
+    "required_fields": [
+      "source_notes"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Visible factual modules reference these actual sources",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Traceable verification and scope"
+  },
+  {
+    "module_id": "breadcrumbs",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "existing_category_paths"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Existing route-bearing parent hierarchy only; no provisional URL",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "BreadcrumbList"
+    ],
+    "unique_value_role": "Information architecture"
+  },
+  {
+    "module_id": "identity",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "title",
+      "h1",
+      "claims_allowed"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Verified brief identity/intent and safe claim text; private metadata only",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "Product",
+      "Review"
+    ],
+    "unique_value_role": "Exact entity or distinct validated teaching job"
+  },
+  {
+    "module_id": "direct_answer",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "approved_editorial_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Explicit approved editorial payload required; never synthesize missing prose",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "selection_method",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "best_for_readiness"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Current best-for is diagnostic only; show method/count gaps, no rankings",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Explicit selection readiness boundary"
+  },
+  {
+    "module_id": "eligibility_requirements",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "qualified_products",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "excluded_products",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "comparison_table",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "qualification_reasons",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "best_by_scenario",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "who_not_for",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "alternatives",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "verified_relevant_brief_fields"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Render only actual source-backed brief data or omit",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Page-specific evidence or approved interpretation; no generic filler"
+  },
+  {
+    "module_id": "faq",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "faq",
+      "claim_ids"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "All answers exist in the brief and point to source-backed allowed claims",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [
+      "FAQPage"
+    ],
+    "unique_value_role": "Actually answered decision questions"
+  },
+  {
+    "module_id": "sources",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "source_notes"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Visible factual modules reference these actual sources",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Traceable verification and scope"
+  },
+  {
+    "module_id": "method_version",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "method_version"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Version metadata exists; no claim of method approval",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Reproducible methodology context"
+  },
+  {
+    "module_id": "disclosure",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "active_cta",
+      "approved_disclosure"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Only with an actual active commercial CTA and provided disclosure",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Transparent commercial link context"
+  },
+  {
+    "module_id": "cta",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "required_fields": [
+      "mapped_product",
+      "active_destination",
+      "published_go_product",
+      "disclosure"
+    ],
+    "optional_fields": [
+      "source_dates",
+      "supporting_claim_ids"
+    ],
+    "render_condition": "Current product mapping/status and active valid exact destination plus supplied disclosure",
+    "source_requirements": [
+      "Allowed claim/observation references",
+      "Current canonical input integrity; no decisive conflict"
+    ],
+    "claim_types_allowed": [
+      "FACT",
+      "ATTRIBUTED_MANUFACTURER_STATEMENT",
+      "DERIVED"
+    ],
+    "schema_relevance": [],
+    "unique_value_role": "Existing tracked affiliate redirect only"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "docs/data-governance/2026-10-31/step-4/INTENT-MATRIX.json",
+    "sha256": "b881d55a82d07cee188c5a1612703b08173f5bc4ef8ac632b84d75f26e167468"
+  },
+  {
+    "file": "docs/data-governance/2026-10-31/step-4/PILOT.json",
+    "sha256": "2d5916e6eee9d4ac130d1b6f3bbf91c21bafa751a1fc4f9b0feeaa0f76ec6bb1"
+  },
+  {
+    "file": "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json",
+    "sha256": "e99b363443c42983657e32f4e2e2665ef72fea5eb1d709ebd98ed56ade25ea23"
+  },
+  {
+    "file": "docs/data-governance/2026-10-31/step-5/SUMMARY.json",
+    "sha256": "f3dc352174092ec65c04451bfc5f281c6df08c07b9ac8f65d39a4b63870010f1"
+  },
+  {
+    "file": "docs/data-governance/2026-10-31/step-5/BEST-FOR.json",
+    "sha256": "d460c65f8a25b1d5bf776fde8fe944b54bb0878ee01a6fb0733563a251f235d8"
+  }
+]

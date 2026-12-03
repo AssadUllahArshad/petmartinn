@@ -1,0 +1,240 @@
+{
+  "date": "2026-10-30",
+  "passed": true,
+  "originalApplicationTablesPreserved": 36,
+  "tables": [
+    {
+      "table": "AdminUser",
+      "before": 1,
+      "after": 1,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "AffiliateClick",
+      "before": 18,
+      "after": 24,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "AmazonExclusion",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "AmazonImportRule",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "AmazonLog",
+      "before": 36,
+      "after": 38,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "AmazonSearchBatch",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "AuditLog",
+      "before": 937,
+      "after": 986,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "Author",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "Brand",
+      "before": 5,
+      "after": 5,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "Category",
+      "before": 15,
+      "after": 15,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ClusterCategory",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ClusterProduct",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "Content",
+      "before": 17,
+      "after": 17,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ContentAudit",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ContentCategory",
+      "before": 3,
+      "after": 3,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ContentCluster",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ContentProduct",
+      "before": 7,
+      "after": 7,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "EditorialRecord",
+      "before": 3,
+      "after": 3,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "EvidenceSource",
+      "before": 7,
+      "after": 7,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "FAQItem",
+      "before": 9,
+      "after": 9,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "Media",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "NavigationItem",
+      "before": 50,
+      "after": 50,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "PageManifest",
+      "before": 50,
+      "after": 50,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "PageMetric",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "Product",
+      "before": 10,
+      "after": 10,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ProductCategory",
+      "before": 10,
+      "after": 10,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ProductEvidenceRelation",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ProductImage",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ProductRelation",
+      "before": 0,
+      "after": 0,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ProductSpec",
+      "before": 60,
+      "after": 60,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "ProductUseCaseScore",
+      "before": 2,
+      "after": 2,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "RateLimit",
+      "before": 1,
+      "after": 1,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "RelatedContent",
+      "before": 6,
+      "after": 6,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "SiteSetting",
+      "before": 1,
+      "after": 1,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "SourceReference",
+      "before": 20,
+      "after": 20,
+      "allOriginalRowsPreserved": true
+    },
+    {
+      "table": "UseCase",
+      "before": 16,
+      "after": 16,
+      "allOriginalRowsPreserved": true
+    }
+  ],
+  "historicalResearchSchemaAndMigrationFilesPreserved": 97,
+  "canonicalIDsRenumbered": 0,
+  "sourceObservationsPreserved": 2359,
+  "productTypeRowsPreserved": 380,
+  "allAffiliateDestinationBytesPreserved": true,
+  "allCurrentContentBodiesAndProductionStatusesPreserved": true,
+  "allManifestsAndIndexFlagsPreserved": true,
+  "allHarnessReconciliationArtifactsPreserved": true,
+  "newEntityArticleCandidateUseCaseOrScoreRows": 0,
+  "newHumanApprovals": 0,
+  "newSchemasOrMigrations": 0,
+  "testTemporaryFixtureRowsCleanedUp": true,
+  "appendOnlyTestAuditAndClickEventsRetained": true,
+  "siteSettingsValuesAndExactTimestampsPreserved": true,
+  "originalDatabaseContacted": false,
+  "published": 0,
+  "deployed": false
+}

@@ -1,0 +1,72 @@
+[
+  [
+    "CITY_TOKEN",
+    "Generic city token swaps",
+    "DO_NOT_CREATE"
+  ],
+  [
+    "BREED_UNSUPPORTED",
+    "Unsupported breed generalizations",
+    "DO_NOT_CREATE"
+  ],
+  [
+    "FEATURE_UNKNOWN",
+    "Feature set cannot be determined from verified specs",
+    "HOLD_DATA"
+  ],
+  [
+    "PRICE_STALE",
+    "Budget thresholds without current trustworthy pricing",
+    "HOLD_DATA"
+  ],
+  [
+    "PAIR_UNQUALIFIED",
+    "Comparison without buyer-substitution evidence",
+    "HOLD_INTENT"
+  ],
+  [
+    "MEDICAL_GATE",
+    "Medical/treatment or YMYL topics without professional review",
+    "DO_NOT_CREATE"
+  ],
+  [
+    "SAME_INTENT",
+    "Lexical variants assigned to an existing provisional owner",
+    "MERGE_LIKELY"
+  ],
+  [
+    "EMPTY_SET",
+    "Commercial selection with no qualified real products",
+    "HOLD_DATA"
+  ],
+  [
+    "SINGLE_BEST",
+    "Single-product best list pretending to rank alternatives",
+    "DO_NOT_CREATE"
+  ],
+  [
+    "BEST_OVERALL",
+    "Unsupported best-overall superlative",
+    "DO_NOT_CREATE"
+  ],
+  [
+    "NO_ANSWER_CHANGE",
+    "Near-identical modifiers with no material answer change",
+    "DO_NOT_CREATE"
+  ],
+  [
+    "COMPATIBILITY_UNKNOWN",
+    "Compatibility not established by structured evidence",
+    "HOLD_DATA"
+  ],
+  [
+    "ALTERNATIVE_UNKNOWN",
+    "Alternatives without verified relationship logic",
+    "HOLD_DATA"
+  ],
+  [
+    "DEMO_ENTITY",
+    "Demo/mock products cannot seed SEO recommendations",
+    "DO_NOT_CREATE"
+  ]
+]

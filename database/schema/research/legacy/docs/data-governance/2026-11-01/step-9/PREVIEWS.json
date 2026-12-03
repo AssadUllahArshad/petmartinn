@@ -1,0 +1,3806 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "930d916f43127c44283b0c90d46d4c8c37622f5236588ca2dad1f8d4cb71bc82",
+    "data_verified_at": "2026-10-30T19:38:27.045Z",
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_PARTIAL",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/harnesses\">Harnesses</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>Ruffwear Front Range Harness Review</h1>"
+      },
+      {
+        "module_id": "image",
+        "state": "OMIT",
+        "reason": "No cleared exact-variant image; no substitute photo",
+        "html": ""
+      },
+      {
+        "module_id": "quick_verdict",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "snapshot",
+        "state": "RENDER",
+        "reason": "Verified source cells plus explicit unknowns",
+        "html": "<section id=\"snapshot\" data-module=\"snapshot\"><h2>Verified product snapshot</h2><p class=\"muted\">Scroll horizontally or use the column links to see every product and verification state. Values apply to the exact stored variants.</p><nav class=\"column-controls\" aria-label=\"Table columns\"><a href=\"#snapshot-fields\">Field names</a><a href=\"#snapshot-product-0\">Product A column</a></nav><div class=\"table-scroll\" role=\"region\" aria-label=\"Verified product snapshot\" tabindex=\"0\"><table><caption>Verified product snapshot</caption><thead><tr><th id=\"snapshot-fields\" tabindex=\"-1\" scope=\"col\">Verified field</th><th id=\"snapshot-product-0\" tabindex=\"-1\" scope=\"col\">Front Range</th></tr></thead><tbody><tr><th scope=\"row\">brand</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"brand\" data-source-ids=\"harness-source-front-json\">Ruffwear</td></tr><tr><th scope=\"row\">exact product name</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"exact_product_name\" data-source-ids=\"harness-source-front-json\">Front Range® Harness</td></tr><tr><th scope=\"row\">model</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"model\" data-source-ids=\"harness-source-front-json\">Front Range</td></tr><tr><th scope=\"row\">variant title</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-front-json\">Medium / River Rock Green (355) / New</td></tr><tr><th scope=\"row\">sku</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"sku\" data-source-ids=\"harness-source-front-json\">30503-355M</td></tr><tr><th scope=\"row\">manufacturer variant id</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"manufacturer_variant_id\" data-source-ids=\"harness-source-front-json\">41207349608531</td></tr><tr><th scope=\"row\">product type</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"product_type\" data-source-ids=\"harness-source-front-page\">DOG_HARNESS</td></tr><tr><th scope=\"row\">species</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"species\" data-source-ids=\"harness-source-front-page\">DOG</td></tr><tr><th scope=\"row\">size</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"size\" data-source-ids=\"harness-source-front-json\">Medium</td></tr><tr><th scope=\"row\">color</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"color\" data-source-ids=\"harness-source-front-json\">River Rock Green (355)</td></tr><tr><th scope=\"row\">girth min</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"girth_min\" data-source-ids=\"harness-source-front-page\">27 in</td></tr><tr><th scope=\"row\">girth max</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"girth_max\" data-source-ids=\"harness-source-front-page\">32 in</td></tr><tr><th scope=\"row\">size chart in</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"size_chart_in\" data-source-ids=\"harness-source-front-page\"><ul class=\"values\"><li>[&quot;XXS&quot;,13,17]</li><li>[&quot;XS&quot;,17,22]</li><li>[&quot;S&quot;,22,27]</li><li>[&quot;M&quot;,27,32]</li><li>[&quot;L/XL&quot;,32,42]</li></ul></td></tr><tr><th scope=\"row\">adjustment points</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"adjustment_points\" data-source-ids=\"harness-source-front-page\">4</td></tr><tr><th scope=\"row\">leash attachment points</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"leash_attachment_points\" data-source-ids=\"harness-source-front-page\">2</td></tr><tr><th scope=\"row\">front attachment available</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"front_attachment_available\" data-source-ids=\"harness-source-front-page\">true</td></tr><tr><th scope=\"row\">front attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"front_attachment\" data-source-ids=\"harness-source-front-page\">nylon webbing with TPU tube</td></tr><tr><th scope=\"row\">back attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"back_attachment\" data-source-ids=\"harness-source-front-page\">anodized 6061-T6 aluminum V-ring</td></tr><tr><th scope=\"row\">handle</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"handle\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">reflective trim</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"reflective_trim\" data-source-ids=\"harness-source-front-page\">true</td></tr><tr><th scope=\"row\">light attachment loop</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"light_attachment_loop\" data-source-ids=\"harness-source-front-page\">true</td></tr><tr><th scope=\"row\">shell</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"shell\" data-source-ids=\"harness-source-front-page\">300D recycled polyester ripstop, nonfluorinated DWR and PU coating</td></tr><tr><th scope=\"row\">padding</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"padding\" data-source-ids=\"harness-source-front-page\">PE foam</td></tr><tr><th scope=\"row\">lining</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"lining\" data-source-ids=\"harness-source-front-page\">polyester knit mesh</td></tr><tr><th scope=\"row\">webbing material</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"webbing_material\" data-source-ids=\"harness-source-front-page\">polyester (30% recycled)</td></tr><tr><th scope=\"row\">buckles</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"buckles\" data-source-ids=\"harness-source-front-page\">ITW Nexus Airloc</td></tr><tr><th scope=\"row\">care</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"care\" data-source-ids=\"harness-source-front-page\"><ul class=\"values\"><li>hand wash</li><li>mild detergent</li><li>air dry</li></ul></td></tr><tr><th scope=\"row\">between sizes instruction</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"between_sizes_instruction\" data-source-ids=\"harness-source-front-page\">choose larger size</td></tr><tr><th scope=\"row\">manufacturer positioning</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"manufacturer_positioning\" data-source-ids=\"harness-source-front-page\">everyday walking; chest attachment for redirecting pulling dogs</td></tr><tr><th scope=\"row\">warranty scope</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"warranty_scope\" data-source-ids=\"harness-source-guarantee\">Material/manufacturing defects; approved US claims use an e-Gift Card at replacement value; normal wear and chewing excluded; authorized-dealer/direct purchases required</td></tr><tr><th scope=\"row\">merchant url</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"merchant_url\" data-source-ids=\"harness-source-front-json\">https://ruffwear.com/products/front-range-everyday-dog-harness?variant=41207349608531</td></tr><tr><th scope=\"row\">price</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"price\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">availability</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"availability\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">rating</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"rating\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">review count</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"review_count\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr></tbody></table></div></section>"
+      },
+      {
+        "module_id": "specialty",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "best_for",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "not_ideal",
+        "state": "RENDER",
+        "reason": "Transparent interval limit only",
+        "html": "<section id=\"not_ideal\" data-module=\"not_ideal\"><h2>Verified interval limitation</h2><p>This exact stored variant does not cover girth measurements outside its verified interval. Individual fit within the interval remains unverified.</p></section>"
+      },
+      {
+        "module_id": "pros",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "cons",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "dimensions",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "use_case_fit",
+        "state": "RENDER",
+        "reason": "Historical scoped Step 5 diagnostics; no active recommendation or numeric score",
+        "html": "<section id=\"use_case_fit\" data-module=\"use_case_fit\"><h2>Eligibility evidence — diagnostic only</h2><p>Historical evaluations below are not current suitability recommendations. A feature-design pass does not establish individual fit or control effectiveness.</p><div class=\"fact\"><h3>FEATURE DESIGN SCREEN</h3><p class=\"module-state\">ELIGIBLE</p><p>Confidence: HIGH</p><p>Missing inputs: None for this limited historical screen</p><p>Evidence scope: Explicit verified condition did not match; Explicit verified condition did not match</p><p>Recorded 2026-10-31T13:58:33.578Z</p></div><div class=\"fact\"><h3>USE CASE SUITABILITY</h3><p class=\"module-state\">INSUFFICIENT_DATA</p><p>Confidence: LOW</p><p>Missing inputs: girth_min, validated_control_requirement_evidence, handle, manufacturer_excluded_uses</p><p>Evidence scope: Explicit verified condition did not match; Explicit verified condition did not match</p><p>Recorded 2026-10-31T13:58:33.578Z</p></div><div class=\"fact\"><h3>DIMENSIONAL SCREEN</h3><p class=\"module-state\">INSUFFICIENT_DATA</p><p>Confidence: LOW</p><p>Missing inputs: girth_min</p><p>Evidence scope: Explicit verified condition did not match; Explicit verified condition did not match</p><p>Recorded 2026-10-31T13:58:33.578Z</p></div></section>"
+      },
+      {
+        "module_id": "sizing",
+        "state": "RENDER",
+        "reason": "Same-unit sourced intervals; no breed or body-fit inference",
+        "html": "<section id=\"sizing\" data-module=\"sizing\"><h2>Verified variant sizing</h2><p>Verified stored variant girth interval: 27–32 in; not a complete fit assessment</p></section>"
+      },
+      {
+        "module_id": "differences",
+        "state": "OMIT",
+        "reason": "No source-backed comparison differences in this brief",
+        "html": ""
+      },
+      {
+        "module_id": "comparison_opportunity",
+        "state": "UNKNOWN_STATE",
+        "reason": "Context exists, all targets are unpublished; no active href",
+        "html": "<section id=\"comparison_opportunity\" data-module=\"comparison_opportunity\"><h2>Planned related decisions</h2><ul><li>compare Front Range with Web Master — planned, not available as a published page</li></ul></section>"
+      },
+      {
+        "module_id": "who_should_buy",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "who_should_skip",
+        "state": "OMIT",
+        "reason": "Avoid duplicate interval-limit section",
+        "html": ""
+      },
+      {
+        "module_id": "alternatives",
+        "state": "OMIT",
+        "reason": "No verified reviewed alternative; pending records never become recommendations",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "RENDER",
+        "reason": "Only brief answers with verified claim references",
+        "html": "<section id=\"faq\" data-module=\"faq\"><h2>Questions answered by the sources</h2><details><summary>Is a front attachment documented for this exact variant?</summary><p>Manufacturer record: true. This does not establish pulling-control effectiveness.</p></details></section>"
+      },
+      {
+        "module_id": "sources",
+        "state": "RENDER",
+        "reason": "Referenced source types, dates and scope",
+        "html": "<section id=\"sources\" data-module=\"sources\"><h2>Sources and verification</h2><p>Research uses manufacturer documentation. Editorial assessment remains unapproved; design facts are not performance testing.</p><ul class=\"source-list\"><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness.js\" rel=\"noopener noreferrer\">Ruffwear Front Range exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness\" rel=\"noopener noreferrer\">Ruffwear Front Range current product specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/pages/our-guarantee\" rel=\"noopener noreferrer\">Ruffwear Trail Tested Promise / guarantee</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li></ul></section>"
+      },
+      {
+        "module_id": "disclosure",
+        "state": "OMIT",
+        "reason": "No active monetized CTA",
+        "html": ""
+      },
+      {
+        "module_id": "cta",
+        "state": "OMIT",
+        "reason": "No active valid mapped destination; do not render dead CTA",
+        "html": ""
+      },
+      {
+        "module_id": "final_verdict",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      }
+    ],
+    "provenance": [
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "brand",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dh50002lv48dyubj1k7"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "exact_product_name",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dh90004lv48qb1av3ea"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhb0006lv485f6k04zb"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhc0008lv48rlpqyel7"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "sku",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhd000alv48qtcvmu8z"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "manufacturer_variant_id",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhe000clv480xhv1sl6"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "product_type",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.045Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-front-range-30503-355m-product_type"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "species",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.039Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-front-range-30503-355m-species"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "size",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhh000glv48zs3f7gqw"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "color",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhg000elv48zg52ekdf"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "girth_min",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhk000mlv48yeleppjn"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "girth_max",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhl000olv481kxbqcw9"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "size_chart_in",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhz001ilv48fwmhj4xd"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "adjustment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhm000qlv48g1j9pafx"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "leash_attachment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhm000slv48obs6k3rc"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "front_attachment_available",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhn000ulv48umn62kad"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "front_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dho000wlv48ir4foxat"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "back_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhp000ylv481dp178am"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "handle",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "reflective_trim",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhq0010lv4859eueykk"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "light_attachment_loop",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhr0012lv48k1wokslp"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "shell",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhs0014lv485e76flhv"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "padding",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dht0016lv48cutup9su"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "lining",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhu0018lv481gedrlzj"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "webbing_material",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhv001alv483iboyh3u"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "buckles",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhw001clv48rqzcpj7a"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "care",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhx001elv484p8n1nr1"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "between_sizes_instruction",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5di1001klv48is002n8w"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "manufacturer_positioning",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhy001glv485vexhbdm"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "warranty_scope",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-guarantee"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5di2001mlv48vavcpptk"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "merchant_url",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhj000klv48yumn677b"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "price",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "availability",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "rating",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "review_count",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      }
+    ],
+    "visible_unique_value": true,
+    "unique_value_result": "VALUE_RENDER_PASS",
+    "counts": {
+      "rendered": 8,
+      "omitted": 9,
+      "blocked": 5,
+      "unknown_modules": 1,
+      "unknown_cells": 5,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 1,
+      "ctas": 0,
+      "ctas_prevented": 1,
+      "private_links": 0,
+      "links_prevented": 4
+    },
+    "structure_hash": "98ad654a58787bff637fa5f513d77d28e438fe2470b92018e70583a262420df4",
+    "publicly_publishable": false,
+    "html_sha256": "9713a66bdca07df72ebb2be54e5e42d011b59a1ea414524dff56b1642d75a345"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "template_family": "PRODUCT_REVIEW_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "7d877966ae465bd1ae9b451f26dc53ac4629d55372f953b86aba442f078d1729",
+    "data_verified_at": "2026-10-30T19:38:27.059Z",
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_PARTIAL",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/harnesses\">Harnesses</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>Ruffwear Web Master Harness Review</h1>"
+      },
+      {
+        "module_id": "image",
+        "state": "OMIT",
+        "reason": "No cleared exact-variant image; no substitute photo",
+        "html": ""
+      },
+      {
+        "module_id": "quick_verdict",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "snapshot",
+        "state": "RENDER",
+        "reason": "Verified source cells plus explicit unknowns",
+        "html": "<section id=\"snapshot\" data-module=\"snapshot\"><h2>Verified product snapshot</h2><p class=\"muted\">Scroll horizontally or use the column links to see every product and verification state. Values apply to the exact stored variants.</p><nav class=\"column-controls\" aria-label=\"Table columns\"><a href=\"#snapshot-fields\">Field names</a><a href=\"#snapshot-product-0\">Product A column</a></nav><div class=\"table-scroll\" role=\"region\" aria-label=\"Verified product snapshot\" tabindex=\"0\"><table><caption>Verified product snapshot</caption><thead><tr><th id=\"snapshot-fields\" tabindex=\"-1\" scope=\"col\">Verified field</th><th id=\"snapshot-product-0\" tabindex=\"-1\" scope=\"col\">Web Master</th></tr></thead><tbody><tr><th scope=\"row\">brand</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"brand\" data-source-ids=\"harness-source-web-json\">Ruffwear</td></tr><tr><th scope=\"row\">exact product name</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"exact_product_name\" data-source-ids=\"harness-source-web-json\">Web Master™ Dog Harness with Handle</td></tr><tr><th scope=\"row\">model</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"model\" data-source-ids=\"harness-source-web-json\">Web Master</td></tr><tr><th scope=\"row\">variant title</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-web-json\">Medium / River Rock Green (355) / New</td></tr><tr><th scope=\"row\">sku</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"sku\" data-source-ids=\"harness-source-web-json\">30104-355M</td></tr><tr><th scope=\"row\">manufacturer variant id</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"manufacturer_variant_id\" data-source-ids=\"harness-source-web-json\">42352466067539</td></tr><tr><th scope=\"row\">product type</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"product_type\" data-source-ids=\"harness-source-web-page\">DOG_HARNESS</td></tr><tr><th scope=\"row\">species</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"species\" data-source-ids=\"harness-source-web-page\">DOG</td></tr><tr><th scope=\"row\">size</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"size\" data-source-ids=\"harness-source-web-json\">Medium</td></tr><tr><th scope=\"row\">color</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"color\" data-source-ids=\"harness-source-web-json\">River Rock Green (355)</td></tr><tr><th scope=\"row\">girth min</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"girth_min\" data-source-ids=\"harness-source-web-page\">27 in</td></tr><tr><th scope=\"row\">girth max</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"girth_max\" data-source-ids=\"harness-source-web-page\">32 in</td></tr><tr><th scope=\"row\">size chart in</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"size_chart_in\" data-source-ids=\"harness-source-web-page\"><ul class=\"values\"><li>[&quot;XXS&quot;,13,17]</li><li>[&quot;XS&quot;,17,22]</li><li>[&quot;S&quot;,22,27]</li><li>[&quot;M&quot;,27,32]</li><li>[&quot;L/XL&quot;,32,42]</li></ul></td></tr><tr><th scope=\"row\">adjustment points</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"adjustment_points\" data-source-ids=\"harness-source-web-page\">4</td></tr><tr><th scope=\"row\">leash attachment points</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"leash_attachment_points\" data-source-ids=\"harness-source-web-page\">3</td></tr><tr><th scope=\"row\">front attachment available</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"front_attachment_available\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">front attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"front_attachment\" data-source-ids=\"harness-source-web-page\">nylon webbing in molded TPU</td></tr><tr><th scope=\"row\">back attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"back_attachment\" data-source-ids=\"harness-source-web-page\">anodized 6061-T6 aluminum V-ring</td></tr><tr><th scope=\"row\">handle</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"handle\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">reflective trim</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"reflective_trim\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">light attachment loop</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"light_attachment_loop\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">shell</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"shell\" data-source-ids=\"harness-source-web-page\">150D polyester ripstop, PU coating, 40% recycled content</td></tr><tr><th scope=\"row\">padding</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"padding\" data-source-ids=\"harness-source-web-page\">closed-cell foam</td></tr><tr><th scope=\"row\">lining</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"lining\" data-source-ids=\"harness-source-web-page\">polyester knit mesh</td></tr><tr><th scope=\"row\">webbing material</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"webbing_material\" data-source-ids=\"harness-source-web-page\">polypropylene</td></tr><tr><th scope=\"row\">buckles</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"buckles\" data-source-ids=\"harness-source-web-page\">ITW Nexus Airloc</td></tr><tr><th scope=\"row\">care</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"care\" data-source-ids=\"harness-source-web-page\"><ul class=\"values\"><li>hand wash</li><li>mild detergent</li><li>air dry</li></ul></td></tr><tr><th scope=\"row\">between sizes instruction</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"between_sizes_instruction\" data-source-ids=\"harness-source-web-page\">choose smaller size</td></tr><tr><th scope=\"row\">manufacturer positioning</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"manufacturer_positioning\" data-source-ids=\"harness-source-web-page\">handle-assisted navigation of technical terrain; chest attachment for redirecting pulling dogs</td></tr><tr><th scope=\"row\">warranty scope</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"warranty_scope\" data-source-ids=\"harness-source-guarantee\">Material/manufacturing defects; approved US claims use an e-Gift Card at replacement value; normal wear and chewing excluded; authorized-dealer/direct purchases required</td></tr><tr><th scope=\"row\">merchant url</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"merchant_url\" data-source-ids=\"harness-source-web-json\">https://ruffwear.com/products/web-master-harness?variant=42352466067539</td></tr><tr><th scope=\"row\">price</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"price\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">availability</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"availability\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">rating</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"rating\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">review count</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"review_count\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr></tbody></table></div></section>"
+      },
+      {
+        "module_id": "specialty",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "best_for",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "not_ideal",
+        "state": "RENDER",
+        "reason": "Transparent interval limit only",
+        "html": "<section id=\"not_ideal\" data-module=\"not_ideal\"><h2>Verified interval limitation</h2><p>This exact stored variant does not cover girth measurements outside its verified interval. Individual fit within the interval remains unverified.</p></section>"
+      },
+      {
+        "module_id": "pros",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "cons",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "dimensions",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "use_case_fit",
+        "state": "RENDER",
+        "reason": "Historical scoped Step 5 diagnostics; no active recommendation or numeric score",
+        "html": "<section id=\"use_case_fit\" data-module=\"use_case_fit\"><h2>Eligibility evidence — diagnostic only</h2><p>Historical evaluations below are not current suitability recommendations. A feature-design pass does not establish individual fit or control effectiveness.</p><div class=\"fact\"><h3>FEATURE DESIGN SCREEN</h3><p class=\"module-state\">ELIGIBLE</p><p>Confidence: HIGH</p><p>Missing inputs: None for this limited historical screen</p><p>Evidence scope: Explicit verified condition did not match; Explicit verified condition did not match</p><p>Recorded 2026-10-31T13:58:33.578Z</p></div><div class=\"fact\"><h3>USE CASE SUITABILITY</h3><p class=\"module-state\">INSUFFICIENT_DATA</p><p>Confidence: LOW</p><p>Missing inputs: girth_min, validated_control_requirement_evidence, manufacturer_excluded_uses</p><p>Evidence scope: Explicit verified condition did not match; Explicit verified condition did not match</p><p>Recorded 2026-10-31T13:58:33.578Z</p></div><div class=\"fact\"><h3>DIMENSIONAL SCREEN</h3><p class=\"module-state\">INSUFFICIENT_DATA</p><p>Confidence: LOW</p><p>Missing inputs: girth_min</p><p>Evidence scope: Explicit verified condition did not match; Explicit verified condition did not match</p><p>Recorded 2026-10-31T13:58:33.578Z</p></div></section>"
+      },
+      {
+        "module_id": "sizing",
+        "state": "RENDER",
+        "reason": "Same-unit sourced intervals; no breed or body-fit inference",
+        "html": "<section id=\"sizing\" data-module=\"sizing\"><h2>Verified variant sizing</h2><p>Verified stored variant girth interval: 27–32 in; not a complete fit assessment</p></section>"
+      },
+      {
+        "module_id": "differences",
+        "state": "OMIT",
+        "reason": "No source-backed comparison differences in this brief",
+        "html": ""
+      },
+      {
+        "module_id": "comparison_opportunity",
+        "state": "UNKNOWN_STATE",
+        "reason": "Context exists, all targets are unpublished; no active href",
+        "html": "<section id=\"comparison_opportunity\" data-module=\"comparison_opportunity\"><h2>Planned related decisions</h2><ul><li>compare Front Range with Web Master — planned, not available as a published page</li></ul></section>"
+      },
+      {
+        "module_id": "who_should_buy",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "who_should_skip",
+        "state": "OMIT",
+        "reason": "Avoid duplicate interval-limit section",
+        "html": ""
+      },
+      {
+        "module_id": "alternatives",
+        "state": "OMIT",
+        "reason": "No verified reviewed alternative; pending records never become recommendations",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "RENDER",
+        "reason": "Only brief answers with verified claim references",
+        "html": "<section id=\"faq\" data-module=\"faq\"><h2>Questions answered by the sources</h2><details><summary>Is a front attachment documented for this exact variant?</summary><p>Manufacturer record: true. This does not establish pulling-control effectiveness.</p></details></section>"
+      },
+      {
+        "module_id": "sources",
+        "state": "RENDER",
+        "reason": "Referenced source types, dates and scope",
+        "html": "<section id=\"sources\" data-module=\"sources\"><h2>Sources and verification</h2><p>Research uses manufacturer documentation. Editorial assessment remains unapproved; design facts are not performance testing.</p><ul class=\"source-list\"><li><a href=\"https://ruffwear.com/pages/our-guarantee\" rel=\"noopener noreferrer\">Ruffwear Trail Tested Promise / guarantee</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness.js\" rel=\"noopener noreferrer\">Ruffwear Web Master exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness\" rel=\"noopener noreferrer\">Ruffwear Web Master current specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li></ul></section>"
+      },
+      {
+        "module_id": "disclosure",
+        "state": "OMIT",
+        "reason": "No active monetized CTA",
+        "html": ""
+      },
+      {
+        "module_id": "cta",
+        "state": "OMIT",
+        "reason": "No active valid mapped destination; do not render dead CTA",
+        "html": ""
+      },
+      {
+        "module_id": "final_verdict",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      }
+    ],
+    "provenance": [
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "brand",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dib001qlv483hlf321y"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "exact_product_name",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dic001slv48rrybsnqc"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5did001ulv48dt3dk64q"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5die001wlv48q14e66od"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "sku",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dif001ylv48bez964fw"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "manufacturer_variant_id",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dig0020lv48xitj5xlc"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "product_type",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.059Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-web-master-30104-355m-product_type"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "species",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.058Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-web-master-30104-355m-species"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "size",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dii0024lv48i6ig432q"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "color",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dih0022lv480c566kh3"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "girth_min",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dik002alv48wq3x6204"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "girth_max",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dil002clv486n8gikmc"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "size_chart_in",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diz0036lv4878a8zi5t"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "adjustment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dim002elv48odv3uv8a"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "leash_attachment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5din002glv48awifv4kt"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "front_attachment_available",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dio002ilv48d2c31xim"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "front_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dip002klv48na4fcq9v"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "back_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diq002mlv48oduwwcum"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "handle",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dj1003alv4831oo9lu8"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "reflective_trim",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diq002olv48kdlhuxad"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "light_attachment_loop",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dir002qlv487dmccs34"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "shell",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dis002slv485bea6ymz"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "padding",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diu002ulv484et0tmts"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "lining",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5div002wlv48lofz60uu"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "webbing_material",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5div002ylv48d9x6mt9q"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "buckles",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diw0030lv48ajg42pal"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "care",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dix0032lv48skbs1lnb"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "between_sizes_instruction",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dj00038lv48grifrv6w"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "manufacturer_positioning",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diy0034lv483qrnpcpw"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "warranty_scope",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-guarantee"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dj3003elv48r1fgyvmu"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "merchant_url",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dij0028lv489w7dd7p0"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "price",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "availability",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "rating",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "review_count",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      }
+    ],
+    "visible_unique_value": true,
+    "unique_value_result": "VALUE_RENDER_PASS",
+    "counts": {
+      "rendered": 8,
+      "omitted": 9,
+      "blocked": 5,
+      "unknown_modules": 1,
+      "unknown_cells": 4,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 1,
+      "ctas": 0,
+      "ctas_prevented": 1,
+      "private_links": 0,
+      "links_prevented": 4
+    },
+    "structure_hash": "1ed7a31b41c529478be1083b3015012a7091018f45cd67b09ae9e43c5562b025",
+    "publicly_publishable": false,
+    "html_sha256": "72e521b8a1d1e23368b69f12c166594d2202033c19a16f10647dade95907312d"
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "template_family": "COMPARISON_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "4a45b19b251e499e450068a524498f9adca25357a997efeb51f5b2f3e77b2ae5",
+    "data_verified_at": "2026-10-30T19:38:27.059Z",
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_PARTIAL",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/harnesses\">Harnesses</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>Ruffwear Front Range vs Web Master Harnesses</h1>"
+      },
+      {
+        "module_id": "image",
+        "state": "OMIT",
+        "reason": "No cleared exact-variant image; no substitute photo",
+        "html": ""
+      },
+      {
+        "module_id": "quick_decision",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "product_summaries",
+        "state": "OMIT",
+        "reason": "Exact identities already retained in table columns; no repetitive summary prose",
+        "html": ""
+      },
+      {
+        "module_id": "shared_attributes",
+        "state": "RENDER",
+        "reason": "Verified source cells plus explicit unknowns",
+        "html": "<section id=\"shared_attributes\" data-module=\"shared_attributes\"><h2>Shared verified attributes</h2><p class=\"muted\">Scroll horizontally or use the column links to see every product and verification state. Values apply to the exact stored variants.</p><nav class=\"column-controls\" aria-label=\"Table columns\"><a href=\"#shared_attributes-fields\">Field names</a><a href=\"#shared_attributes-product-0\">Product A column</a><a href=\"#shared_attributes-product-1\">Product B column</a></nav><div class=\"table-scroll\" role=\"region\" aria-label=\"Shared verified attributes\" tabindex=\"0\"><table><caption>Shared verified attributes</caption><thead><tr><th id=\"shared_attributes-fields\" tabindex=\"-1\" scope=\"col\">Verified field</th><th id=\"shared_attributes-product-0\" tabindex=\"-1\" scope=\"col\">Front Range</th><th id=\"shared_attributes-product-1\" tabindex=\"-1\" scope=\"col\">Web Master</th></tr></thead><tbody><tr><th scope=\"row\">brand</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"brand\" data-source-ids=\"harness-source-front-json\">Ruffwear</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"brand\" data-source-ids=\"harness-source-web-json\">Ruffwear</td></tr><tr><th scope=\"row\">exact product name</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"exact_product_name\" data-source-ids=\"harness-source-front-json\">Front Range® Harness</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"exact_product_name\" data-source-ids=\"harness-source-web-json\">Web Master™ Dog Harness with Handle</td></tr><tr><th scope=\"row\">model</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"model\" data-source-ids=\"harness-source-front-json\">Front Range</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"model\" data-source-ids=\"harness-source-web-json\">Web Master</td></tr><tr><th scope=\"row\">variant title</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-front-json\">Medium / River Rock Green (355) / New</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-web-json\">Medium / River Rock Green (355) / New</td></tr><tr><th scope=\"row\">sku</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"sku\" data-source-ids=\"harness-source-front-json\">30503-355M</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"sku\" data-source-ids=\"harness-source-web-json\">30104-355M</td></tr><tr><th scope=\"row\">manufacturer variant id</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"manufacturer_variant_id\" data-source-ids=\"harness-source-front-json\">41207349608531</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"manufacturer_variant_id\" data-source-ids=\"harness-source-web-json\">42352466067539</td></tr><tr><th scope=\"row\">product type</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"product_type\" data-source-ids=\"harness-source-front-page\">DOG_HARNESS</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"product_type\" data-source-ids=\"harness-source-web-page\">DOG_HARNESS</td></tr><tr><th scope=\"row\">species</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"species\" data-source-ids=\"harness-source-front-page\">DOG</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"species\" data-source-ids=\"harness-source-web-page\">DOG</td></tr><tr><th scope=\"row\">size</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"size\" data-source-ids=\"harness-source-front-json\">Medium</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"size\" data-source-ids=\"harness-source-web-json\">Medium</td></tr><tr><th scope=\"row\">color</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"color\" data-source-ids=\"harness-source-front-json\">River Rock Green (355)</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"color\" data-source-ids=\"harness-source-web-json\">River Rock Green (355)</td></tr><tr><th scope=\"row\">girth min</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"girth_min\" data-source-ids=\"harness-source-front-page\">27 in</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"girth_min\" data-source-ids=\"harness-source-web-page\">27 in</td></tr><tr><th scope=\"row\">girth max</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"girth_max\" data-source-ids=\"harness-source-front-page\">32 in</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"girth_max\" data-source-ids=\"harness-source-web-page\">32 in</td></tr><tr><th scope=\"row\">size chart in</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"size_chart_in\" data-source-ids=\"harness-source-front-page\"><ul class=\"values\"><li>[&quot;XXS&quot;,13,17]</li><li>[&quot;XS&quot;,17,22]</li><li>[&quot;S&quot;,22,27]</li><li>[&quot;M&quot;,27,32]</li><li>[&quot;L/XL&quot;,32,42]</li></ul></td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"size_chart_in\" data-source-ids=\"harness-source-web-page\"><ul class=\"values\"><li>[&quot;XXS&quot;,13,17]</li><li>[&quot;XS&quot;,17,22]</li><li>[&quot;S&quot;,22,27]</li><li>[&quot;M&quot;,27,32]</li><li>[&quot;L/XL&quot;,32,42]</li></ul></td></tr><tr><th scope=\"row\">adjustment points</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"adjustment_points\" data-source-ids=\"harness-source-front-page\">4</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"adjustment_points\" data-source-ids=\"harness-source-web-page\">4</td></tr><tr><th scope=\"row\">leash attachment points</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"leash_attachment_points\" data-source-ids=\"harness-source-front-page\">2</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"leash_attachment_points\" data-source-ids=\"harness-source-web-page\">3</td></tr><tr><th scope=\"row\">front attachment available</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"front_attachment_available\" data-source-ids=\"harness-source-front-page\">true</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"front_attachment_available\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">front attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"front_attachment\" data-source-ids=\"harness-source-front-page\">nylon webbing with TPU tube</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"front_attachment\" data-source-ids=\"harness-source-web-page\">nylon webbing in molded TPU</td></tr><tr><th scope=\"row\">back attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"back_attachment\" data-source-ids=\"harness-source-front-page\">anodized 6061-T6 aluminum V-ring</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"back_attachment\" data-source-ids=\"harness-source-web-page\">anodized 6061-T6 aluminum V-ring</td></tr><tr><th scope=\"row\">handle</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"handle\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"handle\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">reflective trim</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"reflective_trim\" data-source-ids=\"harness-source-front-page\">true</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"reflective_trim\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">light attachment loop</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"light_attachment_loop\" data-source-ids=\"harness-source-front-page\">true</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"light_attachment_loop\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">shell</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"shell\" data-source-ids=\"harness-source-front-page\">300D recycled polyester ripstop, nonfluorinated DWR and PU coating</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"shell\" data-source-ids=\"harness-source-web-page\">150D polyester ripstop, PU coating, 40% recycled content</td></tr><tr><th scope=\"row\">padding</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"padding\" data-source-ids=\"harness-source-front-page\">PE foam</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"padding\" data-source-ids=\"harness-source-web-page\">closed-cell foam</td></tr><tr><th scope=\"row\">lining</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"lining\" data-source-ids=\"harness-source-front-page\">polyester knit mesh</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"lining\" data-source-ids=\"harness-source-web-page\">polyester knit mesh</td></tr><tr><th scope=\"row\">webbing material</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"webbing_material\" data-source-ids=\"harness-source-front-page\">polyester (30% recycled)</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"webbing_material\" data-source-ids=\"harness-source-web-page\">polypropylene</td></tr><tr><th scope=\"row\">buckles</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"buckles\" data-source-ids=\"harness-source-front-page\">ITW Nexus Airloc</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"buckles\" data-source-ids=\"harness-source-web-page\">ITW Nexus Airloc</td></tr><tr><th scope=\"row\">care</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"care\" data-source-ids=\"harness-source-front-page\"><ul class=\"values\"><li>hand wash</li><li>mild detergent</li><li>air dry</li></ul></td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"care\" data-source-ids=\"harness-source-web-page\"><ul class=\"values\"><li>hand wash</li><li>mild detergent</li><li>air dry</li></ul></td></tr><tr><th scope=\"row\">between sizes instruction</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"between_sizes_instruction\" data-source-ids=\"harness-source-front-page\">choose larger size</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"between_sizes_instruction\" data-source-ids=\"harness-source-web-page\">choose smaller size</td></tr><tr><th scope=\"row\">manufacturer positioning</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"manufacturer_positioning\" data-source-ids=\"harness-source-front-page\">everyday walking; chest attachment for redirecting pulling dogs</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"manufacturer_positioning\" data-source-ids=\"harness-source-web-page\">handle-assisted navigation of technical terrain; chest attachment for redirecting pulling dogs</td></tr><tr><th scope=\"row\">warranty scope</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"warranty_scope\" data-source-ids=\"harness-source-guarantee\">Material/manufacturing defects; approved US claims use an e-Gift Card at replacement value; normal wear and chewing excluded; authorized-dealer/direct purchases required</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"warranty_scope\" data-source-ids=\"harness-source-guarantee\">Material/manufacturing defects; approved US claims use an e-Gift Card at replacement value; normal wear and chewing excluded; authorized-dealer/direct purchases required</td></tr><tr><th scope=\"row\">merchant url</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"merchant_url\" data-source-ids=\"harness-source-front-json\">https://ruffwear.com/products/front-range-everyday-dog-harness?variant=41207349608531</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"merchant_url\" data-source-ids=\"harness-source-web-json\">https://ruffwear.com/products/web-master-harness?variant=42352466067539</td></tr><tr><th scope=\"row\">price</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"price\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"price\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">availability</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"availability\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"availability\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">rating</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"rating\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"rating\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">review count</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"review_count\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"review_count\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr></tbody></table></div></section>"
+      },
+      {
+        "module_id": "differences",
+        "state": "RENDER",
+        "reason": "Verified decision differences only",
+        "html": "<section id=\"differences\" data-module=\"differences\"><h2>Documented differences</h2><div class=\"facts\"><div class=\"fact\"><h3>leash attachment points</h3><p>Product A: 2</p><p>Product B: 3</p><p>Configuration or model-specific sizing instruction; not proof of performance or fit</p></div><div class=\"fact\"><h3>between sizes instruction</h3><p>Product A: choose larger size</p><p>Product B: choose smaller size</p><p>Configuration or model-specific sizing instruction; not proof of performance or fit</p></div></div></section>"
+      },
+      {
+        "module_id": "advantage_a",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "advantage_b",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "best_user_a",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "best_user_b",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "limitations",
+        "state": "RENDER",
+        "reason": "Actual unresolved critical scope",
+        "html": "<section id=\"limitations\" data-module=\"limitations\"><h2>Decision limits</h2><p>Individual fit and final editorial conclusions remain unverified. See the missing-evidence diagnostic before interpreting the documented differences.</p></section>"
+      },
+      {
+        "module_id": "alternative_paths",
+        "state": "OMIT",
+        "reason": "No verified reviewed alternative; pending records never become recommendations",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "sources",
+        "state": "RENDER",
+        "reason": "Referenced source types, dates and scope",
+        "html": "<section id=\"sources\" data-module=\"sources\"><h2>Sources and verification</h2><p>Research uses manufacturer documentation. Editorial assessment remains unapproved; design facts are not performance testing.</p><ul class=\"source-list\"><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness.js\" rel=\"noopener noreferrer\">Ruffwear Front Range exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness\" rel=\"noopener noreferrer\">Ruffwear Front Range current product specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/pages/our-guarantee\" rel=\"noopener noreferrer\">Ruffwear Trail Tested Promise / guarantee</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness.js\" rel=\"noopener noreferrer\">Ruffwear Web Master exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness\" rel=\"noopener noreferrer\">Ruffwear Web Master current specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li></ul></section>"
+      },
+      {
+        "module_id": "disclosure",
+        "state": "OMIT",
+        "reason": "No active monetized CTA",
+        "html": ""
+      },
+      {
+        "module_id": "cta",
+        "state": "OMIT",
+        "reason": "No active valid mapped destination; do not render dead CTA",
+        "html": ""
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "brand",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dh50002lv48dyubj1k7"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "brand",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dib001qlv483hlf321y"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "exact_product_name",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dh90004lv48qb1av3ea"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "exact_product_name",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dic001slv48rrybsnqc"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhb0006lv485f6k04zb"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5did001ulv48dt3dk64q"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhc0008lv48rlpqyel7"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5die001wlv48q14e66od"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "sku",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhd000alv48qtcvmu8z"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "sku",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dif001ylv48bez964fw"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "manufacturer_variant_id",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhe000clv480xhv1sl6"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "manufacturer_variant_id",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dig0020lv48xitj5xlc"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "product_type",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.045Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-front-range-30503-355m-product_type"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "product_type",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.059Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-web-master-30104-355m-product_type"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "species",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.039Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-front-range-30503-355m-species"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "species",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T19:38:27.058Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "core2-harness-20261030-web-master-30104-355m-species"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "size",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhh000glv48zs3f7gqw"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "size",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dii0024lv48i6ig432q"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "color",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhg000elv48zg52ekdf"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "color",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dih0022lv480c566kh3"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "girth_min",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhk000mlv48yeleppjn"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "girth_min",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dik002alv48wq3x6204"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "girth_max",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhl000olv481kxbqcw9"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "girth_max",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dil002clv486n8gikmc"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "size_chart_in",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhz001ilv48fwmhj4xd"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "size_chart_in",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diz0036lv4878a8zi5t"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "adjustment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhm000qlv48g1j9pafx"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "adjustment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dim002elv48odv3uv8a"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "leash_attachment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhm000slv48obs6k3rc"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "leash_attachment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5din002glv48awifv4kt"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "front_attachment_available",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhn000ulv48umn62kad"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "front_attachment_available",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dio002ilv48d2c31xim"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "front_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dho000wlv48ir4foxat"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "front_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dip002klv48na4fcq9v"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "back_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhp000ylv481dp178am"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "back_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diq002mlv48oduwwcum"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "handle",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "handle",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dj1003alv4831oo9lu8"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "reflective_trim",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhq0010lv4859eueykk"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "reflective_trim",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diq002olv48kdlhuxad"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "light_attachment_loop",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhr0012lv48k1wokslp"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "light_attachment_loop",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dir002qlv487dmccs34"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "shell",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhs0014lv485e76flhv"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "shell",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dis002slv485bea6ymz"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "padding",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dht0016lv48cutup9su"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "padding",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diu002ulv484et0tmts"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "lining",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhu0018lv481gedrlzj"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "lining",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5div002wlv48lofz60uu"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "webbing_material",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhv001alv483iboyh3u"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "webbing_material",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5div002ylv48d9x6mt9q"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "buckles",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhw001clv48rqzcpj7a"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "buckles",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diw0030lv48ajg42pal"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "care",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhx001elv484p8n1nr1"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "care",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dix0032lv48skbs1lnb"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "between_sizes_instruction",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5di1001klv48is002n8w"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "between_sizes_instruction",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dj00038lv48grifrv6w"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "manufacturer_positioning",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhy001glv485vexhbdm"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "manufacturer_positioning",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diy0034lv483qrnpcpw"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "warranty_scope",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-guarantee"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5di2001mlv48vavcpptk"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "warranty_scope",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-guarantee"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dj3003elv48r1fgyvmu"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "merchant_url",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhj000klv48yumn677b"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "merchant_url",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dij0028lv489w7dd7p0"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "price",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "price",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "availability",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "availability",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "rating",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "rating",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "review_count",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "review_count",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      }
+    ],
+    "visible_unique_value": true,
+    "unique_value_result": "VALUE_RENDER_PASS",
+    "counts": {
+      "rendered": 6,
+      "omitted": 6,
+      "blocked": 5,
+      "unknown_modules": 0,
+      "unknown_cells": 9,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 2,
+      "ctas": 0,
+      "ctas_prevented": 2,
+      "private_links": 0,
+      "links_prevented": 4
+    },
+    "structure_hash": "e43ff0e06872eeeecc08db638dfe1088a25fe7368a294fb09aa2d0aa00aa5b8f",
+    "publicly_publishable": false,
+    "html_sha256": "b24894c5c87671483763f1686b811c5a8b03dfe01dd5b30132848138c722640c"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "49c79ad022c983e7b9807ddefcaffe4a22cc0a779ffae034afad6738679b8957",
+    "data_verified_at": "2026-10-30T00:00:00.000Z",
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_PARTIAL",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/harnesses\">Harnesses</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>How to measure a dog for a harness</h1>"
+      },
+      {
+        "module_id": "direct_answer",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "definition",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "decision_steps",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "verified_criteria",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "sizing",
+        "state": "RENDER",
+        "reason": "Same-unit sourced intervals; no breed or body-fit inference",
+        "html": "<section id=\"sizing\" data-module=\"sizing\"><h2>Verified variant sizing</h2><p>Verified stored variant girth interval: 27–32 in; not a complete fit assessment</p><p>Verified stored variant girth interval: 27–32 in; not a complete fit assessment</p></section>"
+      },
+      {
+        "module_id": "mistakes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "choice_changes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "related_reviews",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "relevant_comparisons",
+        "state": "UNKNOWN_STATE",
+        "reason": "Context exists, all targets are unpublished; no active href",
+        "html": "<section id=\"relevant_comparisons\" data-module=\"relevant_comparisons\"><h2>Planned related decisions</h2><ul><li>compare Front Range with Web Master — planned, not available as a published page</li></ul></section>"
+      },
+      {
+        "module_id": "commercial_pages",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "source_context",
+        "state": "RENDER",
+        "reason": "Verified source cells plus explicit unknowns",
+        "html": "<section id=\"source_context\" data-module=\"source_context\"><h2>Verified model-specific research inputs</h2><p class=\"muted\">Scroll horizontally or use the column links to see every product and verification state. Values apply to the exact stored variants.</p><nav class=\"column-controls\" aria-label=\"Table columns\"><a href=\"#source_context-fields\">Field names</a><a href=\"#source_context-product-0\">Product A column</a><a href=\"#source_context-product-1\">Product B column</a></nav><div class=\"table-scroll\" role=\"region\" aria-label=\"Verified model-specific research inputs\" tabindex=\"0\"><table><caption>Verified model-specific research inputs</caption><thead><tr><th id=\"source_context-fields\" tabindex=\"-1\" scope=\"col\">Verified field</th><th id=\"source_context-product-0\" tabindex=\"-1\" scope=\"col\">Front Range</th><th id=\"source_context-product-1\" tabindex=\"-1\" scope=\"col\">Web Master</th></tr></thead><tbody><tr><th scope=\"row\">model</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"model\" data-source-ids=\"harness-source-front-json\">Front Range</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"model\" data-source-ids=\"harness-source-web-json\">Web Master</td></tr><tr><th scope=\"row\">variant title</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-front-json\">Medium / River Rock Green (355) / New</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-web-json\">Medium / River Rock Green (355) / New</td></tr><tr><th scope=\"row\">girth min</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"girth_min\" data-source-ids=\"harness-source-front-page\">27 in</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"girth_min\" data-source-ids=\"harness-source-web-page\">27 in</td></tr><tr><th scope=\"row\">girth max</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"girth_max\" data-source-ids=\"harness-source-front-page\">32 in</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"girth_max\" data-source-ids=\"harness-source-web-page\">32 in</td></tr><tr><th scope=\"row\">size chart in</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"size_chart_in\" data-source-ids=\"harness-source-front-page\"><ul class=\"values\"><li>[&quot;XXS&quot;,13,17]</li><li>[&quot;XS&quot;,17,22]</li><li>[&quot;S&quot;,22,27]</li><li>[&quot;M&quot;,27,32]</li><li>[&quot;L/XL&quot;,32,42]</li></ul></td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"size_chart_in\" data-source-ids=\"harness-source-web-page\"><ul class=\"values\"><li>[&quot;XXS&quot;,13,17]</li><li>[&quot;XS&quot;,17,22]</li><li>[&quot;S&quot;,22,27]</li><li>[&quot;M&quot;,27,32]</li><li>[&quot;L/XL&quot;,32,42]</li></ul></td></tr><tr><th scope=\"row\">between sizes instruction</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"between_sizes_instruction\" data-source-ids=\"harness-source-front-page\">choose larger size</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"between_sizes_instruction\" data-source-ids=\"harness-source-web-page\">choose smaller size</td></tr><tr><th scope=\"row\">measurement instructions</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"measurement_instructions\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"measurement_instructions\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr></tbody></table></div></section>"
+      },
+      {
+        "module_id": "sources",
+        "state": "RENDER",
+        "reason": "Referenced source types, dates and scope",
+        "html": "<section id=\"sources\" data-module=\"sources\"><h2>Sources and verification</h2><p>Research uses manufacturer documentation. Editorial assessment remains unapproved; design facts are not performance testing.</p><ul class=\"source-list\"><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness.js\" rel=\"noopener noreferrer\">Ruffwear Front Range exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness\" rel=\"noopener noreferrer\">Ruffwear Front Range current product specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness.js\" rel=\"noopener noreferrer\">Ruffwear Web Master exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness\" rel=\"noopener noreferrer\">Ruffwear Web Master current specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li></ul></section>"
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhb0006lv485f6k04zb"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5did001ulv48dt3dk64q"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhc0008lv48rlpqyel7"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5die001wlv48q14e66od"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "girth_min",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhk000mlv48yeleppjn"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "girth_min",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dik002alv48wq3x6204"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "girth_max",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhl000olv481kxbqcw9"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "girth_max",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dil002clv486n8gikmc"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "size_chart_in",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhz001ilv48fwmhj4xd"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "size_chart_in",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diz0036lv4878a8zi5t"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "between_sizes_instruction",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5di1001klv48is002n8w"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "between_sizes_instruction",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dj00038lv48grifrv6w"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "measurement_instructions",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "measurement_instructions",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      }
+    ],
+    "visible_unique_value": true,
+    "unique_value_result": "VALUE_RENDER_PASS",
+    "counts": {
+      "rendered": 5,
+      "omitted": 8,
+      "blocked": 1,
+      "unknown_modules": 1,
+      "unknown_cells": 2,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 0,
+      "ctas": 0,
+      "ctas_prevented": 0,
+      "private_links": 0,
+      "links_prevented": 2
+    },
+    "structure_hash": "c501e01e1dc3b97f03285e796013588cf8f0f99905c6c68c7585ae8414775768",
+    "publicly_publishable": false,
+    "html_sha256": "d8c1bfdb2968f13d972f9fae0bfe6c73450e810c65fc0658d98bc7ee4cda5afb"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "e13451d8a992a04e797737d8e83d458d4e391c5c0cb27abb1220ce11fb9da823",
+    "data_verified_at": "2026-10-30T00:00:00.000Z",
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_PARTIAL",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/harnesses\">Harnesses</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>How to clean a dog harness</h1>"
+      },
+      {
+        "module_id": "direct_answer",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "definition",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "decision_steps",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "verified_criteria",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "sizing",
+        "state": "OMIT",
+        "reason": "No verified applicable dimensional interval",
+        "html": ""
+      },
+      {
+        "module_id": "mistakes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "choice_changes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "related_reviews",
+        "state": "UNKNOWN_STATE",
+        "reason": "Context exists, all targets are unpublished; no active href",
+        "html": "<section id=\"related_reviews\" data-module=\"related_reviews\"><h2>Planned related decisions</h2><ul><li>ruffwear front range harness review — planned, not available as a published page</li></ul></section>"
+      },
+      {
+        "module_id": "relevant_comparisons",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "commercial_pages",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "source_context",
+        "state": "RENDER",
+        "reason": "Verified source cells plus explicit unknowns",
+        "html": "<section id=\"source_context\" data-module=\"source_context\"><h2>Verified model-specific research inputs</h2><p class=\"muted\">Scroll horizontally or use the column links to see every product and verification state. Values apply to the exact stored variants.</p><nav class=\"column-controls\" aria-label=\"Table columns\"><a href=\"#source_context-fields\">Field names</a><a href=\"#source_context-product-0\">Product A column</a><a href=\"#source_context-product-1\">Product B column</a></nav><div class=\"table-scroll\" role=\"region\" aria-label=\"Verified model-specific research inputs\" tabindex=\"0\"><table><caption>Verified model-specific research inputs</caption><thead><tr><th id=\"source_context-fields\" tabindex=\"-1\" scope=\"col\">Verified field</th><th id=\"source_context-product-0\" tabindex=\"-1\" scope=\"col\">Front Range</th><th id=\"source_context-product-1\" tabindex=\"-1\" scope=\"col\">Web Master</th></tr></thead><tbody><tr><th scope=\"row\">model</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"model\" data-source-ids=\"harness-source-front-json\">Front Range</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"model\" data-source-ids=\"harness-source-web-json\">Web Master</td></tr><tr><th scope=\"row\">variant title</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-front-json\">Medium / River Rock Green (355) / New</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"variant_title\" data-source-ids=\"harness-source-web-json\">Medium / River Rock Green (355) / New</td></tr><tr><th scope=\"row\">care</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"care\" data-source-ids=\"harness-source-front-page\"><ul class=\"values\"><li>hand wash</li><li>mild detergent</li><li>air dry</li></ul></td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"care\" data-source-ids=\"harness-source-web-page\"><ul class=\"values\"><li>hand wash</li><li>mild detergent</li><li>air dry</li></ul></td></tr><tr><th scope=\"row\">shell</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"shell\" data-source-ids=\"harness-source-front-page\">300D recycled polyester ripstop, nonfluorinated DWR and PU coating</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"shell\" data-source-ids=\"harness-source-web-page\">150D polyester ripstop, PU coating, 40% recycled content</td></tr><tr><th scope=\"row\">padding</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"padding\" data-source-ids=\"harness-source-front-page\">PE foam</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"padding\" data-source-ids=\"harness-source-web-page\">closed-cell foam</td></tr><tr><th scope=\"row\">hardware inspection guidance</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"hardware_inspection_guidance\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"hardware_inspection_guidance\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">drying guidance</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"drying_guidance\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"drying_guidance\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr></tbody></table></div></section>"
+      },
+      {
+        "module_id": "sources",
+        "state": "RENDER",
+        "reason": "Referenced source types, dates and scope",
+        "html": "<section id=\"sources\" data-module=\"sources\"><h2>Sources and verification</h2><p>Research uses manufacturer documentation. Editorial assessment remains unapproved; design facts are not performance testing.</p><ul class=\"source-list\"><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness.js\" rel=\"noopener noreferrer\">Ruffwear Front Range exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness\" rel=\"noopener noreferrer\">Ruffwear Front Range current product specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness.js\" rel=\"noopener noreferrer\">Ruffwear Web Master exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness\" rel=\"noopener noreferrer\">Ruffwear Web Master current specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li></ul></section>"
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhb0006lv485f6k04zb"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5did001ulv48dt3dk64q"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhc0008lv48rlpqyel7"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "variant_title",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5die001wlv48q14e66od"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "care",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhx001elv484p8n1nr1"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "care",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dix0032lv48skbs1lnb"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "shell",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhs0014lv485e76flhv"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "shell",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dis002slv485bea6ymz"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "padding",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dht0016lv48cutup9su"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "padding",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diu002ulv484et0tmts"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "hardware_inspection_guidance",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "hardware_inspection_guidance",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "drying_guidance",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "drying_guidance",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      }
+    ],
+    "visible_unique_value": true,
+    "unique_value_result": "VALUE_RENDER_PASS",
+    "counts": {
+      "rendered": 4,
+      "omitted": 9,
+      "blocked": 1,
+      "unknown_modules": 1,
+      "unknown_cells": 4,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 0,
+      "ctas": 0,
+      "ctas_prevented": 0,
+      "private_links": 0,
+      "links_prevented": 2
+    },
+    "structure_hash": "7520dc9a1b0dd54de376fa0f294a246a0dd96654a0d551824fcd39e77e009261",
+    "publicly_publishable": false,
+    "html_sha256": "ddd52d687b22a3c685bc862284c1f792cec9c7c6062b383b4dca5803ee0cb616"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "70f0820f9e8ccd3acd64f36dc309230c0c19725ab4d4a7f3c5cc7cad862873ed",
+    "data_verified_at": "2026-10-30T00:00:00.000Z",
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_PARTIAL",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/harnesses\">Harnesses</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>Front clip vs back clip harness</h1>"
+      },
+      {
+        "module_id": "direct_answer",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "definition",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "decision_steps",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "verified_criteria",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "sizing",
+        "state": "OMIT",
+        "reason": "No verified applicable dimensional interval",
+        "html": ""
+      },
+      {
+        "module_id": "mistakes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "choice_changes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "related_reviews",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "relevant_comparisons",
+        "state": "UNKNOWN_STATE",
+        "reason": "Context exists, all targets are unpublished; no active href",
+        "html": "<section id=\"relevant_comparisons\" data-module=\"relevant_comparisons\"><h2>Planned related decisions</h2><ul><li>compare Front Range with Web Master — planned, not available as a published page</li></ul></section>"
+      },
+      {
+        "module_id": "commercial_pages",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "source_context",
+        "state": "RENDER",
+        "reason": "Verified source cells plus explicit unknowns",
+        "html": "<section id=\"source_context\" data-module=\"source_context\"><h2>Verified model-specific research inputs</h2><p class=\"muted\">Scroll horizontally or use the column links to see every product and verification state. Values apply to the exact stored variants.</p><nav class=\"column-controls\" aria-label=\"Table columns\"><a href=\"#source_context-fields\">Field names</a><a href=\"#source_context-product-0\">Product A column</a><a href=\"#source_context-product-1\">Product B column</a></nav><div class=\"table-scroll\" role=\"region\" aria-label=\"Verified model-specific research inputs\" tabindex=\"0\"><table><caption>Verified model-specific research inputs</caption><thead><tr><th id=\"source_context-fields\" tabindex=\"-1\" scope=\"col\">Verified field</th><th id=\"source_context-product-0\" tabindex=\"-1\" scope=\"col\">Front Range</th><th id=\"source_context-product-1\" tabindex=\"-1\" scope=\"col\">Web Master</th></tr></thead><tbody><tr><th scope=\"row\">model</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"model\" data-source-ids=\"harness-source-front-json\">Front Range</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"model\" data-source-ids=\"harness-source-web-json\">Web Master</td></tr><tr><th scope=\"row\">front attachment available</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"front_attachment_available\" data-source-ids=\"harness-source-front-page\">true</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"front_attachment_available\" data-source-ids=\"harness-source-web-page\">true</td></tr><tr><th scope=\"row\">front attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"front_attachment\" data-source-ids=\"harness-source-front-page\">nylon webbing with TPU tube</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"front_attachment\" data-source-ids=\"harness-source-web-page\">nylon webbing in molded TPU</td></tr><tr><th scope=\"row\">back attachment</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"back_attachment\" data-source-ids=\"harness-source-front-page\">anodized 6061-T6 aluminum V-ring</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"back_attachment\" data-source-ids=\"harness-source-web-page\">anodized 6061-T6 aluminum V-ring</td></tr><tr><th scope=\"row\">leash attachment points</th><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"leash_attachment_points\" data-source-ids=\"harness-source-front-page\">2</td><td data-cell-state=\"VERIFIED_VALUE\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"leash_attachment_points\" data-source-ids=\"harness-source-web-page\">3</td></tr><tr><th scope=\"row\">attachment definitions</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"attachment_definitions\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"attachment_definitions\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr><tr><th scope=\"row\">mechanics limits</th><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-front-range-30503-355m\" data-field=\"mechanics_limits\" data-source-ids=\"\" class=\"unknown\">Not verified</td><td data-cell-state=\"NOT_VERIFIED\" data-product=\"harness-20261030-web-master-30104-355m\" data-field=\"mechanics_limits\" data-source-ids=\"\" class=\"unknown\">Not verified</td></tr></tbody></table></div></section>"
+      },
+      {
+        "module_id": "sources",
+        "state": "RENDER",
+        "reason": "Referenced source types, dates and scope",
+        "html": "<section id=\"sources\" data-module=\"sources\"><h2>Sources and verification</h2><p>Research uses manufacturer documentation. Editorial assessment remains unapproved; design facts are not performance testing.</p><ul class=\"source-list\"><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness.js\" rel=\"noopener noreferrer\">Ruffwear Front Range exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/front-range-everyday-dog-harness\" rel=\"noopener noreferrer\">Ruffwear Front Range current product specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness.js\" rel=\"noopener noreferrer\">Ruffwear Web Master exact variant catalog</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li><li><a href=\"https://ruffwear.com/products/web-master-harness\" rel=\"noopener noreferrer\">Ruffwear Web Master current specifications and sizing</a><p class=\"muted\">Verified 2026-10-30; model-specific documentation.</p></li></ul></section>"
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhb0006lv485f6k04zb"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "model",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-json"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5did001ulv48dt3dk64q"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "front_attachment_available",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhn000ulv48umn62kad"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "front_attachment_available",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dio002ilv48d2c31xim"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "front_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dho000wlv48ir4foxat"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "front_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dip002klv48na4fcq9v"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "back_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhp000ylv481dp178am"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "back_attachment",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5diq002mlv48oduwwcum"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "leash_attachment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-front-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5dhm000slv48obs6k3rc"
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "leash_attachment_points",
+        "rendered_state": "VERIFIED_VALUE",
+        "source_ids": [
+          "harness-source-web-page"
+        ],
+        "verified_at": "2026-10-30T00:00:00.000Z",
+        "confidence": 1,
+        "source_type": "MANUFACTURER",
+        "observation_id": "cmvuz5din002glv48awifv4kt"
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "attachment_definitions",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "attachment_definitions",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-front-range-30503-355m",
+        "field": "mechanics_limits",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      },
+      {
+        "product_id": "harness-20261030-web-master-30104-355m",
+        "field": "mechanics_limits",
+        "rendered_state": "NOT_VERIFIED",
+        "source_ids": [],
+        "verified_at": null,
+        "confidence": null,
+        "source_type": null,
+        "observation_id": null
+      }
+    ],
+    "visible_unique_value": true,
+    "unique_value_result": "VALUE_RENDER_PASS",
+    "counts": {
+      "rendered": 4,
+      "omitted": 9,
+      "blocked": 1,
+      "unknown_modules": 1,
+      "unknown_cells": 4,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 0,
+      "ctas": 0,
+      "ctas_prevented": 0,
+      "private_links": 0,
+      "links_prevented": 2
+    },
+    "structure_hash": "3e87c29a81e93533b08fa2b6d13a9ad2888f776786479be40e9414f4b4856d51",
+    "publicly_publishable": false,
+    "html_sha256": "e8796abbd3c629fd8f89ec4cbc6fd89ce2879ecb36623c4c2153e3687690d318"
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "template_family": "BEST_FOR_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "597c4224b077c7a519c5472dd98a0f9b47f37ee75cf6794affed91fe26487894",
+    "data_verified_at": null,
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_BLOCKED",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/harnesses\">Harnesses</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>Small-Dog Harness Selection — Blocked Research Plan</h1>"
+      },
+      {
+        "module_id": "direct_answer",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "selection_method",
+        "state": "UNKNOWN_STATE",
+        "reason": "No qualified method/set; diagnostic counts only",
+        "html": "<section id=\"selection_method\" data-module=\"selection_method\"><h2>Selection readiness — blocked</h2><dl><dt>Minimum eligible distinct products</dt><dd>3</dd><dt>Known real product identities</dt><dd>2</dd><dt>Qualified members</dt><dd>0</dd><dt>Method state</dt><dd>NOT_DEFINED_FOR_SMALL_FIT</dd></dl><p>Ranking module blocked. No qualified shortlist or recommendations are shown.</p></section>"
+      },
+      {
+        "module_id": "eligibility_requirements",
+        "state": "BLOCKED",
+        "reason": "No ready scope-specific method or eligible product set",
+        "html": ""
+      },
+      {
+        "module_id": "qualified_products",
+        "state": "BLOCKED",
+        "reason": "No ready scope-specific method or eligible product set",
+        "html": ""
+      },
+      {
+        "module_id": "excluded_products",
+        "state": "BLOCKED",
+        "reason": "No ready scope-specific method or eligible product set",
+        "html": ""
+      },
+      {
+        "module_id": "comparison_table",
+        "state": "BLOCKED",
+        "reason": "No ready scope-specific method or eligible product set",
+        "html": ""
+      },
+      {
+        "module_id": "qualification_reasons",
+        "state": "BLOCKED",
+        "reason": "No ready scope-specific method or eligible product set",
+        "html": ""
+      },
+      {
+        "module_id": "best_by_scenario",
+        "state": "BLOCKED",
+        "reason": "No ready scope-specific method or eligible product set",
+        "html": ""
+      },
+      {
+        "module_id": "who_not_for",
+        "state": "BLOCKED",
+        "reason": "No ready scope-specific method or eligible product set",
+        "html": ""
+      },
+      {
+        "module_id": "alternatives",
+        "state": "OMIT",
+        "reason": "No verified reviewed alternative; pending records never become recommendations",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "sources",
+        "state": "OMIT",
+        "reason": "No supported source-backed content for this scope",
+        "html": ""
+      },
+      {
+        "module_id": "method_version",
+        "state": "RENDER",
+        "reason": "Audit version, not approval",
+        "html": "<section id=\"method_version\" data-module=\"method_version\"><h2>Method context</h2><p>manifest-v1 / buyer-pair-1.0.0 / brief-policy-1.0.0</p></section>"
+      },
+      {
+        "module_id": "disclosure",
+        "state": "OMIT",
+        "reason": "No active monetized CTA",
+        "html": ""
+      },
+      {
+        "module_id": "cta",
+        "state": "OMIT",
+        "reason": "No active valid mapped destination; do not render dead CTA",
+        "html": ""
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [],
+    "visible_unique_value": false,
+    "unique_value_result": "VALUE_RENDER_FAIL",
+    "counts": {
+      "rendered": 3,
+      "omitted": 5,
+      "blocked": 8,
+      "unknown_modules": 1,
+      "unknown_cells": 0,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 0,
+      "ctas": 0,
+      "ctas_prevented": 0,
+      "private_links": 0,
+      "links_prevented": 2
+    },
+    "structure_hash": "f1c4ded11d16c31e5c1d59930fc19dbf6d856d4fbf55614db097f4065dbac9c1",
+    "publicly_publishable": false,
+    "html_sha256": "b6ec4f7740457c055cda804792b2612434704d9ee44a5f898f21e0865e786b1f"
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "28eea7004159cd78ab458255baa6539031486a373cff322767aa8871c5d17f97",
+    "data_verified_at": null,
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_BLOCKED",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/leashes\">Leashes</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>How to choose a dog leash</h1>"
+      },
+      {
+        "module_id": "direct_answer",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "definition",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "decision_steps",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "verified_criteria",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "sizing",
+        "state": "OMIT",
+        "reason": "No verified applicable dimensional interval",
+        "html": ""
+      },
+      {
+        "module_id": "mistakes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "choice_changes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "related_reviews",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "relevant_comparisons",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "commercial_pages",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "source_context",
+        "state": "OMIT",
+        "reason": "No source-backed table inputs",
+        "html": ""
+      },
+      {
+        "module_id": "sources",
+        "state": "OMIT",
+        "reason": "No supported source-backed content for this scope",
+        "html": ""
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [],
+    "visible_unique_value": false,
+    "unique_value_result": "VALUE_RENDER_FAIL",
+    "counts": {
+      "rendered": 2,
+      "omitted": 12,
+      "blocked": 1,
+      "unknown_modules": 0,
+      "unknown_cells": 0,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 0,
+      "ctas": 0,
+      "ctas_prevented": 0,
+      "private_links": 0,
+      "links_prevented": 1
+    },
+    "structure_hash": "f7e18fbebea95ca90a6e485e98a4b39876f4c7d244d0a945bb779ac4849f844d",
+    "publicly_publishable": false,
+    "html_sha256": "70ecde256b3bc2edc9c3f87037c229ac78ebf1105dd4fa5f93b02ae364cf0b06"
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "138ec595ce71609471289a1d88c588695fb96522d61f8464044fe9bb2d04ba66",
+    "data_verified_at": null,
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_BLOCKED",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/paw-protection\">Paw protection</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>How to measure dog paws</h1>"
+      },
+      {
+        "module_id": "direct_answer",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "definition",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "decision_steps",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "verified_criteria",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "sizing",
+        "state": "OMIT",
+        "reason": "No verified applicable dimensional interval",
+        "html": ""
+      },
+      {
+        "module_id": "mistakes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "choice_changes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "related_reviews",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "relevant_comparisons",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "commercial_pages",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "source_context",
+        "state": "OMIT",
+        "reason": "No source-backed table inputs",
+        "html": ""
+      },
+      {
+        "module_id": "sources",
+        "state": "OMIT",
+        "reason": "No supported source-backed content for this scope",
+        "html": ""
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [],
+    "visible_unique_value": false,
+    "unique_value_result": "VALUE_RENDER_FAIL",
+    "counts": {
+      "rendered": 2,
+      "omitted": 12,
+      "blocked": 1,
+      "unknown_modules": 0,
+      "unknown_cells": 0,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 0,
+      "ctas": 0,
+      "ctas_prevented": 0,
+      "private_links": 0,
+      "links_prevented": 2
+    },
+    "structure_hash": "a0d9a5031f83bfec7efc667e5d89160b8994b7c68c202601a6778e7eb25e3d7b",
+    "publicly_publishable": false,
+    "html_sha256": "aec145d282bf8b6333a7800b6f499b5a1af73686e36ff605f14a98afd69642a8"
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "private-template-1.0.2",
+    "brief_version": "verified-brief-1.1.0",
+    "brief_hash": "99e1d5f1b6679ec31010154ea42111531a814178033d72e8c0114703d499f7c3",
+    "data_verified_at": null,
+    "rendered_at": "2026-10-31T23:42:25.000Z",
+    "preview_status": "PREVIEW_BLOCKED",
+    "brief_status": "BRIEF_BLOCKED",
+    "publication_status": "UNCHANGED_PRIVATE",
+    "index_status": "UNCHANGED",
+    "modules": [
+      {
+        "module_id": "breadcrumbs",
+        "state": "RENDER",
+        "reason": "Existing hierarchy only",
+        "html": "<nav aria-label=\"Breadcrumb\"><ol class=\"crumbs\"><li data-existing-path=\"/\">Home</li><li data-existing-path=\"/dogs\">Dogs</li><li data-existing-path=\"/dogs/paw-protection\">Paw protection</li></ol></nav>"
+      },
+      {
+        "module_id": "identity",
+        "state": "RENDER",
+        "reason": "Validated brief title/intent only",
+        "html": "<h1>How to keep dog socks on</h1>"
+      },
+      {
+        "module_id": "direct_answer",
+        "state": "EDITOR_REVIEW",
+        "reason": "Approved verdict/advantage/audience/teaching prose absent; no runtime synthesis",
+        "html": ""
+      },
+      {
+        "module_id": "definition",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "decision_steps",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "verified_criteria",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "sizing",
+        "state": "OMIT",
+        "reason": "No verified applicable dimensional interval",
+        "html": ""
+      },
+      {
+        "module_id": "mistakes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "choice_changes",
+        "state": "OMIT",
+        "reason": "No approved page-specific editorial payload; no filler",
+        "html": ""
+      },
+      {
+        "module_id": "related_reviews",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "relevant_comparisons",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "commercial_pages",
+        "state": "OMIT",
+        "reason": "No contextual relationship",
+        "html": ""
+      },
+      {
+        "module_id": "faq",
+        "state": "OMIT",
+        "reason": "No supported answer; no automatic FAQ fill",
+        "html": ""
+      },
+      {
+        "module_id": "source_context",
+        "state": "OMIT",
+        "reason": "No source-backed table inputs",
+        "html": ""
+      },
+      {
+        "module_id": "sources",
+        "state": "OMIT",
+        "reason": "No supported source-backed content for this scope",
+        "html": ""
+      }
+    ],
+    "schemas": [
+      {
+        "schema_type_candidate": "BreadcrumbList",
+        "visible_support": true,
+        "source_support": true,
+        "schema_eligible": false,
+        "reason": "PRIVATE_BLOCKED_BRIEF_NO_PUBLIC_SCHEMA_AUTHORIZATION"
+      },
+      {
+        "schema_type_candidate": "Product",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "Review",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      },
+      {
+        "schema_type_candidate": "FAQPage",
+        "visible_support": false,
+        "source_support": false,
+        "schema_eligible": false,
+        "reason": "INSUFFICIENT_VISIBLE_SUPPORT"
+      }
+    ],
+    "provenance": [],
+    "visible_unique_value": false,
+    "unique_value_result": "VALUE_RENDER_FAIL",
+    "counts": {
+      "rendered": 2,
+      "omitted": 12,
+      "blocked": 1,
+      "unknown_modules": 0,
+      "unknown_cells": 0,
+      "blocked_claims_prevented": 11,
+      "images": 0,
+      "images_prevented": 0,
+      "ctas": 0,
+      "ctas_prevented": 0,
+      "private_links": 0,
+      "links_prevented": 2
+    },
+    "structure_hash": "83c5a2e758b7de5d8507d63ce6b52b9567d37c68ea69a88213dc574d50e04141",
+    "publicly_publishable": false,
+    "html_sha256": "fe80d2da81a6e626f3076b44d62b5da5e6bb7ca97700d13cd5db838fd6f5ba13"
+  }
+]

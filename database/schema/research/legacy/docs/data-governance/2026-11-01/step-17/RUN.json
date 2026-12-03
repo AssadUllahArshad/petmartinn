@@ -1,0 +1,12 @@
+{
+  "version": "evidence-intake-1.0.0",
+  "created_at": "2026-11-01T16:11:29.890065+00:00",
+  "snapshot_file": "docs/data-governance/2026-11-01/step-17/SNAPSHOT.json",
+  "snapshot_sha256": "55153adfda2dbb2b2a504c8c5438b9f14a0354876252b52f3b9a3d6bf148b521",
+  "inherited_input_sha256": {
+    "docs/data-governance/2026-11-01/step-16/RUN.json": "a6d3aa1e3d621b3368d83ea44a25f6b28045a13246610234831e5d98c0737106",
+    "docs/data-governance/2026-11-01/step-16/ACTION-CONTROL.json": "e4ed105e07cbd270247ce2e09874e2b0046873253dca79381a35370c124d41cd",
+    "docs/data-governance/2026-11-01/step-16/SOURCE-RECHECK.json": "cfb22f987e9d785ca2f1b75cedc0b171a762c5142b7ea574e7723c66f079ff18"
+  },
+  "public_activation": false
+}

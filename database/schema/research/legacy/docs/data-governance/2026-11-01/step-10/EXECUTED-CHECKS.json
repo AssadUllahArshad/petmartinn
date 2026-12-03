@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-11-01T00:17:12.145Z",
+  "scope": "Existing isolated localhost:55433 database, current public app at localhost:3001 and local file:// private fixtures; original production database unavailable",
+  "commands": [
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "status": "PASS",
+      "log_sha256": "50fb0a3d4d64247b95fb9b364a8af5bee69d97b6244ae1a8affd77b1a7e34a9f",
+      "passed": 163
+    },
+    {
+      "command": "npm run test:db",
+      "status": "PASS",
+      "log_sha256": "2d598aca475acd38c51bdfc5da57bfb54e574a41628d8e765dcc1a1873f45e45",
+      "passed": 34
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "log_sha256": "42bbc23ce35857899902cc1acd37d70a51c23db834e4a4b6de23d3db6311d857"
+    },
+    {
+      "command": "node --import tsx scripts/check-contextual-links.ts",
+      "status": "PASS",
+      "log_sha256": "b534c38df6282a4ffe8aa757f74053554ed49c92fbe3e09139f3ee892cb7a717"
+    },
+    {
+      "command": "local public-app anchor crawl",
+      "status": "PASS",
+      "log_sha256": "8aa866d4f68a5e7ac049653e89aed14ce77cab26d2dbfefd260b968c8a5e93b6"
+    }
+  ],
+  "browser_preview_viewport_checks": 40,
+  "browser_graph_list_viewport_checks": 2,
+  "source_current_app_paths": 55,
+  "public_consumers": [],
+  "preservation": "PASS",
+  "new_public_links": 0,
+  "publication": false,
+  "deployment": false,
+  "step11_started": false
+}

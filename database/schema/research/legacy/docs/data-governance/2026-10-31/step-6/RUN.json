@@ -1,0 +1,7 @@
+{
+  "as_of": "2026-10-31T15:10:16.189Z",
+  "method_version": "manifest-v1",
+  "storage": "Validated private file-backed PageCandidate planning overlay, with exact reconciliation references to unchanged canonical PageManifest and Content IDs",
+  "database_mutations": 0,
+  "created_at_basis": "Planning record creation, not publication date"
+}

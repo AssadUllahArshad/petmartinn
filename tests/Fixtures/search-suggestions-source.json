@@ -1,0 +1,549 @@
+[
+  {
+    "raw": "",
+    "expected": []
+  },
+  {
+    "raw": "q=a",
+    "expected": []
+  },
+  {
+    "raw": "q=ru",
+    "expected": [
+      {
+        "title": "Catit Cat Treat Ball — Model-Family Review",
+        "href": "/reviews/catit-cat-treat-ball-review",
+        "type": "REVIEW"
+      },
+      {
+        "title": "Catit Fluffy Bed Review",
+        "href": "/reviews/catit-fluffy-bed-review",
+        "type": "REVIEW"
+      },
+      {
+        "title": "Catit Longhair vs Shorthair Kits: Compare the Tool Lists",
+        "href": "/compare/catit-longhair-vs-shorthair-kit",
+        "type": "COMPARISON"
+      },
+      {
+        "title": "Catit PIXI Spinner Review",
+        "href": "/reviews/catit-pixi-spinner-review",
+        "type": "REVIEW"
+      },
+      {
+        "title": "Catit PIXI vs Drinkwell Pagoda: Drinking Access and Cleaning",
+        "href": "/compare/catit-pixi-vs-drinkwell-pagoda",
+        "type": "COMPARISON"
+      },
+      {
+        "title": "Catit Self-Groomer Review",
+        "href": "/reviews/catit-self-groomer-review",
+        "type": "REVIEW"
+      },
+      {
+        "title": "Ruffwear",
+        "href": "/brands/ruffwear",
+        "type": "Brand"
+      },
+      {
+        "title": "Cloud Star Tricky Trainers Crunchy with Cheddar",
+        "href": "/reviews/cloud-star-tricky-trainers-crunchy-with-cheddar",
+        "type": "Product"
+      },
+      {
+        "title": "FURminator Dual Grooming Brush",
+        "href": "/reviews/furminator-dual-grooming-brush",
+        "type": "Product"
+      },
+      {
+        "title": "Front Range® Harness — Medium, River Rock Green, New",
+        "href": "/reviews/ruffwear-front-range-harness",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=Ruffwear",
+    "expected": [
+      {
+        "title": "Dog Feeding & Hydration: Bowls, Mats and Water Access",
+        "href": "/dogs/feeding",
+        "type": "PAGE"
+      },
+      {
+        "title": "Dog Water Bowls and Fountains: Choose for Home or Travel",
+        "href": "/guides/dog-water-bowls-and-fountains",
+        "type": "BUYING_GUIDE"
+      },
+      {
+        "title": "Dogs: Product Reviews and Buying Decisions",
+        "href": "/dogs",
+        "type": "PAGE"
+      },
+      {
+        "title": "Front Range® Harness — Medium, River Rock Green, New",
+        "href": "/reviews/ruffwear-front-range-harness",
+        "type": "Product"
+      },
+      {
+        "title": "How to Choose Dog Beds",
+        "href": "/guides/choosing-dogs-beds",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "How to Choose Dog Collars",
+        "href": "/guides/how-to-choose-a-dog-collar",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "Ruffwear",
+        "href": "/brands/ruffwear",
+        "type": "Brand"
+      },
+      {
+        "title": "Ruffwear Basecamp Foldable Dog Bed",
+        "href": "/reviews/ruffwear-basecamp-bed",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Crag™ Hands-Free Leash",
+        "href": "/dogs/leashes#crag-research",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Dirtbag Dog Bed",
+        "href": "/reviews/ruffwear-dirtbag-bed",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=%20Ruffwear%20",
+    "expected": [
+      {
+        "title": "Dog Feeding & Hydration: Bowls, Mats and Water Access",
+        "href": "/dogs/feeding",
+        "type": "PAGE"
+      },
+      {
+        "title": "Dog Water Bowls and Fountains: Choose for Home or Travel",
+        "href": "/guides/dog-water-bowls-and-fountains",
+        "type": "BUYING_GUIDE"
+      },
+      {
+        "title": "Dogs: Product Reviews and Buying Decisions",
+        "href": "/dogs",
+        "type": "PAGE"
+      },
+      {
+        "title": "Front Range® Harness — Medium, River Rock Green, New",
+        "href": "/reviews/ruffwear-front-range-harness",
+        "type": "Product"
+      },
+      {
+        "title": "How to Choose Dog Beds",
+        "href": "/guides/choosing-dogs-beds",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "How to Choose Dog Collars",
+        "href": "/guides/how-to-choose-a-dog-collar",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "Ruffwear",
+        "href": "/brands/ruffwear",
+        "type": "Brand"
+      },
+      {
+        "title": "Ruffwear Basecamp Foldable Dog Bed",
+        "href": "/reviews/ruffwear-basecamp-bed",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Crag™ Hands-Free Leash",
+        "href": "/dogs/leashes#crag-research",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Dirtbag Dog Bed",
+        "href": "/reviews/ruffwear-dirtbag-bed",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=cat",
+    "expected": [
+      {
+        "title": "Cat Beds: Reviews, Formats and Buying Decisions",
+        "href": "/cats/beds",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Carriers: Reviews, Formats and Buying Decisions",
+        "href": "/cats/carriers",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Dancer Original Cat Dancer 101",
+        "href": "/reviews/cat-dancer-original-cat-dancer-101",
+        "type": "Product"
+      },
+      {
+        "title": "Cat Feeding & Hydration: Fountains and Accessible Meals",
+        "href": "/cats/feeding",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Food: Reviews, Formats and Buying Decisions",
+        "href": "/cats/food",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Grooming: Reviews, Formats and Buying Decisions",
+        "href": "/cats/grooming",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Dancer",
+        "href": "/brands/cat-dancer",
+        "type": "Brand"
+      },
+      {
+        "title": "Cat Mate",
+        "href": "/brands/cat-mate",
+        "type": "Brand"
+      },
+      {
+        "title": "Cat Mate C500 Five-Meal Digital Feeder",
+        "href": "/reviews/cat-mate-c500-five-meal-digital-feeder",
+        "type": "Product"
+      },
+      {
+        "title": "Catit Airsift Litter Box",
+        "href": "/reviews/catit-airsift-litter-box-review",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=harness",
+    "expected": [
+      {
+        "title": "Blue-9 Balance Harness",
+        "href": "/reviews/blue-9-balance-harness",
+        "type": "Product"
+      },
+      {
+        "title": "Blue-9 Balance vs PetSafe Easy Walk: Adjustment and Chest Connection",
+        "href": "/compare/blue9-balance-vs-petsafe-easy-walk",
+        "type": "COMPARISON"
+      },
+      {
+        "title": "Dog Harnesses: Reviews, Formats and Buying Decisions",
+        "href": "/dogs/harnesses",
+        "type": "PAGE"
+      },
+      {
+        "title": "Front Range® Harness — Medium, River Rock Green, New",
+        "href": "/reviews/ruffwear-front-range-harness",
+        "type": "Product"
+      },
+      {
+        "title": "Front-Clip vs Back-Clip Dog Harnesses: Connections, Uses and Limits",
+        "href": "/guides/front-clip-vs-back-clip-dog-harness",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "Harness vs Collar: Which Is Better for Your Dog?",
+        "href": "/guides/harness-vs-collar",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "Kurgo Enhanced Strength Tru-Fit Smart Harness",
+        "href": "/reviews/kurgo-enhanced-strength-tru-fit-smart-harness",
+        "type": "Product"
+      },
+      {
+        "title": "PetSafe Easy Walk Harness",
+        "href": "/reviews/petsafe-easy-walk-harness",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=food",
+    "expected": [
+      {
+        "title": "A Dog Trip Checklist: Keep Restraint, Seat Cover and Food Storage Separate",
+        "href": "/journal/dog-trip-checklist-equipment-roles",
+        "type": "BLOG"
+      },
+      {
+        "title": "Cat Feeding & Hydration: Fountains and Accessible Meals",
+        "href": "/cats/feeding",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Food: Reviews, Formats and Buying Decisions",
+        "href": "/cats/food",
+        "type": "PAGE"
+      },
+      {
+        "title": "Catit Cat Treat Ball — Model-Family Review",
+        "href": "/reviews/catit-cat-treat-ball-review",
+        "type": "REVIEW"
+      },
+      {
+        "title": "Catit Multi Feeder Review",
+        "href": "/reviews/catit-multi-feeder",
+        "type": "REVIEW"
+      },
+      {
+        "title": "Cats: Product Reviews and Buying Decisions",
+        "href": "/cats",
+        "type": "PAGE"
+      },
+      {
+        "title": "Ruffwear Kibble Kaddie Dog Food Carrier",
+        "href": "/reviews/ruffwear-kibble-kaddie-dog-food-carrier-review",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=undefined",
+    "expected": []
+  },
+  {
+    "raw": "q=%3Cscript%3E",
+    "expected": []
+  },
+  {
+    "raw": "q=%25",
+    "expected": []
+  },
+  {
+    "raw": "q=%F0%9F%90%B6",
+    "expected": []
+  },
+  {
+    "raw": "q=ruffwear&q=cat",
+    "expected": [
+      {
+        "title": "Dog Feeding & Hydration: Bowls, Mats and Water Access",
+        "href": "/dogs/feeding",
+        "type": "PAGE"
+      },
+      {
+        "title": "Dog Water Bowls and Fountains: Choose for Home or Travel",
+        "href": "/guides/dog-water-bowls-and-fountains",
+        "type": "BUYING_GUIDE"
+      },
+      {
+        "title": "Dogs: Product Reviews and Buying Decisions",
+        "href": "/dogs",
+        "type": "PAGE"
+      },
+      {
+        "title": "Front Range® Harness — Medium, River Rock Green, New",
+        "href": "/reviews/ruffwear-front-range-harness",
+        "type": "Product"
+      },
+      {
+        "title": "How to Choose Dog Beds",
+        "href": "/guides/choosing-dogs-beds",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "How to Choose Dog Collars",
+        "href": "/guides/how-to-choose-a-dog-collar",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "Ruffwear",
+        "href": "/brands/ruffwear",
+        "type": "Brand"
+      },
+      {
+        "title": "Ruffwear Basecamp Foldable Dog Bed",
+        "href": "/reviews/ruffwear-basecamp-bed",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Crag™ Hands-Free Leash",
+        "href": "/dogs/leashes#crag-research",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Dirtbag Dog Bed",
+        "href": "/reviews/ruffwear-dirtbag-bed",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q%5B0%5D=cat",
+    "expected": []
+  },
+  {
+    "raw": "q=rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+    "expected": []
+  },
+  {
+    "raw": "q=%C2%A0cat%C2%A0",
+    "expected": [
+      {
+        "title": "Cat Beds: Reviews, Formats and Buying Decisions",
+        "href": "/cats/beds",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Carriers: Reviews, Formats and Buying Decisions",
+        "href": "/cats/carriers",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Dancer Original Cat Dancer 101",
+        "href": "/reviews/cat-dancer-original-cat-dancer-101",
+        "type": "Product"
+      },
+      {
+        "title": "Cat Feeding & Hydration: Fountains and Accessible Meals",
+        "href": "/cats/feeding",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Food: Reviews, Formats and Buying Decisions",
+        "href": "/cats/food",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Grooming: Reviews, Formats and Buying Decisions",
+        "href": "/cats/grooming",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Dancer",
+        "href": "/brands/cat-dancer",
+        "type": "Brand"
+      },
+      {
+        "title": "Cat Mate",
+        "href": "/brands/cat-mate",
+        "type": "Brand"
+      },
+      {
+        "title": "Cat Mate C500 Five-Meal Digital Feeder",
+        "href": "/reviews/cat-mate-c500-five-meal-digital-feeder",
+        "type": "Product"
+      },
+      {
+        "title": "Catit Airsift Litter Box",
+        "href": "/reviews/catit-airsift-litter-box-review",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=leash",
+    "expected": [
+      {
+        "title": "Dog Leashes: Reviews, Formats and Buying Decisions",
+        "href": "/dogs/leashes",
+        "type": "PAGE"
+      },
+      {
+        "title": "Dogline BioThane vs flexi Classic Tape: Fixed or Retractable?",
+        "href": "/compare/dogline-biothane-vs-flexi-classic-tape",
+        "type": "COMPARISON"
+      },
+      {
+        "title": "Dogline Biothane Waterproof Dog Leash",
+        "href": "/reviews/dogline-biothane-waterproof-dog-leash",
+        "type": "Product"
+      },
+      {
+        "title": "Front-Clip vs Back-Clip Dog Harnesses: Connections, Uses and Limits",
+        "href": "/guides/front-clip-vs-back-clip-dog-harness",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "How to Choose Dog Leashes",
+        "href": "/guides/how-to-choose-a-dog-leash",
+        "type": "HOW_TO"
+      },
+      {
+        "title": "Ruffwear Front Range vs Switchbak Leashes",
+        "href": "/compare/ruffwear-front-range-vs-switchbak-leash",
+        "type": "COMPARISON"
+      },
+      {
+        "title": "Ruffwear Crag™ Hands-Free Leash",
+        "href": "/dogs/leashes#crag-research",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Front Range® Leash",
+        "href": "/reviews/ruffwear-front-range-leash",
+        "type": "Product"
+      },
+      {
+        "title": "Ruffwear Switchbak™ Multi-Function Dog Leash",
+        "href": "/reviews/ruffwear-switchbak-leash",
+        "type": "Product"
+      }
+    ]
+  },
+  {
+    "raw": "q=litter",
+    "expected": [
+      {
+        "title": "Cat Litter Boxes: Reviews, Formats and Buying Decisions",
+        "href": "/cats/litter-boxes",
+        "type": "PAGE"
+      },
+      {
+        "title": "Cat Litter: Reviews, Formats and Buying Decisions",
+        "href": "/cats/litter",
+        "type": "PAGE"
+      },
+      {
+        "title": "Catit Airsift Litter Box",
+        "href": "/reviews/catit-airsift-litter-box-review",
+        "type": "Product"
+      },
+      {
+        "title": "Catit LOO Review",
+        "href": "/reviews/catit-loo-review",
+        "type": "REVIEW"
+      },
+      {
+        "title": "Catit PIXI Litter Box",
+        "href": "/reviews/catit-pixi-litter-box-review",
+        "type": "Product"
+      },
+      {
+        "title": "Catit PIXI vs Airsift: Top Entry or Front Door?",
+        "href": "/compare/catit-pixi-vs-airsift",
+        "type": "COMPARISON"
+      },
+      {
+        "title": "World’s Best Cat Litter",
+        "href": "/brands/worlds-best-cat-litter",
+        "type": "Brand"
+      },
+      {
+        "title": "Catit Pea Husk Clumping Cat Litter",
+        "href": "/reviews/catit-pea-husk-clumping-cat-litter-review",
+        "type": "Product"
+      },
+      {
+        "title": "Catit Ultra-Light Litter",
+        "href": "/reviews/catit-ultra-light-litter-review",
+        "type": "Product"
+      }
+    ]
+  }
+]

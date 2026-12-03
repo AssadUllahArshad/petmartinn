@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-01T01:12:47.278Z",
+  "audit_scope": "117 fixed main URL states plus 2 supplemental normalization/sort checks; isolated corpus only",
+  "main_states": 117,
+  "private_candidate_checks": 10,
+  "legacy_redirect_checks": 10,
+  "demo_redirect_checks": 8,
+  "supplemental": [
+    {
+      "path": "/blog?sort=newest",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/blog?species=dogs&page=01",
+      "status": 301,
+      "passed": true
+    }
+  ],
+  "sitemap_urls_audited": 0,
+  "invalid_sitemap_entries": 0,
+  "unchanged_sitemap_bytes": true
+}

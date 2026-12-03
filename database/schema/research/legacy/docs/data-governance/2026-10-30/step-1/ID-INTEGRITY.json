@@ -1,0 +1,16 @@
+{
+  "currentNonFKManifestReferenceErrors": [],
+  "harnessMappingsChecked": 3,
+  "harnessMappingsValid": true,
+  "existingKeywordIDsPreserved": 998,
+  "existingProductTypeRowIDsPreserved": 380,
+  "currentClusterRows": 0,
+  "recoveredClusterPlans": 46,
+  "recoveredLegacyHarnessClusterID": "cmvjngsy60000lvrfceh66sb2",
+  "clusterIntegrationStatus": "PENDING; no row created or ID inferred",
+  "legacyBriefReferencesRecovered": 321,
+  "originalBriefsReported": 348,
+  "originalLibraryStatus": "PENDING - ORIGINAL LIBRARY UNAVAILABLE",
+  "comparisonRouteDecision": "MANUAL_REVIEW_REQUIRED; no redirect/canonical chosen",
+  "nullUseCaseAndKeywordMappingsRetained": true
+}

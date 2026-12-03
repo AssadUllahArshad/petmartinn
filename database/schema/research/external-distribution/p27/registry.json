@@ -1,0 +1,641 @@
+{
+  "version": "external-owned-p27-v1",
+  "reviewed_at": "2026-10-31",
+  "blockers": [
+    {
+      "blocker_id": "HOST_POLICY_PASS",
+      "blocker_name": "External host policy",
+      "source": "EXTERNAL-P2.6-PILOT-READINESS.md / EXTERNAL-P2.6-VALIDATION.md",
+      "affected_pages_components": "External platform; P2.5 unchanged",
+      "severity": "HIGH",
+      "locally_resolvable": false,
+      "required_evidence": "Actual applicable host policy and approved external article behavior",
+      "required_code_content_change": "None in this owned-only step",
+      "publication_impact": "No publication authorized; unresolved critical readiness cannot be overridden",
+      "index_impact": "None; noindex and manifest flags preserved",
+      "external_referral_impact": "External pilot remains unauthorized",
+      "status": "EXTERNAL_DEPENDENCY"
+    },
+    {
+      "blocker_id": "SURFACE_PASS",
+      "blocker_name": "Exact external publishing surface",
+      "source": "EXTERNAL-P2.6-PILOT-READINESS.md / EXTERNAL-P2.6-VALIDATION.md",
+      "affected_pages_components": "External publication workflow unchanged",
+      "severity": "HIGH",
+      "locally_resolvable": false,
+      "required_evidence": "Actual eligible surface and control/acceptance evidence",
+      "required_code_content_change": "None; do not create accounts",
+      "publication_impact": "No publication authorized; unresolved critical readiness cannot be overridden",
+      "index_impact": "None; noindex and manifest flags preserved",
+      "external_referral_impact": "External pilot remains unauthorized",
+      "status": "EXTERNAL_DEPENDENCY"
+    },
+    {
+      "blocker_id": "AUDIENCE_FIT_PASS",
+      "blocker_name": "External audience fit",
+      "source": "EXTERNAL-P2.6-PILOT-READINESS.md / EXTERNAL-P2.6-VALIDATION.md",
+      "affected_pages_components": "External audience qualification unchanged",
+      "severity": "HIGH",
+      "locally_resolvable": false,
+      "required_evidence": "Relevant current reader/audience evidence",
+      "required_code_content_change": "None; no broad research repeated",
+      "publication_impact": "No publication authorized; unresolved critical readiness cannot be overridden",
+      "index_impact": "None; noindex and manifest flags preserved",
+      "external_referral_impact": "External pilot remains unauthorized",
+      "status": "EXTERNAL_DEPENDENCY"
+    },
+    {
+      "blocker_id": "CONTENT_VALUE_PASS",
+      "blocker_name": "Independent external article value",
+      "source": "EXTERNAL-P2.6-PILOT-READINESS.md / EXTERNAL-P2.6-VALIDATION.md",
+      "affected_pages_components": "External opportunities remain HOLD/REWORK",
+      "severity": "HIGH",
+      "locally_resolvable": false,
+      "required_evidence": "Distinct external reader task and unmet-answer evidence",
+      "required_code_content_change": "None; external drafting prohibited",
+      "publication_impact": "No publication authorized; unresolved critical readiness cannot be overridden",
+      "index_impact": "None; noindex and manifest flags preserved",
+      "external_referral_impact": "External pilot remains unauthorized",
+      "status": "EXTERNAL_DEPENDENCY"
+    },
+    {
+      "blocker_id": "PETSMARTINN_DESTINATION_PASS",
+      "blocker_name": "Owned destination readiness",
+      "source": "EXTERNAL-P2.6-PILOT-READINESS.md / EXTERNAL-P2.6-VALIDATION.md",
+      "affected_pages_components": "Only three priority CMS drafts and shared safe renderer",
+      "severity": "HIGH",
+      "locally_resolvable": true,
+      "required_evidence": "Technical/factual/mobile passes plus correct actual policy context",
+      "required_code_content_change": "Three private drafts remediated, truthful direct answers, safe links and previews; remaining policy/ownership dependency",
+      "publication_impact": "No publication authorized; unresolved critical readiness cannot be overridden",
+      "index_impact": "None; noindex and manifest flags preserved",
+      "external_referral_impact": "External pilot remains unauthorized",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "blocker_id": "DISCLOSURE_PASS",
+      "blocker_name": "Actual affiliate/policy disclosure",
+      "source": "EXTERNAL-P2.6-PILOT-READINESS.md / EXTERNAL-P2.6-VALIDATION.md",
+      "affected_pages_components": "Footer/default/CMS disclosure corrected; policy notices not falsely removed",
+      "severity": "HIGH",
+      "locally_resolvable": false,
+      "required_evidence": "Owner-approved actual policy, privacy/retention/corrections practice",
+      "required_code_content_change": "Gap #1 resolved locally by neutral wording; gap #2 explicitly retained for owner input",
+      "publication_impact": "No publication authorized; unresolved critical readiness cannot be overridden",
+      "index_impact": "None; noindex and manifest flags preserved",
+      "external_referral_impact": "External pilot remains unauthorized",
+      "status": "EXTERNAL_DEPENDENCY"
+    },
+    {
+      "blocker_id": "TRACKING_READY",
+      "blocker_name": "Live first-party measurement readiness",
+      "source": "EXTERNAL-P2.6-PILOT-READINESS.md / EXTERNAL-P2.6-VALIDATION.md",
+      "affected_pages_components": "ATTRIBUTION_MODEL_READY; COLLECTION_DISABLED",
+      "severity": "HIGH",
+      "locally_resolvable": true,
+      "required_evidence": "Future consent/basis, collector, session join and end-to-end evidence",
+      "required_code_content_change": "Model/replay validated; collection deliberately disabled by task",
+      "publication_impact": "No publication authorized; unresolved critical readiness cannot be overridden",
+      "index_impact": "None; noindex and manifest flags preserved",
+      "external_referral_impact": "External pilot remains unauthorized",
+      "status": "DEFERRED"
+    }
+  ],
+  "destinations": [
+    {
+      "content_id": "harness-draft-20261030-05",
+      "url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+      "route": "/reviews/ruffwear-front-range-harness",
+      "page_type": "REVIEW",
+      "status": "NEEDS_REVIEW",
+      "reader_job": "Assess an everyday leash-attachment design and its limits",
+      "external_themes": [
+        "Current model details",
+        "Documented feature selection",
+        "Care/fit limitations"
+      ],
+      "verified_data_coverage": "60 existing typed manufacturer/catalog observations across the two exact Medium variants; no prices/ratings/stock/outcomes inferred",
+      "editorial_completeness": "CONTENT_COMPLETE — documentary text, normalized attributes, direct answer, exclusions and sources; owner review remains",
+      "CONTENT_COMPLETE": true,
+      "AUTHOR_ASSIGNED": false,
+      "EDITOR_APPROVED": false,
+      "editor_status": "EDITOR_APPROVAL_PENDING",
+      "source_status": "FACT_PASS",
+      "source_work_needed": false,
+      "image_status": "IMAGE_OPTIONAL",
+      "image_source": "No image installed",
+      "image_rights": "UNVERIFIED_OPTIONAL_NO_ASSET_USED",
+      "image_alt": "Not applicable; no product image rendered",
+      "affiliate_status": "AFFILIATE LINK NEEDED",
+      "affiliate_CTA_behavior": "Blank destinations stay blank; no merchant CTA or link-specific notice rendered",
+      "internal_link_status": "Only existing published hub/trust navigation; unpublished siblings are plain mentions, not active links",
+      "internal_links": [
+        "/",
+        "/affiliate-disclosure",
+        "/dogs",
+        "/dogs/harnesses"
+      ],
+      "planned_siblings": [
+        "/reviews/ruffwear-front-range-harness",
+        "/reviews/ruffwear-web-master-harness",
+        "/compare/ruffwear-front-range-vs-web-master"
+      ],
+      "siblings_activated": false,
+      "mobile_status": "MOBILE_PASS",
+      "mobile_widths": [
+        360,
+        390,
+        430
+      ],
+      "canonical_status": "PASS — protected preview uses normal production path; stored canonical/index flags unchanged",
+      "INDEX_READY": false,
+      "READY_TO_PUBLISH": false,
+      "REFERRAL_READY_CONTENT": false,
+      "value_types": [
+        "SELECTION",
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_value_pass": true,
+      "claim_group_refs": [
+        "Exact identity / variant",
+        "Medium girth range",
+        "Adjustment and attachment count",
+        "Chest/back connection construction",
+        "Web Master handle and neck buckle",
+        "Construction descriptions",
+        "Between-size instruction",
+        "Care",
+        "Guarantee scope",
+        "Use-case design eligibility",
+        "Buyer requirements / task preference / exclusions",
+        "Unknown outcomes / availability / photo size / rights"
+      ],
+      "article_disclosure_copy_pass": true,
+      "disclosure_policy_signoff": false,
+      "owned_gates": {
+        "DESTINATION_CONTENT_PASS": true,
+        "FACT_PASS": true,
+        "LINK_QUALIFICATION_PASS": true,
+        "MOBILE_PASS": true,
+        "CANONICAL_PASS": true,
+        "NO_DOORWAY_PASS": true,
+        "ATTRIBUTION_MODEL_PASS": true,
+        "DISCLOSURE_PASS": false
+      },
+      "blockers": [
+        "DISCLOSURE_PASS: actual owner-approved policy/operating context is unresolved (gap #2).",
+        "Author/editor assignment and approval remain pending for publication; no invented sign-off."
+      ],
+      "preindex_qa": {
+        "intent_distinctness": "PASS_STRUCTURAL_REVIEW_VS_COMPARISON",
+        "search_intent_evidence": "FAIL_UNRESOLVED",
+        "data_completeness": "PASS_SCOPED_DOCUMENTARY",
+        "unsupported_claims": "PASS",
+        "duplicate_risk": "PASS_SHARED_FACT_TABLE_NOT_SYNONYM_COPY",
+        "title_H1": "PASS",
+        "internal_links": "PASS",
+        "canonical": "PASS",
+        "robots_noindex": "PASS_PRESERVED_PRIVATE",
+        "schema_visible_match": "PASS_NO_FAKE_AUTHOR_PRICE_REVIEW_TEST_OR_PUBLICATION_DATE",
+        "source_freshness": "PASS_EXISTING_SOURCE_DATES_AND_SESSION_RECHECK",
+        "mobile": "PASS",
+        "unique_value": "PASS",
+        "editor_approval": "FAIL_PENDING",
+        "site_policy_approval": "FAIL_PENDING"
+      }
+    },
+    {
+      "content_id": "harness-draft-20261030-06",
+      "url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+      "route": "/reviews/ruffwear-web-master-harness",
+      "page_type": "REVIEW",
+      "status": "NEEDS_REVIEW",
+      "reader_job": "Assess the current Web Master neck-access/handle design and its limits",
+      "external_themes": [
+        "Current model details",
+        "Documented feature selection",
+        "Care/fit limitations"
+      ],
+      "verified_data_coverage": "60 existing typed manufacturer/catalog observations across the two exact Medium variants; no prices/ratings/stock/outcomes inferred",
+      "editorial_completeness": "CONTENT_COMPLETE — documentary text, normalized attributes, direct answer, exclusions and sources; owner review remains",
+      "CONTENT_COMPLETE": true,
+      "AUTHOR_ASSIGNED": false,
+      "EDITOR_APPROVED": false,
+      "editor_status": "EDITOR_APPROVAL_PENDING",
+      "source_status": "FACT_PASS",
+      "source_work_needed": false,
+      "image_status": "IMAGE_OPTIONAL",
+      "image_source": "No image installed",
+      "image_rights": "UNVERIFIED_OPTIONAL_NO_ASSET_USED",
+      "image_alt": "Not applicable; no product image rendered",
+      "affiliate_status": "AFFILIATE LINK NEEDED",
+      "affiliate_CTA_behavior": "Blank destinations stay blank; no merchant CTA or link-specific notice rendered",
+      "internal_link_status": "Only existing published hub/trust navigation; unpublished siblings are plain mentions, not active links",
+      "internal_links": [
+        "/",
+        "/affiliate-disclosure",
+        "/dogs",
+        "/dogs/harnesses"
+      ],
+      "planned_siblings": [
+        "/reviews/ruffwear-front-range-harness",
+        "/reviews/ruffwear-web-master-harness",
+        "/compare/ruffwear-front-range-vs-web-master"
+      ],
+      "siblings_activated": false,
+      "mobile_status": "MOBILE_PASS",
+      "mobile_widths": [
+        360,
+        390,
+        430
+      ],
+      "canonical_status": "PASS — protected preview uses normal production path; stored canonical/index flags unchanged",
+      "INDEX_READY": false,
+      "READY_TO_PUBLISH": false,
+      "REFERRAL_READY_CONTENT": false,
+      "value_types": [
+        "SELECTION",
+        "COMPARATIVE",
+        "ORIGINAL"
+      ],
+      "unique_value_pass": true,
+      "claim_group_refs": [
+        "Exact identity / variant",
+        "Medium girth range",
+        "Adjustment and attachment count",
+        "Chest/back connection construction",
+        "Web Master handle and neck buckle",
+        "Construction descriptions",
+        "Between-size instruction",
+        "Care",
+        "Guarantee scope",
+        "Use-case design eligibility",
+        "Buyer requirements / task preference / exclusions",
+        "Unknown outcomes / availability / photo size / rights"
+      ],
+      "article_disclosure_copy_pass": true,
+      "disclosure_policy_signoff": false,
+      "owned_gates": {
+        "DESTINATION_CONTENT_PASS": true,
+        "FACT_PASS": true,
+        "LINK_QUALIFICATION_PASS": true,
+        "MOBILE_PASS": true,
+        "CANONICAL_PASS": true,
+        "NO_DOORWAY_PASS": true,
+        "ATTRIBUTION_MODEL_PASS": true,
+        "DISCLOSURE_PASS": false
+      },
+      "blockers": [
+        "DISCLOSURE_PASS: actual owner-approved policy/operating context is unresolved (gap #2).",
+        "Author/editor assignment and approval remain pending for publication; no invented sign-off."
+      ],
+      "preindex_qa": {
+        "intent_distinctness": "PASS_STRUCTURAL_REVIEW_VS_COMPARISON",
+        "search_intent_evidence": "FAIL_UNRESOLVED",
+        "data_completeness": "PASS_SCOPED_DOCUMENTARY",
+        "unsupported_claims": "PASS",
+        "duplicate_risk": "PASS_SHARED_FACT_TABLE_NOT_SYNONYM_COPY",
+        "title_H1": "PASS",
+        "internal_links": "PASS",
+        "canonical": "PASS",
+        "robots_noindex": "PASS_PRESERVED_PRIVATE",
+        "schema_visible_match": "PASS_NO_FAKE_AUTHOR_PRICE_REVIEW_TEST_OR_PUBLICATION_DATE",
+        "source_freshness": "PASS_EXISTING_SOURCE_DATES_AND_SESSION_RECHECK",
+        "mobile": "PASS",
+        "unique_value": "PASS",
+        "editor_approval": "FAIL_PENDING",
+        "site_policy_approval": "FAIL_PENDING"
+      }
+    },
+    {
+      "content_id": "harness-draft-20261030-07",
+      "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+      "route": "/compare/ruffwear-front-range-vs-web-master",
+      "page_type": "COMPARISON",
+      "status": "NEEDS_REVIEW",
+      "reader_job": "Choose between exact documented requirements without inferring a performance winner",
+      "external_themes": [
+        "Exact-model specification reading",
+        "Model-specific sizing limitations",
+        "Review provenance"
+      ],
+      "verified_data_coverage": "60 existing typed manufacturer/catalog observations across the two exact Medium variants; no prices/ratings/stock/outcomes inferred",
+      "editorial_completeness": "CONTENT_COMPLETE — documentary text, normalized attributes, direct answer, exclusions and sources; owner review remains",
+      "CONTENT_COMPLETE": true,
+      "AUTHOR_ASSIGNED": false,
+      "EDITOR_APPROVED": false,
+      "editor_status": "EDITOR_APPROVAL_PENDING",
+      "source_status": "FACT_PASS",
+      "source_work_needed": false,
+      "image_status": "IMAGE_OPTIONAL",
+      "image_source": "No image installed",
+      "image_rights": "UNVERIFIED_OPTIONAL_NO_ASSET_USED",
+      "image_alt": "Not applicable; no product image rendered",
+      "affiliate_status": "AFFILIATE LINK NEEDED",
+      "affiliate_CTA_behavior": "Blank destinations stay blank; no merchant CTA or link-specific notice rendered",
+      "internal_link_status": "Only existing published hub/trust navigation; unpublished siblings are plain mentions, not active links",
+      "internal_links": [
+        "/",
+        "/affiliate-disclosure",
+        "/dogs",
+        "/dogs/harnesses"
+      ],
+      "planned_siblings": [
+        "/reviews/ruffwear-front-range-harness",
+        "/reviews/ruffwear-web-master-harness",
+        "/compare/ruffwear-front-range-vs-web-master"
+      ],
+      "siblings_activated": false,
+      "mobile_status": "MOBILE_PASS",
+      "mobile_widths": [
+        360,
+        390,
+        430
+      ],
+      "canonical_status": "PASS — protected preview uses normal production path; stored canonical/index flags unchanged",
+      "INDEX_READY": false,
+      "READY_TO_PUBLISH": false,
+      "REFERRAL_READY_CONTENT": false,
+      "value_types": [
+        "SELECTION",
+        "COMPARATIVE"
+      ],
+      "unique_value_pass": true,
+      "claim_group_refs": [
+        "Exact identity / variant",
+        "Medium girth range",
+        "Adjustment and attachment count",
+        "Chest/back connection construction",
+        "Web Master handle and neck buckle",
+        "Construction descriptions",
+        "Between-size instruction",
+        "Care",
+        "Guarantee scope",
+        "Use-case design eligibility",
+        "Buyer requirements / task preference / exclusions",
+        "Unknown outcomes / availability / photo size / rights"
+      ],
+      "article_disclosure_copy_pass": true,
+      "disclosure_policy_signoff": false,
+      "owned_gates": {
+        "DESTINATION_CONTENT_PASS": true,
+        "FACT_PASS": true,
+        "LINK_QUALIFICATION_PASS": true,
+        "MOBILE_PASS": true,
+        "CANONICAL_PASS": true,
+        "NO_DOORWAY_PASS": true,
+        "ATTRIBUTION_MODEL_PASS": true,
+        "DISCLOSURE_PASS": false
+      },
+      "blockers": [
+        "DISCLOSURE_PASS: actual owner-approved policy/operating context is unresolved (gap #2).",
+        "Author/editor assignment and approval remain pending for publication; no invented sign-off."
+      ],
+      "preindex_qa": {
+        "intent_distinctness": "PASS_STRUCTURAL_REVIEW_VS_COMPARISON",
+        "search_intent_evidence": "FAIL_UNRESOLVED",
+        "data_completeness": "PASS_SCOPED_DOCUMENTARY",
+        "unsupported_claims": "PASS",
+        "duplicate_risk": "PASS_SHARED_FACT_TABLE_NOT_SYNONYM_COPY",
+        "title_H1": "PASS",
+        "internal_links": "PASS",
+        "canonical": "PASS",
+        "robots_noindex": "PASS_PRESERVED_PRIVATE",
+        "schema_visible_match": "PASS_NO_FAKE_AUTHOR_PRICE_REVIEW_TEST_OR_PUBLICATION_DATE",
+        "source_freshness": "PASS_EXISTING_SOURCE_DATES_AND_SESSION_RECHECK",
+        "mobile": "PASS",
+        "unique_value": "PASS",
+        "editor_approval": "FAIL_PENDING",
+        "site_policy_approval": "FAIL_PENDING"
+      }
+    }
+  ],
+  "claim_groups": [
+    {
+      "group": "Exact identity / variant",
+      "scope": "Snapshot tables and exact-model paragraphs",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5dh50002lv48dyubj1k7",
+        "cmvuz5dh90004lv48qb1av3ea",
+        "cmvuz5dhb0006lv485f6k04zb",
+        "cmvuz5dhc0008lv48rlpqyel7",
+        "cmvuz5dhd000alv48qtcvmu8z",
+        "cmvuz5dhe000clv480xhv1sl6",
+        "cmvuz5dhg000elv48zg52ekdf",
+        "cmvuz5dhh000glv48zs3f7gqw",
+        "cmvuz5dhi000ilv484ssv45ge",
+        "cmvuz5dib001qlv483hlf321y",
+        "cmvuz5dic001slv48rrybsnqc",
+        "cmvuz5did001ulv48dt3dk64q",
+        "cmvuz5die001wlv48q14e66od",
+        "cmvuz5dif001ylv48bez964fw",
+        "cmvuz5dig0020lv48xitj5xlc",
+        "cmvuz5dih0022lv480c566kh3",
+        "cmvuz5dii0024lv48i6ig432q",
+        "cmvuz5dij0026lv48tx0x0mgz"
+      ],
+      "source_ids": [
+        "harness-source-front-json",
+        "harness-source-web-json"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Medium girth range",
+      "scope": "Sizing paragraphs and comparison rows",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5dhk000mlv48yeleppjn",
+        "cmvuz5dhl000olv481kxbqcw9",
+        "cmvuz5dhz001ilv48fwmhj4xd",
+        "cmvuz5dik002alv48wq3x6204",
+        "cmvuz5dil002clv486n8gikmc",
+        "cmvuz5diz0036lv4878a8zi5t"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Adjustment and attachment count",
+      "scope": "Feature-selection paragraphs and comparison rows",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5dhm000qlv48g1j9pafx",
+        "cmvuz5dhm000slv48obs6k3rc",
+        "cmvuz5dim002elv48odv3uv8a",
+        "cmvuz5din002glv48awifv4kt"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Chest/back connection construction",
+      "scope": "Attachment choice and metal-versus-textile caveats",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5dhn000ulv48umn62kad",
+        "cmvuz5dho000wlv48ir4foxat",
+        "cmvuz5dhp000ylv481dp178am",
+        "cmvuz5dio002ilv48d2c31xim",
+        "cmvuz5dip002klv48na4fcq9v",
+        "cmvuz5diq002mlv48oduwwcum"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Web Master handle and neck buckle",
+      "scope": "Documented feature presence only; Front Range absence is NOT established",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5dj1003alv4831oo9lu8",
+        "cmvuz5dj2003clv48eck94yu8"
+      ],
+      "source_ids": [
+        "harness-source-web-page"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Construction descriptions",
+      "scope": "Manufacturer construction description, never inferred finished durability",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5dhs0014lv485e76flhv",
+        "cmvuz5dht0016lv48cutup9su",
+        "cmvuz5dhu0018lv481gedrlzj",
+        "cmvuz5dhv001alv483iboyh3u",
+        "cmvuz5dhw001clv48rqzcpj7a",
+        "cmvuz5dis002slv485bea6ymz",
+        "cmvuz5diu002ulv484et0tmts",
+        "cmvuz5div002wlv48lofz60uu",
+        "cmvuz5div002ylv48d9x6mt9q",
+        "cmvuz5diw0030lv48ajg42pal"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Between-size instruction",
+      "scope": "Model-specific chart advice; not a personal-fit guarantee",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5di1001klv48is002n8w",
+        "cmvuz5dj00038lv48grifrv6w"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Care",
+      "scope": "Hand-care limits; no laundering experiment or drying-time claim",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5dix0032lv48skbs1lnb"
+      ],
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Guarantee scope",
+      "scope": "Conditional defect coverage and authorized-seller limitations",
+      "claim_type": "SOURCE_BOUND_FACT",
+      "specification_ids": [
+        "cmvuz5di2001mlv48vavcpptk",
+        "cmvuz5dj3003elv48r1fgyvmu"
+      ],
+      "source_ids": [
+        "harness-source-guarantee"
+      ],
+      "result": "FACT_PASS",
+      "warning": "No inference beyond the specified exact model, variant and field."
+    },
+    {
+      "group": "Use-case design eligibility",
+      "scope": "Existing front-attachment/adjustment design screen, not a predictive fit or pulling score",
+      "claim_type": "TRANSPARENT_RULE_RESULT",
+      "score_record_ids": [
+        "cmvuz5di3001olv48cemjjz4z",
+        "cmvuz5dj4003glv48pk3xj64r"
+      ],
+      "result": "FACT_PASS",
+      "warning": "Both existing score values remain null; no invented ranking."
+    },
+    {
+      "group": "Buyer requirements / task preference / exclusions",
+      "scope": "Conditional editorial preference, scenario and recommendation; explicitly not a measured outcome",
+      "claim_type": "EDITORIAL_JUDGMENT",
+      "result": "FACT_PASS",
+      "warning": "Author/editor approval remains pending; fact QA is not publication sign-off."
+    },
+    {
+      "group": "Unknown outcomes / availability / photo size / rights",
+      "scope": "Negative scope statements: no testing, no quantified fit/pulling/lift/crash claim; no stock/photo-rights promise",
+      "claim_type": "TRANSPARENT_LIMITATION",
+      "result": "FACT_PASS",
+      "warning": "Unverified data is excluded; no unknown is upgraded to a verified product fact."
+    }
+  ],
+  "methodology": {
+    "content_id": "methodology-private-p27",
+    "route": "/how-we-review-products",
+    "status": "PRIVATE_EDITORIAL_REVIEW",
+    "draft_completeness": "READY",
+    "editor_approved": false,
+    "published": false
+  },
+  "disclosure_gaps": [
+    {
+      "id": "disclosure-1",
+      "status": "RESOLVED",
+      "before": "Unverified Amazon Associate assertion in footer, defaults and CMS disclosure",
+      "after": "Neutral commission wording with no membership claim; duplicate unconditional assertion removed",
+      "tests": "Rendered local disclosure and source regression checks"
+    },
+    {
+      "id": "disclosure-2",
+      "status": "EXTERNAL_DEPENDENCY",
+      "before": "Development-policy notices and unspecified operating/privacy/corrections details",
+      "after": "Not removed: owner must supply actual policy/retention/contact/process; no fabricated legal guarantee",
+      "tests": "Prior policy content/notices preserved except authorized neutral first paragraph"
+    }
+  ],
+  "sponsored_link_gap": "RESOLVED",
+  "go_latent_issue": "RESOLVED",
+  "attribution_model": "ATTRIBUTION_MODEL_READY",
+  "collection": "COLLECTION_DISABLED",
+  "campaigns_status": "PLANNED",
+  "campaigns_live": 0,
+  "owned_destination_gate": "FAIL",
+  "external_host_gate": "UNCHANGED",
+  "external_pilot_authorized": false
+}

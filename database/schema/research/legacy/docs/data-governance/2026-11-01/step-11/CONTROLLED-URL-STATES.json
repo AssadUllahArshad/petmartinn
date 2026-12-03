@@ -1,0 +1,2225 @@
+[
+  {
+    "url": "/",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/harnesses",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/harnesses",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/leashes",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/leashes",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/paw-protection",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/paw-protection",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/reviews",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/reviews",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/guides",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/guides",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/compare",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/compare",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/best",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/best",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/blog",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/blog",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/pet-health",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/pet-health",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/pet-health/dogs",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/pet-health/dogs",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/pet-health/cats",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/pet-health/cats",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/buying-guides/choosing-an-everyday-dog-harness",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/buying-guides/choosing-an-everyday-dog-harness",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/blog/a-better-everyday-walk",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/blog/a-better-everyday-walk",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/about",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/about",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/contact",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/contact",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/privacy-policy",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/privacy-policy",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/terms",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/terms",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/editorial-policy",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/editorial-policy",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/medical-review-policy",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/medical-review-policy",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/affiliate-disclosure",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/affiliate-disclosure",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/clothing",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/clothing",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/car-safety",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/car-safety",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/buying-guides",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/buying-guides",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/brands",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/brands",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/food",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/food",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/treats",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/treats",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/collars",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/collars",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/toys",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/toys",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/beds",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/beds",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/grooming",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/grooming",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/crates-gates",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/crates-gates",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/feeding",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/feeding",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/dental-care",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/dental-care",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/dog-breeds",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dog-breeds",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/food",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/food",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/treats",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/treats",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/toys",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/toys",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/litter",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/litter",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/litter-boxes",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/litter-boxes",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/trees-scratchers",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/trees-scratchers",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/carriers",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/carriers",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/feeding",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/feeding",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/dental-care",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/dental-care",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/beds",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/beds",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/grooming",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/grooming",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/travel-safety",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/travel-safety",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/accessories",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cats/accessories",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/cat-breeds",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/cat-breeds",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/how-we-choose-products",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/how-we-choose-products",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/brands/softpaw-studio",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/brands/softpaw-studio",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/brands/trail-and-tail",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/brands/trail-and-tail",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/brands/whisker-and-co",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "PREFERRED_PAGE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/brands/whisker-and-co",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": null
+  },
+  {
+    "url": "/shop",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/best",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/shop-all",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/best",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/products",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/best",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/catalog",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/best",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/dog-harnesses",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/dog-leashes",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/leashes",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/dog-collars",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/collars",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/dog-beds",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/beds",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/travel",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/car-safety",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/cats/travel",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/cats/travel-safety",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/everyday-adventure-harness",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/weekend-rope-leash",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/leashes",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/cozy-club-dog-hoodie",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/clothing",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/gentle-grip-dog-socks",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/paw-protection",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/window-watch-cat-perch",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/cats",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/road-companion-travel-mat",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/car-safety",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/curious-cat-play-wand",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/cats",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/all-season-paw-balm",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/paw-protection",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/reviews/ruffwear-front-range-harness",
+    "page_id": "pilot-20261030-05",
+    "page_type": "PRODUCT_REVIEW",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/reviews/ruffwear-web-master-harness",
+    "page_id": "pilot-20261030-06",
+    "page_type": "PRODUCT_REVIEW",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/compare/ruffwear-front-range-vs-web-master",
+    "page_id": "pilot-20261030-07",
+    "page_type": "COMPARISON",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/guides/how-to-measure-a-dog-for-a-harness",
+    "page_id": "pilot-20261030-08",
+    "page_type": "GUIDE",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/guides/how-to-clean-a-dog-harness",
+    "page_id": "step6-intent-6c120cf27450f495",
+    "page_type": "GUIDE",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/guides/front-clip-vs-back-clip-harness",
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "page_type": "GUIDE",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/best/dog-harnesses/small-dogs",
+    "page_id": "pilot-20261030-03",
+    "page_type": "BEST_FOR",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/guides/how-to-choose-a-dog-leash",
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "page_type": "GUIDE",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/guides/how-to-measure-dog-paws",
+    "page_id": "step6-intent-6085f1a744639c46",
+    "page_type": "GUIDE",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/guides/how-to-keep-dog-socks-on",
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "page_type": "GUIDE",
+    "state_type": "PRIVATE_CANDIDATE",
+    "index_intent": "PRIVATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "NOT_APPLICABLE",
+    "sitemap_included": false,
+    "reason": [
+      "Private candidate content never activated"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/search?q=Dog%20harness",
+    "page_id": null,
+    "page_type": "SEARCH",
+    "state_type": "QUERY_STATE",
+    "index_intent": "UTILITY_ONLY",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": "USER_FILTER_ONLY"
+  },
+  {
+    "url": "/search?q=zzzz-no-results-611",
+    "page_id": null,
+    "page_type": "SEARCH",
+    "state_type": "QUERY_STATE",
+    "index_intent": "UTILITY_ONLY",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": "USER_FILTER_ONLY"
+  },
+  {
+    "url": "/search?q=",
+    "page_id": null,
+    "page_type": "SEARCH",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/search",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/search?page=NaN",
+    "page_id": null,
+    "page_type": "SEARCH",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/search?page=-1",
+    "page_id": null,
+    "page_type": "SEARCH",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/search?page=1000000",
+    "page_id": null,
+    "page_type": "SEARCH",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/guides?page=2",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/blog?page=2",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/blog?page=1",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/blog",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/blog?page=bogus",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/blog?page=2&page=3",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/blog?page=01",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/blog",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/blog?species=dogs",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "QUERY_STATE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/blog?species=dogs",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": "USER_FILTER_ONLY"
+  },
+  {
+    "url": "/blog?species=fish",
+    "page_id": null,
+    "page_type": "ARCHIVE",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?size=small&feature=reflective&brand=x",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses?size=small&feature=reflective",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?feature=reflective&size=small",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?sort=price-low-high",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?min=&max=",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?min=wrong",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?price=under-25",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?unknown=1",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?size=small&size=large",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "QUERY_STATE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": "INVALID_STATE"
+  },
+  {
+    "url": "/dogs/harnesses?utm_source=fixture&utm_medium=test&ref=x",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "QUERY_STATE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/dogs/harnesses",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/about?utm_campaign=fixture",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "QUERY_STATE",
+    "index_intent": "NOINDEX",
+    "canonical_target": "http://localhost:3001/about",
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Existing noindex/demo/readiness policy retained"
+    ],
+    "review_status": "KEEP_NOINDEX",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 200,
+    "facet_classification": "DUPLICATE_STATE"
+  },
+  {
+    "url": "/DOGS",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/DOGS/HARNESSES",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/SHOP",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/best",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 301,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/harnesses/",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "REDIRECT",
+    "index_intent": "REDIRECT",
+    "canonical_target": null,
+    "redirect_target": "/dogs/harnesses",
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Observed redirect; target checked separately"
+    ],
+    "review_status": "REDIRECT",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 308,
+    "facet_classification": null
+  },
+  {
+    "url": "/missing-step11-resource",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "MISSING_RESOURCE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/product/missing-step11-product",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "MISSING_RESOURCE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/brands/ruffwear/harnesses",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "MISSING_RESOURCE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/harnesses/new-york",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "MISSING_RESOURCE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/dogs/harnesses/under-25",
+    "page_id": null,
+    "page_type": "TOPIC",
+    "state_type": "MISSING_RESOURCE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  },
+  {
+    "url": "/pet-health/dogs/kennel-cough",
+    "page_id": null,
+    "page_type": "OTHER",
+    "state_type": "MISSING_RESOURCE",
+    "index_intent": "DO_NOT_CREATE",
+    "canonical_target": null,
+    "redirect_target": null,
+    "robots_meta": "noindex,follow",
+    "crawl_policy": "ALLOW",
+    "sitemap_included": false,
+    "reason": [
+      "Absent resource or invalid state"
+    ],
+    "review_status": "REVIEW_REQUIRED",
+    "method_version": "url-governance-1.0.0",
+    "http_status": 404,
+    "facet_classification": null
+  }
+]

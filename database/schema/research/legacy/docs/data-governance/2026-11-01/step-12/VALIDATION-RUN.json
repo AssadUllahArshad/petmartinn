@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "lint": "PASS",
+  "unit_tests": {
+    "passed": 208,
+    "failed": 0
+  },
+  "database_tests": {
+    "passed": 40,
+    "failed": 0
+  },
+  "production_build": "PASS, including TypeScript and Prisma generate",
+  "new_unit_tests": 25,
+  "new_database_tests": 3,
+  "http_surfaces": 65,
+  "private_candidate_404_checks": 10,
+  "mobile_viewports": [
+    375,
+    768
+  ],
+  "reports_completed": 9,
+  "source_sha256": {
+    "app/editorial.css": "0046e274436435dead42969574b1cbdced4f14367f89e744bda9534615ac6fab",
+    "tests/editorial.test.ts": "b36623f39e84b1142ca8eeebef915de0f04518decba1f4d399991eafe538c24a",
+    "components/content/blocks.tsx": "79afe8d204efa65d3063439f62bc67192ecd59112e524167844e348c3cbf79af",
+    "components/content/article-page.tsx": "534fb444088bade5f9008d55deb4cdc2459bc9e3f2e9b1c41e5292a861e35b7a",
+    "components/content/schema.tsx": "f030df41e14d891e1c288e631f8540828f68cc2c95b1b6a24d36e3a1a1bbf0de",
+    "components/store/product-card.tsx": "fc011ddfcf95e8e310559c8943dbe3c07e38e11d8827394619e69dc5b8c22780",
+    "components/store/footer.tsx": "b81d7a6d1a2880ddcf11281d55b510403343462ad7d84dc52b714e1a03e14c7a",
+    "lib/truth/public.ts": "d5332afd34eea25ed00dca99db6cd4ad0adcccb41f14f81f600537b2a2129a50",
+    "lib/schema-affiliate/prepare.ts": "0d081cf9c2828fbc828f2fd751a29eb22af5d779d144afa60d1f0481ba222683",
+    "lib/schema-affiliate/policy.ts": "b8124f1884881f2e7452797a5dbcda3334ca77356b39af4c7b7374ec5c42e4bc",
+    "lib/schema-affiliate/service.ts": "a853a57c8a6c53b46acf05ede93a7b8a4281afba00029bc9a7a304ed26db38c9",
+    "scripts/audit-schema-affiliate.ts": "b008248673d3e3694f7a4179444940cb17536817b81b8bc4febe169236dded9e",
+    "scripts/prepare-schema-affiliate.ts": "50b57770ef75c2f1886af953507e734d16d220ef207306df7e8ef42f558b141d",
+    "tests/schema-affiliate.test.ts": "7b8fefed49373c01052e1fd13cdd7c7f1d3d3f546ffbbe83f37dd02ffc7848e8",
+    "tests/schema-affiliate.integration.ts": "065310ae7e01d52753fa57bc119c7e86dffe197593af69ff4f1200fdbb4ce136"
+  },
+  "disclosure_owner_approvals_created": 0,
+  "new_public_schema_activations": 0,
+  "publication_changes": 0,
+  "indexability_changes": 0,
+  "sitemap_additions": 0,
+  "affiliate_url_changes": 0,
+  "deployment_performed": false,
+  "temporary_audit_server_stopped": true,
+  "step13_started": false,
+  "scope": "Isolated development database and loopback build; original production database unavailable"
+}

@@ -1,0 +1,1661 @@
+{
+  "version": "external-distribution-p25-v1",
+  "phase": "P2.5_EVIDENCE_ONLY",
+  "reviewed_at": "2026-10-30",
+  "baseline_registry": "data/external-distribution/p2/registry.json",
+  "method": {
+    "overlap": "p25-editorial-overlap-v1: 0 none; 25 limited shared context; 50 partial/subset; 75 substantial same reader job or decision; 100 same planned entity/fact module. Scores are explicit editorial judgments of plans, not measured prose/search metrics or publication readiness. Each axis judged independently; no mean or threshold conceals hard gates.",
+    "confidence": "HIGH: directly observed current first-party/local evidence; MEDIUM: interpretation/limited source coverage; LOW: weak proposed value; UNKNOWN: decisive evidence absent. Unknown noncritical robots/indexation controls do not alone block a brief; unknown critical policy/facts/gap does.",
+    "workflow": "Gate D concerns documented publishing/correction capability for the defined surface, not an invented account. Actual eligible account and public URL remain later operational requirements; no account creation here.",
+    "merchant": "B is NOT_REQUIRED_FOR_REFERRAL_ONLY only when no direct merchant affiliate link is proposed; never upgrades platform permission.",
+    "risk": "No host ranking advantage needed; bylines, editor review, disclosure and placement do not cure authority dependence. HIGH/REJECT cannot enter pilot.",
+    "scope": "Only three P2 shortlisted ideas re-evaluated. Other nine retain original decisions, not re-researched."
+  },
+  "sources": [
+    {
+      "evidence_id": "wp-posts",
+      "url": "https://wordpress.com/support/posts/",
+      "title": "Create a post",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Native blog post editor, public posting and revisions are documented; no account or post created.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "wp-roles",
+      "url": "https://wordpress.com/support/invite-people/user-roles/",
+      "title": "User roles",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Author publishes own posts; editors/admins publish broader content; contributors cannot publish.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "wp-links",
+      "url": "https://wordpress.com/support/wordpress-editor/links/",
+      "title": "Add links to text",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "External text links and nofollow controls are documented; not a permission to build a traffic-only site.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "wp-purpose",
+      "url": "https://wordpress.com/support/user-guidelines/",
+      "title": "User guidelines",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Primarily third-party traffic/SEO/affiliate promotion sites are restricted; original reader-led purpose required.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "wp-commerce",
+      "url": "https://wordpress.com/support/monetize-your-site/",
+      "title": "Monetize your site",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Affiliate content must be secondary to original content; restricted merchants and sponsor limits apply.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "wp-seo",
+      "url": "https://wordpress.com/support/seo/",
+      "title": "Optimize your website for search engines",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Public/privacy settings affect crawl eligibility; plan-specific controls do not guarantee indexation.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "wp-robots",
+      "url": "https://wordpress.com/support/seo/seo-issues/",
+      "title": "Troubleshoot SEO issues",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Robots customization is plan-dependent; no chosen plan or actual robots file verified.",
+      "confidence": "MEDIUM"
+    },
+    {
+      "evidence_id": "medium-story",
+      "url": "https://help.medium.com/hc/en-us/articles/225168768-Writing-and-publishing-your-first-story",
+      "title": "Writing and publishing your first story",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "A creator can publish on their public profile without joining an independent publication.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "medium-channels",
+      "url": "https://help.medium.com/hc/en-us/articles/360051364454-Differences-between-a-profile-and-a-publication",
+      "title": "Profiles versus publications",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Author profile control is distinct from publication editors; no third-party publication admission assumed.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "medium-rules",
+      "url": "https://help.medium.com/hc/en-us/articles/213477928-Medium-Rules",
+      "title": "Medium Rules",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Own-site promotion is permitted, but traffic-first/search-manipulation posts, clipped teasers, automation and third-party sponsor ads are barred; affiliate benefit must be disclosed.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "medium-canonical",
+      "url": "https://help.medium.com/hc/en-us/articles/360033930293-Set-a-canonical-link",
+      "title": "Set a canonical link",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Author can set a canonical; not an instruction to duplicate owned content or point an original article elsewhere.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "medium-ai",
+      "url": "https://help.medium.com/hc/en-us/articles/22576852947223-Artificial-Intelligence-AI-content-policy",
+      "title": "AI content policy",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Generated text needs disclosure; outlining/spelling/fact-check assistance is exempt per FAQ. SEO affiliate farms, derivative rewrites and false claims are prohibited.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "medium-discovery",
+      "url": "https://help.medium.com/hc/en-us/articles/360018677974-What-happens-to-your-story-when-you-publish-on-Medium",
+      "title": "Publication and discovery",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Public availability and algorithmic distribution are separate; no search visibility promised.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "medium-account",
+      "url": "https://help.medium.com/hc/en-us/articles/360037655954-About-restrictions-on-your-Medium-account",
+      "title": "Account restrictions",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "New or suspicious accounts may have publishing limits; actual eligibility remains a later operational check.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "medium-submissions",
+      "url": "https://help.medium.com/hc/en-us/articles/213904978-How-to-submit-a-story-to-a-publication",
+      "title": "Submit to a publication",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Independent publications set additional admission rules; no such publication is proposed in this evaluation.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "vocal-community",
+      "url": "https://vocal.media/resources/community-guidelines",
+      "title": "Community Guidelines",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "Moderation applies; English/depth/media requirements and AI tag rules apply; forced links and promotional copy are restricted.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "vocal-petlife",
+      "url": "https://vocal.media/petlife",
+      "title": "Petlife",
+      "reviewed_at": "2026-10-30",
+      "scope": "AUDIENCE_SURFACE",
+      "finding": "A current dedicated pet community and submission route are visible; this demonstrates topic presence, not measured readers or US reach.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "vocal-help",
+      "url": "https://help.vocal.media/hc/en-us",
+      "title": "Vocal help center attempt",
+      "reviewed_at": "2026-10-30",
+      "scope": "SURFACE_POLICY",
+      "finding": "403; exact editor/canonical/robots capabilities and additional conditions not verified.",
+      "confidence": "UNKNOWN"
+    },
+    {
+      "evidence_id": "amazon-policy",
+      "url": "https://affiliate-program.amazon.com/help/operating/policies",
+      "title": "Amazon Associates Program Policies",
+      "reviewed_at": "2026-10-30",
+      "scope": "POTENTIAL_MERCHANT_POLICY",
+      "finding": "Account/site identification must remain current; public terms do not prove a merchant, account or surface has been authorized.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "front-source",
+      "url": "https://ruffwear.com/products/front-range-everyday-dog-harness",
+      "title": "Front Range manufacturer page",
+      "reviewed_at": "2026-10-30",
+      "scope": "PRODUCT_DOCUMENTATION",
+      "finding": "Current chart says choose larger between sizes; Medium chart is 27–32 inches; care matches preserved typed facts.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "web-source",
+      "url": "https://ruffwear.com/products/web-master-harness",
+      "title": "Web Master manufacturer page",
+      "reviewed_at": "2026-10-30",
+      "scope": "PRODUCT_DOCUMENTATION",
+      "finding": "Current chart says choose smaller between sizes; Medium chart is 27–32 inches; care and neck-buckle description match preserved typed facts.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "web-redesign",
+      "url": "https://ruffwear.com/blogs/explored/behind-the-redesign-the-new-web-master-harness",
+      "title": "Behind the Redesign",
+      "reviewed_at": "2026-10-30",
+      "scope": "PRODUCT_HISTORY",
+      "finding": "Manufacturer dates the redesign to 2025 and identifies the neck buckle/front attachment; performance claims are not adopted.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "fursize",
+      "url": "https://fursize.com/find-my-size",
+      "title": "Harness size finder",
+      "reviewed_at": "2026-10-30",
+      "scope": "GAP_COUNTEREVIDENCE",
+      "finding": "Readable interface already describes cross-brand sizing and model chart/between-size advice; its calculations and claims were not validated.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "treeline",
+      "url": "https://www.treelinereview.com/gearreviews/best-dog-harnesses",
+      "title": "Best Dog Harnesses of 2026",
+      "reviewed_at": "2026-10-30",
+      "scope": "GAP_COUNTEREVIDENCE",
+      "finding": "Search sample and accessible article identify older versus redesigned model discussion. Do not adopt testing or performance claims.",
+      "confidence": "MEDIUM"
+    },
+    {
+      "evidence_id": "manufacturer-care",
+      "url": "https://ruffwear.com/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+      "title": "Clean dog gear",
+      "reviewed_at": "2026-10-30",
+      "scope": "GAP_COUNTEREVIDENCE",
+      "finding": "Care-oriented manufacturer content already exists; exact model care labels remain the factual authority.",
+      "confidence": "HIGH"
+    },
+    {
+      "evidence_id": "google-us-attempt",
+      "url": "https://www.google.com/search?q=dog+harness+between+sizes&gl=us&hl=en&pws=0",
+      "title": "US/English parameter attempt",
+      "reviewed_at": "2026-10-30",
+      "scope": "ACCESS_LIMIT",
+      "finding": "Tool could not access results. Requested country parameters do not establish an observed USA result set.",
+      "confidence": "HIGH"
+    }
+  ],
+  "host_inventory": [
+    {
+      "host_id": "ext-host-medium",
+      "host": "Medium",
+      "classification": "SHORTLIST",
+      "prior_status": "VERIFIED_CONDITIONAL",
+      "reason": "Ranked focused review below.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-substack",
+      "host": "Substack",
+      "classification": "DROP",
+      "prior_status": "RESTRICTED",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-wordpress",
+      "host": "WordPress.com",
+      "classification": "SHORTLIST",
+      "prior_status": "VERIFIED_CONDITIONAL",
+      "reason": "Ranked focused review below.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-blogger",
+      "host": "Blogger",
+      "classification": "BACKUP",
+      "prior_status": "VERIFIED_CONDITIONAL",
+      "reason": "Retained from P2; no stronger evidenced audience/workflow than shortlist. Ghost remains OWNED_DISTRIBUTION and uncreated.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-hubpages",
+      "host": "HubPages",
+      "classification": "DROP",
+      "prior_status": "VERIFY_REQUIRED",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-beehiiv",
+      "host": "beehiiv",
+      "classification": "BACKUP",
+      "prior_status": "VERIFIED_CONDITIONAL",
+      "reason": "Retained from P2; no stronger evidenced audience/workflow than shortlist. Ghost remains OWNED_DISTRIBUTION and uncreated.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-linkedin",
+      "host": "LinkedIn Articles",
+      "classification": "DROP",
+      "prior_status": "NOT_SUITABLE",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-pinterest",
+      "host": "Pinterest",
+      "classification": "DROP",
+      "prior_status": "NOT_SUITABLE",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-dev",
+      "host": "DEV Community",
+      "classification": "DROP",
+      "prior_status": "NOT_SUITABLE",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-hashnode",
+      "host": "Hashnode",
+      "classification": "DROP",
+      "prior_status": "NOT_SUITABLE",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-vocal",
+      "host": "Vocal",
+      "classification": "SHORTLIST",
+      "prior_status": "VERIFIED_CONDITIONAL",
+      "reason": "Ranked focused review below.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-tumblr",
+      "host": "Tumblr",
+      "classification": "BACKUP",
+      "prior_status": "VERIFIED_CONDITIONAL",
+      "reason": "Retained from P2; no stronger evidenced audience/workflow than shortlist. Ghost remains OWNED_DISTRIBUTION and uncreated.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-quora",
+      "host": "Quora",
+      "classification": "DROP",
+      "prior_status": "RESTRICTED",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-reddit",
+      "host": "Reddit",
+      "classification": "DROP",
+      "prior_status": "RESTRICTED",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-ghost-owned",
+      "host": "Ghost / proposed owned publication",
+      "classification": "BACKUP",
+      "prior_status": "VERIFY_REQUIRED",
+      "reason": "Retained from P2; no stronger evidenced audience/workflow than shortlist. Ghost remains OWNED_DISTRIBUTION and uncreated.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    },
+    {
+      "host_id": "ext-host-pet-publisher",
+      "host": "Relevant independent pet publisher — identity pending",
+      "classification": "DROP",
+      "prior_status": "VERIFY_REQUIRED",
+      "reason": "P2 restricted/unsuitable role retained, or unidentified publisher/current intake unresolved. Not re-researched or declared globally banned.",
+      "confidence": "MEDIUM",
+      "evidence": [
+        "data/external-distribution/p2/registry.json"
+      ]
+    }
+  ],
+  "hosts": [
+    {
+      "host_id": "ext-host-wordpress",
+      "host": "WordPress.com",
+      "shortlist_rank": 1,
+      "classification": "SHORTLIST",
+      "surface_id": "wp-native-post",
+      "publishing_surface": "Public, owner-controlled WordPress.com native blog post; no third-party guest blog",
+      "surface_url": null,
+      "surface_documentation": "https://wordpress.com/support/posts/",
+      "status": "SURFACE_CONDITIONAL",
+      "who_controls_publication": "Site owner/admin; Author owns own posts, Editor/Admin broader control; Contributor needs approval",
+      "who_can_publish": "Site owner/admin; Author owns own posts, Editor/Admin broader control; Contributor needs approval",
+      "commercial_content_allowed": "CONDITIONAL",
+      "affiliate_links_allowed": "CONDITIONAL",
+      "owned_site_editorial_links_allowed": "CONDITIONAL",
+      "required_disclosure": "Original editorial publication purpose must predominate; own reference cannot turn the blog into a traffic funnel. Disclose Petsmartinn affiliation beside the optional link; disclose real compensation and generated material as applicable.",
+      "moderation_editorial_review": "Owner editorial review; platform abuse enforcement; not a named third-party publisher",
+      "indexability_known": "Public setting and discovery controls documented; actual property indexing UNKNOWN",
+      "canonical_control_known": "Plan/plugin-dependent; exact configuration UNKNOWN",
+      "robots_control_known": "Managed by platform; customization plan-dependent; exact configuration UNKNOWN",
+      "gates_referral_only": {
+        "A": "CONDITIONAL",
+        "B": "NOT_REQUIRED_FOR_REFERRAL_ONLY",
+        "C": "CONDITIONAL",
+        "D": "PASS"
+      },
+      "gates_direct_affiliate": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "PASS"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "would_publish_without_host_ranking_advantage": true,
+      "independent_value_required": true,
+      "authority_rental_observed": false,
+      "bulk_publishing_intent": false,
+      "commercial_page_volume": "No external posts; at most three future articles across two hosts, only if qualified.",
+      "readership": "Topic presence only; no traffic/subscriber metrics inferred.",
+      "reason": "P2 WordPress examples are historical; no existing Petsmartinn-owned blog/audience supplied. Whole-site purpose still conditional.",
+      "evidence_ids": [
+        "wp-posts",
+        "wp-roles",
+        "wp-links",
+        "wp-purpose",
+        "wp-commerce",
+        "wp-seo",
+        "wp-robots"
+      ],
+      "confidence": {
+        "surface_definition": "HIGH",
+        "surface_permission": "MEDIUM",
+        "audience": "MEDIUM",
+        "workflow": "HIGH",
+        "actual_property_control": "UNKNOWN",
+        "indexation": "UNKNOWN"
+      },
+      "history": [
+        {
+          "old_status": "VERIFIED_CONDITIONAL",
+          "new_status": "SURFACE_CONDITIONAL",
+          "old_gates": {
+            "A": "CONDITIONAL",
+            "B": "UNKNOWN",
+            "C": "CONDITIONAL",
+            "D": "CONDITIONAL"
+          },
+          "new_gates": {
+            "A": "CONDITIONAL",
+            "B": "NOT_REQUIRED_FOR_REFERRAL_ONLY",
+            "C": "CONDITIONAL",
+            "D": "PASS"
+          },
+          "reason": "P2 WordPress examples are historical; no existing Petsmartinn-owned blog/audience supplied. Whole-site purpose still conditional.",
+          "evidence": [
+            "wp-posts",
+            "wp-roles",
+            "wp-links",
+            "wp-purpose",
+            "wp-commerce",
+            "wp-seo",
+            "wp-robots"
+          ],
+          "confidence": "MEDIUM",
+          "reviewed_at": "2026-10-30"
+        }
+      ],
+      "ranking_basis": {
+        "audience_fit": "Relevant historical public pet examples; current reader segment unproven",
+        "topic_fit": "Pet decision guidance, subject to originality",
+        "policy_clarity": "SURFACE_CONDITIONAL",
+        "editorial_suitability": "Standalone original nonclinical decision support",
+        "surface_accessibility": "Official public documentation; exact live owner property unassigned",
+        "external_link_permission": "CONDITIONAL",
+        "commercial_content_rules": "CONDITIONAL",
+        "site_reputation_risk": "MEDIUM",
+        "workflow_control": "PASS"
+      }
+    },
+    {
+      "host_id": "ext-host-medium",
+      "host": "Medium",
+      "shortlist_rank": 2,
+      "classification": "SHORTLIST",
+      "surface_id": "medium-profile-story",
+      "publishing_surface": "Public, non-paywalled original story on author-controlled Medium profile; no independent publication",
+      "surface_url": null,
+      "surface_documentation": "https://help.medium.com/hc/en-us/articles/225168768-Writing-and-publishing-your-first-story",
+      "status": "SURFACE_VERIFIED",
+      "who_controls_publication": "Account author controls own story; Medium retains platform enforcement",
+      "who_can_publish": "Account author controls own story; Medium retains platform enforcement",
+      "commercial_content_allowed": "CONDITIONAL",
+      "affiliate_links_allowed": "CONDITIONAL",
+      "owned_site_editorial_links_allowed": "ALLOWED_WITH_CONDITIONS",
+      "required_disclosure": "Disclose author/Petsmartinn relationship and actual gifts/benefits. Generated text, if later used, needs the AI disclosure described in policy; planning/outlining alone does not trigger that generated-text label. No sponsors or clipped teaser.",
+      "moderation_editorial_review": "Author controls profile publication; no independent publication editor assumed",
+      "indexability_known": "Public story documented; actual Google indexation and distribution UNKNOWN",
+      "canonical_control_known": "Author-set canonical documented; no cross-posting or canonical change proposed",
+      "robots_control_known": "No creator robots-file control established",
+      "gates_referral_only": {
+        "A": "PASS",
+        "B": "NOT_REQUIRED_FOR_REFERRAL_ONLY",
+        "C": "CONDITIONAL",
+        "D": "PASS"
+      },
+      "gates_direct_affiliate": {
+        "A": "PASS",
+        "B": "UNKNOWN",
+        "C": "CONDITIONAL",
+        "D": "PASS"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "would_publish_without_host_ranking_advantage": true,
+      "independent_value_required": true,
+      "authority_rental_observed": false,
+      "bulk_publishing_intent": false,
+      "commercial_page_volume": "No external posts; at most three future articles across two hosts, only if qualified.",
+      "readership": "Topic presence only; no traffic/subscriber metrics inferred.",
+      "reason": "Native profile path resolves the extra-publication-rules blocker. The old pet essay shows topic presence but not a validated current readership for this proposed angle.",
+      "evidence_ids": [
+        "medium-story",
+        "medium-channels",
+        "medium-rules",
+        "medium-canonical",
+        "medium-ai",
+        "medium-discovery",
+        "medium-account",
+        "medium-submissions"
+      ],
+      "confidence": {
+        "surface_definition": "HIGH",
+        "surface_permission": "HIGH",
+        "audience": "MEDIUM",
+        "workflow": "HIGH",
+        "actual_property_control": "UNKNOWN",
+        "indexation": "UNKNOWN"
+      },
+      "history": [
+        {
+          "old_status": "VERIFIED_CONDITIONAL",
+          "new_status": "SURFACE_VERIFIED",
+          "old_gates": {
+            "A": "CONDITIONAL",
+            "B": "UNKNOWN",
+            "C": "CONDITIONAL",
+            "D": "CONDITIONAL"
+          },
+          "new_gates": {
+            "A": "PASS",
+            "B": "NOT_REQUIRED_FOR_REFERRAL_ONLY",
+            "C": "CONDITIONAL",
+            "D": "PASS"
+          },
+          "reason": "Native profile path resolves the extra-publication-rules blocker. The old pet essay shows topic presence but not a validated current readership for this proposed angle.",
+          "evidence": [
+            "medium-story",
+            "medium-channels",
+            "medium-rules",
+            "medium-canonical",
+            "medium-ai",
+            "medium-discovery",
+            "medium-account",
+            "medium-submissions"
+          ],
+          "confidence": "MEDIUM",
+          "reviewed_at": "2026-10-30"
+        }
+      ],
+      "ranking_basis": {
+        "audience_fit": "Relevant historical public pet examples; current reader segment unproven",
+        "topic_fit": "Pet decision guidance, subject to originality",
+        "policy_clarity": "SURFACE_VERIFIED",
+        "editorial_suitability": "Standalone original nonclinical decision support",
+        "surface_accessibility": "Official public documentation; exact live owner property unassigned",
+        "external_link_permission": "ALLOWED_WITH_CONDITIONS",
+        "commercial_content_rules": "CONDITIONAL",
+        "site_reputation_risk": "MEDIUM",
+        "workflow_control": "PASS"
+      }
+    },
+    {
+      "host_id": "ext-host-vocal",
+      "host": "Vocal",
+      "shortlist_rank": 3,
+      "classification": "SHORTLIST",
+      "surface_id": "vocal-petlife-story",
+      "publishing_surface": "Creator story submitted specifically to Vocal Petlife",
+      "surface_url": null,
+      "surface_documentation": "https://vocal.media/petlife",
+      "status": "SURFACE_CONDITIONAL",
+      "who_controls_publication": "Creator submits; Vocal moderators decide acceptance/community placement; post-acceptance editing scope unverified",
+      "who_can_publish": "Creator submits; Vocal moderators decide acceptance/community placement; post-acceptance editing scope unverified",
+      "commercial_content_allowed": "CONDITIONAL",
+      "affiliate_links_allowed": "UNKNOWN",
+      "owned_site_editorial_links_allowed": "CONDITIONAL",
+      "required_disclosure": "Disclose Petsmartinn affiliation and any real benefit; AI-generated content tag required for generated contribution. Exact commercial disclosure mechanics unresolved. No comment link drops.",
+      "moderation_editorial_review": "Vocal moderation; current word minimum is specified in submission flow, not fully checked",
+      "indexability_known": "Public Petlife stories observed; exact future story indexation UNKNOWN",
+      "canonical_control_known": "UNKNOWN — no accessible first-party control documentation",
+      "robots_control_known": "UNKNOWN — creator control not established",
+      "gates_referral_only": {
+        "A": "CONDITIONAL",
+        "B": "NOT_REQUIRED_FOR_REFERRAL_ONLY",
+        "C": "PASS",
+        "D": "CONDITIONAL"
+      },
+      "gates_direct_affiliate": {
+        "A": "CONDITIONAL",
+        "B": "UNKNOWN",
+        "C": "PASS",
+        "D": "CONDITIONAL"
+      },
+      "site_reputation_risk": "MEDIUM",
+      "would_publish_without_host_ranking_advantage": true,
+      "independent_value_required": true,
+      "authority_rental_observed": false,
+      "bulk_publishing_intent": false,
+      "commercial_page_volume": "No external posts; at most three future articles across two hosts, only if qualified.",
+      "readership": "Topic presence only; no traffic/subscriber metrics inferred.",
+      "reason": "Community and moderator route identified; exact link acceptability and post-acceptance correction workflow remain conditional.",
+      "evidence_ids": [
+        "vocal-community",
+        "vocal-petlife",
+        "vocal-help"
+      ],
+      "confidence": {
+        "surface_definition": "HIGH",
+        "surface_permission": "MEDIUM",
+        "audience": "HIGH",
+        "workflow": "MEDIUM",
+        "actual_property_control": "UNKNOWN",
+        "indexation": "UNKNOWN"
+      },
+      "history": [
+        {
+          "old_status": "VERIFIED_CONDITIONAL",
+          "new_status": "SURFACE_CONDITIONAL",
+          "old_gates": {
+            "A": "CONDITIONAL",
+            "B": "UNKNOWN",
+            "C": "PASS",
+            "D": "CONDITIONAL"
+          },
+          "new_gates": {
+            "A": "CONDITIONAL",
+            "B": "NOT_REQUIRED_FOR_REFERRAL_ONLY",
+            "C": "PASS",
+            "D": "CONDITIONAL"
+          },
+          "reason": "Community and moderator route identified; exact link acceptability and post-acceptance correction workflow remain conditional.",
+          "evidence": [
+            "vocal-community",
+            "vocal-petlife",
+            "vocal-help"
+          ],
+          "confidence": "MEDIUM",
+          "reviewed_at": "2026-10-30"
+        }
+      ],
+      "ranking_basis": {
+        "audience_fit": "Dedicated pet community",
+        "topic_fit": "Pet decision guidance, subject to originality",
+        "policy_clarity": "SURFACE_CONDITIONAL",
+        "editorial_suitability": "Standalone original nonclinical decision support",
+        "surface_accessibility": "Official public documentation; exact live owner property unassigned",
+        "external_link_permission": "CONDITIONAL",
+        "commercial_content_rules": "CONDITIONAL",
+        "site_reputation_risk": "MEDIUM",
+        "workflow_control": "CONDITIONAL"
+      }
+    }
+  ],
+  "serp_audits": [
+    {
+      "serp_id": "size-head",
+      "opportunity_id": "ext-op-01",
+      "query": "dog harness sizing",
+      "query_level": "HEAD",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://www.petsmart.com/help/sizing-charts-H0012d.html",
+        "https://www.petsmart.ca/help/sizing-charts-H0012d.html",
+        "https://www.thule.com/-/s/approved/std.lang.all/79/94/1597994.pdf?rev=2.1",
+        "https://www.thule.com/-/s/approved/std.lang.all/79/94/1597994.pdf?rev=1.2",
+        "https://www.thule.com/-/s/approved/std.lang.all/79/94/1597994.pdf",
+        "https://www.mypetguid.com/dogs/gear/how-to-measure-a-dog-for-a-harness",
+        "https://www.petmd.com/dog/general-health/how-to-measure-dog",
+        "https://www.baileyandcoco.com/pages/harness",
+        "https://support.petsafe.net/articles/how-to-measure-your-dog-to-determine-which-size-easy-walk-harness-is-needed/",
+        "https://raising.dog/blog/article/how-to-choose-a-dog-harness",
+        "https://www.chewy.com/education/dog/general/measuring-dog-harness",
+        "https://petsupplies.co/faq/how-do-i-measure-my-dog-for-a-harness"
+      ],
+      "excluded_urls": [],
+      "dominant_result_type": "Retailer/manufacturer charts and measurement guides",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": true,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "SELECTION / COMPATIBILITY",
+      "commercial_intensity": "MEDIUM",
+      "freshness_expectations": "Current exact model chart/label; distinguish old PDFs and regional sources.",
+      "missing_answer": "No verified missing answer. Existing comparison already addresses the exact boundary rule and FurSize describes a chart-advice tool.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Requires a genuinely new reader task, not another chart paragraph.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "size-mid",
+      "opportunity_id": "ext-op-01",
+      "query": "dog harness between sizes",
+      "query_level": "MID_TAIL",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://mimsafe.com/uk/wp-content/uploads/2024/07/AllSafe_Harness_Size_advice.pdf",
+        "https://fursize.com/find-my-size",
+        "https://goobypet.reamaze.com/kb/sizing/selecting-the-correct-gooby-harness-size",
+        "https://www.baileyandcoco.com/pages/harness",
+        "https://www.thatdog.com/guides/how-to-measure-a-dog-for-a-harness/",
+        "https://www.baileyandcoco.com/pages/harness-size-chart",
+        "https://www.thule.com/-/s/approved/std.lang.all/79/94/1597994.pdf?rev=2.1",
+        "https://pupsizer.com/guides/how-to-measure-a-dog-for-a-harness/",
+        "https://www.thatdog.com/guides/how-to-measure-your-dog-for-a-harness/",
+        "https://www.thule.com/-/s/approved/std.lang.all/79/94/1597994.pdf",
+        "https://www.pelucci.com.au/blogs/news/how-to-measure-your-dog-for-a-harness",
+        "https://dogharnessco.com.au/pages/size-guide-personalised"
+      ],
+      "excluded_urls": [],
+      "dominant_result_type": "Retailer/manufacturer charts and measurement guides",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": true,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "SELECTION / COMPATIBILITY",
+      "commercial_intensity": "MEDIUM",
+      "freshness_expectations": "Current exact model chart/label; distinguish old PDFs and regional sources.",
+      "missing_answer": "No verified missing answer. Existing comparison already addresses the exact boundary rule and FurSize describes a chart-advice tool.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Requires a genuinely new reader task, not another chart paragraph.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "size-long",
+      "opportunity_id": "ext-op-01",
+      "query": "Ruffwear Front Range Web Master harness between sizes sizing instructions",
+      "query_level": "LONG_TAIL",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://ruffwear.com/products/web-master-harness",
+        "https://cdn.abicart.com/shop/7500/art27/162404627-d97e40-Ruffwear-Harnesses-Fit-Guide.pdf",
+        "https://ruffwear.com/products/front-range-everyday-dog-harness",
+        "https://ruffwear.eu/products/web-master-harness",
+        "https://media.ruffwear.com/m/790b6ecf193cb4b8/original/How-To-Adjust-Front-Range-Harness.pdf",
+        "https://ruffwear.reamaze.com/kb/sizing/harness-sizing-6fd200ae100662cc",
+        "https://www.outdoorgb.com/pi/Ruffwear/RW_sizechart.pdf",
+        "https://www.vetnpetdirect.com.au/pages/ruffwear-front-range-harness-size-guide",
+        "https://ruffwear.ca/products/front-range-everyday-dog-harness",
+        "https://pupsizer.com/guides/how-to-measure-a-dog-for-a-harness/",
+        "https://ruffwear.ca/products/web-master-harness"
+      ],
+      "excluded_urls": [
+        {
+          "url": "https://www.pawofsweden.com/ruffwear/Front-Range-Harness-Product-Sheet.pdf",
+          "reason": "Historical/different model sheet, not evidence for current exact variants."
+        }
+      ],
+      "dominant_result_type": "Retailer/manufacturer charts and measurement guides",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": true,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "SELECTION / COMPATIBILITY",
+      "commercial_intensity": "MEDIUM",
+      "freshness_expectations": "Current exact model chart/label; distinguish old PDFs and regional sources.",
+      "missing_answer": "No verified missing answer. Existing comparison already addresses the exact boundary rule and FurSize describes a chart-advice tool.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Requires a genuinely new reader task, not another chart paragraph.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "care-head",
+      "opportunity_id": "ext-op-03",
+      "query": "how to wash a dog harness",
+      "query_level": "HEAD",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://www.akc.org/expert-advice/gear/choosing-the-right-dog-harness/",
+        "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-clothes.html?fmt=png-alpha",
+        "https://www.wienerandco.com/en/dachshund-advice/washing-and-caring-for-a-harness",
+        "https://ruffwear.com/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+        "https://www.maytag.com/blog/washers-and-dryers/how-to-wash-dog-leashes-and-harnesses.html?fmt=png-alpha",
+        "https://ruffwear.co.uk/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+        "https://collarcreek.com/harnesses/how-to-wash-a-harness",
+        "https://dogsafer.com/resources/wash-inspect-dog-harness",
+        "https://www.jockdogfood.co.za/wp-content/uploads/2020/04/CANINE-ZONE-APRIL-MAY-2020-Full-Copy-.pdf",
+        "https://bigandlittledogs.com/blogs/the-dog-park-big-little-dogs-blog/how-to-clean-a-dog-harness",
+        "https://windchill.com.au/downloads/SleddingHarnessFit%26Care.pdf"
+      ],
+      "excluded_urls": [
+        {
+          "url": "https://www.petzl.com/sfc/servlet.shepherd/version/download/068Tx00000GXUhHIAX",
+          "reason": "Human climbing gear, not pet harness evidence."
+        }
+      ],
+      "dominant_result_type": "Manufacturer care, retailer PDFs and editorial how-to",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": false,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "CARE_GUIDE",
+      "commercial_intensity": "MEDIUM",
+      "freshness_expectations": "Current exact model chart/label; distinguish old PDFs and regional sources.",
+      "missing_answer": "No verified missing answer. Current model care is explicit and identical; generic label-first advice already exists.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Requires model/use-case evidence that creates a real decision; no unsupported laundry experiments.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "care-mid",
+      "opportunity_id": "ext-op-03",
+      "query": "Ruffwear harness washing instructions",
+      "query_level": "MID_TAIL",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://media.hundliv.shop/2020/05/Ruffwear-Load-Up-Harness-Product-Sheet.pdf",
+        "https://www.pawofsweden.se/dokument/bibliotek/File/PDF%20RUFFWEAR/Hi-Light-Harness-Product-Sheet.pdf",
+        "https://media.tractorsupply.com/is/content/TractorSupplyCompany/tsc/product/1/45/74/08/1457408_Bro1.pdf",
+        "https://www.pawofsweden.se/ruffwear/3055-Flagline-Harness-Product-Sheet.pdf",
+        "https://ruffwear.eu/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+        "https://ruffwear.ca/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+        "https://ruffwear.de/en/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+        "https://www.chewy.com/ruffwear-hi-light-reflective-front/product-questions/1249510",
+        "https://www.seesawyerrun.com/collections/ruffwear-canada-dog-harnesses",
+        "https://wiki.pdfdb.com/article/how-to-wash-dog-harness/"
+      ],
+      "excluded_urls": [
+        {
+          "url": "https://www.pawofsweden.com/ruffwear/Front-Range-Harness-Product-Sheet.pdf",
+          "reason": "Historical/different model sheet, not evidence for current exact variants."
+        },
+        {
+          "url": "https://gzhls.at/blob/ldb/0/3/c/2/122a949e4d27dd8166ee8a32510501d37d82.pdf",
+          "reason": "Historical/different model sheet, not evidence for current exact variants."
+        }
+      ],
+      "dominant_result_type": "Manufacturer care, retailer PDFs and editorial how-to",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": false,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "CARE_GUIDE",
+      "commercial_intensity": "MEDIUM",
+      "freshness_expectations": "Current exact model chart/label; distinguish old PDFs and regional sources.",
+      "missing_answer": "No verified missing answer. Current model care is explicit and identical; generic label-first advice already exists.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Requires model/use-case evidence that creates a real decision; no unsupported laundry experiments.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "care-long",
+      "opportunity_id": "ext-op-03",
+      "query": "Ruffwear Front Range Web Master harness care label machine wash instructions",
+      "query_level": "LONG_TAIL",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://ruffwear.com/products/web-master-harness",
+        "https://www.direct-vet.co.uk/collars-leashes-and-harnesses/2497-ruffwear-web-master-dog-harness.html",
+        "https://drwfxyu78e9uq.cloudfront.net/usercontent/k9master/media/files/078ae2f-front-range-leash-product-sheet.pdf",
+        "https://ruffwear.de/en/products/web-master-harness",
+        "https://assets.unilogcorp.com/187/ITEM/DOC/RUFFWEAR_102384963_Instruction_Installation_Manual.pdf",
+        "https://ruffwear.co.uk/products/front-range-everyday-dog-harness?_pos=1&_sid=b3c7f4548&_ss=r",
+        "https://ruffwear.com/products/front-range-everyday-dog-harness?source=packaging&video_id=riAR3ZREBQA",
+        "https://www.robkalmeijer.nl/kynologie/uitrusting/tuig/index.html",
+        "https://media.ruffwear.com/m/790b6ecf193cb4b8/original/How-To-Adjust-Front-Range-Harness.pdf"
+      ],
+      "excluded_urls": [
+        {
+          "url": "https://gzhls.at/blob/ldb/0/3/c/2/122a949e4d27dd8166ee8a32510501d37d82.pdf",
+          "reason": "Historical/different model sheet, not evidence for current exact variants."
+        },
+        {
+          "url": "https://www.dogculture.com.au/app/uploads/2015/07/Front-Range-Harness-Product-Sheet.pdf",
+          "reason": "Historical/different model sheet, not evidence for current exact variants."
+        },
+        {
+          "url": "https://www.feresources.com.au/RuffWear/Misc%20Resources/Product%20Information%20Sheets/Harnesses/Web-Master-Pro-Product-Sheet.pdf",
+          "reason": "Historical/different model sheet, not evidence for current exact variants."
+        }
+      ],
+      "dominant_result_type": "Manufacturer care, retailer PDFs and editorial how-to",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": false,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "CARE_GUIDE",
+      "commercial_intensity": "MEDIUM",
+      "freshness_expectations": "Current exact model chart/label; distinguish old PDFs and regional sources.",
+      "missing_answer": "No verified missing answer. Current model care is explicit and identical; generic label-first advice already exists.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Requires model/use-case evidence that creates a real decision; no unsupported laundry experiments.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "version-head",
+      "opportunity_id": "ext-op-04",
+      "query": "Ruffwear Web Master harness review",
+      "query_level": "HEAD",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://houndandfield.com/harnesses-leashes-collars/ruffwear-web-master-harness-review",
+        "https://www.treelinereview.com/gearreviews/best-dog-harnesses",
+        "https://ruffwear.com/products/web-master-harness",
+        "https://www.ukhillwalking.com/gear/walking%2Brunning/ruffwear_web_master_harness-12255",
+        "https://ruffwear.co.uk/products/web-master-harness",
+        "https://ruffwear.eu/products/web-master-harness",
+        "https://spots.com/reviews/best-dog-harness/",
+        "https://www.zappos.com/product/review/8920059",
+        "https://www.randrcountry.com/blog/tried-tested-ruffwear-web-master-harness/",
+        "https://mylittleandlarge.com/ruffwear-web-master-harness-review/",
+        "https://www.zappos.com/product/review/7928275",
+        "https://www.rover.com/blog/dog-walks-nightmare-got-awesome-harness/"
+      ],
+      "excluded_urls": [],
+      "dominant_result_type": "Product reviews, manufacturer redesign and merchant listings",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": true,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "PURCHASE_ADJACENT / COMMENTARY",
+      "commercial_intensity": "HIGH",
+      "freshness_expectations": "Review publication/test generation must be distinguished; manufacturer identifies 2025 update.",
+      "missing_answer": "Whether readers need an independent old-review interpretation checklist is unproven; redesign facts are already covered.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Potential provenance checklist distinguishing known facts from unknown old SKU, without a product verdict.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "version-mid",
+      "opportunity_id": "ext-op-04",
+      "query": "new Ruffwear Web Master neck buckle redesign",
+      "query_level": "MID_TAIL",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://milled.com/ruffwear/our-most-time-tested-harness-the-web-master-0T_NOzgiIABHK0AR",
+        "https://ruffwear.com/blogs/explored/behind-the-redesign-the-new-web-master-harness",
+        "https://ruffwear.co.uk/blogs/explored/inside-new-gear-for-spring-summer-2025",
+        "https://ruffwear.ca/blogs/explored/inside-new-gear-for-spring-summer-2025",
+        "https://ruffwear.eu/de/blogs/explored/behind-the-redesign-the-new-web-master-harness",
+        "https://www.scheels.com/p/ruffwear-web-master-dog-harness/748960-30102-615M/",
+        "https://spots.com/reviews/best-dog-harness/",
+        "https://caninespirit.com.au/products/ruffwear-web-master-dog-harness",
+        "https://ruffwear.com/products/web-master-harness",
+        "https://www.loyald.com/harnesses/web-master-dog-harness-with-neck-buckle-and-handle-new-design",
+        "https://www.loyald.com/shop/web-master-dog-harness-with-neck-buckle-and-handle-new-design",
+        "https://ruffwear.jp/blogs/explored/behind-the-redesign-the-new-web-master-harness"
+      ],
+      "excluded_urls": [],
+      "dominant_result_type": "Product reviews, manufacturer redesign and merchant listings",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": false,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "PURCHASE_ADJACENT / COMMENTARY",
+      "commercial_intensity": "HIGH",
+      "freshness_expectations": "Review publication/test generation must be distinguished; manufacturer identifies 2025 update.",
+      "missing_answer": "Whether readers need an independent old-review interpretation checklist is unproven; redesign facts are already covered.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Potential provenance checklist distinguishing known facts from unknown old SKU, without a product verdict.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    },
+    {
+      "serp_id": "version-long",
+      "opportunity_id": "ext-op-04",
+      "query": "old Ruffwear Web Master review no neck buckle 2025 redesign version difference",
+      "query_level": "LONG_TAIL",
+      "market_requested": "United States",
+      "language": "English",
+      "date": "2026-10-30",
+      "market_verified": false,
+      "device": null,
+      "provider_locale_exposed": false,
+      "evidence_class": "LIVE_ENGLISH_SAMPLE_US_INTENDED_NOT_LOCALE_CONFIRMED",
+      "representative_urls": [
+        "https://www.treelinereview.com/gearreviews/best-dog-harnesses",
+        "https://milled.com/ruffwear/our-most-time-tested-harness-the-web-master-0T_NOzgiIABHK0AR",
+        "https://ruffwear.com/blogs/explored/behind-the-redesign-the-new-web-master-harness",
+        "https://www.scheels.com/p/ruffwear-web-master-dog-harness/748960-30102-615M/",
+        "https://www.cribgochoutdoor.com/outdoor-equipment/dogs/ruffwear-web-master-harness-in-blaze-orange__10626",
+        "https://caninespirit.com.au/products/ruffwear-web-master-dog-harness",
+        "https://spots.com/reviews/best-dog-harness/",
+        "https://www.petsblueprint.com/blog/best-escape-proof-dog-harnesses",
+        "https://ruffwear.eu/de/blogs/explored/behind-the-redesign-the-new-web-master-harness",
+        "https://ruffwear.de/en/blogs/explored/inside-new-gear-for-spring-summer-2025",
+        "https://ruffwear.de/blogs/explored/inside-new-gear-for-spring-summer-2025"
+      ],
+      "excluded_urls": [
+        {
+          "url": "https://www.ruffwear.mom/blogs/explored/inside-new-gear-for-spring-summer-2025",
+          "reason": "Brand ownership unverified; not treated as official source."
+        }
+      ],
+      "dominant_result_type": "Product reviews, manufacturer redesign and merchant listings",
+      "publisher_editorial_presence": true,
+      "forums_presence": true,
+      "video_presence": false,
+      "ecommerce_presence": true,
+      "presence_scope": "Entire tool-returned sample, not just representative subset; false means not observed, not absent from a USA SERP.",
+      "serp_intent": "PURCHASE_ADJACENT / COMMENTARY",
+      "commercial_intensity": "HIGH",
+      "freshness_expectations": "Review publication/test generation must be distinguished; manufacturer identifies 2025 update.",
+      "missing_answer": "Whether readers need an independent old-review interpretation checklist is unproven; redesign facts are already covered.",
+      "missing_evidence": "Confirmed USA result set, device and distinct unmet reader outcome; no demand data.",
+      "our_unique_value": "Potential provenance checklist distinguishing known facts from unknown old SKU, without a product verdict.",
+      "meaningful_gap_confirmed": false,
+      "gap_confidence": "UNKNOWN",
+      "observation_confidence": "MEDIUM",
+      "access_limit_evidence": "google-us-attempt"
+    }
+  ],
+  "opportunities": [
+    {
+      "opportunity_id": "ext-op-01",
+      "host_id": "ext-host-wordpress",
+      "surface_id": "wp-native-post",
+      "reader": "Owners comparing two documented Medium harness variants",
+      "buying_task": "Choose the correct model-specific size instruction",
+      "constraint": "Same nominal range, differing between-size instructions",
+      "outcome": "Know which official chart to follow and when to seek a fit check",
+      "title": "Reading a harness girth chart at a size boundary",
+      "primary_query": "dog harness between sizes",
+      "secondary_queries": [
+        "dog harness sizing",
+        "Ruffwear Front Range Web Master harness between sizes sizing instructions"
+      ],
+      "intent": "SELECTION",
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json"
+      ],
+      "available_product_spec_ids": [
+        "cmvuz5dhk000mlv48yeleppjn",
+        "cmvuz5dhl000olv481kxbqcw9",
+        "cmvuz5di1001klv48is002n8w",
+        "cmvuz5dik002alv48wq3x6204",
+        "cmvuz5dil002clv486n8gikmc",
+        "cmvuz5dj00038lv48grifrv6w"
+      ],
+      "decision": "REWORK",
+      "decision_reason": "Current owned comparison already contains the same model pair, chart rules and a dedicated sizing-decision section; a worksheet label alone does not demonstrate a new reader outcome.",
+      "overlap_decision": "REWORK",
+      "overlap_scores": {
+        "intent_overlap": 75,
+        "entity_overlap": 100,
+        "recommendation_overlap": 75,
+        "data_overlap": 100
+      },
+      "overlap_confidence": "MEDIUM",
+      "overlap_basis": {
+        "external_query": "dog harness between sizes",
+        "Petsmartinn_canonical_query": "ruffwear front range vs web master",
+        "Petsmartinn_canonical_url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+        "owned_record_id": "harness-draft-20261030-07",
+        "reader_job": "Repeat already-covered size instruction",
+        "product_set": "Same exact two current variants",
+        "recommendation_set": "Same source-bound size rules; no new product winner",
+        "data_modules": "Chart range and between-size rules already in owned table",
+        "article_format": "Proposed worksheet versus existing review/comparison; format change alone insufficient",
+        "owned_evidence_location": "Content.blocks: A Sizing Decision That Actually Changes / Verified Shared Attributes and Key Differences",
+        "prose_similarity": "NOT_MEASURED — no external article written"
+      },
+      "unique_value": [
+        "SOURCE_BACKED_COMPARISON",
+        "DECISION_FRAMEWORK"
+      ],
+      "would_publish_without_ranking_advantage": true,
+      "independent_usefulness": true,
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "No authority-dependent arrangement, bulk or sponsor publication. Specific audience/surface conditions unresolved; no LOW risk inferred from missing data.",
+      "direct_affiliate_proposed": false,
+      "direct_affiliate_allowed": false,
+      "affiliate_link_status": "HOLD",
+      "referral_only": true,
+      "referral_only_viable": false,
+      "conditional_referral_architecture": true,
+      "referral_checks": {
+        "record_exists": true,
+        "host_permits_editorial_link": "CONDITIONAL",
+        "link_genuinely_useful": "CONDITIONAL",
+        "target_suitability": "CONDITIONAL",
+        "natural_anchor": true,
+        "independently_useful": true,
+        "target_published": false,
+        "target_publicly_verified": false
+      },
+      "Petsmartinn_target": {
+        "content_id": "harness-draft-20261030-07",
+        "url": "https://petsmartinn.com/compare/ruffwear-front-range-vs-web-master",
+        "record_exists": true,
+        "status": "NEEDS_REVIEW",
+        "published": false,
+        "indexable": false,
+        "public_resolution": "NOT_RETESTED; current local record private",
+        "will_be_suitable": "CONDITIONAL — editorial approval, author/rights and public accessibility unresolved",
+        "activation_allowed": false,
+        "confidence": "HIGH"
+      },
+      "suggested_anchor": "documented differences between the current models",
+      "link_reason": "Optional deeper product background, never essential to the external answer; disabled while private.",
+      "qualification": {
+        "critical_policy_known": false,
+        "critical_facts_known": true,
+        "US_locale_verified": false,
+        "meaningful_SERP_gap": false,
+        "unique_job_verified": false,
+        "required_host_gates_pass": false,
+        "referral_target_ready": false
+      },
+      "confidence": {
+        "decision": "HIGH",
+        "source_facts": "HIGH",
+        "critical_policy": "MEDIUM",
+        "USA_gap": "UNKNOWN",
+        "independent_angle": "LOW",
+        "merchant_permission": "UNKNOWN",
+        "referral_readiness": "HIGH"
+      },
+      "history": [
+        {
+          "old_status": "HOLD",
+          "new_status": "REWORK",
+          "reason": "Current owned comparison already contains the same model pair, chart rules and a dedicated sizing-decision section; a worksheet label alone does not demonstrate a new reader outcome.",
+          "evidence": [
+            "current-owned-drafts",
+            "front-source",
+            "web-source"
+          ],
+          "confidence": "HIGH",
+          "reviewed_at": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "ext-op-03",
+      "host_id": "ext-host-wordpress",
+      "surface_id": "wp-native-post",
+      "reader": "Owner of one of the two sourced models",
+      "buying_task": "Plan cleaning before purchase or continued use",
+      "constraint": "Generic laundry instructions may contradict model label",
+      "outcome": "Follow exact care instruction without invented machine-wash rules",
+      "title": "Read the care label before washing a harness",
+      "primary_query": "how to wash a dog harness",
+      "secondary_queries": [
+        "Ruffwear harness washing instructions",
+        "Ruffwear Front Range Web Master harness care label machine wash instructions"
+      ],
+      "intent": "CARE_GUIDE",
+      "source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page",
+        "harness-source-front-json",
+        "harness-source-web-json"
+      ],
+      "available_product_spec_ids": [
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5dix0032lv48skbs1lnb"
+      ],
+      "decision": "REWORK",
+      "decision_reason": "Both preserved exact models have identical care instructions. Existing owned table and manufacturer guidance already cover these facts; a two-row care table alone is thin differentiation.",
+      "overlap_decision": "REWORK",
+      "overlap_scores": {
+        "intent_overlap": 50,
+        "entity_overlap": 100,
+        "recommendation_overlap": 25,
+        "data_overlap": 100
+      },
+      "overlap_confidence": "MEDIUM",
+      "overlap_basis": {
+        "external_query": "how to wash a dog harness",
+        "Petsmartinn_canonical_query": "ruffwear front range harness review",
+        "Petsmartinn_canonical_url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+        "owned_record_id": "harness-draft-20261030-05",
+        "reader_job": "Repeat existing model care label",
+        "product_set": "Same exact two current variants",
+        "recommendation_set": "No separate care-based product winner",
+        "data_modules": "Care fields already in owned table",
+        "article_format": "Proposed worksheet versus existing review/comparison; format change alone insufficient",
+        "owned_evidence_location": "Content.blocks: A Sizing Decision That Actually Changes / Verified Shared Attributes and Key Differences",
+        "prose_similarity": "NOT_MEASURED — no external article written"
+      },
+      "unique_value": [
+        "VERIFIED_DATA_TABLE",
+        "AUDIENCE_SPECIFIC_GUIDANCE"
+      ],
+      "would_publish_without_ranking_advantage": true,
+      "independent_usefulness": true,
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "No authority-dependent arrangement, bulk or sponsor publication. Specific audience/surface conditions unresolved; no LOW risk inferred from missing data.",
+      "direct_affiliate_proposed": false,
+      "direct_affiliate_allowed": false,
+      "affiliate_link_status": "HOLD",
+      "referral_only": true,
+      "referral_only_viable": false,
+      "conditional_referral_architecture": true,
+      "referral_checks": {
+        "record_exists": true,
+        "host_permits_editorial_link": "CONDITIONAL",
+        "link_genuinely_useful": "CONDITIONAL",
+        "target_suitability": "CONDITIONAL",
+        "natural_anchor": true,
+        "independently_useful": true,
+        "target_published": false,
+        "target_publicly_verified": false
+      },
+      "Petsmartinn_target": {
+        "content_id": "harness-draft-20261030-05",
+        "url": "https://petsmartinn.com/reviews/ruffwear-front-range-harness",
+        "record_exists": true,
+        "status": "NEEDS_REVIEW",
+        "published": false,
+        "indexable": false,
+        "public_resolution": "NOT_RETESTED; current local record private",
+        "will_be_suitable": "CONDITIONAL — editorial approval, author/rights and public accessibility unresolved",
+        "activation_allowed": false,
+        "confidence": "HIGH"
+      },
+      "suggested_anchor": "documented Front Range model details",
+      "link_reason": "Optional deeper product background, never essential to the external answer; disabled while private.",
+      "qualification": {
+        "critical_policy_known": false,
+        "critical_facts_known": true,
+        "US_locale_verified": false,
+        "meaningful_SERP_gap": false,
+        "unique_job_verified": false,
+        "required_host_gates_pass": false,
+        "referral_target_ready": false
+      },
+      "confidence": {
+        "decision": "HIGH",
+        "source_facts": "HIGH",
+        "critical_policy": "MEDIUM",
+        "USA_gap": "UNKNOWN",
+        "independent_angle": "LOW",
+        "merchant_permission": "UNKNOWN",
+        "referral_readiness": "HIGH"
+      },
+      "history": [
+        {
+          "old_status": "HOLD",
+          "new_status": "REWORK",
+          "reason": "Both preserved exact models have identical care instructions. Existing owned table and manufacturer guidance already cover these facts; a two-row care table alone is thin differentiation.",
+          "evidence": [
+            "current-owned-drafts",
+            "front-source",
+            "web-source"
+          ],
+          "confidence": "HIGH",
+          "reviewed_at": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "opportunity_id": "ext-op-04",
+      "host_id": "ext-host-medium",
+      "surface_id": "medium-profile-story",
+      "reader": "Reader comparing an older review with a current listing",
+      "buying_task": "Interpret a review before buying",
+      "constraint": "Publication date and model name alone do not identify generation",
+      "outcome": "Record what is known and unknown about version-specific claims",
+      "title": "How to recognize version differences in older harness reviews",
+      "primary_query": "Ruffwear Web Master updated neck buckle harness old new review",
+      "secondary_queries": [
+        "Ruffwear Web Master harness review",
+        "new Ruffwear Web Master neck buckle redesign",
+        "old Ruffwear Web Master review no neck buckle 2025 redesign version difference"
+      ],
+      "intent": "COMMENTARY",
+      "source_ids": [
+        "harness-source-web-page",
+        "harness-source-front-page"
+      ],
+      "available_product_spec_ids": [
+        "cmvuz5dhb0006lv485f6k04zb",
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5did001ulv48dt3dk64q",
+        "cmvuz5dix0032lv48skbs1lnb",
+        "cmvuz5dj2003clv48eck94yu8"
+      ],
+      "decision": "HOLD",
+      "decision_reason": "A review-provenance checklist can have a different job from buying the current model, but no confirmed USA gap/audience evidence yet; do not identify an old SKU or imply old reviewer error.",
+      "overlap_decision": "COMPLEMENTARY",
+      "overlap_scores": {
+        "intent_overlap": 25,
+        "entity_overlap": 50,
+        "recommendation_overlap": 0,
+        "data_overlap": 50
+      },
+      "overlap_confidence": "MEDIUM",
+      "overlap_basis": {
+        "external_query": "Ruffwear Web Master updated neck buckle harness old new review",
+        "Petsmartinn_canonical_query": "ruffwear web master harness review",
+        "Petsmartinn_canonical_url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+        "owned_record_id": "harness-draft-20261030-06",
+        "reader_job": "Interpret old-review provenance versus choose current model",
+        "product_set": "Current Web Master plus an unidentified historical generation; old SKU UNKNOWN",
+        "recommendation_set": "No product recommendations planned",
+        "data_modules": "Shared current neck-buckle fact plus proposed provenance questions; no new testing",
+        "article_format": "Host-native critical-reading commentary versus current-model review",
+        "owned_evidence_location": "Content.blocks: Verified Product Snapshot / Detailed Review",
+        "prose_similarity": "NOT_MEASURED — no external article written"
+      },
+      "unique_value": [
+        "ORIGINAL_EDITORIAL_ANGLE",
+        "SOURCE_BACKED_COMPARISON"
+      ],
+      "would_publish_without_ranking_advantage": true,
+      "independent_usefulness": true,
+      "site_reputation_risk": "MEDIUM",
+      "risk_reason": "No authority-dependent arrangement, bulk or sponsor publication. Specific audience/surface conditions unresolved; no LOW risk inferred from missing data.",
+      "direct_affiliate_proposed": false,
+      "direct_affiliate_allowed": false,
+      "affiliate_link_status": "HOLD",
+      "referral_only": true,
+      "referral_only_viable": false,
+      "conditional_referral_architecture": true,
+      "referral_checks": {
+        "record_exists": true,
+        "host_permits_editorial_link": "YES_WITH_RULES",
+        "link_genuinely_useful": "YES_AS_OPTIONAL_BACKGROUND",
+        "target_suitability": "CONDITIONAL",
+        "natural_anchor": true,
+        "independently_useful": true,
+        "target_published": false,
+        "target_publicly_verified": false
+      },
+      "Petsmartinn_target": {
+        "content_id": "harness-draft-20261030-06",
+        "url": "https://petsmartinn.com/reviews/ruffwear-web-master-harness",
+        "record_exists": true,
+        "status": "NEEDS_REVIEW",
+        "published": false,
+        "indexable": false,
+        "public_resolution": "NOT_RETESTED; current local record private",
+        "will_be_suitable": "CONDITIONAL — editorial approval, author/rights and public accessibility unresolved",
+        "activation_allowed": false,
+        "confidence": "HIGH"
+      },
+      "suggested_anchor": "current Web Master specifications and limitations",
+      "link_reason": "Optional deeper product background, never essential to the external answer; disabled while private.",
+      "qualification": {
+        "critical_policy_known": true,
+        "critical_facts_known": true,
+        "US_locale_verified": false,
+        "meaningful_SERP_gap": false,
+        "unique_job_verified": true,
+        "required_host_gates_pass": false,
+        "referral_target_ready": false
+      },
+      "confidence": {
+        "decision": "MEDIUM",
+        "source_facts": "HIGH",
+        "critical_policy": "HIGH",
+        "USA_gap": "UNKNOWN",
+        "independent_angle": "MEDIUM",
+        "merchant_permission": "UNKNOWN",
+        "referral_readiness": "HIGH"
+      },
+      "history": [
+        {
+          "old_status": "HOLD",
+          "new_status": "HOLD",
+          "reason": "A review-provenance checklist can have a different job from buying the current model, but no confirmed USA gap/audience evidence yet; do not identify an old SKU or imply old reviewer error.",
+          "evidence": [
+            "version-head",
+            "version-mid",
+            "version-long",
+            "web-redesign"
+          ],
+          "confidence": "MEDIUM",
+          "reviewed_at": "2026-10-30"
+        }
+      ]
+    }
+  ],
+  "merchant_checks": [
+    {
+      "check_id": "p2-merchant-ext-op-01",
+      "opportunity_id": "ext-op-01",
+      "merchant_program": "UNSELECTED — neither manufacturer brand nor MANUAL source proves an affiliate program",
+      "host": "WordPress.com",
+      "host_id": "ext-host-wordpress",
+      "exact_publishing_surface": "Public, owner-controlled WordPress.com native blog post; no third-party guest blog",
+      "commercial_link_type_intended": "Contextual editorial link to Petsmartinn only; no direct merchant Special Link",
+      "primary_policy_source": "https://affiliate-program.amazon.com/help/operating/policies",
+      "source_applicability": "Potential Amazon program only; no enrollment, ASIN, registered site or merchant choice established",
+      "date_reviewed": "2026-10-30",
+      "allowed": null,
+      "conditions": [
+        "Identify actual merchant/program and owner-approved enrolled surface before deciding direct placement.",
+        "No direct affiliate link created, altered or published.",
+        "Editorial references remain subject to host purpose/link rules."
+      ],
+      "status": "VERIFY_REQUIRED",
+      "affiliate_link_status": "HOLD",
+      "direct_affiliate_allowed": false,
+      "resolved": false,
+      "confidence": "UNKNOWN",
+      "evidence_ids": [
+        "amazon-policy",
+        "current-owned-drafts"
+      ],
+      "history": [
+        {
+          "old_status": "VERIFY_REQUIRED",
+          "new_status": "VERIFY_REQUIRED",
+          "reason": "Public policy is clarified, but unselected merchant/account/surface authorization cannot be inferred. This is not a NOT_ALLOWED finding.",
+          "evidence": [
+            "amazon-policy",
+            "current-owned-drafts"
+          ],
+          "confidence": "HIGH",
+          "reviewed_at": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "check_id": "p2-merchant-ext-op-03",
+      "opportunity_id": "ext-op-03",
+      "merchant_program": "UNSELECTED — neither manufacturer brand nor MANUAL source proves an affiliate program",
+      "host": "WordPress.com",
+      "host_id": "ext-host-wordpress",
+      "exact_publishing_surface": "Public, owner-controlled WordPress.com native blog post; no third-party guest blog",
+      "commercial_link_type_intended": "Contextual editorial link to Petsmartinn only; no direct merchant Special Link",
+      "primary_policy_source": "https://affiliate-program.amazon.com/help/operating/policies",
+      "source_applicability": "Potential Amazon program only; no enrollment, ASIN, registered site or merchant choice established",
+      "date_reviewed": "2026-10-30",
+      "allowed": null,
+      "conditions": [
+        "Identify actual merchant/program and owner-approved enrolled surface before deciding direct placement.",
+        "No direct affiliate link created, altered or published.",
+        "Editorial references remain subject to host purpose/link rules."
+      ],
+      "status": "VERIFY_REQUIRED",
+      "affiliate_link_status": "HOLD",
+      "direct_affiliate_allowed": false,
+      "resolved": false,
+      "confidence": "UNKNOWN",
+      "evidence_ids": [
+        "amazon-policy",
+        "current-owned-drafts"
+      ],
+      "history": [
+        {
+          "old_status": "VERIFY_REQUIRED",
+          "new_status": "VERIFY_REQUIRED",
+          "reason": "Public policy is clarified, but unselected merchant/account/surface authorization cannot be inferred. This is not a NOT_ALLOWED finding.",
+          "evidence": [
+            "amazon-policy",
+            "current-owned-drafts"
+          ],
+          "confidence": "HIGH",
+          "reviewed_at": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "check_id": "p2-merchant-ext-op-04",
+      "opportunity_id": "ext-op-04",
+      "merchant_program": "UNSELECTED — neither manufacturer brand nor MANUAL source proves an affiliate program",
+      "host": "Medium",
+      "host_id": "ext-host-medium",
+      "exact_publishing_surface": "Public, non-paywalled original story on author-controlled Medium profile; no independent publication",
+      "commercial_link_type_intended": "Contextual editorial link to Petsmartinn only; no direct merchant Special Link",
+      "primary_policy_source": "https://affiliate-program.amazon.com/help/operating/policies",
+      "source_applicability": "Potential Amazon program only; no enrollment, ASIN, registered site or merchant choice established",
+      "date_reviewed": "2026-10-30",
+      "allowed": null,
+      "conditions": [
+        "Identify actual merchant/program and owner-approved enrolled surface before deciding direct placement.",
+        "No direct affiliate link created, altered or published.",
+        "Editorial references remain subject to host purpose/link rules."
+      ],
+      "status": "VERIFY_REQUIRED",
+      "affiliate_link_status": "HOLD",
+      "direct_affiliate_allowed": false,
+      "resolved": false,
+      "confidence": "UNKNOWN",
+      "evidence_ids": [
+        "amazon-policy",
+        "current-owned-drafts"
+      ],
+      "history": [
+        {
+          "old_status": "VERIFY_REQUIRED",
+          "new_status": "VERIFY_REQUIRED",
+          "reason": "Public policy is clarified, but unselected merchant/account/surface authorization cannot be inferred. This is not a NOT_ALLOWED finding.",
+          "evidence": [
+            "amazon-policy",
+            "current-owned-drafts"
+          ],
+          "confidence": "HIGH",
+          "reviewed_at": "2026-10-30"
+        }
+      ]
+    }
+  ],
+  "selected_opportunity_ids": [],
+  "briefs": [],
+  "unchanged_opportunity_ids": [
+    "ext-op-02",
+    "ext-op-05",
+    "ext-op-06",
+    "ext-op-07",
+    "ext-op-08",
+    "ext-op-09",
+    "ext-op-10",
+    "ext-op-11",
+    "ext-op-12"
+  ],
+  "actions": {
+    "full_articles_drafted": 0,
+    "external_articles_published": 0,
+    "accounts_created": 0,
+    "publishers_contacted": 0,
+    "deployed": false,
+    "affiliate_urls_changed": 0,
+    "automated_posts": 0,
+    "public_content_changed": 0,
+    "indexability_changes": 0,
+    "sitemap_expansion": 0
+  }
+}

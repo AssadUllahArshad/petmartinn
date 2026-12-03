@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-10-31T16:20:21.193Z",
+  "reviewed_expressions": 50,
+  "exact_real_pairs": 1,
+  "qualified": 1,
+  "conditional": 2,
+  "suppress": 2,
+  "insufficient": 45,
+  "not_comparable": 0,
+  "private_relationships": 2,
+  "verified_relationships": 0,
+  "alternative_pages": 0,
+  "membership_promotions": 0,
+  "step6_manifest_unchanged": true,
+  "step6_graph_unchanged": true,
+  "private_edge_annotations": 4,
+  "archive_integrity": true,
+  "csv_json_equivalence": true,
+  "demo_exclusion": true,
+  "public_consumers": [],
+  "required_reports": 9,
+  "relative_report_links_checked": 20,
+  "artifact_hashes": [
+    {
+      "file": "ALTERNATIVES-PAGES.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "file": "ALTERNATIVES-READINESS.json",
+      "sha256": "eadf62697adf571a62edcc3bc574a2cf8aa0956f404ad0ff1b61b3e4ca1fa2d7"
+    },
+    {
+      "file": "ASSESSMENTS.json",
+      "sha256": "291e0fa8ef7c1be06912840fb21b6cfb6d09c6530f582cf8e2fe0f3ee86006ca"
+    },
+    {
+      "file": "CSV-VALIDATION.json",
+      "sha256": "c102322c50a47065b86d133e487889461beaac2d85e5fd401b29d923b6ae017e"
+    },
+    {
+      "file": "EDGE-UPDATES.json",
+      "sha256": "43d89fd34e23511febc131e4f55233f81cef24aef683ffd34d158ce911c4c803"
+    },
+    {
+      "file": "EXECUTED-CHECKS.json",
+      "sha256": "efcf1d479c2df85bcfe01452b7f74a1288cbb5ca7b5df8ad3d38df60dfb1e84d"
+    },
+    {
+      "file": "EXPLANATION.json",
+      "sha256": "93dcd5eccf577a9ec2d9e0269ae3350dc02f35a09504eb9b198635ce0df5c829"
+    },
+    {
+      "file": "INPUT-SNAPSHOT.json",
+      "sha256": "5a159f7e0c2632be93bcd315ea381334f28e78d9c809be85f759689d65fafd68"
+    },
+    {
+      "file": "MANIFEST-RECONCILIATION.json",
+      "sha256": "b776209cda959859f920f40eea70b6eaff653015d444db105510fe3e76e960eb"
+    },
+    {
+      "file": "MEMBERSHIPS.json",
+      "sha256": "4a32b576fb1ce93f74ccc8a2c99ad031f1cea524c47a29257d289378e607238c"
+    },
+    {
+      "file": "METHOD.json",
+      "sha256": "12ace92b754904e843cfdf891c16833a321625f586d70d35a91c508104fbd476"
+    },
+    {
+      "file": "PAIR-AUDIT.json",
+      "sha256": "527b48b05d839958c26cbb8f8d5311efa83265426bdfbbe8a75a68a10b642ab1"
+    },
+    {
+      "file": "PRESERVATION.json",
+      "sha256": "0cbd9c1f74a1f5e1dbf69d8cbc5d5cc931cb489e509b996e525219782903defb"
+    },
+    {
+      "file": "PRODUCT-GRAPH.json",
+      "sha256": "66c7461dac395bdb9d4a399de294a7ae7812f6c16c487551fc26d94188214456"
+    },
+    {
+      "file": "RELATIONSHIPS.json",
+      "sha256": "e5bc4c84b0361d54dc692e0259340dc5b17c4277b7428d65253a954a1b222ac6"
+    },
+    {
+      "file": "REVIEW-RELATIONSHIPS.json",
+      "sha256": "ff20048570d8b86d361157c64acb81938c02140d87f20df89c6db173d6353368"
+    },
+    {
+      "file": "RUN.json",
+      "sha256": "10c55fe033463c0a02682bd8da71d9d2e279b3f5528d76e3668c0a1b6c5e01b0"
+    },
+    {
+      "file": "SUMMARY.json",
+      "sha256": "35a9cf9e94223f6a7c9e441e70e343dd7a5ea2014f827f0caedb494319ec9bfd"
+    }
+  ],
+  "report_hashes": [
+    {
+      "file": "STEP-7-COMPARISON-QUALIFICATION.md",
+      "sha256": "9c9d91cdcf87c44f2fd6688aa398370941407ac2093b4d453e799bba029fedf4"
+    },
+    {
+      "file": "STEP-7-COMPARISON-SCORECARD.csv",
+      "sha256": "16e4210bdb8979afaeba43d9b3351e6a9042f278289db367bea6da78aca2d4a7"
+    },
+    {
+      "file": "STEP-7-PRODUCT-RELATIONSHIPS.md",
+      "sha256": "e29a8b2cf43968fb6b1a1dcb79149cd02d8b7909ab49fd2e4b2d0ac33cb71732"
+    },
+    {
+      "file": "STEP-7-ALTERNATIVES-MODEL.md",
+      "sha256": "51b1903122d7e2f94d38b697317b223a6a05c475b57e5017d2f1c4b1b5cf1b17"
+    },
+    {
+      "file": "STEP-7-DECISION-GRAPH.md",
+      "sha256": "9098bfa1d28f8f39cf82a3feebfe4e6846537d9e07ed788f63d49ea4e4a97448"
+    },
+    {
+      "file": "STEP-7-REVIEW-RELATIONSHIPS.md",
+      "sha256": "c5a6a05a55e46e951d25110eb2286c3f594d874ad18701019b95b629c5a6b34d"
+    },
+    {
+      "file": "STEP-7-MANIFEST-RECONCILIATION.md",
+      "sha256": "33552060ce909444d268dbc0df081ba1fa99ec241a6b71e6735658146f370bce"
+    },
+    {
+      "file": "STEP-7-INTERNAL-GRAPH-UPDATES.md",
+      "sha256": "65e6dc69c865770df6f165f3bbcbffe1c8bdfcc70cc0b2cb2b6c2011a5f26983"
+    },
+    {
+      "file": "STEP-7-VALIDATION.md",
+      "sha256": "925891eb23526da768c51de5f95603bda06ca8b61ebba751de799f6b726c42c6"
+    }
+  ],
+  "history_file": {
+    "file": "docs/data-governance/2026-10-31/step-7/history/2026-10-31T16-11-13.576Z-v1.0.0.json",
+    "sha256": "bd2b933b09d4fc50f5cbf0297f10196dc45c105886747c63b479ae8f16f184a7"
+  }
+}

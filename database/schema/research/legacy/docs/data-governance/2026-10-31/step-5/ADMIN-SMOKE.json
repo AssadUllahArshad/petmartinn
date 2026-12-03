@@ -1,0 +1,49 @@
+{
+  "base_url": "http://localhost:3015",
+  "checks": [
+    {
+      "check": "anonymous page redirect",
+      "status": 200
+    },
+    {
+      "check": "anonymous API denied",
+      "status": 401
+    },
+    {
+      "check": "cross-origin mutation denied",
+      "status": 403
+    },
+    {
+      "check": "authenticated workbench and evidence/history render",
+      "status": 200
+    },
+    {
+      "check": "blank girth remains unknown",
+      "status": 200
+    },
+    {
+      "check": "synthetic measured diagnostic is dimensional only, no score",
+      "status": 200
+    },
+    {
+      "check": "invalid measurement displayed safely",
+      "status": 200
+    },
+    {
+      "check": "arbitrary score override rejected",
+      "status": 400
+    },
+    {
+      "check": "demo evaluation rejected",
+      "status": 400
+    },
+    {
+      "check": "one-click unreasoned approval rejected",
+      "status": 400
+    }
+  ],
+  "actual_method_reviews": 0,
+  "persistent_scores": 0,
+  "test_measurement_only": true,
+  "production_deployment": false
+}

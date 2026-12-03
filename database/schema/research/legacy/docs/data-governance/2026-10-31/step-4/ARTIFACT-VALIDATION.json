@@ -1,0 +1,16 @@
+{
+  "uniqueLiveQueries": 283,
+  "retainedOriginalGroupIds": 519,
+  "retainedSameIntentGroupIds": 40,
+  "retainedUnresolvedQueryIds": 343,
+  "retainedAmbiguityCases": 478,
+  "retainedSupportTopics": 85,
+  "csvPairs": 85,
+  "allImportantPatternSampleTargetsMet": true,
+  "allFiveWeightsSum100": true,
+  "unknownRecommendationOverlapRetained": true,
+  "fullUnknownScoresNotFabricated": true,
+  "rankedTopTenAndLocaleNotFalselyConfirmed": true,
+  "noNewFinalUrls": true,
+  "pilotFamiliesMatchMatrix": true
+}

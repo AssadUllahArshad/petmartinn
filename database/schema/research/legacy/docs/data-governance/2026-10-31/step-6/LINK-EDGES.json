@@ -1,0 +1,377 @@
+[
+  {
+    "from_page_id": "hub:demo-harnesses",
+    "to_page_id": "pilot-20261030-05",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-harnesses",
+    "to_page_id": "pilot-20261030-06",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-harnesses",
+    "to_page_id": "pilot-20261030-07",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-harnesses",
+    "to_page_id": "pilot-20261030-08",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-harnesses",
+    "to_page_id": "step6-intent-6c120cf27450f495",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-harnesses",
+    "to_page_id": "step6-intent-cf4eee299f3fa0da",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-harnesses",
+    "to_page_id": "pilot-20261030-03",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-leashes",
+    "to_page_id": "step6-intent-4da355cc66ea5c1d",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-paws",
+    "to_page_id": "step6-intent-6085f1a744639c46",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "hub:demo-paws",
+    "to_page_id": "step6-intent-6bdcc04808d5c3cf",
+    "relationship_type": "CHILD",
+    "reason": "Existing topic hub can introduce this distinct task once both endpoints qualify",
+    "anchor_type": "DESCRIPTIVE_TOPIC",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-05",
+    "to_page_id": "pilot-20261030-07",
+    "relationship_type": "NEXT_DECISION",
+    "reason": "Move from one exact variant to the source-backed two-product choice",
+    "anchor_type": "ENTITY_NAME",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-05",
+    "to_page_id": "pilot-20261030-08",
+    "relationship_type": "SUPPORTING_GUIDE",
+    "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-05",
+    "to_page_id": "step6-intent-6c120cf27450f495",
+    "relationship_type": "SUPPORTING_GUIDE",
+    "reason": "Separate model-specific care explanation from the product decision",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-06",
+    "to_page_id": "pilot-20261030-07",
+    "relationship_type": "NEXT_DECISION",
+    "reason": "Move from one exact variant to the source-backed two-product choice",
+    "anchor_type": "ENTITY_NAME",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-06",
+    "to_page_id": "pilot-20261030-08",
+    "relationship_type": "SUPPORTING_GUIDE",
+    "reason": "Consult measurement instructions before interpreting exact variant dimensions",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-06",
+    "to_page_id": "step6-intent-6c120cf27450f495",
+    "relationship_type": "SUPPORTING_GUIDE",
+    "reason": "Separate model-specific care explanation from the product decision",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-07",
+    "to_page_id": "pilot-20261030-05",
+    "relationship_type": "ENTITY_REFERENCE",
+    "reason": "Read the Front Range exact entity context before a model-specific decision",
+    "anchor_type": "ENTITY_NAME",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-07",
+    "to_page_id": "pilot-20261030-06",
+    "relationship_type": "ENTITY_REFERENCE",
+    "reason": "Read the Web Master exact entity context before a model-specific decision",
+    "anchor_type": "ENTITY_NAME",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-07",
+    "to_page_id": "step6-intent-cf4eee299f3fa0da",
+    "relationship_type": "SUPPORTING_GUIDE",
+    "reason": "Explain coexisting attachment positions without claiming effectiveness",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-08",
+    "to_page_id": "pilot-20261030-07",
+    "relationship_type": "NEXT_DECISION",
+    "reason": "Apply measured size context to the actual two-variant decision",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "step6-intent-6c120cf27450f495",
+    "to_page_id": "pilot-20261030-05",
+    "relationship_type": "ENTITY_REFERENCE",
+    "reason": "Consult exact Front Range model documentation for applicable care scope",
+    "anchor_type": "ENTITY_NAME",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "step6-intent-cf4eee299f3fa0da",
+    "to_page_id": "pilot-20261030-07",
+    "relationship_type": "NEXT_DECISION",
+    "reason": "Apply configuration definitions to documented real variant differences",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "pilot-20261030-03",
+    "to_page_id": "pilot-20261030-08",
+    "relationship_type": "SUPPORTING_GUIDE",
+    "reason": "A future small-fit choice depends on actual measurements, never breed",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "step6-intent-6085f1a744639c46",
+    "to_page_id": "step6-intent-6bdcc04808d5c3cf",
+    "relationship_type": "NEXT_DECISION",
+    "reason": "After measurement, inspect the distinct sourced sock-retention task",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  },
+  {
+    "from_page_id": "step6-intent-6bdcc04808d5c3cf",
+    "to_page_id": "step6-intent-6085f1a744639c46",
+    "relationship_type": "SUPPORTING_GUIDE",
+    "reason": "Resolve dimensions before attempting retention measures",
+    "anchor_type": "TASK_DESCRIPTION",
+    "priority": "P0",
+    "render_when_live": true,
+    "status": "PLANNED",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically"
+    ]
+  }
+]

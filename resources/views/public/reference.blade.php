@@ -1,0 +1,2 @@
+@extends('layouts.public')
+@section('content')<article class="rp-article"><p class="rp-kicker">Product research reference</p><h1>{{ $referenceProduct->title }}</h1><p>{{ $referenceProduct->shortDescription }}</p>@include('public.cta',['purchaseProduct'=>$referenceProduct,'compact'=>false,'articleId'=>null])<p class="preserve-lines">{{ $referenceProduct->description }}</p>@if(count($referenceProduct->features))<h2>Documented features</h2><ul>@foreach($referenceProduct->features as $feature)<li>{{ $feature }}</li>@endforeach</ul>@endif</article>@endsection

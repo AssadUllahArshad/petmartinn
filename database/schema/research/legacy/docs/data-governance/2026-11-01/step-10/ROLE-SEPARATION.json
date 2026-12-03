@@ -1,0 +1,55 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "topic_ownership_ids": [
+      "owner10-1",
+      "owner10-3",
+      "owner10-5",
+      "owner10-6"
+    ],
+    "measured_repetition_resolved": false,
+    "status": "STRUCTURAL_RESPONSIBILITY_PLAN_ONLY",
+    "reason": "Route reusable teaching to its owner while retaining exact model facts; original interpretation still required"
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "topic_ownership_ids": [
+      "owner10-1",
+      "owner10-4",
+      "owner10-5",
+      "owner10-6"
+    ],
+    "measured_repetition_resolved": false,
+    "status": "STRUCTURAL_RESPONSIBILITY_PLAN_ONLY",
+    "reason": "Route reusable teaching to its owner while retaining exact model facts; original interpretation still required"
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "topic_ownership_ids": [
+      "owner10-1",
+      "owner10-3",
+      "owner10-4"
+    ],
+    "measured_repetition_resolved": false,
+    "status": "STRUCTURAL_RESPONSIBILITY_PLAN_ONLY",
+    "reason": "Route reusable teaching to its owner while retaining exact model facts; original interpretation still required"
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "topic_ownership_ids": [
+      "owner10-6"
+    ],
+    "measured_repetition_resolved": false,
+    "status": "STRUCTURAL_RESPONSIBILITY_PLAN_ONLY",
+    "reason": "Route reusable teaching to its owner while retaining exact model facts; original interpretation still required"
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "topic_ownership_ids": [
+      "owner10-2"
+    ],
+    "measured_repetition_resolved": false,
+    "status": "STRUCTURAL_RESPONSIBILITY_PLAN_ONLY",
+    "reason": "Route reusable teaching to its owner while retaining exact model facts; original interpretation still required"
+  }
+]

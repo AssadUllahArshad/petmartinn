@@ -1,0 +1,2649 @@
+{
+  "content": [
+    {
+      "id": "demo-guide",
+      "title": "Find the right harness for your daily walks",
+      "status": "PUBLISHED",
+      "url": "/buying-guides/choosing-an-everyday-dog-harness",
+      "manifest_id": null
+    },
+    {
+      "id": "demo-blog",
+      "title": "Small ways to make your everyday walk better",
+      "status": "PUBLISHED",
+      "url": "/blog/a-better-everyday-walk",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z7x000glvjf95vqy3yx",
+      "title": "Hypoallergenic dogs: editorial planning guide",
+      "status": "DRAFT",
+      "url": "/dog-breeds/hypoallergenic-dogs",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z7z000hlvjf9of31clu",
+      "title": "Newfoundland dog breed profile",
+      "status": "DRAFT",
+      "url": "/dog-breeds/newfoundland-dog",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z81000ilvjf0yrigke5",
+      "title": "Persian cat breed profile",
+      "status": "DRAFT",
+      "url": "/cat-breeds/persian-cat",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z82000jlvjfekj9zz6g",
+      "title": "Hypoallergenic cats: editorial planning guide",
+      "status": "DRAFT",
+      "url": "/cat-breeds/hypoallergenic-cats",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z84000klvjfw0iqqj5e",
+      "title": "Kennel cough: veterinary review required",
+      "status": "DRAFT",
+      "url": "/pet-health/dogs/kennel-cough",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z86000llvjfduxv7qx1",
+      "title": "About Petsmartinn",
+      "status": "PUBLISHED",
+      "url": "/about",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z88000mlvjfp1y9anrj",
+      "title": "Contact",
+      "status": "PUBLISHED",
+      "url": "/contact",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z8c000olvjfnjfrvs67",
+      "title": "Privacy policy",
+      "status": "PUBLISHED",
+      "url": "/privacy-policy",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z8e000plvjf2wlqxjg9",
+      "title": "Terms and conditions",
+      "status": "PUBLISHED",
+      "url": "/terms",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z8g000qlvjf5x8xqda7",
+      "title": "Editorial policy",
+      "status": "PUBLISHED",
+      "url": "/editorial-policy",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z8i000rlvjfy4xzgf7r",
+      "title": "Medical review policy",
+      "status": "PUBLISHED",
+      "url": "/medical-review-policy",
+      "manifest_id": null
+    },
+    {
+      "id": "cmvu83z8a000nlvjfhlsm2jdd",
+      "title": "Affiliate disclosure",
+      "status": "PUBLISHED",
+      "url": "/affiliate-disclosure",
+      "manifest_id": null
+    },
+    {
+      "id": "methodology-private-p27",
+      "title": "How Petsmartinn researches and compares products",
+      "status": "NEEDS_REVIEW",
+      "url": "/how-we-review-products",
+      "manifest_id": null
+    },
+    {
+      "id": "harness-draft-20261030-05",
+      "title": "Ruffwear Front Range Harness Review: Fit and Clip Trade-offs",
+      "status": "NEEDS_REVIEW",
+      "url": "/reviews/ruffwear-front-range-harness",
+      "manifest_id": "pilot-20261030-05"
+    },
+    {
+      "id": "harness-draft-20261030-06",
+      "title": "Ruffwear Web Master Harness Review: Handle and Fit Limits",
+      "status": "NEEDS_REVIEW",
+      "url": "/reviews/ruffwear-web-master-harness",
+      "manifest_id": "pilot-20261030-06"
+    },
+    {
+      "id": "harness-draft-20261030-07",
+      "title": "Ruffwear Front Range vs Web Master: Which Design Fits Your Job?",
+      "status": "NEEDS_REVIEW",
+      "url": "/compare/ruffwear-front-range-vs-web-master",
+      "manifest_id": "pilot-20261030-07"
+    }
+  ],
+  "manifests": [
+    {
+      "id": "pilot-20261030-01",
+      "slug": "/best/dog-harnesses",
+      "intent": "dog-harnesses:best_feature:best-dog-harnesses",
+      "primary_query": "best dog harnesses",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-02",
+      "slug": "/best/dog-harnesses/pullers",
+      "intent": "dog-harnesses:best_use_case:best-dog-harnesses-for-pullers",
+      "primary_query": "best dog harnesses for pullers",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-03",
+      "slug": "/best/dog-harnesses/small-dogs",
+      "intent": "dog-harnesses:best_use_case:best-dog-harnesses-for-small-dogs",
+      "primary_query": "best dog harnesses for small dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-04",
+      "slug": "/best/dog-harnesses/hiking",
+      "intent": "dog-harnesses:best_use_case:best-dog-harnesses-for-hiking",
+      "primary_query": "best dog harnesses for hiking",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-08",
+      "slug": "/guides/how-to-measure-a-dog-for-a-harness",
+      "intent": "dog-harnesses:guide:how-to-measure-a-dog-for-a-harness",
+      "primary_query": "how to measure a dog for a harness",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-09",
+      "slug": "/guides/how-to-adjust-a-dog-harness",
+      "intent": "dog-harnesses:guide:how-to-adjust-a-dog-harness",
+      "primary_query": "how to adjust a dog harness",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-10",
+      "slug": "/alternatives/ruffwear-front-range-harness",
+      "intent": "dog-harnesses:alternatives:ruffwear-front-range-harness-alternatives",
+      "primary_query": "ruffwear front range harness alternatives",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-11",
+      "slug": "/best/dog-collars",
+      "intent": "dog-collars:best_feature:best-dog-collars",
+      "primary_query": "best dog collars",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-12",
+      "slug": "/best/dog-collars/puppies",
+      "intent": "dog-collars:best_use_case:best-dog-collars-for-puppies",
+      "primary_query": "best dog collars for puppies",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-13",
+      "slug": "/best/dog-collars/large-dogs",
+      "intent": "dog-collars:best_use_case:best-dog-collars-for-large-dogs",
+      "primary_query": "best dog collars for large dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-14",
+      "slug": "/best/dog-collars/training",
+      "intent": "dog-collars:best_use_case:best-dog-collars-for-training",
+      "primary_query": "best dog collars for training",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-15",
+      "slug": "/reviews/unverified-dog-collar-candidate-a",
+      "intent": "dog-collars:product_review:unverified-dog-collar-candidate-a-review",
+      "primary_query": "unverified dog collar candidate a review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-16",
+      "slug": "/reviews/unverified-dog-collar-candidate-b",
+      "intent": "dog-collars:product_review:unverified-dog-collar-candidate-b-review",
+      "primary_query": "unverified dog collar candidate b review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-17",
+      "slug": "/compare/flat-vs-martingale-dog-collars",
+      "intent": "dog-collars:product_type_vs_product_type:flat-vs-martingale-dog-collars",
+      "primary_query": "flat vs martingale dog collars",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-18",
+      "slug": "/guides/how-to-measure-a-dog-for-a-collar",
+      "intent": "dog-collars:guide:how-to-measure-a-dog-for-a-collar",
+      "primary_query": "how to measure a dog for a collar",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-19",
+      "slug": "/guides/how-to-clean-a-dog-collar",
+      "intent": "dog-collars:guide:how-to-clean-a-dog-collar",
+      "primary_query": "how to clean a dog collar",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-20",
+      "slug": "/alternatives/unverified-dog-collar-candidate-a",
+      "intent": "dog-collars:alternatives:dog-collar-candidate-a-alternatives-model-verification-required",
+      "primary_query": "dog collar candidate a alternatives",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-21",
+      "slug": "/best/dog-beds",
+      "intent": "dog-beds:best_feature:best-dog-beds",
+      "primary_query": "best dog beds",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-22",
+      "slug": "/best/dog-beds/senior-dogs",
+      "intent": "dog-beds:best_use_case:best-dog-beds-for-senior-dogs",
+      "primary_query": "best dog beds for senior dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-23",
+      "slug": "/best/dog-beds/large-dogs",
+      "intent": "dog-beds:best_use_case:best-dog-beds-for-large-dogs",
+      "primary_query": "best dog beds for large dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-25",
+      "slug": "/reviews/coolaroo-steel-framed-elevated-dog-bed",
+      "intent": "dog-beds:product_review:coolaroo-steel-framed-elevated-dog-bed-review",
+      "primary_query": "coolaroo steel-framed elevated dog bed review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-26",
+      "slug": "/reviews/unverified-dog-bed-candidate-b",
+      "intent": "dog-beds:product_review:unverified-dog-bed-candidate-b-review",
+      "primary_query": "unverified dog bed candidate b review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-27",
+      "slug": "/compare/elevated-vs-foam-dog-beds",
+      "intent": "dog-beds:product_type_vs_product_type:elevated-vs-foam-dog-beds",
+      "primary_query": "elevated vs foam dog beds",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-28",
+      "slug": "/guides/how-to-measure-a-dog-for-a-bed",
+      "intent": "dog-beds:guide:how-to-measure-a-dog-for-a-bed",
+      "primary_query": "how to measure a dog for a bed",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-29",
+      "slug": "/guides/how-to-clean-a-dog-bed",
+      "intent": "dog-beds:guide:how-to-clean-a-dog-bed",
+      "primary_query": "how to clean a dog bed",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-30",
+      "slug": "/alternatives/coolaroo-steel-framed-elevated-dog-bed",
+      "intent": "dog-beds:alternatives:coolaroo-elevated-dog-bed-alternatives",
+      "primary_query": "coolaroo elevated dog bed alternatives",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-31",
+      "slug": "/best/dog-dental-chews",
+      "intent": "dog-dental-chews:best_feature:best-dental-chews",
+      "primary_query": "best dental chews",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-32",
+      "slug": "/best/dog-dental-chews/small-dogs",
+      "intent": "dog-dental-chews:best_use_case:best-dental-chews-for-small-dogs",
+      "primary_query": "best dental chews for small dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-33",
+      "slug": "/best/dog-dental-chews/large-dogs",
+      "intent": "dog-dental-chews:best_use_case:best-dental-chews-for-large-dogs",
+      "primary_query": "best dental chews for large dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-34",
+      "slug": "/best/dog-dental-chews/senior-dogs",
+      "intent": "dog-dental-chews:best_use_case:best-dental-chews-for-senior-dogs",
+      "primary_query": "best dental chews for senior dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-35",
+      "slug": "/reviews/unverified-dental-chew-candidate-a",
+      "intent": "dog-dental-chews:product_review:unverified-dental-chew-candidate-a-review",
+      "primary_query": "unverified dental chew candidate a review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-36",
+      "slug": "/reviews/unverified-dental-chew-candidate-b",
+      "intent": "dog-dental-chews:product_review:unverified-dental-chew-candidate-b-review",
+      "primary_query": "unverified dental chew candidate b review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-37",
+      "slug": "/compare/dental-chews-vs-dental-toys",
+      "intent": "dog-dental-chews:product_type_vs_product_type:dental-chews-vs-dental-toys",
+      "primary_query": "dental chews vs dental toys",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-38",
+      "slug": "/guides/how-to-choose-the-correct-dental-chew-size",
+      "intent": "dog-dental-chews:guide:how-to-choose-the-correct-dental-chew-size",
+      "primary_query": "how to choose the correct dental chew size",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-39",
+      "slug": "/guides/how-to-read-dental-chew-feeding-instructions",
+      "intent": "dog-dental-chews:guide:how-to-read-dental-chew-feeding-instructions",
+      "primary_query": "how to read dental chew feeding instructions",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-40",
+      "slug": "/alternatives/unverified-dental-chew-candidate-a",
+      "intent": "dog-dental-chews:alternatives:dental-chew-candidate-a-alternatives-model-verification-required",
+      "primary_query": "dental chew candidate a alternatives",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-41",
+      "slug": "/best/dog-car-safety",
+      "intent": "dog-car-safety:best_feature:best-dog-travel-safety",
+      "primary_query": "best dog travel & safety",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-42",
+      "slug": "/best/dog-car-safety/small-dogs",
+      "intent": "dog-car-safety:best_use_case:best-dog-travel-safety-for-small-dogs",
+      "primary_query": "best dog travel & safety for small dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-43",
+      "slug": "/best/dog-car-safety/large-dogs",
+      "intent": "dog-car-safety:best_use_case:best-dog-travel-safety-for-large-dogs",
+      "primary_query": "best dog travel & safety for large dogs",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-44",
+      "slug": "/best/dog-car-safety/travel",
+      "intent": "dog-car-safety:best_use_case:best-dog-travel-safety-for-travel",
+      "primary_query": "best dog travel & safety for travel",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-45",
+      "slug": "/reviews/unverified-car-harness-candidate-a",
+      "intent": "dog-car-safety:product_review:unverified-car-harness-candidate-a-review",
+      "primary_query": "unverified car harness candidate a review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-46",
+      "slug": "/reviews/unverified-car-harness-candidate-b",
+      "intent": "dog-car-safety:product_review:unverified-car-harness-candidate-b-review",
+      "primary_query": "unverified car harness candidate b review",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-47",
+      "slug": "/compare/dog-seat-belt-vs-car-harness",
+      "intent": "dog-car-safety:product_type_vs_product_type:dog-seat-belt-vs-car-harness",
+      "primary_query": "dog seat belt vs car harness",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-48",
+      "slug": "/guides/how-to-check-a-car-harness-compatibility-guide",
+      "intent": "dog-car-safety:guide:how-to-check-a-car-harness-compatibility-guide",
+      "primary_query": "how to check a car harness compatibility guide",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-49",
+      "slug": "/guides/how-to-fit-a-dog-car-harness",
+      "intent": "dog-car-safety:guide:how-to-fit-a-dog-car-harness",
+      "primary_query": "how to fit a dog car harness",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-50",
+      "slug": "/alternatives/unverified-car-harness-candidate-a",
+      "intent": "dog-car-safety:alternatives:car-harness-candidate-a-alternatives-model-verification-required",
+      "primary_query": "car harness candidate a alternatives",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-24",
+      "slug": "/best/dog-beds/hot-weather",
+      "intent": "dog-beds:best_use_case:best-dog-beds-for-hot-weather",
+      "primary_query": "best dog beds for hot weather",
+      "content_id": null
+    },
+    {
+      "id": "pilot-20261030-05",
+      "slug": "/reviews/ruffwear-front-range-harness",
+      "intent": "dog-harnesses:product_review:ruffwear-front-range-harness-review",
+      "primary_query": "ruffwear front range harness review",
+      "content_id": "harness-draft-20261030-05"
+    },
+    {
+      "id": "pilot-20261030-07",
+      "slug": "/compare/ruffwear-front-range-vs-web-master",
+      "intent": "dog-harnesses:product_vs_product:ruffwear-front-range-vs-web-master",
+      "primary_query": "ruffwear front range vs web master",
+      "content_id": "harness-draft-20261030-07"
+    },
+    {
+      "id": "pilot-20261030-06",
+      "slug": "/reviews/ruffwear-web-master-harness",
+      "intent": "dog-harnesses:product_review:ruffwear-web-master-harness-review",
+      "primary_query": "ruffwear web master harness review",
+      "content_id": "harness-draft-20261030-06"
+    }
+  ],
+  "brief_references": [
+    {
+      "id": "cmvjizcfd0000lvruu3s5i6xn",
+      "title": "Best Dog Harnesses",
+      "query": "dog harnesses",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjngt0m000dlvrfdn5utynf",
+      "title": "Best Dog Harnesses for large dogs",
+      "query": "dog harnesses for large dogs",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjngt0z000jlvrfxr3u9h0b",
+      "title": "Front Clip vs Back Clip Harness",
+      "query": "front clip vs back clip harness",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjizcg20006lvruqpm0zvj8",
+      "title": "How to Measure a Dog for a Harness",
+      "query": "how to measure a dog for a harness",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjq5qn80001lv69dx265x3p",
+      "title": "How to Clean a Dog Harness",
+      "query": "how to clean a dog harness",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjizcgx000flvruscir2rk2",
+      "title": "Best Dog Leashes",
+      "query": "dog leashes",
+      "cluster": "dog-leashes"
+    },
+    {
+      "id": "cmvjizch2000hlvrumar7p2i3",
+      "title": "Best Dog Leashes for large dogs",
+      "query": "dog leashes for large dogs",
+      "cluster": "dog-leashes"
+    },
+    {
+      "id": "cmvjngt1u0013lvrfqd11bofc",
+      "title": "Rope vs Standard Dog Leash",
+      "query": "rope vs standard dog leash",
+      "cluster": "dog-leashes"
+    },
+    {
+      "id": "cmvjngt1x0015lvrfwmqo3hsa",
+      "title": "How to Choose a Dog Leash",
+      "query": "how to choose a dog leash",
+      "cluster": "dog-leashes"
+    },
+    {
+      "id": "cmvjq5qnf0003lv69nmf8tb6u",
+      "title": "When to Replace a Dog Leash",
+      "query": "when to replace a dog leash",
+      "cluster": "dog-leashes"
+    },
+    {
+      "id": "cmvjq5qnk0006lv69sncdp8ax",
+      "title": "Best Dog Collars",
+      "query": "dog collars",
+      "cluster": "dog-collars"
+    },
+    {
+      "id": "cmvjq5qnp0008lv69u9swgwru",
+      "title": "Best Dog Collars for puppies",
+      "query": "dog collars for puppies",
+      "cluster": "dog-collars"
+    },
+    {
+      "id": "cmvjq5qnt000alv69f6fctajq",
+      "title": "Flat vs Martingale Dog Collars",
+      "query": "flat vs martingale dog collars",
+      "cluster": "dog-collars"
+    },
+    {
+      "id": "cmvjq5qnx000clv69vao4x82v",
+      "title": "How to Measure a Dog for a Collar",
+      "query": "how to measure a dog for a collar",
+      "cluster": "dog-collars"
+    },
+    {
+      "id": "cmvjq5qo1000elv69ngbako6l",
+      "title": "How to Clean a Dog Collar",
+      "query": "how to clean a dog collar",
+      "cluster": "dog-collars"
+    },
+    {
+      "id": "cmvjizcfn0002lvruw27i5g3k",
+      "title": "Best Dog Car Harnesses",
+      "query": "dog car harnesses",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjq5qo4000glv6915kd4j76",
+      "title": "Best Dog Car Harnesses for small dogs",
+      "query": "dog car harnesses for small dogs",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjngt220019lvrfu56vjl6l",
+      "title": "Dog Seat Belt vs Car Harness",
+      "query": "dog seat belt vs car harness",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjngt25001blvrf0eh4p82u",
+      "title": "How to Secure a Dog in a Car",
+      "query": "how to secure a dog in a car",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjq5qo8000ilv69rh9blnns",
+      "title": "How to Inspect a Dog Car Harness",
+      "query": "how to inspect a dog car harness",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjngt200017lvrfxek8pxt6",
+      "title": "Best Dog Car Seat Covers",
+      "query": "dog car seat covers",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjq5qob000klv69lfc8n0u5",
+      "title": "Best Dog Car Seat Covers for bench seats",
+      "query": "dog car seat covers for bench seats",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjq5qoe000mlv69sw4v6yck",
+      "title": "Hammock vs Bench Dog Seat Covers",
+      "query": "hammock vs bench dog seat covers",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjq5qoh000olv69m6wp5bmj",
+      "title": "How to Fit a Dog Car Seat Cover",
+      "query": "how to fit a dog car seat cover",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjq5qol000qlv69kwj7nwsg",
+      "title": "How to Clean a Dog Car Seat Cover",
+      "query": "how to clean a dog car seat cover",
+      "cluster": "dog-car-safety"
+    },
+    {
+      "id": "cmvjizcgo000clvru0kvsygfd",
+      "title": "Best Dog Paw Boots",
+      "query": "dog paw boots",
+      "cluster": "dog-paw-protection"
+    },
+    {
+      "id": "cmvjq5qoo000slv69ldpecuh4",
+      "title": "Best Dog Paw Boots for winter walks",
+      "query": "dog paw boots for winter walks",
+      "cluster": "dog-paw-protection"
+    },
+    {
+      "id": "cmvjngt1b000rlvrff27ffyum",
+      "title": "Dog Socks vs Dog Boots",
+      "query": "dog socks vs dog boots",
+      "cluster": "dog-paw-protection"
+    },
+    {
+      "id": "cmvjngt1h000vlvrfwxxceno5",
+      "title": "How to Measure Dog Paws",
+      "query": "how to measure dog paws",
+      "cluster": "dog-paw-protection"
+    },
+    {
+      "id": "cmvjq5qos000ulv69mimu50wl",
+      "title": "How to Clean and Dry Dog Boots",
+      "query": "how to clean and dry dog boots",
+      "cluster": "dog-paw-protection"
+    },
+    {
+      "id": "cmvjq5qow000xlv69sbotfqfv",
+      "title": "Best Orthopedic Dog Beds",
+      "query": "orthopedic dog beds",
+      "cluster": "orthopedic-dog-beds"
+    },
+    {
+      "id": "cmvjq5qp1000zlv69p4gbz7xd",
+      "title": "Best Orthopedic Dog Beds for large dogs",
+      "query": "orthopedic dog beds for large dogs",
+      "cluster": "orthopedic-dog-beds"
+    },
+    {
+      "id": "cmvjq5qp40011lv69o2lcs6k5",
+      "title": "Solid Foam vs Egg Crate Dog Beds",
+      "query": "solid foam vs egg crate dog beds",
+      "cluster": "orthopedic-dog-beds"
+    },
+    {
+      "id": "cmvjq5qp70013lv69tc0l4ndl",
+      "title": "How to Measure a Dog for a Bed",
+      "query": "how to measure a dog for a bed",
+      "cluster": "orthopedic-dog-beds"
+    },
+    {
+      "id": "cmvjq5qp90015lv69v7k76shp",
+      "title": "How to Clean an Orthopedic Dog Bed",
+      "query": "how to clean an orthopedic dog bed",
+      "cluster": "orthopedic-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpc0018lv69y7e0l2zv",
+      "title": "Best Calming Dog Beds",
+      "query": "calming dog beds",
+      "cluster": "calming-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpf001alv69en737hpz",
+      "title": "Best Calming Dog Beds for dogs that curl up",
+      "query": "calming dog beds for dogs that curl up",
+      "cluster": "calming-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpi001clv69v5ml1oso",
+      "title": "Donut vs Bolster Dog Beds",
+      "query": "donut vs bolster dog beds",
+      "cluster": "calming-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpl001elv695iwofh4b",
+      "title": "How to Choose a Calming Dog Bed Size",
+      "query": "how to choose a calming dog bed size",
+      "cluster": "calming-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpn001glv69snhjsr9w",
+      "title": "How to Wash a Donut Dog Bed",
+      "query": "how to wash a donut dog bed",
+      "cluster": "calming-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpq001jlv695upjgc36",
+      "title": "Best Cooling Dog Beds",
+      "query": "cooling dog beds",
+      "cluster": "cooling-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpu001llv69tuh209wi",
+      "title": "Best Cooling Dog Beds for outdoor shade",
+      "query": "cooling dog beds for outdoor shade",
+      "cluster": "cooling-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpx001nlv690jmxnk2q",
+      "title": "Elevated vs Gel Cooling Dog Beds",
+      "query": "elevated vs gel cooling dog beds",
+      "cluster": "cooling-dog-beds"
+    },
+    {
+      "id": "cmvjq5qpz001plv698ru045fj",
+      "title": "How to Choose a Cooling Dog Bed",
+      "query": "how to choose a cooling dog bed",
+      "cluster": "cooling-dog-beds"
+    },
+    {
+      "id": "cmvjq5qq1001rlv693430yxf7",
+      "title": "How to Clean an Elevated Dog Bed",
+      "query": "how to clean an elevated dog bed",
+      "cluster": "cooling-dog-beds"
+    },
+    {
+      "id": "cmvjq5qq4001ulv69ho8f89c5",
+      "title": "Best Dog Crates",
+      "query": "dog crates",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjq5qq7001wlv691o91243c",
+      "title": "Best Dog Crates for puppies",
+      "query": "dog crates for puppies",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjq5qq9001ylv69n08ng02o",
+      "title": "Wire vs Plastic Dog Crates",
+      "query": "wire vs plastic dog crates",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjq5qqb0020lv69wtyq8mk4",
+      "title": "How to Measure a Dog for a Crate",
+      "query": "how to measure a dog for a crate",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjq5qqd0022lv69nnnu8n5l",
+      "title": "How to Clean a Dog Crate",
+      "query": "how to clean a dog crate",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjq5qqf0025lv69oqr8gpv0",
+      "title": "Best Dog Blankets",
+      "query": "dog blankets",
+      "cluster": "dog-blankets"
+    },
+    {
+      "id": "cmvjq5qqi0027lv69oyvn91wn",
+      "title": "Best Dog Blankets for sofa protection",
+      "query": "dog blankets for sofa protection",
+      "cluster": "dog-blankets"
+    },
+    {
+      "id": "cmvjq5qqk0029lv69zr8ogdrj",
+      "title": "Fleece vs Waterproof Dog Blankets",
+      "query": "fleece vs waterproof dog blankets",
+      "cluster": "dog-blankets"
+    },
+    {
+      "id": "cmvjq5qql002blv69mvsq2g5c",
+      "title": "How to Choose a Dog Blanket Size",
+      "query": "how to choose a dog blanket size",
+      "cluster": "dog-blankets"
+    },
+    {
+      "id": "cmvjq5qqn002dlv69g0kumdic",
+      "title": "How to Remove Hair From Dog Blankets",
+      "query": "how to remove hair from dog blankets",
+      "cluster": "dog-blankets"
+    },
+    {
+      "id": "cmvjizch5000ilvrur8yft9z1",
+      "title": "Best Dog Clothing",
+      "query": "dog clothing",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjngt2e001hlvrfcb255zua",
+      "title": "Best Dog Clothing for winter walks",
+      "query": "dog clothing for winter walks",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjq5qqp002flv69fkq8yjtt",
+      "title": "Dog Fleece vs Waterproof Jackets",
+      "query": "dog fleece vs waterproof jackets",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjq5qqr002hlv69ryyd9vnc",
+      "title": "How to Measure a Dog for Clothing",
+      "query": "how to measure a dog for clothing",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjq5qqt002jlv69097mbuk1",
+      "title": "How to Wash Dog Clothing",
+      "query": "how to wash dog clothing",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjq5qqw002mlv69h4adxghw",
+      "title": "Best Dog Chew Toys",
+      "query": "dog chew toys",
+      "cluster": "dog-chew-toys"
+    },
+    {
+      "id": "cmvjq5qqy002olv69s9iknsdb",
+      "title": "Best Dog Chew Toys for puppies",
+      "query": "dog chew toys for puppies",
+      "cluster": "dog-chew-toys"
+    },
+    {
+      "id": "cmvjq5qqz002qlv69humf2ema",
+      "title": "Rubber vs Nylon Dog Chew Toys",
+      "query": "rubber vs nylon dog chew toys",
+      "cluster": "dog-chew-toys"
+    },
+    {
+      "id": "cmvjq5qr1002slv69z756nzam",
+      "title": "How to Choose a Dog Chew Toy Size",
+      "query": "how to choose a dog chew toy size",
+      "cluster": "dog-chew-toys"
+    },
+    {
+      "id": "cmvjq5qr2002ulv69d13d25i4",
+      "title": "When to Replace a Dog Chew Toy",
+      "query": "when to replace a dog chew toy",
+      "cluster": "dog-chew-toys"
+    },
+    {
+      "id": "cmvjq5qr4002xlv6951mc5icq",
+      "title": "Best Interactive Dog Toys",
+      "query": "interactive dog toys",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjq5qr7002zlv69d9sjhh0u",
+      "title": "Best Interactive Dog Toys for beginners",
+      "query": "interactive dog toys for beginners",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjq5qr90031lv697tgj7n34",
+      "title": "Dog Puzzle Boards vs Treat Dispensers",
+      "query": "dog puzzle boards vs treat dispensers",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjq5qrc0033lv69hdmhk6g8",
+      "title": "How to Choose a Dog Puzzle Difficulty",
+      "query": "how to choose a dog puzzle difficulty",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjq5qrd0035lv69p566xzs8",
+      "title": "How to Clean Dog Puzzle Toys",
+      "query": "how to clean dog puzzle toys",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjq5qrg0038lv6930jpgd6k",
+      "title": "Best Dog Fetch Toys",
+      "query": "dog fetch toys",
+      "cluster": "dog-fetch-toys"
+    },
+    {
+      "id": "cmvjq5qrj003alv69h34tnh8f",
+      "title": "Best Dog Fetch Toys for water play",
+      "query": "dog fetch toys for water play",
+      "cluster": "dog-fetch-toys"
+    },
+    {
+      "id": "cmvjq5qrl003clv696fmxqr60",
+      "title": "Dog Fetch Balls vs Flying Discs",
+      "query": "dog fetch balls vs flying discs",
+      "cluster": "dog-fetch-toys"
+    },
+    {
+      "id": "cmvjq5qrm003elv69kttc7z1o",
+      "title": "How to Choose a Dog Fetch Ball Size",
+      "query": "how to choose a dog fetch ball size",
+      "cluster": "dog-fetch-toys"
+    },
+    {
+      "id": "cmvjq5qrn003glv69o1hk3gib",
+      "title": "When to Replace a Dog Fetch Ball",
+      "query": "when to replace a dog fetch ball",
+      "cluster": "dog-fetch-toys"
+    },
+    {
+      "id": "cmvjq5qrq003jlv69g4eq0y8k",
+      "title": "Best Dog Grooming Brushes",
+      "query": "dog grooming brushes",
+      "cluster": "dog-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qrs003llv69usksxr8p",
+      "title": "Best Dog Grooming Brushes for double coats",
+      "query": "dog grooming brushes for double coats",
+      "cluster": "dog-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qrt003nlv691qm9teho",
+      "title": "Slicker vs Pin Dog Brushes",
+      "query": "slicker vs pin dog brushes",
+      "cluster": "dog-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qru003plv69h2nrmwx6",
+      "title": "How to Choose a Brush for a Dog Coat",
+      "query": "how to choose a brush for a dog coat",
+      "cluster": "dog-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qrw003rlv69ux5enqfs",
+      "title": "How to Clean Dog Grooming Brushes",
+      "query": "how to clean dog grooming brushes",
+      "cluster": "dog-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qry003ulv690wtbxrcc",
+      "title": "Best Dog Nail Grinders",
+      "query": "dog nail grinders",
+      "cluster": "dog-nail-grinders"
+    },
+    {
+      "id": "cmvjq5qs0003wlv69eey7xhmb",
+      "title": "Best Dog Nail Grinders for beginners",
+      "query": "dog nail grinders for beginners",
+      "cluster": "dog-nail-grinders"
+    },
+    {
+      "id": "cmvjq5qs1003ylv69fw0gdp5u",
+      "title": "Dog Nail Grinders vs Clippers",
+      "query": "dog nail grinders vs clippers",
+      "cluster": "dog-nail-grinders"
+    },
+    {
+      "id": "cmvjq5qs30040lv69898bos7j",
+      "title": "How to Choose a Dog Nail Grinder",
+      "query": "how to choose a dog nail grinder",
+      "cluster": "dog-nail-grinders"
+    },
+    {
+      "id": "cmvjq5qs40042lv69mwdo0xby",
+      "title": "How to Replace Dog Nail Grinder Bands",
+      "query": "how to replace dog nail grinder bands",
+      "cluster": "dog-nail-grinders"
+    },
+    {
+      "id": "cmvjq5qs70045lv69af2dkjn4",
+      "title": "Best Dog Shampoo",
+      "query": "dog shampoo",
+      "cluster": "dog-shampoo"
+    },
+    {
+      "id": "cmvjq5qsa0047lv69gdxw8m7h",
+      "title": "Best Dog Shampoo for routine bathing",
+      "query": "dog shampoo for routine bathing",
+      "cluster": "dog-shampoo"
+    },
+    {
+      "id": "cmvjq5qsb0049lv69m5tml6aq",
+      "title": "Dog Shampoo vs Waterless Dog Cleanser",
+      "query": "dog shampoo vs waterless dog cleanser",
+      "cluster": "dog-shampoo"
+    },
+    {
+      "id": "cmvjq5qsd004blv69ahqcav4h",
+      "title": "How to Choose a Dog Shampoo",
+      "query": "how to choose a dog shampoo",
+      "cluster": "dog-shampoo"
+    },
+    {
+      "id": "cmvjq5qse004dlv69m1pmfcd0",
+      "title": "How to Rinse Dog Shampoo Thoroughly",
+      "query": "how to rinse dog shampoo thoroughly",
+      "cluster": "dog-shampoo"
+    },
+    {
+      "id": "cmvjq5qsg004flv69zzqruhql",
+      "title": "Best Cat Beds",
+      "query": "cat beds",
+      "cluster": "cat-beds"
+    },
+    {
+      "id": "cmvjq5qsi004hlv69juwlqvm0",
+      "title": "Best Cat Beds for cats that hide",
+      "query": "cat beds for cats that hide",
+      "cluster": "cat-beds"
+    },
+    {
+      "id": "cmvjq5qsk004jlv69tgcdcrik",
+      "title": "Cat Caves vs Open Cat Beds",
+      "query": "cat caves vs open cat beds",
+      "cluster": "cat-beds"
+    },
+    {
+      "id": "cmvjq5qsl004llv69e719kb96",
+      "title": "How to Choose a Cat Bed Size",
+      "query": "how to choose a cat bed size",
+      "cluster": "cat-beds"
+    },
+    {
+      "id": "cmvjq5qsn004nlv69a1xuv1y9",
+      "title": "How to Clean a Cat Bed",
+      "query": "how to clean a cat bed",
+      "cluster": "cat-beds"
+    },
+    {
+      "id": "cmvjq5qsp004qlv69nuwx5n7j",
+      "title": "Best Cat Trees",
+      "query": "cat trees",
+      "cluster": "cat-trees"
+    },
+    {
+      "id": "cmvjq5qsr004slv69aa4oozxx",
+      "title": "Best Cat Trees for large cats",
+      "query": "cat trees for large cats",
+      "cluster": "cat-trees"
+    },
+    {
+      "id": "cmvjq5qss004ulv69936258p6",
+      "title": "Floor Standing vs Wall Mounted Cat Trees",
+      "query": "floor standing vs wall mounted cat trees",
+      "cluster": "cat-trees"
+    },
+    {
+      "id": "cmvjq5qsu004wlv693gjnm8ah",
+      "title": "How to Choose a Cat Tree for a Room",
+      "query": "how to choose a cat tree for a room",
+      "cluster": "cat-trees"
+    },
+    {
+      "id": "cmvjq5qsv004ylv69t7cru0pw",
+      "title": "How to Check Cat Tree Stability",
+      "query": "how to check cat tree stability",
+      "cluster": "cat-trees"
+    },
+    {
+      "id": "cmvjq5qsx0051lv697e9igxrs",
+      "title": "Best Cat Scratchers",
+      "query": "cat scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjq5qsz0053lv69fwtb66cq",
+      "title": "Best Cat Scratchers for vertical scratchers",
+      "query": "cat scratchers for vertical scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjq5qt10055lv69jrp3n7jz",
+      "title": "Cardboard vs Sisal Cat Scratchers",
+      "query": "cardboard vs sisal cat scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjq5qt30057lv69fe9vhf4s",
+      "title": "How to Choose a Cat Scratcher Height",
+      "query": "how to choose a cat scratcher height",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjq5qt50059lv698p2j4plq",
+      "title": "When to Replace a Cat Scratcher",
+      "query": "when to replace a cat scratcher",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjq5qt7005clv6947lm2x5m",
+      "title": "Best Cat Carriers",
+      "query": "cat carriers",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjq5qt9005elv69tg1ahjfq",
+      "title": "Best Cat Carriers for car trips",
+      "query": "cat carriers for car trips",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjq5qta005glv69oka47uak",
+      "title": "Soft vs Hard Cat Carriers",
+      "query": "soft vs hard cat carriers",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjq5qtc005ilv69owvc4mbu",
+      "title": "How to Measure a Cat for a Carrier",
+      "query": "how to measure a cat for a carrier",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjq5qtd005klv69hcks6p6y",
+      "title": "How to Clean a Cat Carrier",
+      "query": "how to clean a cat carrier",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjq5qth005nlv69p7pgmloq",
+      "title": "Best Cat Window Perches",
+      "query": "cat window perches",
+      "cluster": "cat-window-perches"
+    },
+    {
+      "id": "cmvjq5qtl005plv69316avp8u",
+      "title": "Best Cat Window Perches for narrow windows",
+      "query": "cat window perches for narrow windows",
+      "cluster": "cat-window-perches"
+    },
+    {
+      "id": "cmvjq5qtn005rlv69sblsy8g4",
+      "title": "Suction vs Sill Mounted Cat Perches",
+      "query": "suction vs sill mounted cat perches",
+      "cluster": "cat-window-perches"
+    },
+    {
+      "id": "cmvjq5qto005tlv69fdf13k9z",
+      "title": "How to Measure a Window for a Cat Perch",
+      "query": "how to measure a window for a cat perch",
+      "cluster": "cat-window-perches"
+    },
+    {
+      "id": "cmvjq5qtp005vlv69115xwjq3",
+      "title": "How to Inspect Cat Perch Mounts",
+      "query": "how to inspect cat perch mounts",
+      "cluster": "cat-window-perches"
+    },
+    {
+      "id": "cmvjq5qtr005ylv69k0jz1ful",
+      "title": "Best Cat Litter Boxes",
+      "query": "cat litter boxes",
+      "cluster": null
+    },
+    {
+      "id": "cmvjq5qtt0060lv69ofx7agnf",
+      "title": "Best Cat Litter Boxes for large cats",
+      "query": "cat litter boxes for large cats",
+      "cluster": null
+    },
+    {
+      "id": "cmvjq5qtv0062lv69wpwzan0a",
+      "title": "Open vs Covered Cat Litter Boxes",
+      "query": "open vs covered cat litter boxes",
+      "cluster": null
+    },
+    {
+      "id": "cmvjq5qtw0064lv69e33vrt00",
+      "title": "How to Choose a Cat Litter Box Size",
+      "query": "how to choose a cat litter box size",
+      "cluster": null
+    },
+    {
+      "id": "cmvjq5qty0066lv69506qvf7y",
+      "title": "How to Clean a Cat Litter Box",
+      "query": "how to clean a cat litter box",
+      "cluster": null
+    },
+    {
+      "id": "cmvjq5qtz0069lv69jbzytqbm",
+      "title": "Best Interactive Cat Toys",
+      "query": "interactive cat toys",
+      "cluster": "interactive-cat-toys"
+    },
+    {
+      "id": "cmvjq5qu2006blv69yd9vtx6r",
+      "title": "Best Interactive Cat Toys for indoor play",
+      "query": "interactive cat toys for indoor play",
+      "cluster": "interactive-cat-toys"
+    },
+    {
+      "id": "cmvjq5qu3006dlv69r5sh7vs0",
+      "title": "Cat Puzzle Feeders vs Motion Toys",
+      "query": "cat puzzle feeders vs motion toys",
+      "cluster": "interactive-cat-toys"
+    },
+    {
+      "id": "cmvjq5qu4006flv69w16lo100",
+      "title": "How to Choose an Interactive Cat Toy",
+      "query": "how to choose an interactive cat toy",
+      "cluster": "interactive-cat-toys"
+    },
+    {
+      "id": "cmvjq5qu6006hlv693ioue54b",
+      "title": "How to Inspect Interactive Cat Toys",
+      "query": "how to inspect interactive cat toys",
+      "cluster": "interactive-cat-toys"
+    },
+    {
+      "id": "cmvjq5qu8006klv69y7z810tu",
+      "title": "Best Cat Wand Toys",
+      "query": "cat wand toys",
+      "cluster": "cat-wand-toys"
+    },
+    {
+      "id": "cmvjq5qua006mlv697o5xbsmt",
+      "title": "Best Cat Wand Toys for small rooms",
+      "query": "cat wand toys for small rooms",
+      "cluster": "cat-wand-toys"
+    },
+    {
+      "id": "cmvjq5qub006olv69it2fa7xc",
+      "title": "Feather vs Fabric Cat Wand Attachments",
+      "query": "feather vs fabric cat wand attachments",
+      "cluster": "cat-wand-toys"
+    },
+    {
+      "id": "cmvjq5qud006qlv69g504yuk4",
+      "title": "How to Choose a Cat Wand Toy",
+      "query": "how to choose a cat wand toy",
+      "cluster": "cat-wand-toys"
+    },
+    {
+      "id": "cmvjq5que006slv690kxgk8q2",
+      "title": "When to Replace Cat Wand Attachments",
+      "query": "when to replace cat wand attachments",
+      "cluster": "cat-wand-toys"
+    },
+    {
+      "id": "cmvjq5qug006vlv696uqfsu95",
+      "title": "Best Catnip Toys",
+      "query": "catnip toys",
+      "cluster": "catnip-toys"
+    },
+    {
+      "id": "cmvjq5qui006xlv69s3c22rwh",
+      "title": "Best Catnip Toys for refillable play",
+      "query": "catnip toys for refillable play",
+      "cluster": "catnip-toys"
+    },
+    {
+      "id": "cmvjq5quk006zlv6988x6f9e0",
+      "title": "Refillable vs Sealed Catnip Toys",
+      "query": "refillable vs sealed catnip toys",
+      "cluster": "catnip-toys"
+    },
+    {
+      "id": "cmvjq5qul0071lv69r30txjgz",
+      "title": "How to Choose a Catnip Toy Size",
+      "query": "how to choose a catnip toy size",
+      "cluster": "catnip-toys"
+    },
+    {
+      "id": "cmvjq5qun0073lv699ru8h0ii",
+      "title": "How to Store Catnip Toys",
+      "query": "how to store catnip toys",
+      "cluster": "catnip-toys"
+    },
+    {
+      "id": "cmvjq5qup0076lv69oohpudx0",
+      "title": "Best Cat Water Fountains",
+      "query": "cat water fountains",
+      "cluster": "cat-water-fountains"
+    },
+    {
+      "id": "cmvjq5qur0078lv699uerx5b7",
+      "title": "Best Cat Water Fountains for multi cat homes",
+      "query": "cat water fountains for multi cat homes",
+      "cluster": "cat-water-fountains"
+    },
+    {
+      "id": "cmvjq5qus007alv69zirfbpau",
+      "title": "Stainless Steel vs Plastic Cat Fountains",
+      "query": "stainless steel vs plastic cat fountains",
+      "cluster": "cat-water-fountains"
+    },
+    {
+      "id": "cmvjq5quu007clv6958pjjuwl",
+      "title": "How to Choose a Cat Water Fountain Capacity",
+      "query": "how to choose a cat water fountain capacity",
+      "cluster": "cat-water-fountains"
+    },
+    {
+      "id": "cmvjq5quv007elv69cu9ifomk",
+      "title": "How to Clean a Cat Water Fountain Pump",
+      "query": "how to clean a cat water fountain pump",
+      "cluster": "cat-water-fountains"
+    },
+    {
+      "id": "cmvjq5qux007hlv69fx7igxh3",
+      "title": "Best Cat Grooming Brushes",
+      "query": "cat grooming brushes",
+      "cluster": "cat-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5quz007jlv69edjnb9cq",
+      "title": "Best Cat Grooming Brushes for long coats",
+      "query": "cat grooming brushes for long coats",
+      "cluster": "cat-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qv0007llv69l6j5nugs",
+      "title": "Cat Slicker Brushes vs Grooming Combs",
+      "query": "cat slicker brushes vs grooming combs",
+      "cluster": "cat-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qv2007nlv693feoa3e9",
+      "title": "How to Choose a Brush for a Cat Coat",
+      "query": "how to choose a brush for a cat coat",
+      "cluster": "cat-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qv3007plv69wecx8uas",
+      "title": "How to Clean Cat Grooming Brushes",
+      "query": "how to clean cat grooming brushes",
+      "cluster": "cat-grooming-brushes"
+    },
+    {
+      "id": "cmvjq5qv6007slv69zxzys2tf",
+      "title": "Best Cat Nail Clippers",
+      "query": "cat nail clippers",
+      "cluster": "cat-nail-clippers"
+    },
+    {
+      "id": "cmvjq5qv8007ulv69wftyq7gd",
+      "title": "Best Cat Nail Clippers for beginners",
+      "query": "cat nail clippers for beginners",
+      "cluster": "cat-nail-clippers"
+    },
+    {
+      "id": "cmvjq5qv9007wlv69lkt8oseq",
+      "title": "Scissor vs Guillotine Cat Nail Clippers",
+      "query": "scissor vs guillotine cat nail clippers",
+      "cluster": "cat-nail-clippers"
+    },
+    {
+      "id": "cmvjq5qvb007ylv6909s2or1i",
+      "title": "How to Choose Cat Nail Clippers",
+      "query": "how to choose cat nail clippers",
+      "cluster": "cat-nail-clippers"
+    },
+    {
+      "id": "cmvjq5qvc0080lv69ibn2yc2j",
+      "title": "How to Clean Cat Nail Clippers",
+      "query": "how to clean cat nail clippers",
+      "cluster": "cat-nail-clippers"
+    },
+    {
+      "id": "cmvjq5qvf0083lv69zxc75a9d",
+      "title": "Best Dog Slow Feeders",
+      "query": "dog slow feeders",
+      "cluster": "dog-slow-feeders"
+    },
+    {
+      "id": "cmvjq5qvh0085lv69z6y8jrgd",
+      "title": "Best Dog Slow Feeders for wet food",
+      "query": "dog slow feeders for wet food",
+      "cluster": "dog-slow-feeders"
+    },
+    {
+      "id": "cmvjq5qvi0087lv694el5aoz3",
+      "title": "Slow Feeder Bowls vs Lick Mats",
+      "query": "slow feeder bowls vs lick mats",
+      "cluster": "dog-slow-feeders"
+    },
+    {
+      "id": "cmvjq5qvk0089lv69oa9r5y2w",
+      "title": "How to Choose a Dog Slow Feeder Size",
+      "query": "how to choose a dog slow feeder size",
+      "cluster": "dog-slow-feeders"
+    },
+    {
+      "id": "cmvjq5qvl008blv699tv8lrmv",
+      "title": "How to Clean Dog Slow Feeder Grooves",
+      "query": "how to clean dog slow feeder grooves",
+      "cluster": "dog-slow-feeders"
+    },
+    {
+      "id": "cmvjq5qvn008elv691cu0um1e",
+      "title": "Best Dog Travel Bowls",
+      "query": "dog travel bowls",
+      "cluster": "dog-travel-bowls"
+    },
+    {
+      "id": "cmvjq5qvp008glv6986avvab5",
+      "title": "Best Dog Travel Bowls for hiking",
+      "query": "dog travel bowls for hiking",
+      "cluster": "dog-travel-bowls"
+    },
+    {
+      "id": "cmvjq5qvr008ilv693ywuz4uz",
+      "title": "Collapsible vs Fabric Dog Travel Bowls",
+      "query": "collapsible vs fabric dog travel bowls",
+      "cluster": "dog-travel-bowls"
+    },
+    {
+      "id": "cmvjq5qvt008klv69ioy6u6n1",
+      "title": "How to Choose a Dog Travel Bowl Capacity",
+      "query": "how to choose a dog travel bowl capacity",
+      "cluster": "dog-travel-bowls"
+    },
+    {
+      "id": "cmvjq5qvv008mlv69v7o8jjz4",
+      "title": "How to Dry and Store Dog Travel Bowls",
+      "query": "how to dry and store dog travel bowls",
+      "cluster": "dog-travel-bowls"
+    },
+    {
+      "id": "cmvjq5qvx008plv696coktkrc",
+      "title": "Best Automatic Pet Feeders",
+      "query": "automatic pet feeders",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjq5qw0008rlv69tfyg76l3",
+      "title": "Best Automatic Pet Feeders for two cats",
+      "query": "automatic pet feeders for two cats",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjq5qw1008tlv69g3z85rxr",
+      "title": "Timed Tray vs Hopper Pet Feeders",
+      "query": "timed tray vs hopper pet feeders",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjq5qw3008vlv69zd4a21vy",
+      "title": "How to Choose an Automatic Pet Feeder",
+      "query": "how to choose an automatic pet feeder",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjq5qw4008xlv69lzkcr55k",
+      "title": "How to Clean an Automatic Pet Feeder",
+      "query": "how to clean an automatic pet feeder",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjq5qw60090lv697izkhjz3",
+      "title": "Best Cat Food Bowls",
+      "query": "cat food bowls",
+      "cluster": "cat-food-bowls"
+    },
+    {
+      "id": "cmvjq5qw80092lv69s6qngke2",
+      "title": "Best Cat Food Bowls for wet food",
+      "query": "cat food bowls for wet food",
+      "cluster": "cat-food-bowls"
+    },
+    {
+      "id": "cmvjq5qwa0094lv69rfuan6ag",
+      "title": "Ceramic vs Stainless Steel Cat Bowls",
+      "query": "ceramic vs stainless steel cat bowls",
+      "cluster": "cat-food-bowls"
+    },
+    {
+      "id": "cmvjq5qwb0096lv692dhr915i",
+      "title": "How to Choose a Cat Food Bowl Size",
+      "query": "how to choose a cat food bowl size",
+      "cluster": "cat-food-bowls"
+    },
+    {
+      "id": "cmvjq5qwd0098lv6901usuwkh",
+      "title": "How to Clean Cat Food Bowls",
+      "query": "how to clean cat food bowls",
+      "cluster": "cat-food-bowls"
+    },
+    {
+      "id": "cmvjq5qwf009blv69yp9d4ipt",
+      "title": "Best Pet Food Storage Containers",
+      "query": "pet food storage containers",
+      "cluster": "pet-food-storage-containers"
+    },
+    {
+      "id": "cmvjq5qwh009dlv69vo9bfobr",
+      "title": "Best Pet Food Storage Containers for small spaces",
+      "query": "pet food storage containers for small spaces",
+      "cluster": "pet-food-storage-containers"
+    },
+    {
+      "id": "cmvjq5qwj009flv69hqniulzy",
+      "title": "Bag in Bin vs Decanted Pet Food Storage",
+      "query": "bag in bin vs decanted pet food storage",
+      "cluster": "pet-food-storage-containers"
+    },
+    {
+      "id": "cmvjq5qwk009hlv69hjco040n",
+      "title": "How to Choose a Pet Food Storage Container Size",
+      "query": "how to choose a pet food storage container size",
+      "cluster": "pet-food-storage-containers"
+    },
+    {
+      "id": "cmvjq5qwl009jlv69xbxfzubb",
+      "title": "How to Clean Pet Food Storage Containers",
+      "query": "how to clean pet food storage containers",
+      "cluster": "pet-food-storage-containers"
+    },
+    {
+      "id": "cmvjq5qwn009mlv69xatm7az6",
+      "title": "Best Pet Cameras",
+      "query": "pet cameras",
+      "cluster": "pet-cameras"
+    },
+    {
+      "id": "cmvjq5qwq009olv69osl9azy4",
+      "title": "Best Pet Cameras for checking pets from work",
+      "query": "pet cameras for checking pets from work",
+      "cluster": "pet-cameras"
+    },
+    {
+      "id": "cmvjq5qwr009qlv69onipq33u",
+      "title": "Treat Dispensing vs Monitoring Only Pet Cameras",
+      "query": "treat dispensing vs monitoring only pet cameras",
+      "cluster": "pet-cameras"
+    },
+    {
+      "id": "cmvjq5qws009slv69sdwjs7jc",
+      "title": "How to Choose a Pet Camera Placement",
+      "query": "how to choose a pet camera placement",
+      "cluster": "pet-cameras"
+    },
+    {
+      "id": "cmvjq5qwu009ulv69cgn0wv6r",
+      "title": "How to Secure a Pet Camera Account",
+      "query": "how to secure a pet camera account",
+      "cluster": "pet-cameras"
+    },
+    {
+      "id": "cmvjizcfr0003lvrul04oua0j",
+      "title": "Ruffwear Front Range Harness Review",
+      "query": "ruffwear front range harness review",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjq5qwv009wlv694omqrv5h",
+      "title": "Ruffwear Web Master Dog Harness with Handle Review",
+      "query": "ruffwear web master dog harness with handle review",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjq5qwz009zlv69d69npbf7",
+      "title": "Chuckit! Ultra Ball 2 Pack, Small Review",
+      "query": "chuckit! ultra ball 2 pack, small review",
+      "cluster": "dog-fetch-toys"
+    },
+    {
+      "id": "cmvjq5qx100a2lv693vp3erhu",
+      "title": "Nylabone Puppy Teething Freezer Chew, Peanut Butter Flavor Review",
+      "query": "nylabone puppy teething freezer chew, peanut butter flavor review",
+      "cluster": "dog-chew-toys"
+    },
+    {
+      "id": "cmvjq5qx200a5lv69uglbayye",
+      "title": "MidWest Homes for Pets iCrate Review",
+      "query": "midwest homes for pets icrate review",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjq5qx400a8lv696zmltli8",
+      "title": "Catit PIXI Drinking Fountain Review",
+      "query": "catit pixi drinking fountain review",
+      "cluster": "cat-water-fountains"
+    },
+    {
+      "id": "cmvjq5qx700ablv69kz01hmrl",
+      "title": "PETLIBRO Granary Automatic Cat Feeder for Two Cats Review",
+      "query": "petlibro granary automatic cat feeder for two cats review",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjq89zl0001lv7ac67r6nw0",
+      "title": "Ruffwear Front Range vs Web Master Harness",
+      "query": "ruffwear front range vs web master",
+      "cluster": "dog-harnesses"
+    },
+    {
+      "id": "cmvjquyun0006lvhvn1rv3fmn",
+      "title": null,
+      "query": "dog beds",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyuz0009lvhvwcukppdw",
+      "title": null,
+      "query": "elevated dog beds",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyv4000dlvhv8xxd7c6f",
+      "title": null,
+      "query": "bolster dog beds",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyv9000hlvhvyno50qzi",
+      "title": null,
+      "query": "heated dog beds",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyve000llvhv7n5n8ow2",
+      "title": null,
+      "query": "dog crate mats",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyvi000plvhve2bqx5j5",
+      "title": null,
+      "query": "outdoor dog beds",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyvo000tlvhvl5dkfjhu",
+      "title": null,
+      "query": "dog sofa beds",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyvt000xlvhvvxj7t238",
+      "title": null,
+      "query": "orthopedic dog beds for senior dogs",
+      "cluster": "orthopedic-dog-beds"
+    },
+    {
+      "id": "cmvjquyvz0010lvhv6jicf35p",
+      "title": null,
+      "query": "memory foam vs orthopedic dog beds",
+      "cluster": "orthopedic-dog-beds"
+    },
+    {
+      "id": "cmvjquyw30013lvhvpyb693qy",
+      "title": null,
+      "query": "elevated vs traditional dog beds",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquyw90016lvhvv13aecf6",
+      "title": null,
+      "query": "dog crates, gates and playpens",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquywf0019lvhvqnqjzp5x",
+      "title": null,
+      "query": "dog gates",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquywj001clvhvqhdj67yl",
+      "title": null,
+      "query": "dog playpens",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquywp001flvhv58ccz9qt",
+      "title": null,
+      "query": "dog kennels",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquywt001ilvhv8bc1zlnp",
+      "title": null,
+      "query": "dog steps",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquywx001llvhvt0t9w4k2",
+      "title": null,
+      "query": "dog ramps",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquyx1001olvhvue020ln8",
+      "title": null,
+      "query": "dog crates for large dogs",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjquyx6001rlvhvqmyeaspx",
+      "title": null,
+      "query": "heavy-duty dog crates",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjquyxa001ulvhv3f7d7rap",
+      "title": null,
+      "query": "travel dog crates",
+      "cluster": "dog-crates"
+    },
+    {
+      "id": "cmvjquyxe001xlvhvrj8l43i8",
+      "title": null,
+      "query": "dog ramps for senior dogs",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquyxi0020lvhv8adqkl7s",
+      "title": null,
+      "query": "dog stairs vs dog ramps",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquyxm0023lvhvccma18h0",
+      "title": null,
+      "query": "how to measure a doorway for a dog gate",
+      "cluster": "dog-containment-and-access"
+    },
+    {
+      "id": "cmvjquyxp0026lvhvvrv38d0r",
+      "title": null,
+      "query": "dog toys",
+      "cluster": "dog-toys"
+    },
+    {
+      "id": "cmvjquyxv0029lvhv8vdukbjr",
+      "title": null,
+      "query": "dog puzzle toys",
+      "cluster": "dog-toys"
+    },
+    {
+      "id": "cmvjquyxz002clvhvcigpnse9",
+      "title": null,
+      "query": "treat-dispensing dog toys",
+      "cluster": "dog-toys"
+    },
+    {
+      "id": "cmvjquyy2002flvhvkuke1207",
+      "title": null,
+      "query": "dog balls",
+      "cluster": "dog-toys"
+    },
+    {
+      "id": "cmvjquyy6002ilvhvd24grrf7",
+      "title": null,
+      "query": "dog rope toys",
+      "cluster": "dog-toys"
+    },
+    {
+      "id": "cmvjquyyb002llvhvftr50oin",
+      "title": null,
+      "query": "dog plush toys",
+      "cluster": "dog-toys"
+    },
+    {
+      "id": "cmvjquyyf002olvhv63z964nb",
+      "title": null,
+      "query": "puppy toys",
+      "cluster": "dog-toys"
+    },
+    {
+      "id": "cmvjquyyj002rlvhvcfvje3qi",
+      "title": null,
+      "query": "dog toys for bored dogs",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjquyyp002ulvhvk80wmyg3",
+      "title": null,
+      "query": "chew toys for aggressive chewers",
+      "cluster": "dog-chew-toys"
+    },
+    {
+      "id": "cmvjquyyy0030lvhvt7l8p9d9",
+      "title": null,
+      "query": "how to introduce a treat-dispensing dog toy",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjquyz20033lvhvq7uj06m4",
+      "title": null,
+      "query": "dog grooming tools",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyz60036lvhvrwjn74fb",
+      "title": null,
+      "query": "dog deshedding tools",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyza0039lvhvq9259dlr",
+      "title": null,
+      "query": "dog combs",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyze003clvhvepow8xvx",
+      "title": null,
+      "query": "dog conditioner",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyzi003flvhvrjp8vc2i",
+      "title": null,
+      "query": "dog wipes",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyzm003ilvhvabudlrru",
+      "title": null,
+      "query": "waterless dog shampoo",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyzq003llvhv197l6yj0",
+      "title": null,
+      "query": "dog nail clippers",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyzt003olvhvhbgwe8th",
+      "title": null,
+      "query": "dog paw care tools",
+      "cluster": "dog-grooming"
+    },
+    {
+      "id": "cmvjquyzx003rlvhvx6pbfecx",
+      "title": null,
+      "query": "brushes for shedding dogs",
+      "cluster": "dog-grooming-brushes"
+    },
+    {
+      "id": "cmvjquz01003ulvhv1bbi2dru",
+      "title": null,
+      "query": "brushes for long-haired dogs",
+      "cluster": "dog-grooming-brushes"
+    },
+    {
+      "id": "cmvjquz04003xlvhv73mgc68f",
+      "title": null,
+      "query": "how to read a dog shampoo ingredient label",
+      "cluster": "dog-shampoo"
+    },
+    {
+      "id": "cmvjquz080040lvhv7e84gpmm",
+      "title": null,
+      "query": "dog feeding accessories",
+      "cluster": "dog-feeding-accessories"
+    },
+    {
+      "id": "cmvjquz0c0043lvhv5osy7ir0",
+      "title": null,
+      "query": "dog bowls",
+      "cluster": "dog-feeding-accessories"
+    },
+    {
+      "id": "cmvjquz0f0046lvhva4hes5lc",
+      "title": null,
+      "query": "elevated dog bowls",
+      "cluster": "dog-feeding-accessories"
+    },
+    {
+      "id": "cmvjquz0i0049lvhvqzga69j9",
+      "title": null,
+      "query": "automatic dog feeders",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjquz0l004clvhvy0m5gd73",
+      "title": null,
+      "query": "gravity dog feeders",
+      "cluster": "dog-feeding-accessories"
+    },
+    {
+      "id": "cmvjquz0p004flvhvctgzu9wj",
+      "title": null,
+      "query": "dog water fountains",
+      "cluster": "dog-feeding-accessories"
+    },
+    {
+      "id": "cmvjquz0s004ilvhvjtbahnns",
+      "title": null,
+      "query": "stainless steel dog bowls",
+      "cluster": "dog-feeding-accessories"
+    },
+    {
+      "id": "cmvjquz0v004llvhv2ivr79fu",
+      "title": null,
+      "query": "automatic dog feeders for portion control",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjquz0z004olvhvg9i6q9mt",
+      "title": null,
+      "query": "ceramic vs stainless steel dog bowls",
+      "cluster": "dog-feeding-accessories"
+    },
+    {
+      "id": "cmvjquz12004rlvhvj4ezr45g",
+      "title": null,
+      "query": "slow feeder vs regular dog bowl",
+      "cluster": "dog-slow-feeders"
+    },
+    {
+      "id": "cmvjquz16004ulvhv7xbe8cz5",
+      "title": null,
+      "query": "how to check an automatic feeder’s food compatibility",
+      "cluster": "automatic-pet-feeders"
+    },
+    {
+      "id": "cmvjquz1a004xlvhvxnxrq0ru",
+      "title": null,
+      "query": "dog cleaning and potty supplies",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz1e0050lvhvsn2y22fy",
+      "title": null,
+      "query": "puppy pads",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz1h0053lvhv9ehd1wx1",
+      "title": null,
+      "query": "reusable dog potty pads",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz1k0056lvhvhm7f3nvt",
+      "title": null,
+      "query": "dog poop bags",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz1n0059lvhvjp3zzigw",
+      "title": null,
+      "query": "dog poop bag dispensers",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz1q005clvhv645odlhx",
+      "title": null,
+      "query": "dog diapers",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz1u005flvhv4efri3xw",
+      "title": null,
+      "query": "dog waste disposal systems",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz1x005ilvhvlr6flyix",
+      "title": null,
+      "query": "pet hair removal tools",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz22005llvhv5b3sf34j",
+      "title": null,
+      "query": "furniture covers for dog owners",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz26005olvhvc5e3aiav",
+      "title": null,
+      "query": "washable vs disposable puppy pads",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz2b005rlvhvbgcyhac5",
+      "title": null,
+      "query": "biodegradable dog poop bags",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz2g005ulvhv30wjpibc",
+      "title": null,
+      "query": "how to choose a pet hair remover for upholstery",
+      "cluster": "dog-cleaning-and-potty"
+    },
+    {
+      "id": "cmvjquz2k005xlvhvsi7o8whq",
+      "title": null,
+      "query": "dog sweaters",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjquz2n0060lvhvwuteb9zx",
+      "title": null,
+      "query": "dog cooling apparel",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjquz2q0063lvhvvr8g27li",
+      "title": null,
+      "query": "sweaters for small dogs",
+      "cluster": "dog-clothing"
+    },
+    {
+      "id": "cmvjquz2x0069lvhve1k83kn3",
+      "title": null,
+      "query": "dog boots for hot pavement",
+      "cluster": "dog-paw-protection"
+    },
+    {
+      "id": "cmvjquz31006clvhv0tlgwywi",
+      "title": null,
+      "query": "cat beds and furniture",
+      "cluster": "cat-sleep-and-furniture"
+    },
+    {
+      "id": "cmvjquz36006flvhvfmrpxue1",
+      "title": null,
+      "query": "heated cat beds",
+      "cluster": "cat-sleep-and-furniture"
+    },
+    {
+      "id": "cmvjquz3f006llvhvfpie7pln",
+      "title": null,
+      "query": "cat condos",
+      "cluster": "cat-sleep-and-furniture"
+    },
+    {
+      "id": "cmvjquz3j006olvhv7ioozlf6",
+      "title": null,
+      "query": "cat shelves",
+      "cluster": "cat-sleep-and-furniture"
+    },
+    {
+      "id": "cmvjquz3n006rlvhvwky3v243",
+      "title": null,
+      "query": "cat hammocks",
+      "cluster": "cat-sleep-and-furniture"
+    },
+    {
+      "id": "cmvjquz3r006ulvhvdocrm0d2",
+      "title": null,
+      "query": "cat beds for senior cats",
+      "cluster": "cat-beds"
+    },
+    {
+      "id": "cmvjquz3u006xlvhvnhzwry8a",
+      "title": null,
+      "query": "cat trees for small apartments",
+      "cluster": "cat-trees"
+    },
+    {
+      "id": "cmvjquz3y0070lvhv5u60i70d",
+      "title": null,
+      "query": "cat trees for maine coons",
+      "cluster": "cat-trees"
+    },
+    {
+      "id": "cmvjquz420073lvhvwojv6yp3",
+      "title": null,
+      "query": "how to plan a cat shelf route before installation",
+      "cluster": "cat-sleep-and-furniture"
+    },
+    {
+      "id": "cmvjquz480076lvhvjoftt7xl",
+      "title": null,
+      "query": "cat scratching posts",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz4c0079lvhvr2ky07mo",
+      "title": null,
+      "query": "cardboard cat scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz4h007clvhvv6aud0qr",
+      "title": null,
+      "query": "sisal cat scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz4l007flvhvmasp9na4",
+      "title": null,
+      "query": "horizontal cat scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz4q007ilvhvzi99z4a1",
+      "title": null,
+      "query": "vertical cat scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz4v007llvhv53t4i19n",
+      "title": null,
+      "query": "cat furniture protectors",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz51007olvhv7gq1h46n",
+      "title": null,
+      "query": "vertical vs horizontal cat scratchers",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz57007rlvhvzk4bsqld",
+      "title": null,
+      "query": "how to redirect cat scratching away from furniture",
+      "cluster": "cat-scratchers"
+    },
+    {
+      "id": "cmvjquz5c007ulvhvp10tq8hg",
+      "title": null,
+      "query": "cat toys",
+      "cluster": "cat-toys"
+    },
+    {
+      "id": "cmvjquz5h007xlvhvh6qy6o14",
+      "title": null,
+      "query": "automatic cat toys",
+      "cluster": "cat-toys"
+    },
+    {
+      "id": "cmvjquz5m0080lvhv623s16qx",
+      "title": null,
+      "query": "cat laser toys",
+      "cluster": "cat-toys"
+    },
+    {
+      "id": "cmvjquz5q0083lvhvq1eu354b",
+      "title": null,
+      "query": "cat puzzle toys",
+      "cluster": "cat-toys"
+    },
+    {
+      "id": "cmvjquz5v0086lvhvjscqlk80",
+      "title": null,
+      "query": "kitten toys",
+      "cluster": "cat-toys"
+    },
+    {
+      "id": "cmvjquz65008clvhvcjbrz31y",
+      "title": null,
+      "query": "how to store cat wand and string toys between play sessions",
+      "cluster": "cat-wand-toys"
+    },
+    {
+      "id": "cmvjquz6a008flvhvhrk8upsw",
+      "title": null,
+      "query": "cat litter and cleanup",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz6h008ilvhvc7qwj04l",
+      "title": null,
+      "query": "cat litter",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz6m008llvhvsk4i39zm",
+      "title": null,
+      "query": "clumping cat litter",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz6r008olvhv0usne7ov",
+      "title": null,
+      "query": "low-dust cat litter",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz6w008rlvhvivar7uf7",
+      "title": null,
+      "query": "odor-control cat litter",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz72008ulvhvi688jta2",
+      "title": null,
+      "query": "automatic cat litter boxes",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz77008xlvhvahxt5zkz",
+      "title": "Best Covered Cat Litter Boxes",
+      "query": "covered cat litter boxes",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquz7c0090lvhvqjvmxmih",
+      "title": null,
+      "query": "large cat litter boxes",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz7g0093lvhvvsaufy01",
+      "title": null,
+      "query": "cat litter mats",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz7l0096lvhvb8yz9hka",
+      "title": null,
+      "query": "cat litter for multi-cat homes",
+      "cluster": "cat-litter-and-cleanup"
+    },
+    {
+      "id": "cmvjquz7r0099lvhvevjowa65",
+      "title": "Automatic vs Traditional Cat Litter Boxes: Maintenance Compared",
+      "query": "automatic vs traditional cat litter boxes",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquz7y009clvhviqm1igtu",
+      "title": "How to Check Litter Compatibility Before Changing Boxes",
+      "query": "how to check litter compatibility before changing boxes",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquz83009flvhvfeewow0n",
+      "title": null,
+      "query": "airline cat carriers",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjquz87009ilvhvo8oc4arv",
+      "title": null,
+      "query": "cat backpack carriers",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjquz8d009llvhvzwjtau6b",
+      "title": null,
+      "query": "hard-sided cat carriers",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjquz8i009olvhvs2kpp1on",
+      "title": null,
+      "query": "soft-sided cat carriers",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjquz8n009rlvhvsp236gt6",
+      "title": null,
+      "query": "cat travel accessories",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjquz8t009ulvhvif2kogoe",
+      "title": null,
+      "query": "carriers for large cats",
+      "cluster": "cat-carriers"
+    },
+    {
+      "id": "cmvjquz8y009xlvhviyqoqwk4",
+      "title": null,
+      "query": "cat grooming tools",
+      "cluster": "cat-grooming"
+    },
+    {
+      "id": "cmvjquz9300a0lvhv7c0ejvpo",
+      "title": null,
+      "query": "cat deshedding tools",
+      "cluster": "cat-grooming"
+    },
+    {
+      "id": "cmvjquz9700a3lvhvlz1vw5xp",
+      "title": null,
+      "query": "cat combs",
+      "cluster": "cat-grooming"
+    },
+    {
+      "id": "cmvjquz9c00a6lvhvrx3284oj",
+      "title": null,
+      "query": "cat grooming gloves",
+      "cluster": "cat-grooming"
+    },
+    {
+      "id": "cmvjquz9h00a9lvhvxe7ri4dg",
+      "title": null,
+      "query": "cat shampoo",
+      "cluster": "cat-grooming"
+    },
+    {
+      "id": "cmvjquz9m00aclvhvssmdxmjz",
+      "title": null,
+      "query": "cat wipes",
+      "cluster": "cat-grooming"
+    },
+    {
+      "id": "cmvjquz9w00ailvhvfwz9ik8w",
+      "title": null,
+      "query": "brushes for persian cats",
+      "cluster": "cat-grooming-brushes"
+    },
+    {
+      "id": "cmvjquza100allvhvw78vtm7d",
+      "title": null,
+      "query": "how to clean and store cat grooming tools",
+      "cluster": "cat-grooming"
+    },
+    {
+      "id": "cmvjquza600aolvhv6xd7dk50",
+      "title": null,
+      "query": "kong classic review",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjquzab00aslvhv5eiquv8p",
+      "title": null,
+      "query": "woof pupsicle review",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjquzai00awlvhvfk33qt9l",
+      "title": "Whisker Litter-Robot 4 Review",
+      "query": "whisker litter-robot 4 review",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquzan00b0lvhvtkvwcckh",
+      "title": "PetSafe ScoopFree SmartSpin Review",
+      "query": "petsafe scoopfree smartspin review",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquzas00b4lvhv8o0cn4sm",
+      "title": null,
+      "query": "coolaroo steel-framed elevated dog bed review",
+      "cluster": "dog-beds"
+    },
+    {
+      "id": "cmvjquzay00b8lvhvxvb3q60b",
+      "title": "So Phresh Jumbo Enclosed Cat Litter Box Review",
+      "query": "so phresh jumbo enclosed cat litter box review",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquzb400bclvhve1vvqs49",
+      "title": null,
+      "query": "andis quiet 2-speed cordless rechargeable pet nail grinder review",
+      "cluster": "dog-nail-grinders"
+    },
+    {
+      "id": "cmvjquzb900bglvhvyjpnkv1y",
+      "title": null,
+      "query": "kong classic vs woof pupsicle",
+      "cluster": "interactive-dog-toys"
+    },
+    {
+      "id": "cmvjquzbg00bllvhv1xoejwuq",
+      "title": "Litter-Robot 4 vs PetSafe SmartSpin: Compatibility and Maintenance",
+      "query": "litter robot 4 vs petsafe smartspin",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquzbl00bqlvhvhx2dj45e",
+      "title": "Litter-Robot 4 Alternatives: Designs Worth Researching",
+      "query": "litter robot 4 alternatives",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquyyt002xlvhvbmyjbu4v",
+      "title": "Puppy Chew Toys: Age, Size and Materials to Check",
+      "query": "puppy chew toys",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquz2t0066lvhvquux1aui",
+      "title": "Dog Boots for Snow: Fit, Closures and Care",
+      "query": "dog boots for snow",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquz3a006ilvhvxt4nqcrf",
+      "title": "Best Covered Cat Beds",
+      "query": "covered cat beds",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquz5z0089lvhv7q51j09t",
+      "title": "Toys for Indoor Cats: Play Formats for Small Spaces",
+      "query": "toys for indoor cats",
+      "cluster": null
+    },
+    {
+      "id": "cmvjquz9r00aflvhvfgfnynyq",
+      "title": "Brushes for Long-Haired Cats: Coat-Friendly Options Compared",
+      "query": "brushes for long-haired cats",
+      "cluster": null
+    }
+  ],
+  "cluster_plans": [
+    {
+      "id": "cmvjngsy60000lvrfceh66sb2",
+      "slug": "dog-harnesses",
+      "name": "Dog Harnesses"
+    },
+    {
+      "id": "cmvjq5qr3002vlv69uxeo4bpa",
+      "slug": "interactive-dog-toys",
+      "name": "Interactive Dog Toys"
+    },
+    {
+      "id": "cmvjq5qtq005wlv69gq571ofp",
+      "slug": "cat-litter-boxes",
+      "name": "Cat Litter Boxes"
+    },
+    {
+      "id": "cmvjngsyg0001lvrf7x3e6rwi",
+      "slug": "dog-paw-protection",
+      "name": "Dog Paw Protection"
+    },
+    {
+      "id": "cmvjngsyi0002lvrfdtwv948g",
+      "slug": "dog-leashes",
+      "name": "Dog Leashes"
+    },
+    {
+      "id": "cmvjq5qq2001slv69ndsbu7hj",
+      "slug": "dog-crates",
+      "name": "Dog Crates"
+    },
+    {
+      "id": "cmvjq5qrx003slv698eh7ml08",
+      "slug": "dog-nail-grinders",
+      "name": "Dog Nail Grinders"
+    },
+    {
+      "id": "cmvjq5qvw008nlv690txnmf68",
+      "slug": "automatic-pet-feeders",
+      "name": "Automatic Pet Feeders"
+    },
+    {
+      "id": "cmvjq5quo0074lv69f8mrhu9q",
+      "slug": "cat-water-fountains",
+      "name": "Cat Water Fountains"
+    },
+    {
+      "id": "cmvjq5qov000vlv69hgfzrtxp",
+      "slug": "orthopedic-dog-beds",
+      "name": "Orthopedic Dog Beds"
+    },
+    {
+      "id": "cmvjngsyq0005lvrfzt88ad47",
+      "slug": "dog-beds",
+      "name": "Dog Beds"
+    },
+    {
+      "id": "cmvjq5qso004olv69ymqgqiwy",
+      "slug": "cat-trees",
+      "name": "Cat Trees"
+    },
+    {
+      "id": "cmvjngsyl0003lvrftqx4iv0y",
+      "slug": "dog-car-safety",
+      "name": "Dog Car Safety"
+    },
+    {
+      "id": "cmvjq5qrp003hlv697si0lixq",
+      "slug": "dog-grooming-brushes",
+      "name": "Dog Grooming Brushes"
+    },
+    {
+      "id": "cmvjq5qqv002klv693vxh13pf",
+      "slug": "dog-chew-toys",
+      "name": "Dog Chew Toys"
+    },
+    {
+      "id": "cmvjngsyo0004lvrf5t2eymvt",
+      "slug": "dog-clothing",
+      "name": "Dog Clothing"
+    },
+    {
+      "id": "cmvjq5qt6005alv69d5rgrhjk",
+      "slug": "cat-carriers",
+      "name": "Cat Carriers"
+    },
+    {
+      "id": "cmvjq5qvd0081lv69ho5i5ync",
+      "slug": "dog-slow-feeders",
+      "name": "Dog Slow Feeders"
+    },
+    {
+      "id": "cmvjq5quw007flv695amxwynq",
+      "slug": "cat-grooming-brushes",
+      "name": "Cat Grooming Brushes"
+    },
+    {
+      "id": "cmvjq5qsw004zlv69fronvmqf",
+      "slug": "cat-scratchers",
+      "name": "Cat Scratchers"
+    },
+    {
+      "id": "cmvjq5qrf0036lv69uiskl59e",
+      "slug": "dog-fetch-toys",
+      "name": "Dog Fetch Toys"
+    },
+    {
+      "id": "cmvjq5qni0004lv696esqj8l0",
+      "slug": "dog-collars",
+      "name": "Dog Collars"
+    },
+    {
+      "id": "cmvjq5qtz0067lv698b25q50q",
+      "slug": "interactive-cat-toys",
+      "name": "Interactive Cat Toys"
+    },
+    {
+      "id": "cmvjq5qwm009klv69zd12mv1o",
+      "slug": "pet-cameras",
+      "name": "Pet Cameras"
+    },
+    {
+      "id": "cmvjq5qu7006ilv69f6hx5nvs",
+      "slug": "cat-wand-toys",
+      "name": "Cat Wand Toys"
+    },
+    {
+      "id": "cmvjngsyw0008lvrfv5ryjf9j",
+      "slug": "cat-beds",
+      "name": "Cat Beds"
+    },
+    {
+      "id": "cmvjq5qtf005llv69g0h9o2fj",
+      "slug": "cat-window-perches",
+      "name": "Cat Window Perches"
+    },
+    {
+      "id": "cmvjq5qvm008clv6916up5x4z",
+      "slug": "dog-travel-bowls",
+      "name": "Dog Travel Bowls"
+    },
+    {
+      "id": "cmvjq5qpo001hlv69wk8c037h",
+      "slug": "cooling-dog-beds",
+      "name": "Cooling Dog Beds"
+    },
+    {
+      "id": "cmvjq5qs60043lv69hees881p",
+      "slug": "dog-shampoo",
+      "name": "Dog Shampoo"
+    },
+    {
+      "id": "cmvjq5qwe0099lv691r888s1v",
+      "slug": "pet-food-storage-containers",
+      "name": "Pet Food Storage Containers"
+    },
+    {
+      "id": "cmvjq5qw5008ylv698gviui0s",
+      "slug": "cat-food-bowls",
+      "name": "Cat Food Bowls"
+    },
+    {
+      "id": "cmvjq5qv4007qlv69c7qxq1it",
+      "slug": "cat-nail-clippers",
+      "name": "Cat Nail Clippers"
+    },
+    {
+      "id": "cmvjq5qpb0016lv69ls3i6pzw",
+      "slug": "calming-dog-beds",
+      "name": "Calming Dog Beds"
+    },
+    {
+      "id": "cmvjquyug0002lvhvic9pkggv",
+      "slug": "dog-cleaning-and-potty",
+      "name": "Dog Cleaning & Potty"
+    },
+    {
+      "id": "cmvjq5qqe0023lv693r3lly6j",
+      "slug": "dog-blankets",
+      "name": "Dog Blankets"
+    },
+    {
+      "id": "cmvjq5quf006tlv69t5e87ec1",
+      "slug": "catnip-toys",
+      "name": "Catnip Toys"
+    },
+    {
+      "id": "cmvjquyui0004lvhvrq7ar16n",
+      "slug": "cat-litter-and-cleanup",
+      "name": "Cat Litter & Litter Boxes"
+    },
+    {
+      "id": "cmvjquyua0000lvhvmjyxqv4x",
+      "slug": "dog-containment-and-access",
+      "name": "Dog Crates & Containment"
+    },
+    {
+      "id": "cmvjngsys0006lvrfdbpmi1a5",
+      "slug": "dog-toys",
+      "name": "Dog Toys"
+    },
+    {
+      "id": "cmvjquyuf0001lvhvt2mrmaoq",
+      "slug": "dog-feeding-accessories",
+      "name": "Dog Feeding Accessories"
+    },
+    {
+      "id": "cmvjquyuh0003lvhvk6tsgdsz",
+      "slug": "cat-sleep-and-furniture",
+      "name": "Cat Sleep & Furniture"
+    },
+    {
+      "id": "cmvjngsyu0007lvrf8tfwufb7",
+      "slug": "dog-grooming",
+      "name": "Dog Grooming"
+    },
+    {
+      "id": "cmvjngsz0000alvrfwaoh0jv9",
+      "slug": "cat-grooming",
+      "name": "Cat Grooming"
+    },
+    {
+      "id": "cmvjngsyy0009lvrf67101445",
+      "slug": "cat-toys",
+      "name": "Cat Toys"
+    },
+    {
+      "id": "cmvjngsz2000blvrf21715onz",
+      "slug": "cat-accessories",
+      "name": "Cat Accessories"
+    }
+  ],
+  "original_library_reconciliation_complete": false
+}

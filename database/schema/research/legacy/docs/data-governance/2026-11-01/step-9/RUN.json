@@ -1,0 +1,39 @@
+{
+  "rendered_at": "2026-10-31T23:42:25.000Z",
+  "template_version": "private-template-1.0.2",
+  "source_brief_hash": "511edbca380ff1575ce104dfa475ef7a9ae5ec2aa5f66693939163979ff58a42",
+  "result_hash": "d18d7d95da11d8a9e318bb2c1164168d4e73bdbf7f244e8c06721836d8d61858",
+  "history_file": "docs/data-governance/2026-11-01/step-9/history/2026-10-31T23-42-25.000Z-private-template-1.0.2.json",
+  "fixture_directory": "docs/data-governance/2026-11-01/step-9/fixtures/2026-10-31T23-42-25.000Z-private-template-1.0.2",
+  "code_hashes": [
+    {
+      "file": "lib/private-templates/contracts.ts",
+      "sha256": "5773dd898eb2b835dfa26ec15f4a7f6bac7964a556622a326e1417da9b11c0ad"
+    },
+    {
+      "file": "lib/private-templates/render.ts",
+      "sha256": "bc5f23c127258e206d37350b4bef1ea76b5bbe62038efe067665d8fc8809ae41"
+    },
+    {
+      "file": "lib/private-templates/safety.ts",
+      "sha256": "27273950053c330da23f7bf70aaa0ab59885e30ef3dbef204e9d1d83e24fd620"
+    },
+    {
+      "file": "lib/private-templates/style.ts",
+      "sha256": "9b2a48c5d9ee5dec7cba1dbb00c54d87606ea65645a8b7d203bf61021393c7ef"
+    },
+    {
+      "file": "lib/private-templates/service.ts",
+      "sha256": "bd62e710596d0ec8b6b8a58796c43a49862008b17a6745bfcb8c93015179482b"
+    },
+    {
+      "file": "lib/private-templates/duplication.ts",
+      "sha256": "29804fc4240af22bcb240ad60e9f98abb09980601449000ac74be1da9be6693f"
+    },
+    {
+      "file": "scripts/prepare-private-previews.ts",
+      "sha256": "00cc0699d3853b6064e1eb516cd94aa3927d5c3bd7bf8b0c7b6f8fb5dcf23995"
+    }
+  ],
+  "public_route": false
+}

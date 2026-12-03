@@ -1,0 +1,600 @@
+{
+  "schemas": {
+    "scorecard": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "same_job_score": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "buyer_substitution_score": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "feature_overlap_score": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "meaningful_difference_score": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "shared_attribute_coverage": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "query_evidence_score": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "decision_path_score": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "price_proximity_score_or_null": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_confidence": {
+          "type": "string",
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "weighted_pair_utility": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "same_job_score",
+        "buyer_substitution_score",
+        "feature_overlap_score",
+        "meaningful_difference_score",
+        "shared_attribute_coverage",
+        "query_evidence_score",
+        "decision_path_score",
+        "price_proximity_score_or_null",
+        "evidence_confidence",
+        "weighted_pair_utility"
+      ],
+      "additionalProperties": false
+    },
+    "relationship": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "relationship_id": {
+          "type": "string"
+        },
+        "product_a": {
+          "type": "string"
+        },
+        "product_b": {
+          "type": "string"
+        },
+        "relationship_type": {
+          "type": "string",
+          "enum": [
+            "COMPETITOR",
+            "ALTERNATIVE",
+            "UPGRADE",
+            "BUDGET_ALTERNATIVE",
+            "PREMIUM_ALTERNATIVE",
+            "SAME_CATEGORY",
+            "SAME_USE_CASE",
+            "REPLACEMENT",
+            "NOT_COMPARABLE"
+          ]
+        },
+        "alternative_type": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "GENERAL_ALTERNATIVE",
+                "BETTER_FOR_SPECIFIC_USE",
+                "BUDGET_ALTERNATIVE",
+                "PREMIUM_ALTERNATIVE",
+                "SIMPLER_OPTION",
+                "MORE_FEATURED_OPTION",
+                "REPLACEMENT_MODEL"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "UNDIRECTED",
+            "A_TO_B"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 15
+        },
+        "evidence": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source_ids": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "HIGH",
+            "MEDIUM",
+            "LOW"
+          ]
+        },
+        "verified_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_checked_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PROPOSED",
+            "VERIFIED",
+            "HOLD_DATA",
+            "REJECTED",
+            "DEPRECATED"
+          ]
+        },
+        "created_from": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "method_version": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+        },
+        "reviewed_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewed_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "review_status": {
+          "type": "string",
+          "enum": [
+            "PENDING_REVIEW",
+            "APPROVED",
+            "REJECTED"
+          ]
+        },
+        "review_reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "original_result_hash": {
+          "type": "string"
+        },
+        "evidence_hash": {
+          "type": "string"
+        },
+        "missing_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "shared_job": {
+          "type": "string"
+        },
+        "key_shared_attributes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "key_differences": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "why_alternative_matters": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "situations_where_alternative_wins": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "manual_review_required": {
+          "type": "boolean"
+        },
+        "public_usable": {
+          "type": "boolean",
+          "const": false
+        }
+      },
+      "required": [
+        "relationship_id",
+        "product_a",
+        "product_b",
+        "relationship_type",
+        "alternative_type",
+        "direction",
+        "reason",
+        "evidence",
+        "source_ids",
+        "confidence",
+        "verified_at",
+        "evidence_checked_at",
+        "status",
+        "created_from",
+        "method_version",
+        "created_at",
+        "reviewed_at",
+        "reviewed_by",
+        "review_status",
+        "review_reason",
+        "original_result_hash",
+        "evidence_hash",
+        "missing_evidence",
+        "shared_job",
+        "key_shared_attributes",
+        "key_differences",
+        "why_alternative_matters",
+        "situations_where_alternative_wins",
+        "limitations",
+        "manual_review_required",
+        "public_usable"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "method": {
+    "method_id": "buyer-pair-qualification",
+    "version": "1.0.0",
+    "name": "Evidence-backed pair decision utility, not product quality",
+    "weights": {
+      "same_job_score": 15,
+      "buyer_substitution_score": 20,
+      "feature_overlap_score": 10,
+      "meaningful_difference_score": 20,
+      "shared_attribute_coverage": 15,
+      "query_evidence_score": 10,
+      "decision_path_score": 10,
+      "price_proximity_score_or_null": 0
+    },
+    "rationale": {
+      "same_job_score": "100 for the same source-backed job; 0 for explicitly different verified jobs; otherwise null",
+      "buyer_substitution_score": "HIGH=100, MEDIUM=75, LOW=25, NONE=0; null when exact entities/decision evidence are absent. MEDIUM uses explicit comparison framing plus a shared verified job, not sales data.",
+      "feature_overlap_score": "Percentage of equal known boolean feature values among shared current verified feature fields. Unknown fields excluded and coverage reported separately; no retailer/popularity signals.",
+      "meaningful_difference_score": "100 when at least one declared decision-relevant field differs with both values verified, 0 if the complete declared set is verified identical, null for an incomplete unassessed set. Colors, packages, retailer labels and raw text variation are not decisive.",
+      "shared_attribute_coverage": "Current verified required shared fields / explicit family-specific required field set \u00d7 100; missing values remain NOT VERIFIED. This is evidence coverage, not product merit.",
+      "query_evidence_score": "75 for archived surfaced comparison sources; null if absent. Localized/ranked demand is not confirmed; no volume is fabricated and absence does not veto an internal decision job.",
+      "decision_path_score": "100 when actual retained review\u2192comparison paths exist for both exact entities; null if not assessed. Not inferred from a hypothetical dense graph.",
+      "price_proximity_score_or_null": "Optional diagnostic only: 100 \u00d7 min/max same-currency verified current prices if both exist; otherwise null. Weight zero, never a qualification or price-tier gate."
+    },
+    "qualify_gates": [
+      "Both exact real non-demo entities, current supported identity and source facts",
+      "Same verified core job and MEDIUM/HIGH buyer substitution",
+      "At least one current declared nontrivial difference",
+      "All required family shared attributes verified, no decisive conflict",
+      "Actual query evidence OR natural retained internal decision path",
+      "At least one independent pair-specific decision module"
+    ],
+    "numeric_policy": "Weighted utility is null unless all seven non-price dimensions are known. No partial reweighting, no hidden AI, no product winner, no score-based ranking of products. Hard gates determine decisions, not the total.",
+    "review_status": "PENDING_METHOD_REVIEW",
+    "change_notes": "Initial private Step 7 model; no publication authority."
+  },
+  "relationshipTypes": [
+    "COMPETITOR",
+    "ALTERNATIVE",
+    "UPGRADE",
+    "BUDGET_ALTERNATIVE",
+    "PREMIUM_ALTERNATIVE",
+    "SAME_CATEGORY",
+    "SAME_USE_CASE",
+    "REPLACEMENT",
+    "NOT_COMPARABLE"
+  ],
+  "alternativeTypes": [
+    "GENERAL_ALTERNATIVE",
+    "BETTER_FOR_SPECIFIC_USE",
+    "BUDGET_ALTERNATIVE",
+    "PREMIUM_ALTERNATIVE",
+    "SIMPLER_OPTION",
+    "MORE_FEATURED_OPTION",
+    "REPLACEMENT_MODEL"
+  ],
+  "pairDecisions": [
+    "QUALIFIED",
+    "CONDITIONAL",
+    "SUPPRESS",
+    "INSUFFICIENT_DATA",
+    "NOT_COMPARABLE"
+  ],
+  "relationshipStatuses": [
+    "PROPOSED",
+    "VERIFIED",
+    "HOLD_DATA",
+    "REJECTED",
+    "DEPRECATED"
+  ],
+  "graphNodeTypes": [
+    "PRODUCT",
+    "USE_CASE",
+    "COMPARISON",
+    "GUIDE",
+    "CATEGORY",
+    "FUTURE_BEST_FOR"
+  ],
+  "graphEdgeTypes": [
+    "competes_with",
+    "alternative_to",
+    "upgrade_from",
+    "replacement_for",
+    "fits_use_case",
+    "explained_by",
+    "compared_with",
+    "belongs_to_category"
+  ],
+  "harnessRequired": [
+    "product_type",
+    "front_attachment_available",
+    "leash_attachment_points",
+    "adjustment_points",
+    "girth_min",
+    "girth_max",
+    "care",
+    "manufacturer_positioning"
+  ],
+  "decisiveFields": [
+    "leash_attachment_points",
+    "between_sizes_instruction",
+    "adjustment_points",
+    "girth_min",
+    "girth_max",
+    "front_attachment_available",
+    "handle"
+  ],
+  "text": {
+    "relationships": {
+      "COMPETITOR": {
+        "reason": "Both exact harness variants support a documented walking-equipment choice with sourced attachment and between-size instruction differences",
+        "limitations": [
+          "No measured pulling/control/safety effectiveness evidence",
+          "Fit requires actual measurements and manufacturer instructions",
+          "Front Range handle remains NOT VERIFIED; Web Master has a documented handle",
+          "Price proximity UNKNOWN; no budget/premium claim",
+          "Method and relationship review pending; no automatic public use"
+        ],
+        "missing_evidence": [
+          "OWNER_METHOD_AND_RELATIONSHIP_REVIEW"
+        ],
+        "why_alternative_matters": null,
+        "situations_where_alternative_wins": []
+      },
+      "ALTERNATIVE": {
+        "reason": "Web Master is a possible walking-equipment substitute with a documented handle and three attachment points; no claim Front Range lacks a handle",
+        "limitations": [
+          "No measured pulling/control/safety effectiveness evidence",
+          "Fit requires actual measurements and manufacturer instructions",
+          "Front Range handle remains NOT VERIFIED; Web Master has a documented handle",
+          "Price proximity UNKNOWN; no budget/premium claim",
+          "Method and relationship review pending; no automatic public use"
+        ],
+        "missing_evidence": [
+          "MEASURED_SUBJECT_FIT",
+          "SOURCE_REVIEWED_HANDLING_LIMITS",
+          "OWNER_METHOD_AND_RELATIONSHIP_REVIEW"
+        ],
+        "why_alternative_matters": "A user who requires a documented handle can inspect the Web Master evidence and instructions rather than assume an unknown Front Range feature. This is not proof of superior performance.",
+        "situations_where_alternative_wins": [
+          "Conditional selection only: a documented handle is required, this exact variant fits actual measurements, and manufacturer handling instructions support the intended job. Front Range handle is unknown; no comparative absence or safety/medical claim."
+        ]
+      }
+    },
+    "assessments": {
+      "EXACT_VERIFIED_PRODUCTS": {
+        "reason": "Verified shared walking job, plausible substitution, current shared required attributes, sourced nontrivial differences and a retained buyer decision path",
+        "unique_modules": [
+          "current-exact-variant-shared-spec-grid",
+          "attachment-configuration-decision-matrix",
+          "model-specific-between-size-rule-checklist"
+        ],
+        "module_conditions": [
+          "Actual user measurements and manual instructions still needed",
+          "No overall winner, tested effectiveness or safety claims",
+          "Why choose each requires separate editorial review"
+        ]
+      },
+      "TYPE_OR_FEATURE_EXPRESSION": {
+        "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+        "unique_modules": [],
+        "module_conditions": [
+          "Proposed module only; no verified inputs or page approval"
+        ]
+      },
+      "UNRESOLVED_PRODUCT_EXPRESSION": {
+        "reason": "Existing observed exact-model comparison framing; entity IDs, job, variants and shared specifications still require verification. Conditional intent only, not a qualified product relationship.",
+        "unique_modules": [
+          "future-exact-variant-difference-grid",
+          "source-backed-choose-each-conditions"
+        ],
+        "module_conditions": [
+          "Proposed module only; no verified inputs or page approval"
+        ]
+      }
+    },
+    "memberships": {
+      "reason": "Only the stored Medium variant is verified; no approved small-fit method, bulk/fit exclusions or qualified small-fit product set. Front-attachment eligibility is not small-dog suitability."
+    },
+    "reviewRelationships": {
+      "next_decision_rationale": "Exact review \u2192 existing qualified comparison for a two-design decision; measurement/care guides explain scoped concepts. No arbitrary same-brand sibling or public link."
+    },
+    "manifestReconciliation": {
+      "reason": "Pair usefulness is distinct from full page/data/duplicate/image/editorial/locale readiness. Existing HOLD_DATA and all Step 6 independent gates remain unchanged; no duplicate candidate or path created."
+    },
+    "edgeUpdates": {
+      "reason": "Existing contextual decision edge has current pair evidence; publication/rendering remains blocked until actual verified relationship and all endpoint gates pass.",
+      "activation_requirements": [
+        "Both endpoints independently published and accessible",
+        "Contextual editor approval and destination availability",
+        "No private or noindex-development candidate URL emitted automatically",
+        "Relationship status VERIFIED with actual review and fresh canonical evidence"
+      ]
+    },
+    "explanation": {
+      "why_products_compared": "Both documented exact dog harness variants offer a plausible walking-equipment choice",
+      "decision_helped": "Choose which documented configuration and sizing instruction warrants further exact fit review",
+      "unknowns": [
+        "Front Range handle",
+        "Actual pet measurements and individual fit",
+        "Pulling-control performance and safety outcomes",
+        "Current verified prices and price tiers",
+        "Image rights, affiliate destinations, original full-body reconciliation and localized SERP demand"
+      ],
+      "not_final_prose": true
+    },
+    "expressionReasons": {
+      "SUPPRESS": "Suppress separate exclusive exact-product comparison: existing evidence identifies coexisting feature concepts. Preserve a source-reviewed explanatory guide/module where justified.",
+      "INSUFFICIENT_DATA": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+      "CONDITIONAL": "Existing observed exact-model comparison framing; entity IDs, job, variants and shared specifications still require verification. Conditional intent only, not a qualified product relationship."
+    }
+  }
+}

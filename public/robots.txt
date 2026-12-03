@@ -1,0 +1,13 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /go/
+Disallow: /release-preview
+Disallow: /admin/site-preview
+Disallow: /research/
+Disallow: /debug/
+Disallow: /internal/
+Disallow: /recovery/
+
+Sitemap: https://petsmartinn.com/sitemap.xml

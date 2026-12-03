@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Karachi",
+  "result": "IMPLEMENTED_LARAVEL_ONLY_LOCAL_VALIDATION_PASSED",
+  "dashboard": "http://127.0.0.1:8000/admin/affiliate-links?product=master-product-catit-fluffy-bed",
+  "implementation": {
+    "primaryVerificationPreserved": true,
+    "alternativeStorage": "Existing EditorialRecord kind affiliate-alternatives, distinct from Product identity",
+    "clickStorage": "EditorialRecord kind affiliate-alternative-clicks; existing AffiliateClick rows and primary totals untouched",
+    "requiredGates": [
+      "Exact owner verification with model, US ASIN, own tagged Amazon.com URL and actual evidence",
+      "Explicit owner approval",
+      "Enabled CTA",
+      "Licensed/owner-owned image evidence if an image is used"
+    ],
+    "originalProductSchemaReceivesAlternativeFields": false,
+    "alternativeSectionEmitsStructuredData": false,
+    "publicReviewSectionsOnly": true,
+    "imagelessAlternativeSupported": true,
+    "urlHistory": "Transactional AuditLog stores prior/next complete alternative records and exact URLs",
+    "primaryHoldOnly": "Preserves current URL and existing verification evidence; replacement not required",
+    "noSchemaMigrationOrDependencyChange": true
+  },
+  "catitBedsureExample": {
+    "originalProduct": "Catit Fluffy Bed",
+    "proposalBrand": "Bedsure",
+    "realModel": null,
+    "realAsin": null,
+    "realAffiliateUrl": null,
+    "realImage": null,
+    "ownerApproval": false,
+    "ownerRecordAutoCreated": false,
+    "availableAction": "Start Bedsure proposal (unverified); save only when owner chooses to do so"
+  },
+  "tests": {
+    "targetedFunctionalSecurityDatabasePassed": 33,
+    "assertions": 834,
+    "browser": {
+      "isolatedLaravelBrowserDatabase": true,
+      "catitFluffyBedSubject": true,
+      "bedsurePendingWithoutGuessedAsinOrUrl": true,
+      "unverifiedActivationRejected": true,
+      "individualSyntheticApproval": true,
+      "separateLabeledPublicCta": true,
+      "exactTrackingBytesPreserved": true,
+      "disableImmediatelyRemovesCta": true,
+      "primaryUrlAndCtaUnchanged": true,
+      "csrf419": true,
+      "anonymous401": true,
+      "desktopMobile": true,
+      "pageErrors": []
+    },
+    "laravelFrontendBuild": "PASS",
+    "pint": "PASS",
+    "testDatabase": "petsmartinn_laravel_test",
+    "browserDatabase": "petsmartinn_laravel_test_browser",
+    "syntheticFixturesRemoved": true
+  },
+  "preservation": {
+    "originalBusinessTablesReconciled": 39,
+    "allOriginalRowsAndValuesMatch": true,
+    "products": 110,
+    "originalAffiliateUrls": 110,
+    "historicalPrimaryClicks": 604,
+    "contentRecords": 222,
+    "seoPublicationStatesPermissionsAndSettings": "UNCHANGED",
+    "originalNextApplication": {
+      "filesCompared": 2067,
+      "changedNextFiles": [],
+      "originalNextApplicationUnchanged": true
+    },
+    "sourceDatabaseResetSeedRestore": false
+  },
+  "testingSetupIncident": {
+    "description": "Artisan serve default environment filtering stripped the browser DB override during initial setup. Two failed synthetic logins created test-only throttle keys in local development. No content, product, URL, click, approval or historical baseline row changed.",
+    "corrected": "Removed only the two new throttle entries absent from the baseline; all 39 original tables reconciled equal. Restarted browser server with --no-reload to retain the isolated DB override.",
+    "baselineThrottleRowsModified": 0
+  },
+  "release": {
+    "realAlternativeUrlsActivated": 0,
+    "realAlternativesApproved": 0,
+    "deployment": false,
+    "publicationOrIndexabilityChanges": false
+  }
+}

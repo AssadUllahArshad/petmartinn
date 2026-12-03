@@ -1,0 +1,342 @@
+[
+  {
+    "url": "https://www.faz.net/kaufkompass/test/das-beste-unkaputtbare-hundespielzeug/",
+    "query": "kong classic review",
+    "checked_at": "2026-10-31T12:51:33.974Z",
+    "accessible": true,
+    "verified_type": "BEST_LIST",
+    "inspection_notes": "German-language test/list; excluded as English/U.S. intent proof",
+    "body_markers": {
+      "shopping": false,
+      "reviews": false,
+      "comparison": false,
+      "instructions": false
+    },
+    "body_length": 21610,
+    "non_english": true,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://barkinggoods.com/reviews/accessories/ruffwear-front-range-harness/",
+    "query": "ruffwear front range harness review",
+    "checked_at": "2026-10-31T12:51:35.428Z",
+    "accessible": true,
+    "verified_type": "ENTITY_PAGE",
+    "inspection_notes": "Single-model editorial evaluation; its best-in-title wording is not a multi-product list",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": true,
+      "instructions": true
+    },
+    "body_length": 27989,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://pawandpassport.com/outdoor-adventure/ruffwear-front-range-vs-web-master",
+    "query": "ruffwear front range vs web master",
+    "checked_at": "2026-10-31T12:51:34.868Z",
+    "accessible": true,
+    "verified_type": "COMPARISON",
+    "inspection_notes": "Actual two-model trade-off article; overlapping jobs do not establish identical uses",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 17445,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://dogsmeetsbaby.com/reviews/woof-pupsicle-vs-kong/",
+    "query": "kong classic vs woof pupsicle",
+    "checked_at": "2026-10-31T12:51:35.428Z",
+    "accessible": true,
+    "verified_type": "COMPARISON",
+    "inspection_notes": "Two enrichment formats compared by decision tasks; no testing claims imported",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": true,
+      "instructions": true
+    },
+    "body_length": 13470,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.mypetguid.com/dogs/gear/how-to-choose-a-dog-leash",
+    "query": "how to choose a dog leash",
+    "checked_at": "2026-10-31T12:51:35.002Z",
+    "accessible": true,
+    "verified_type": "HOW_TO_GUIDE",
+    "inspection_notes": "Actual instruction/selection sections, not an ecommerce listing",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": true,
+      "instructions": true
+    },
+    "body_length": 13427,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.petco.com/pet-education/dog/general/dog-beds-bedding",
+    "query": "how to choose a calming dog bed size",
+    "checked_at": "2026-10-31T12:51:34.939Z",
+    "accessible": true,
+    "verified_type": "HOW_TO_GUIDE",
+    "inspection_notes": "Retailer-published advice with choosing/sizing context",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 22838,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.akc.org/expert-advice/home-living/dog-blankets/",
+    "query": "how to choose a dog blanket size",
+    "checked_at": "2026-10-31T12:51:34.436Z",
+    "accessible": true,
+    "verified_type": "HOW_TO_GUIDE",
+    "inspection_notes": "Broad blanket advice with selection and care modules; not a standalone size list",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 12853,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.akc.org/expert-advice/gear/choosing-the-right-dog-harness/",
+    "query": "how to clean a dog harness",
+    "checked_at": "2026-10-31T12:51:34.511Z",
+    "accessible": true,
+    "verified_type": "HOW_TO_GUIDE",
+    "inspection_notes": "One advice article covers fit, type selection and maintenance modules",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": true,
+      "instructions": true
+    },
+    "body_length": 14378,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://camchinabridge.co.uk/guides/assess-dog-car-harness-carrier-crate/",
+    "query": "how to inspect a dog car harness",
+    "checked_at": "2026-10-31T12:52:44.949Z",
+    "accessible": true,
+    "verified_type": "HOW_TO_GUIDE",
+    "inspection_notes": "UK Highway Code context; not evidence of current U.S. restraint rules",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 11990,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.chewy.com/best/dog-food-small-breed-puppies_s131692",
+    "query": "puppy food small breed",
+    "checked_at": "2026-10-31T12:52:46.753Z",
+    "accessible": true,
+    "verified_type": "BEST_LIST",
+    "inspection_notes": "Retailer selection list and considerations; medical/performance claims not adopted",
+    "body_markers": {
+      "shopping": true,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 22252,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.gentlewuff.com/guides/front-clip-vs-back-clip-harness",
+    "query": "front clip vs back clip harness",
+    "checked_at": "2026-10-31T12:52:46.623Z",
+    "accessible": true,
+    "verified_type": "COMPARISON",
+    "inspection_notes": "Actual feature trade-off table; front/back attachments may coexist",
+    "body_markers": {
+      "shopping": false,
+      "reviews": false,
+      "comparison": true,
+      "instructions": true
+    },
+    "body_length": 4543,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.invirox.com/blogs/dog-training-solutions/orthopedic-vs-memory-foam-dog-bed",
+    "query": "solid foam vs egg crate dog beds",
+    "checked_at": "2026-10-31T12:52:43.786Z",
+    "accessible": false,
+    "verified_type": null,
+    "inspection_notes": "Page inaccessible; no verified intent assertion",
+    "body_markers": {
+      "shopping": false,
+      "reviews": false,
+      "comparison": false,
+      "instructions": false
+    },
+    "body_length": 304,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.petco.com/category/top-deals/dog-deals/dog/travel-outdoor-supplies/dog-car-accessories/car-seat-covers",
+    "query": "dog car seat covers bench seats",
+    "checked_at": "2026-10-31T12:52:49.081Z",
+    "accessible": false,
+    "verified_type": null,
+    "inspection_notes": "Page inaccessible; no verified intent assertion",
+    "body_markers": {
+      "shopping": false,
+      "reviews": false,
+      "comparison": false,
+      "instructions": false
+    },
+    "body_length": 353,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.petco.com/category/dog/dog-toys/dog-plush-toys",
+    "query": "plush toys for dog",
+    "checked_at": "2026-10-31T12:52:46.757Z",
+    "accessible": true,
+    "verified_type": "ECOMMERCE_CATEGORY",
+    "inspection_notes": "Actual retail filters and product listing structure",
+    "body_markers": {
+      "shopping": false,
+      "reviews": false,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 21784,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://ruffwear.com/blogs/explored/how-to-clean-a-dirty-dogs-dirty-gear",
+    "query": "cross-job / manufacturer source verification",
+    "checked_at": "2026-10-31T12:52:44.656Z",
+    "accessible": true,
+    "verified_type": "HOW_TO_GUIDE",
+    "inspection_notes": "Manufacturer gear-care instructions with separate gear sections",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 18365,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.rover.com/blog/reviews/small-dog-harnesses/",
+    "query": "cross-job / manufacturer source verification",
+    "checked_at": "2026-10-31T12:52:46.929Z",
+    "accessible": true,
+    "verified_type": "BEST_LIST",
+    "inspection_notes": "Actual multi-product small-harness selection structure",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 15582,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.chewy.com/ruffwear-web-master-dog-harness/product-reviews/1755886",
+    "query": "ruffwear web master dog harness with handle review",
+    "checked_at": "2026-10-31T12:52:46.430Z",
+    "accessible": true,
+    "verified_type": "COMMUNITY",
+    "inspection_notes": "Customer-review aggregation, not an independent editorial review",
+    "body_markers": {
+      "shopping": true,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 20339,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.mypetguid.com/dogs/gear/how-to-measure-a-dog-for-a-harness",
+    "query": "how to measure a dog for a harness",
+    "checked_at": "2026-10-31T12:52:44.949Z",
+    "accessible": true,
+    "verified_type": "HOW_TO_GUIDE",
+    "inspection_notes": "Actual instruction/selection sections, not an ecommerce listing",
+    "body_markers": {
+      "shopping": false,
+      "reviews": false,
+      "comparison": true,
+      "instructions": true
+    },
+    "body_length": 11827,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://www.vetstreet.com/gear/dog-gear/best-dog-grip-socks",
+    "query": "how to keep dog socks on",
+    "checked_at": "2026-10-31T12:52:46.487Z",
+    "accessible": true,
+    "verified_type": "BEST_LIST",
+    "inspection_notes": "Actual grip-sock selection plus fit/use advice modules",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": false,
+      "instructions": true
+    },
+    "body_length": 17655,
+    "non_english": false,
+    "us_legal_context_usable": false
+  },
+  {
+    "url": "https://meowbay.com/litter-robot-4-vs-petsafe-scoopfree-smartspin/",
+    "query": "litter robot 4 vs petsafe smartspin",
+    "checked_at": "2026-10-31T12:52:46.228Z",
+    "accessible": true,
+    "verified_type": "COMPARISON",
+    "inspection_notes": "Actual two-model comparison; displayed specifications/prices not imported",
+    "body_markers": {
+      "shopping": false,
+      "reviews": true,
+      "comparison": true,
+      "instructions": true
+    },
+    "body_length": 14695,
+    "non_english": false,
+    "us_legal_context_usable": false
+  }
+]

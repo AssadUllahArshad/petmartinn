@@ -1,0 +1,86 @@
+[
+  {
+    "edge_key": "pilot-20261030-05|pilot-20261030-07|NEXT_DECISION",
+    "from_page_id": "pilot-20261030-05",
+    "to_page_id": "pilot-20261030-07",
+    "change": "ADD_PRIVATE_QUALIFICATION_ANNOTATION",
+    "previous_status": "PLANNED",
+    "status": "PLANNED",
+    "pair_result": "QUALIFIED",
+    "relationship_ids": [
+      "rel7-competitor-9ec29d671bd25334",
+      "rel7-alternative-9ec29d671bd25334"
+    ],
+    "reason": "Existing contextual decision edge has current pair evidence; publication/rendering remains blocked until actual verified relationship and all endpoint gates pass.",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically",
+      "Relationship status VERIFIED with actual review and fresh canonical evidence"
+    ],
+    "public_rendered": false
+  },
+  {
+    "edge_key": "pilot-20261030-06|pilot-20261030-07|NEXT_DECISION",
+    "from_page_id": "pilot-20261030-06",
+    "to_page_id": "pilot-20261030-07",
+    "change": "ADD_PRIVATE_QUALIFICATION_ANNOTATION",
+    "previous_status": "PLANNED",
+    "status": "PLANNED",
+    "pair_result": "QUALIFIED",
+    "relationship_ids": [
+      "rel7-competitor-9ec29d671bd25334",
+      "rel7-alternative-9ec29d671bd25334"
+    ],
+    "reason": "Existing contextual decision edge has current pair evidence; publication/rendering remains blocked until actual verified relationship and all endpoint gates pass.",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically",
+      "Relationship status VERIFIED with actual review and fresh canonical evidence"
+    ],
+    "public_rendered": false
+  },
+  {
+    "edge_key": "pilot-20261030-07|pilot-20261030-05|ENTITY_REFERENCE",
+    "from_page_id": "pilot-20261030-07",
+    "to_page_id": "pilot-20261030-05",
+    "change": "ADD_PRIVATE_QUALIFICATION_ANNOTATION",
+    "previous_status": "PLANNED",
+    "status": "PLANNED",
+    "pair_result": "QUALIFIED",
+    "relationship_ids": [
+      "rel7-competitor-9ec29d671bd25334",
+      "rel7-alternative-9ec29d671bd25334"
+    ],
+    "reason": "Existing contextual decision edge has current pair evidence; publication/rendering remains blocked until actual verified relationship and all endpoint gates pass.",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically",
+      "Relationship status VERIFIED with actual review and fresh canonical evidence"
+    ],
+    "public_rendered": false
+  },
+  {
+    "edge_key": "pilot-20261030-07|pilot-20261030-06|ENTITY_REFERENCE",
+    "from_page_id": "pilot-20261030-07",
+    "to_page_id": "pilot-20261030-06",
+    "change": "ADD_PRIVATE_QUALIFICATION_ANNOTATION",
+    "previous_status": "PLANNED",
+    "status": "PLANNED",
+    "pair_result": "QUALIFIED",
+    "relationship_ids": [
+      "rel7-competitor-9ec29d671bd25334",
+      "rel7-alternative-9ec29d671bd25334"
+    ],
+    "reason": "Existing contextual decision edge has current pair evidence; publication/rendering remains blocked until actual verified relationship and all endpoint gates pass.",
+    "activation_requirements": [
+      "Both endpoints independently published and accessible",
+      "Contextual editor approval and destination availability",
+      "No private or noindex-development candidate URL emitted automatically",
+      "Relationship status VERIFIED with actual review and fresh canonical evidence"
+    ],
+    "public_rendered": false
+  }
+]

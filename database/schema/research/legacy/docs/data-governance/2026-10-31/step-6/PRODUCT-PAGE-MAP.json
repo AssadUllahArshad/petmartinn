@@ -1,0 +1,24 @@
+[
+  {
+    "product_id": "harness-20261030-front-range-30503-355m",
+    "primary_public_review_candidate": "pilot-20261030-05",
+    "secondary_comparison_candidates": [
+      "pilot-20261030-07"
+    ],
+    "best_for_memberships": [],
+    "alternative_relationships": [],
+    "legacy_product_handling": "UNCHANGED; no thin duplicate product URL generated",
+    "membership_note": "Presence in verified entity corpus does not establish small-dog or pulling suitability"
+  },
+  {
+    "product_id": "harness-20261030-web-master-30104-355m",
+    "primary_public_review_candidate": "pilot-20261030-06",
+    "secondary_comparison_candidates": [
+      "pilot-20261030-07"
+    ],
+    "best_for_memberships": [],
+    "alternative_relationships": [],
+    "legacy_product_handling": "UNCHANGED; no thin duplicate product URL generated",
+    "membership_note": "Presence in verified entity corpus does not establish small-dog or pulling suitability"
+  }
+]

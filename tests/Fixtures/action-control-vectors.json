@@ -1,0 +1,768 @@
+[
+  {
+    "function": "resolveAction",
+    "args": [
+      {
+        "action_id": "owner",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "OPEN",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": []
+      },
+      {
+        "actor": "test owner",
+        "role": "OWNER",
+        "decision": "ACCEPT",
+        "timestamp": "2026-11-01T00:00:00Z",
+        "scope": [
+          "owner"
+        ],
+        "notes": "Test-only scoped evidence",
+        "evidence": [
+          {
+            "source": "test fixture, not real approval",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        }
+      ],
+      "2026-11-02"
+    ],
+    "expected": {
+      "action": {
+        "action_id": "owner",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "RESOLVED",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": []
+      },
+      "audit": {
+        "actor": "test owner",
+        "role": "OWNER",
+        "decision": "ACCEPT",
+        "timestamp": "2026-11-01T00:00:00Z",
+        "scope": [
+          "owner"
+        ],
+        "notes": "Test-only scoped evidence",
+        "evidence": [
+          {
+            "source": "test fixture, not real approval",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "action_id": "owner"
+      },
+      "rerun_dependent_gates": true,
+      "publication_authorized": false
+    },
+    "error": null
+  },
+  {
+    "function": "resolveAction",
+    "args": [
+      {
+        "action_id": "owner",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "OPEN",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": []
+      },
+      {
+        "actor": "",
+        "role": "OWNER",
+        "decision": "ACCEPT",
+        "timestamp": "2026-11-01T00:00:00Z",
+        "scope": [
+          "owner"
+        ],
+        "notes": "Test-only scoped evidence",
+        "evidence": [
+          {
+            "source": "test fixture, not real approval",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        }
+      ],
+      "2026-11-02"
+    ],
+    "expected": null,
+    "error": "Actor, authorized resolver, scope and notes required"
+  },
+  {
+    "function": "resolveAction",
+    "args": [
+      {
+        "action_id": "owner",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "OPEN",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": []
+      },
+      {
+        "actor": "test owner",
+        "role": "CODE",
+        "decision": "ACCEPT",
+        "timestamp": "2026-11-01T00:00:00Z",
+        "scope": [
+          "owner"
+        ],
+        "notes": "Test-only scoped evidence",
+        "evidence": [
+          {
+            "source": "test fixture, not real approval",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        }
+      ],
+      "2026-11-02"
+    ],
+    "expected": null,
+    "error": "Actor, authorized resolver, scope and notes required"
+  },
+  {
+    "function": "resolveAction",
+    "args": [
+      {
+        "action_id": "owner",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "OPEN",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": []
+      },
+      {
+        "actor": "test owner",
+        "role": "OWNER",
+        "decision": "ACCEPT",
+        "timestamp": "2026-11-01T00:00:00Z",
+        "scope": [],
+        "notes": "Test-only scoped evidence",
+        "evidence": [
+          {
+            "source": "test fixture, not real approval",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        }
+      ],
+      "2026-11-02"
+    ],
+    "expected": null,
+    "error": "Actor, authorized resolver, scope and notes required"
+  },
+  {
+    "function": "resolveAction",
+    "args": [
+      {
+        "action_id": "owner",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "OPEN",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": []
+      },
+      {
+        "actor": "test owner",
+        "role": "OWNER",
+        "decision": "ACCEPT",
+        "timestamp": "2026-11-01T00:00:00Z",
+        "scope": [
+          "owner"
+        ],
+        "notes": "Test-only scoped evidence",
+        "evidence": []
+      },
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        }
+      ],
+      "2026-11-02"
+    ],
+    "expected": null,
+    "error": "Evidence required"
+  },
+  {
+    "function": "resolveAction",
+    "args": [
+      {
+        "action_id": "owner",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "OPEN",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": []
+      },
+      {
+        "actor": "test owner",
+        "role": "OWNER",
+        "decision": "ACCEPT",
+        "timestamp": "2027-01-01",
+        "scope": [
+          "owner"
+        ],
+        "notes": "Test-only scoped evidence",
+        "evidence": [
+          {
+            "source": "test fixture, not real approval",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        }
+      ],
+      "2026-11-02"
+    ],
+    "expected": null,
+    "error": "Invalid decision time"
+  },
+  {
+    "function": "validateGraph",
+    "args": [
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        },
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        }
+      ]
+    ],
+    "expected": null,
+    "error": "Duplicate action"
+  },
+  {
+    "function": "validateGraph",
+    "args": [
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": [
+            "missing"
+          ]
+        }
+      ]
+    ],
+    "expected": null,
+    "error": "Missing dependency"
+  },
+  {
+    "function": "validateGraph",
+    "args": [
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": [
+            "owner"
+          ]
+        }
+      ]
+    ],
+    "expected": null,
+    "error": "Dependency cycle"
+  },
+  {
+    "function": "resolveAction",
+    "args": [
+      {
+        "action_id": "next",
+        "candidate_ids": [
+          "p"
+        ],
+        "primary_resolver": "OWNER",
+        "status": "OPEN",
+        "exact_required_input": "Exact destination",
+        "missing_evidence": [
+          "destination"
+        ],
+        "dependencies": [
+          "owner"
+        ]
+      },
+      {
+        "actor": "test owner",
+        "role": "OWNER",
+        "decision": "ACCEPT",
+        "timestamp": "2026-11-01T00:00:00Z",
+        "scope": [
+          "next"
+        ],
+        "notes": "Test-only scoped evidence",
+        "evidence": [
+          {
+            "source": "test fixture, not real approval",
+            "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      [
+        {
+          "action_id": "owner",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": []
+        },
+        {
+          "action_id": "next",
+          "candidate_ids": [
+            "p"
+          ],
+          "primary_resolver": "OWNER",
+          "status": "OPEN",
+          "exact_required_input": "Exact destination",
+          "missing_evidence": [
+            "destination"
+          ],
+          "dependencies": [
+            "owner"
+          ]
+        }
+      ],
+      "2026-11-02"
+    ],
+    "expected": null,
+    "error": "Dependencies unresolved"
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 0,
+        "productionConfirmed": true,
+        "editorApproved": true,
+        "ownerLaunchApproved": true,
+        "packetComplete": true,
+        "rolesResolved": true,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "READY_FOR_FINAL_QA",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": true,
+        "nonhumanCritical": 0,
+        "productionConfirmed": true,
+        "editorApproved": true,
+        "ownerLaunchApproved": true,
+        "packetComplete": true,
+        "rolesResolved": true,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "LONG_TERM_HOLD",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 1,
+        "productionConfirmed": true,
+        "editorApproved": true,
+        "ownerLaunchApproved": true,
+        "packetComplete": true,
+        "rolesResolved": true,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "BLOCKED_CRITICAL",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 0,
+        "productionConfirmed": false,
+        "editorApproved": true,
+        "ownerLaunchApproved": true,
+        "packetComplete": true,
+        "rolesResolved": true,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "EXTERNAL_CONFIRMATION_REQUIRED",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 0,
+        "productionConfirmed": true,
+        "editorApproved": true,
+        "ownerLaunchApproved": true,
+        "packetComplete": false,
+        "rolesResolved": true,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "RESEARCH_COMPLETE_EDITOR_REQUIRED",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 0,
+        "productionConfirmed": true,
+        "editorApproved": true,
+        "ownerLaunchApproved": true,
+        "packetComplete": true,
+        "rolesResolved": false,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "RESEARCH_COMPLETE_EDITOR_REQUIRED",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 0,
+        "productionConfirmed": true,
+        "editorApproved": false,
+        "ownerLaunchApproved": true,
+        "packetComplete": true,
+        "rolesResolved": true,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "READY_FOR_EDITOR",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 0,
+        "productionConfirmed": true,
+        "editorApproved": true,
+        "ownerLaunchApproved": false,
+        "packetComplete": true,
+        "rolesResolved": true,
+        "technicalPassed": true
+      }
+    ],
+    "expected": "OWNER_ACTION_REQUIRED",
+    "error": null
+  },
+  {
+    "function": "reentry",
+    "args": [
+      {
+        "longTerm": false,
+        "nonhumanCritical": 0,
+        "productionConfirmed": true,
+        "editorApproved": true,
+        "ownerLaunchApproved": true,
+        "packetComplete": true,
+        "rolesResolved": true,
+        "technicalPassed": false
+      }
+    ],
+    "expected": "BLOCKED_CRITICAL",
+    "error": null
+  },
+  {
+    "function": "matchingKeys",
+    "args": [
+      {
+        "id": "a",
+        "url": "https://example.com/A?x=%2F#b",
+        "slug": "/Harness/",
+        "productIdentity": "SKU-M"
+      }
+    ],
+    "expected": {
+      "exact_url": "https://example.com/A?x=%2F#b",
+      "normalized_slug": "harness",
+      "product_identity": "SKU-M",
+      "brand_model": null,
+      "title": null,
+      "canonical_query": null,
+      "intent_group": null,
+      "source_ids": [],
+      "legacy_research_ids": []
+    },
+    "error": null
+  },
+  {
+    "function": "matchingKeys",
+    "args": [
+      {
+        "id": "b",
+        "title": "　ＨＡＲＮＥＳＳ Ｇｕｉｄｅ　",
+        "sourceIds": [
+          "b",
+          "a",
+          "a"
+        ],
+        "legacyIds": [
+          "old"
+        ]
+      }
+    ],
+    "expected": {
+      "exact_url": null,
+      "normalized_slug": null,
+      "product_identity": null,
+      "brand_model": null,
+      "title": "harness guide",
+      "canonical_query": null,
+      "intent_group": null,
+      "source_ids": [
+        "a",
+        "b"
+      ],
+      "legacy_research_ids": [
+        "old"
+      ]
+    },
+    "error": null
+  },
+  {
+    "function": "proposeMatches",
+    "args": [
+      {
+        "id": "local",
+        "title": "Harness guide",
+        "legacyIds": [
+          "old"
+        ]
+      },
+      [
+        {
+          "id": "one",
+          "title": "Harness Guide"
+        },
+        {
+          "id": "two",
+          "legacyIds": [
+            "old"
+          ]
+        }
+      ]
+    ],
+    "expected": [
+      {
+        "production_id": "one",
+        "exact_keys": [],
+        "legacy_ids": [],
+        "corroborating": [
+          "title"
+        ],
+        "source_ids": [],
+        "decision": "MANUAL_REVIEW",
+        "automatic_mutation": false
+      },
+      {
+        "production_id": "two",
+        "exact_keys": [],
+        "legacy_ids": [
+          "old"
+        ],
+        "corroborating": [],
+        "source_ids": [],
+        "decision": "MANUAL_REVIEW",
+        "automatic_mutation": false
+      }
+    ],
+    "error": null
+  },
+  {
+    "function": "proposeMatches",
+    "args": [
+      {
+        "id": "a",
+        "productIdentity": "M"
+      },
+      [
+        {
+          "id": "b",
+          "productIdentity": "S"
+        }
+      ]
+    ],
+    "expected": [],
+    "error": null
+  }
+]

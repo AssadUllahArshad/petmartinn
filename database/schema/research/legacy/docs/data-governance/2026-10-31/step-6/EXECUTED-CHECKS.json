@@ -1,0 +1,37 @@
+{
+  "recorded_at": "2026-10-31T15:18:16.344Z",
+  "scope": "Existing isolated localhost:55433 validation database; original database remains unavailable",
+  "commands": [
+    {
+      "command": "npm run lint",
+      "status": "PASS",
+      "log_sha256": "b010dca612c5407bd408ebaa8e9195afabc514351fba8930aa427a76520cf1d0"
+    },
+    {
+      "command": "npm test",
+      "status": "PASS",
+      "log_sha256": "a8226841382b544bf3e413054cbe3d9be9b7aca1556ddb63e5d5ae45307ddb60",
+      "passed": 129
+    },
+    {
+      "command": "npm run test:db",
+      "status": "PASS",
+      "log_sha256": "85272d56576169490892d91ef37b1f00c7bbea543b6289b308e8c46aea614da9",
+      "passed": 25
+    },
+    {
+      "command": "npm run build",
+      "status": "PASS",
+      "log_sha256": "ebb3346e8aac175dbf147182b394617fa8ee845c40317c5313340d6afad8bed3"
+    }
+  ],
+  "prisma_generate": "PASS as part of production build; existing schema unchanged",
+  "migrations": "None needed or created",
+  "csv_json_round_trip": "PASS: 10 rows × 57 columns",
+  "source_hashes": "PASS",
+  "preservation": "PASS",
+  "public_consumers": [],
+  "live_links_inserted": 0,
+  "deployment": false,
+  "step7_started": false
+}

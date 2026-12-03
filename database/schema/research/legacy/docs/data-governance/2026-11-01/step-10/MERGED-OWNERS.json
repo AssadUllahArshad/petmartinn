@@ -1,0 +1,266 @@
+[
+  {
+    "group_id": "intent-fe3e5bb5a1053c86",
+    "queries": [
+      "plush dog toys",
+      "dog plush toys"
+    ],
+    "observed_overlap": [
+      {
+        "query": "plush dog toys",
+        "percentage": 54.55,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "dog plush toys",
+    "preferred_page_family": "CATEGORY_HUB",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-36e906cff5bc8a13"
+    ]
+  },
+  {
+    "group_id": "intent-cc9e45dae7775ffd",
+    "queries": [
+      "plush toys for dog",
+      "plush toys for dogs"
+    ],
+    "observed_overlap": [
+      {
+        "query": "plush toys for dogs",
+        "percentage": 88.89,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "plush toys for dog",
+    "preferred_page_family": "BEST_FOR",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-10860ec2467daa10"
+    ]
+  },
+  {
+    "group_id": "intent-b1dc941eb08fb92c",
+    "queries": [
+      "plush dog toy",
+      "dog plush toy"
+    ],
+    "observed_overlap": [
+      {
+        "query": "plush dog toy",
+        "percentage": 63.64,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "dog plush toy",
+    "preferred_page_family": "CATEGORY_HUB",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-302447fbd7c5b3ca"
+    ]
+  },
+  {
+    "group_id": "intent-589758ccfe0523e4",
+    "queries": [
+      "puppy food small breed",
+      "small breed puppy food"
+    ],
+    "observed_overlap": [
+      {
+        "query": "small breed puppy food",
+        "percentage": 81.82,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "puppy food small breed",
+    "preferred_page_family": "BEST_FOR",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-fbb4c5182c8bed10"
+    ]
+  },
+  {
+    "group_id": "intent-fef59de2f02fdc77",
+    "queries": [
+      "orthopedic dog beds large dogs",
+      "orthopedic dog beds for large dogs"
+    ],
+    "observed_overlap": [
+      {
+        "query": "orthopedic dog beds for large dogs",
+        "percentage": 53.85,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "orthopedic dog beds large dogs",
+    "preferred_page_family": "BEST_FOR",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-ef5a5b74fa39c219"
+    ]
+  },
+  {
+    "group_id": "intent-f3e436b50f8a7249",
+    "queries": [
+      "cat trees large cats",
+      "cat trees for large cats"
+    ],
+    "observed_overlap": [
+      {
+        "query": "cat trees for large cats",
+        "percentage": 50,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "cat trees large cats",
+    "preferred_page_family": "BEST_FOR",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-496b7da3231de213"
+    ]
+  },
+  {
+    "group_id": "intent-26199c41e4685e10",
+    "queries": [
+      "cat carriers car trips",
+      "cat carriers for car trips"
+    ],
+    "observed_overlap": [
+      {
+        "query": "cat carriers for car trips",
+        "percentage": 66.67,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "cat carriers car trips",
+    "preferred_page_family": "BEST_FOR",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-b5bec19b8cfa8439"
+    ]
+  },
+  {
+    "group_id": "intent-78bb9696730f43a8",
+    "queries": [
+      "cat window perches narrow windows",
+      "cat window perches for narrow windows"
+    ],
+    "observed_overlap": [
+      {
+        "query": "cat window perches for narrow windows",
+        "percentage": 53.85,
+        "ranked_percentage": null
+      }
+    ],
+    "intent_overlap": [
+      100
+    ],
+    "entity_overlap": [
+      100
+    ],
+    "recommendation_overlap": null,
+    "data_overlap": [
+      100
+    ],
+    "decision": "MERGE",
+    "surviving_intent": "CHOOSE_PRODUCT",
+    "provisional_canonical_query": "cat window perches narrow windows",
+    "preferred_page_family": "BEST_FOR",
+    "reason": "Same observed job and structural answer with corroborating source subsets; no final URL or claim of Google equivalence",
+    "confidence": "MEDIUM",
+    "pair_ids": [
+      "overlap-34f1fd4a97c604ee"
+    ]
+  }
+]

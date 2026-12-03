@@ -1,0 +1,15 @@
+{
+  "repair_version": "blocker-repair-1.0.2",
+  "reviewed_at": "2026-11-01T15:22:43.577Z",
+  "history_file": "docs/data-governance/2026-11-01/step-15/history/2026-11-01T15-22-43-577Z-blocker-repair-1.0.2-851a8f0f969c.json",
+  "snapshot_sha256": "851a8f0f969cf1210cd257c9ddae464343e521a3423350d2ae1d428fa7ddccfe",
+  "source_receipt_sha256": "e7c4a686a53f052459825df479a147f7fd89ef06f6a982d4a88fcb7c440b0055",
+  "changed_candidates": [
+    "pilot-20261030-07",
+    "pilot-20261030-08",
+    "step6-intent-6c120cf27450f495",
+    "step6-intent-cf4eee299f3fa0da"
+  ],
+  "new_canonical_observations": 0,
+  "global_pilot_state": "NO_GO_REMAINS"
+}

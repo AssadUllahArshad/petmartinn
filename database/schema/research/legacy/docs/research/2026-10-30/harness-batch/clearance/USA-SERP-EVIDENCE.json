@@ -1,0 +1,111 @@
+{
+  "date": "2026-10-30",
+  "status": "BLOCKED - INTENT",
+  "method": "Locale-explicit URLs and en-US browser context; no claim of US IP geolocation or representative Google US ranking. Challenges were not solved or bypassed.",
+  "attempts": [
+    {
+      "provider": "Google",
+      "query": "ruffwear front range harness review",
+      "requestedUrl": "https://www.google.com/search?q=ruffwear+front+range+harness+review&hl=en&gl=us&pws=0&num=10",
+      "requestedLocale": "USA / English",
+      "status": "BLOCKED - unusual-traffic challenge; no organic result sample",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "Google",
+      "query": "ruffwear web master harness review",
+      "requestedUrl": "https://www.google.com/search?q=ruffwear+web+master+harness+review&hl=en&gl=us&pws=0&num=10",
+      "requestedLocale": "USA / English",
+      "status": "BLOCKED - unusual-traffic challenge; no organic result sample",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "Google",
+      "query": "ruffwear front range vs web master",
+      "requestedUrl": "https://www.google.com/search?q=ruffwear+front+range+vs+web+master&hl=en&gl=us&pws=0&num=10",
+      "requestedLocale": "USA / English",
+      "status": "BLOCKED - unusual-traffic challenge; no organic result sample",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "Bing",
+      "query": "ruffwear front range harness review",
+      "requestedUrl": "https://www.bing.com/search?q=ruffwear+front+range+harness+review&cc=us&setlang=en-US&mkt=en-US&count=10",
+      "requestedLocale": "USA / English",
+      "status": "REJECTED - returned results unrelated to exact queries; query fidelity failed",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "Bing",
+      "query": "ruffwear web master harness review",
+      "requestedUrl": "https://www.bing.com/search?q=ruffwear+web+master+harness+review&cc=us&setlang=en-US&mkt=en-US&count=10",
+      "requestedLocale": "USA / English",
+      "status": "REJECTED - returned results unrelated to exact queries; query fidelity failed",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "Bing",
+      "query": "ruffwear front range vs web master",
+      "requestedUrl": "https://www.bing.com/search?q=ruffwear+front+range+vs+web+master&cc=us&setlang=en-US&mkt=en-US&count=10",
+      "requestedLocale": "USA / English",
+      "status": "REJECTED - returned results unrelated to exact queries; query fidelity failed",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "DuckDuckGo HTML",
+      "query": "ruffwear front range harness review",
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=ruffwear+front+range+harness+review&kl=us-en",
+      "requestedLocale": "USA / English",
+      "status": "BLOCKED - human image challenge; no organic result sample",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "DuckDuckGo HTML",
+      "query": "ruffwear web master harness review",
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=ruffwear+web+master+harness+review&kl=us-en",
+      "requestedLocale": "USA / English",
+      "status": "BLOCKED - human image challenge; no organic result sample",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    },
+    {
+      "provider": "DuckDuckGo HTML",
+      "query": "ruffwear front range vs web master",
+      "requestedUrl": "https://html.duckduckgo.com/html/?q=ruffwear+front+range+vs+web+master&kl=us-en",
+      "requestedLocale": "USA / English",
+      "status": "BLOCKED - human image challenge; no organic result sample",
+      "acceptedOrganicResultCount": 0,
+      "acceptedResults": [],
+      "USAIntentConfirmed": false
+    }
+  ],
+  "USAOverlapPercent": null,
+  "missingIsNotZero": true,
+  "thresholds": {
+    "merge": ">=70% unless genuinely different user job",
+    "manualReview": "40\u201369%",
+    "usuallySeparate": "<40%"
+  },
+  "historicalEvidence": "../SERP-EVIDENCE.json: unlocalized only, not USA clearance",
+  "historicalPairsPercent": [
+    10,
+    10,
+    20
+  ],
+  "nextEvidenceNeeded": "Usable dated USA/English organic result samples per exact query, normalized URL pair overlaps, human page-type and reader-job assessment."
+}

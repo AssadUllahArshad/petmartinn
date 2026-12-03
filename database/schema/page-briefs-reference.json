@@ -1,0 +1,1191 @@
+{
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "page_id": {
+        "type": "string"
+      },
+      "brief_status": {
+        "type": "string",
+        "enum": [
+          "BRIEF_READY",
+          "BRIEF_PARTIAL",
+          "BRIEF_BLOCKED"
+        ]
+      },
+      "page_type": {
+        "type": "string"
+      },
+      "query": {
+        "type": "string"
+      },
+      "intent": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "h1": {
+        "type": "string"
+      },
+      "quick_answer": {
+        "type": "string"
+      },
+      "quick_answer_claim_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "selection_criteria": {
+        "type": "array",
+        "items": {}
+      },
+      "table_rows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "field": {
+              "type": "string"
+            },
+            "cells": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "product_id": {
+                    "type": "string"
+                  },
+                  "value": {},
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "VERIFIED",
+                      "NOT VERIFIED"
+                    ]
+                  },
+                  "source_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "verified_at": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "format": "date-time",
+                        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "unit": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "product_id",
+                  "value",
+                  "status",
+                  "source_ids",
+                  "verified_at",
+                  "unit"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "product_a_value": {},
+            "product_b_value": {},
+            "difference": {
+              "type": "string",
+              "enum": [
+                "VERIFIED_DIFFERENCE",
+                "VERIFIED_EQUAL",
+                "NOT VERIFIED",
+                "SINGLE_PRODUCT"
+              ]
+            },
+            "decision_relevance": {
+              "type": "string"
+            },
+            "verification_status": {
+              "type": "string",
+              "enum": [
+                "VERIFIED",
+                "PARTIAL",
+                "NOT VERIFIED"
+              ]
+            }
+          },
+          "required": [
+            "field",
+            "cells",
+            "product_a_value",
+            "product_b_value",
+            "difference",
+            "decision_relevance",
+            "verification_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "key_differences": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "attribute": {
+              "type": "string"
+            },
+            "product_a_value": {},
+            "product_b_value": {},
+            "why_difference_matters": {
+              "type": "string"
+            },
+            "source_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "verified_at": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "attribute",
+            "product_a_value",
+            "product_b_value",
+            "why_difference_matters",
+            "source_ids",
+            "verified_at"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "who_it_is_for": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "claim_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "limitation": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "description",
+            "claim_ids",
+            "limitation"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "who_should_avoid": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "claim_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "DERIVED_VARIANT_LIMIT",
+                "UNKNOWN"
+              ]
+            }
+          },
+          "required": [
+            "description",
+            "claim_ids",
+            "status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "alternatives": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "relationship_id": {
+              "type": "string"
+            },
+            "product_id": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "VERIFIED",
+                "PROPOSED_WITH_WARNING",
+                "HOLD_DATA"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            },
+            "warning": {
+              "type": "string"
+            },
+            "public_usable": {
+              "type": "boolean",
+              "const": false
+            }
+          },
+          "required": [
+            "relationship_id",
+            "product_id",
+            "status",
+            "reason",
+            "warning",
+            "public_usable"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "faq": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string"
+            },
+            "answer": {
+              "type": "string"
+            },
+            "claim_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "status": {
+              "type": "string",
+              "const": "SOURCE_BACKED_ANSWER"
+            }
+          },
+          "required": [
+            "question",
+            "answer",
+            "claim_ids",
+            "status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "internal_links": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "target_page_id": {
+              "type": "string"
+            },
+            "target_status": {
+              "type": "string"
+            },
+            "relationship": {
+              "type": "string"
+            },
+            "suggested_anchor": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            },
+            "renderability": {
+              "type": "string",
+              "const": "PLANNED_PRIVATE_ONLY"
+            }
+          },
+          "required": [
+            "target_page_id",
+            "target_status",
+            "relationship",
+            "suggested_anchor",
+            "reason",
+            "renderability"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "source_notes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "source_id": {
+              "type": "string"
+            },
+            "source": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "supporting_fields": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "source_priority": {
+              "type": "number"
+            },
+            "verified_at": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "limitations": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "source_id",
+            "source",
+            "url",
+            "supporting_fields",
+            "source_priority",
+            "verified_at",
+            "limitations"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "factual_warnings": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "unknown_fields": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "product_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "field": {
+              "type": "string"
+            },
+            "value": {
+              "type": "null"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "UNKNOWN",
+                "CONFLICT",
+                "STALE_OR_UNVERIFIED"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            },
+            "decision_critical": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "product_id",
+            "field",
+            "value",
+            "status",
+            "reason",
+            "decision_critical"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "claims_allowed": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim_id": {
+              "type": "string"
+            },
+            "claim": {
+              "type": "string"
+            },
+            "claim_type": {
+              "type": "string",
+              "enum": [
+                "FACT",
+                "ATTRIBUTED_MANUFACTURER_STATEMENT",
+                "DERIVED"
+              ]
+            },
+            "product_id": {
+              "type": "string"
+            },
+            "source_ids": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "supporting_fields": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "observation_ids": {
+              "minItems": 1,
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "verified_at": {
+              "type": "string",
+              "format": "date-time",
+              "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+            },
+            "rule": {
+              "type": "string",
+              "enum": [
+                "EXACT_STORED_FIELD",
+                "NUMERIC_GIRTH_INTERVAL"
+              ]
+            }
+          },
+          "required": [
+            "claim_id",
+            "claim",
+            "claim_type",
+            "product_id",
+            "source_ids",
+            "supporting_fields",
+            "observation_ids",
+            "verified_at",
+            "rule"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "claims_blocked": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claim": {
+              "type": "string"
+            },
+            "reason_blocked": {
+              "type": "string"
+            },
+            "missing_evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "required_review_type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "claim",
+            "reason_blocked",
+            "missing_evidence",
+            "required_review_type"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "evidence_summary": {
+        "type": "object",
+        "properties": {
+          "verified_fields": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "unknown_fields": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "conflicts": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "last_verified": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time",
+                "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "decision_critical_fields_missing": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "verified_fields",
+          "unknown_fields",
+          "conflicts",
+          "last_verified",
+          "decision_critical_fields_missing"
+        ],
+        "additionalProperties": false
+      },
+      "schema_version": {
+        "type": "string",
+        "const": "brief-v1"
+      },
+      "generator_version": {
+        "type": "string",
+        "const": "verified-brief-1.1.0"
+      },
+      "generated_at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+      },
+      "method_version": {
+        "type": "string"
+      },
+      "template_family": {
+        "type": "string"
+      },
+      "diagnostic": {
+        "type": "boolean"
+      },
+      "best_for_readiness": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "minimum_verified_products": {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              "currently_verified_products": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "currently_eligible_products": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "minimum_required_fields": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "field_coverage": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "use_case_method_status": {
+                "type": "string"
+              },
+              "eligibility_method_status": {
+                "type": "string"
+              },
+              "comparison_data_status": {
+                "type": "string"
+              },
+              "meaningful_differentiation_pass": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "conflict_pass": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "trigger": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "minimum_basis": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "minimum_verified_products",
+              "currently_verified_products",
+              "currently_eligible_products",
+              "minimum_required_fields",
+              "field_coverage",
+              "use_case_method_status",
+              "eligibility_method_status",
+              "comparison_data_status",
+              "meaningful_differentiation_pass",
+              "conflict_pass",
+              "trigger",
+              "minimum_basis"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "selection_criteria_status": {
+        "type": "string",
+        "enum": [
+          "HOLD_DATA",
+          "NOT_APPLICABLE",
+          "APPROVED_REQUIREMENTS"
+        ]
+      },
+      "unique_value_modules": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "module_id": {
+              "type": "string"
+            },
+            "purpose": {
+              "type": "string"
+            },
+            "input_fields": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "verified_inputs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "missing_inputs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "AVAILABLE_DIAGNOSTIC",
+                "UNAVAILABLE"
+              ]
+            }
+          },
+          "required": [
+            "module_id",
+            "purpose",
+            "input_fields",
+            "verified_inputs",
+            "missing_inputs",
+            "status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "module_plan": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "module": {
+              "type": "string"
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "AVAILABLE_DIAGNOSTIC",
+                "BLOCKED",
+                "UNAVAILABLE"
+              ]
+            },
+            "claim_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "reason": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "module",
+            "status",
+            "claim_ids",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "next_evidence_needed": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "qa_gates": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string"
+        },
+        "additionalProperties": {
+          "type": "string",
+          "enum": [
+            "PASS",
+            "FAIL",
+            "HOLD"
+          ]
+        }
+      },
+      "boilerplate_forecast": {
+        "type": "object",
+        "properties": {
+          "risk": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH"
+            ]
+          },
+          "compared_with": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "duplicate_modules": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "required_data_specific_modules": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "basis": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "risk",
+          "compared_with",
+          "duplicate_modules",
+          "required_data_specific_modules",
+          "basis"
+        ],
+        "additionalProperties": false
+      },
+      "handoff": {
+        "type": "object",
+        "properties": {
+          "content_generation_allowed": {
+            "type": "boolean"
+          },
+          "editorial_review_required": {
+            "type": "boolean",
+            "const": true
+          },
+          "image_required": {
+            "type": "boolean"
+          },
+          "affiliate_link_required_for_cta": {
+            "type": "boolean"
+          },
+          "medical_review_required": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "content_generation_allowed",
+          "editorial_review_required",
+          "image_required",
+          "affiliate_link_required_for_cta",
+          "medical_review_required"
+        ],
+        "additionalProperties": false
+      },
+      "audit": {
+        "type": "object",
+        "properties": {
+          "input_record_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "method_versions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "input_hash": {
+            "type": "string"
+          },
+          "candidate_status": {
+            "type": "string"
+          },
+          "warnings": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manual_overrides": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "reviewer": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "timestamp": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z))$"
+                },
+                "original_value": {}
+              },
+              "required": [
+                "reviewer",
+                "reason",
+                "timestamp",
+                "original_value"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "input_record_ids",
+          "source_ids",
+          "method_versions",
+          "input_hash",
+          "candidate_status",
+          "warnings",
+          "manual_overrides"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "page_id",
+      "brief_status",
+      "page_type",
+      "query",
+      "intent",
+      "title",
+      "h1",
+      "quick_answer",
+      "quick_answer_claim_ids",
+      "selection_criteria",
+      "table_rows",
+      "key_differences",
+      "who_it_is_for",
+      "who_should_avoid",
+      "alternatives",
+      "faq",
+      "internal_links",
+      "source_notes",
+      "factual_warnings",
+      "unknown_fields",
+      "claims_allowed",
+      "claims_blocked",
+      "evidence_summary",
+      "schema_version",
+      "generator_version",
+      "generated_at",
+      "method_version",
+      "template_family",
+      "diagnostic",
+      "best_for_readiness",
+      "selection_criteria_status",
+      "unique_value_modules",
+      "module_plan",
+      "next_evidence_needed",
+      "qa_gates",
+      "boilerplate_forecast",
+      "handoff",
+      "audit"
+    ],
+    "additionalProperties": false
+  },
+  "schemaVersion": "brief-v1",
+  "generatorVersion": "verified-brief-1.1.0",
+  "specFields": [
+    "brand",
+    "exact_product_name",
+    "model",
+    "variant_title",
+    "sku",
+    "manufacturer_variant_id",
+    "product_type",
+    "species",
+    "size",
+    "color",
+    "girth_min",
+    "girth_max",
+    "size_chart_in",
+    "adjustment_points",
+    "leash_attachment_points",
+    "front_attachment_available",
+    "front_attachment",
+    "back_attachment",
+    "handle",
+    "reflective_trim",
+    "light_attachment_loop",
+    "shell",
+    "padding",
+    "lining",
+    "webbing_material",
+    "buckles",
+    "care",
+    "between_sizes_instruction",
+    "manufacturer_positioning",
+    "warranty_scope",
+    "merchant_url",
+    "price",
+    "availability",
+    "rating",
+    "review_count"
+  ],
+  "guideFields": {
+    "how to measure a dog for a harness": [
+      "model",
+      "variant_title",
+      "girth_min",
+      "girth_max",
+      "size_chart_in",
+      "between_sizes_instruction",
+      "measurement_instructions"
+    ],
+    "how to clean a dog harness": [
+      "model",
+      "variant_title",
+      "care",
+      "shell",
+      "padding",
+      "hardware_inspection_guidance",
+      "drying_guidance"
+    ],
+    "front clip vs back clip harness": [
+      "model",
+      "front_attachment_available",
+      "front_attachment",
+      "back_attachment",
+      "leash_attachment_points",
+      "attachment_definitions",
+      "mechanics_limits"
+    ]
+  },
+  "blockedPolicy": [
+    [
+      "hands-on tested",
+      "hands_on_test_evidence",
+      "Actual testing evidence and editorial review"
+    ],
+    [
+      "most durable",
+      "comparative_durability_testing",
+      "Comparative test methodology review"
+    ],
+    [
+      "safest",
+      "comparative_safety_evidence",
+      "Qualified safety review"
+    ],
+    [
+      "vet recommended",
+      "named_veterinary_endorsement",
+      "Named qualified veterinary review"
+    ],
+    [
+      "prevents injury",
+      "injury_prevention_evidence",
+      "Qualified medical/safety review"
+    ],
+    [
+      "best overall",
+      "approved_overall_ranking_method",
+      "Reviewed explicit overall framework"
+    ],
+    [
+      "comfortable",
+      "comfort_testing_evidence",
+      "Source-backed scoped comfort evaluation"
+    ],
+    [
+      "escape-proof",
+      "escape_resistance_evidence",
+      "Qualified design and evidence review"
+    ],
+    [
+      "indestructible",
+      "destructive_testing_evidence",
+      "Source-backed durability review"
+    ],
+    [
+      "waterproof",
+      "waterproof_performance_evidence",
+      "Scoped technical verification"
+    ],
+    [
+      "machine washable",
+      "machine_wash_instructions",
+      "Exact manufacturer care-instruction verification"
+    ]
+  ],
+  "templates": {
+    "PRODUCT_REVIEW": [
+      "Quick Verdict",
+      "Verified Product Snapshot",
+      "Primary Specialty",
+      "Best For",
+      "Not Ideal For",
+      "Pros",
+      "Cons",
+      "Detailed Review Dimensions",
+      "Use-Case Fit",
+      "Key Differences",
+      "Comparison Opportunity",
+      "Who Should Buy",
+      "Who Should Skip",
+      "Alternatives",
+      "FAQ",
+      "Final Verdict Guidance",
+      "Sources",
+      "Factual Warnings"
+    ],
+    "COMPARISON": [
+      "Quick Decision",
+      "Product A identity",
+      "Product B identity",
+      "Shared Verified Attributes",
+      "Key Differences",
+      "Where A Has an Advantage",
+      "Where B Has an Advantage",
+      "Best User for A",
+      "Best User for B",
+      "Limitations",
+      "Alternative Paths",
+      "FAQ",
+      "Sources",
+      "Factual Warnings"
+    ],
+    "GUIDE": [
+      "Direct Answer",
+      "Concept Definition",
+      "Decision Steps",
+      "Verified Criteria",
+      "Mistakes to Avoid",
+      "When Product Choice Changes",
+      "Related Product Categories",
+      "Relevant Reviews/Comparisons",
+      "FAQ",
+      "Sources",
+      "Warnings"
+    ],
+    "BEST_FOR": [
+      "Direct Answer",
+      "Selection Method",
+      "Eligibility Requirements",
+      "Qualified Products",
+      "Excluded Products + Reason",
+      "Comparison Table",
+      "Why Each Qualified Product Fits",
+      "Best by Scenario",
+      "Who This Guide Is Not For",
+      "Alternatives",
+      "FAQ",
+      "Sources",
+      "Method Version"
+    ]
+  }
+}

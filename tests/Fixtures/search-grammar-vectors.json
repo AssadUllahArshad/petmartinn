@@ -1,0 +1,1272 @@
+[
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "VALID_CANDIDATE",
+      "reasons": [
+        "OBSERVED_JOB_AND_CURRENT_DATA_PASS_PRELIMINARY_GATES"
+      ],
+      "violations": [],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": true,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "CITY_TOKEN"
+      ],
+      "violations": [
+        "CITY_TOKEN"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": true,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "BREED_UNSUPPORTED"
+      ],
+      "violations": [
+        "BREED_UNSUPPORTED"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "MEDICAL",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "MEDICAL_GATE"
+      ],
+      "violations": [
+        "MEDICAL_GATE"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "YMYL_SENSITIVE",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "MEDICAL_GATE"
+      ],
+      "violations": [
+        "MEDICAL_GATE"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 1
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "DEMO_ENTITY"
+      ],
+      "violations": [
+        "DEMO_ENTITY"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 1,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "SINGLE_BEST"
+      ],
+      "violations": [
+        "SINGLE_BEST"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": true,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "BEST_OVERALL"
+      ],
+      "violations": [
+        "BEST_OVERALL"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "NO",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "NO_ANSWER_CHANGE"
+      ],
+      "violations": [
+        "NO_ANSWER_CHANGE"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": false,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "NO_ANSWER_CHANGE"
+      ],
+      "violations": [
+        "NO_ANSWER_CHANGE"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 0,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_DATA",
+      "reasons": [
+        "EMPTY_SET"
+      ],
+      "violations": [
+        "EMPTY_SET"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": true,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_DATA",
+      "reasons": [
+        "PRICE_STALE"
+      ],
+      "violations": [
+        "PRICE_STALE"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": true,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_DATA",
+      "reasons": [
+        "FEATURE_UNKNOWN"
+      ],
+      "violations": [
+        "FEATURE_UNKNOWN"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": true,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_DATA",
+      "reasons": [
+        "COMPATIBILITY_UNKNOWN"
+      ],
+      "violations": [
+        "COMPATIBILITY_UNKNOWN"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": true,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_DATA",
+      "reasons": [
+        "ALTERNATIVE_UNKNOWN"
+      ],
+      "violations": [
+        "ALTERNATIVE_UNKNOWN"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": true,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_INTENT",
+      "reasons": [
+        "PAIR_UNQUALIFIED"
+      ],
+      "violations": [
+        "PAIR_UNQUALIFIED"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": false,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_INTENT",
+      "reasons": [
+        "ENTITY_OR_OBSERVED_JOB_UNRESOLVED"
+      ],
+      "violations": [
+        "ENTITY_OR_OBSERVED_JOB_UNRESOLVED"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": false,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_INTENT",
+      "reasons": [
+        "ENTITY_OR_OBSERVED_JOB_UNRESOLVED"
+      ],
+      "violations": [
+        "ENTITY_OR_OBSERVED_JOB_UNRESOLVED"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": true,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "NOINDEX_UTILITY",
+      "reasons": [
+        "SUPPORTING_METADATA_OR_LOCAL_UTILITY"
+      ],
+      "violations": [
+        "SUPPORTING_METADATA_OR_LOCAL_UTILITY"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0,
+        "duplicateOwner": "owner"
+      }
+    ],
+    "expected": {
+      "decision": "MERGE_LIKELY",
+      "reasons": [
+        "SAME_INTENT"
+      ],
+      "violations": [
+        "SAME_INTENT"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "UNKNOWN",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "CONDITIONAL",
+      "reasons": [
+        "MATERIAL_CHANGE_REQUIRES_REVIEW"
+      ],
+      "violations": [
+        "MATERIAL_CHANGE_REQUIRES_REVIEW"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": false,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": true,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": true,
+        "freshPrice": false,
+        "compatibility": true,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": true,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0,
+        "duplicateOwner": "owner"
+      }
+    ],
+    "expected": {
+      "decision": "DO_NOT_CREATE",
+      "reasons": [
+        "CITY_TOKEN",
+        "SAME_INTENT",
+        "DATA_INCOMPLETE",
+        "FEATURE_UNKNOWN",
+        "PRICE_STALE",
+        "COMPATIBILITY_UNKNOWN"
+      ],
+      "violations": [
+        "CITY_TOKEN",
+        "SAME_INTENT",
+        "DATA_INCOMPLETE",
+        "FEATURE_UNKNOWN",
+        "PRICE_STALE",
+        "COMPATIBILITY_UNKNOWN"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": true,
+        "freshPrice": true,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "VALID_CANDIDATE",
+      "reasons": [
+        "OBSERVED_JOB_AND_CURRENT_DATA_PASS_PRELIMINARY_GATES"
+      ],
+      "violations": [],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "YES",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "SAFETY_SENSITIVE",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": false,
+        "breedEvidence": false,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "HOLD_DATA",
+      "reasons": [
+        "SAFETY_REVIEW_REQUIRED"
+      ],
+      "violations": [
+        "SAFETY_REVIEW_REQUIRED"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "evaluateCombination",
+    "args": [
+      {
+        "entityValid": true,
+        "observedEvidence": true,
+        "variableRelevant": true,
+        "answerChange": "PARTIAL",
+        "dataAvailable": true,
+        "intentPlausible": true,
+        "risk": "LOW_RISK_PRODUCT_DECISION",
+        "professionalReview": false,
+        "location": false,
+        "localityChangesAnswer": false,
+        "utility": false,
+        "irrelevant": false,
+        "productSetCount": 2,
+        "requiresProducts": true,
+        "ranking": true,
+        "bestOverall": false,
+        "budget": false,
+        "freshPrice": false,
+        "compatibility": false,
+        "verifiedCompatibility": false,
+        "breed": true,
+        "breedEvidence": true,
+        "comparison": false,
+        "buyerSubstitution": false,
+        "feature": false,
+        "featureCoverage": false,
+        "alternative": false,
+        "relationshipEvidence": false,
+        "demoProductCount": 0
+      }
+    ],
+    "expected": {
+      "decision": "CONDITIONAL",
+      "reasons": [
+        "MATERIAL_CHANGE_REQUIRES_REVIEW"
+      ],
+      "violations": [
+        "MATERIAL_CHANGE_REQUIRES_REVIEW"
+      ],
+      "finalPageDecision": false
+    }
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "small dog harness"
+    ],
+    "expected": "small dog harness"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "small dog harness"
+    ],
+    "expected": "dog harness small"
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "dog harness for small dogs"
+    ],
+    "expected": "dog harness for small dogs"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "dog harness for small dogs"
+    ],
+    "expected": "dog harness small"
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "dog grip socks"
+    ],
+    "expected": "dog grip socks"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "dog grip socks"
+    ],
+    "expected": "antislip dog sock"
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "anti-slip dog socks"
+    ],
+    "expected": "anti slip dog socks"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "anti-slip dog socks"
+    ],
+    "expected": "antislip dog sock"
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "how to size dog harness"
+    ],
+    "expected": "how to size dog harness"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "how to size dog harness"
+    ],
+    "expected": "dog harness how size"
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "how to clean dog harness"
+    ],
+    "expected": "how to clean dog harness"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "how to clean dog harness"
+    ],
+    "expected": "clean dog harness how"
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "ＨＡＲＮＥＳＳ Ｇｕｉｄｅ"
+    ],
+    "expected": "harness guide"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "ＨＡＲＮＥＳＳ Ｇｕｉｄｅ"
+    ],
+    "expected": "guide harness"
+  },
+  {
+    "function": "normalize",
+    "args": [
+      "dogs’ leads vs cats' leashes"
+    ],
+    "expected": "dogs leads vs cats leashes"
+  },
+  {
+    "function": "semanticTokens",
+    "args": [
+      "dogs’ leads vs cats' leashes"
+    ],
+    "expected": "cat compare dog leash"
+  }
+]

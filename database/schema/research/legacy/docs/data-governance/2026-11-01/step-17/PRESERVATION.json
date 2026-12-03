@@ -1,0 +1,276 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-11-01T16:24:23.992Z",
+  "scope": "Existing isolated localhost:55433 validation database; original database unavailable",
+  "tablesBefore": 38,
+  "tablesAfter": 38,
+  "originalRowsPreserved": 4248,
+  "tableChecks": {
+    "AdminUser": {
+      "before": 1,
+      "after": 1,
+      "originalRowsPreserved": 1,
+      "added": 0
+    },
+    "AffiliateClick": {
+      "before": 344,
+      "after": 379,
+      "originalRowsPreserved": 344,
+      "added": 35
+    },
+    "AmazonExclusion": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "AmazonImportRule": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "AmazonLog": {
+      "before": 138,
+      "after": 148,
+      "originalRowsPreserved": 138,
+      "added": 10
+    },
+    "AmazonSearchBatch": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "AuditLog": {
+      "before": 3445,
+      "after": 3690,
+      "originalRowsPreserved": 3445,
+      "added": 245
+    },
+    "Author": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "Brand": {
+      "before": 5,
+      "after": 5,
+      "originalRowsPreserved": 5,
+      "added": 0
+    },
+    "Category": {
+      "before": 15,
+      "after": 15,
+      "originalRowsPreserved": 15,
+      "added": 0
+    },
+    "ClusterCategory": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ClusterProduct": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "Content": {
+      "before": 18,
+      "after": 18,
+      "originalRowsPreserved": 18,
+      "added": 0
+    },
+    "ContentAudit": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ContentCategory": {
+      "before": 3,
+      "after": 3,
+      "originalRowsPreserved": 3,
+      "added": 0
+    },
+    "ContentCluster": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ContentProduct": {
+      "before": 7,
+      "after": 7,
+      "originalRowsPreserved": 7,
+      "added": 0
+    },
+    "EditorialRecord": {
+      "before": 3,
+      "after": 3,
+      "originalRowsPreserved": 3,
+      "added": 0
+    },
+    "EvidenceSource": {
+      "before": 7,
+      "after": 7,
+      "originalRowsPreserved": 7,
+      "added": 0
+    },
+    "FAQItem": {
+      "before": 9,
+      "after": 9,
+      "originalRowsPreserved": 9,
+      "added": 0
+    },
+    "Media": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "NavigationItem": {
+      "before": 50,
+      "after": 50,
+      "originalRowsPreserved": 50,
+      "added": 0
+    },
+    "PageManifest": {
+      "before": 50,
+      "after": 50,
+      "originalRowsPreserved": 50,
+      "added": 0
+    },
+    "PageMetric": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "Product": {
+      "before": 10,
+      "after": 10,
+      "originalRowsPreserved": 10,
+      "added": 0
+    },
+    "ProductCategory": {
+      "before": 10,
+      "after": 10,
+      "originalRowsPreserved": 10,
+      "added": 0
+    },
+    "ProductEvidenceRelation": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ProductImage": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ProductRelation": {
+      "before": 0,
+      "after": 0,
+      "originalRowsPreserved": 0,
+      "added": 0
+    },
+    "ProductSpec": {
+      "before": 66,
+      "after": 66,
+      "originalRowsPreserved": 66,
+      "added": 0
+    },
+    "ProductUseCaseScore": {
+      "before": 2,
+      "after": 2,
+      "originalRowsPreserved": 2,
+      "added": 0
+    },
+    "RateLimit": {
+      "before": 1,
+      "after": 1,
+      "originalRowsPreserved": 1,
+      "added": 0
+    },
+    "RelatedContent": {
+      "before": 6,
+      "after": 6,
+      "originalRowsPreserved": 6,
+      "added": 0
+    },
+    "SiteSetting": {
+      "before": 1,
+      "after": 1,
+      "originalRowsPreserved": 1,
+      "added": 0
+    },
+    "SourceReference": {
+      "before": 20,
+      "after": 20,
+      "originalRowsPreserved": 20,
+      "added": 0
+    },
+    "UseCase": {
+      "before": 28,
+      "after": 28,
+      "originalRowsPreserved": 28,
+      "added": 0
+    },
+    "UseCaseEvaluation": {
+      "before": 6,
+      "after": 6,
+      "originalRowsPreserved": 6,
+      "added": 0
+    },
+    "UseCaseMethod": {
+      "before": 3,
+      "after": 3,
+      "originalRowsPreserved": 3,
+      "added": 0
+    }
+  },
+  "baselineFilesChecked": 982,
+  "baselineFilesByteIdentical": 982,
+  "existingFilesModified": 0,
+  "intentionalControlChanges": [],
+  "migrationChecksumsVerified": 10,
+  "newMigrations": 0,
+  "newDatabasePlanningRows": 0,
+  "newDatabaseRelationshipRows": 0,
+  "newUseCaseMethods": 0,
+  "newEvaluations": 0,
+  "newNumericScores": 0,
+  "realOwnerMethodApprovals": 0,
+  "originalAffiliateDestinationsByteIdentical": true,
+  "originalClicksPreserved": 344,
+  "clicksAfter": 379,
+  "originalProductFactsSourcesMediaUnchanged": true,
+  "allContentRowsUnchanged": 18,
+  "publishedContentUnchanged": 9,
+  "pageManifestsUnchanged": 50,
+  "priorCore1Through16ReportsAndExternalP1ThroughP27ByteIdentical": true,
+  "siteSettingTimestampRestorations": [
+    {
+      "table": "SiteSetting",
+      "key": "site",
+      "reason": "Restore baseline timestamp only after verifying all setting values identical; integration/build side effect"
+    }
+  ],
+  "publicationChanges": 0,
+  "indexabilityChanges": 0,
+  "sitemapExpansion": 0,
+  "publicUrlsCreated": 0,
+  "affiliateURLChanges": 0,
+  "newArticles": 0,
+  "publicRankings": 0,
+  "newPublicSchemaActivated": 0,
+  "publicLinksToPrivateCandidates": 0,
+  "deploymentPerformed": false,
+  "step18Started": false
+}

@@ -1,0 +1,1933 @@
+[
+  {
+    "page_id": "pilot-20261030-05",
+    "page_type": "PRODUCT_REVIEW",
+    "status": "HOLD_DATA",
+    "priority": "P0",
+    "primary_query": "ruffwear front range harness review",
+    "secondary_queries": [],
+    "intent_group_id": "intent-9b7bd69302defcc2",
+    "intent": "VERIFY_PRODUCT",
+    "user_job": "Evaluate the exact Front Range variant for a walking equipment decision",
+    "species": "DOG",
+    "product_family": "DOG_HARNESS",
+    "entity_a": "harness-20261030-front-range-30503-355m",
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+    "parent_page_id": "hub:demo-harnesses",
+    "provisional_slug": "/reviews/ruffwear-front-range-harness",
+    "canonical_owner": "pilot-20261030-05",
+    "canonical_intent_owner": "pilot-20261030-05",
+    "provisional_canonical_query": "ruffwear front range harness review",
+    "preferred_page_family": "PRODUCT_REVIEW",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "exact_product_name",
+      "brand",
+      "model",
+      "variant_title",
+      "product_type",
+      "girth_min",
+      "girth_max",
+      "size_chart_in",
+      "care",
+      "editorial_tradeoffs_verified",
+      "fit_limitations_reviewed",
+      "original_library_reconciliation"
+    ],
+    "available_data": [
+      "exact_product_name",
+      "brand",
+      "model",
+      "variant_title",
+      "product_type",
+      "girth_min",
+      "girth_max",
+      "size_chart_in",
+      "care"
+    ],
+    "missing_critical_fields": [
+      "editorial_tradeoffs_verified",
+      "fit_limitations_reviewed",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "handle",
+      "weight_range"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "COMPARATIVE",
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "front-range-variant-fit-tradeoffs",
+        "purpose": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+        "input_fields": [
+          "exact_product_name",
+          "brand",
+          "model",
+          "variant_title",
+          "product_type",
+          "girth_min",
+          "girth_max",
+          "size_chart_in",
+          "care",
+          "editorial_tradeoffs_verified",
+          "fit_limitations_reviewed"
+        ],
+        "available_inputs": [
+          "exact_product_name",
+          "brand",
+          "model",
+          "variant_title",
+          "product_type",
+          "girth_min",
+          "girth_max",
+          "size_chart_in",
+          "care"
+        ],
+        "missing_inputs": [
+          "editorial_tradeoffs_verified",
+          "fit_limitations_reviewed"
+        ]
+      }
+    ],
+    "template_family": "REVIEW_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Manufacturer exact variant identity and dimensions",
+      "Current care and sizing instructions",
+      "Sourced limits and independent editorial tradeoff review"
+    ],
+    "source_coverage": {
+      "available_source_ids": [
+        "harness-source-front-json",
+        "harness-source-front-page"
+      ],
+      "available_observation_ids": [
+        "cmvuz5dh50002lv48dyubj1k7",
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5dh90004lv48qb1av3ea",
+        "cmvuz5dhl000olv481kxbqcw9",
+        "cmvuz5dhk000mlv48yeleppjn",
+        "cmvuz5dhb0006lv485f6k04zb",
+        "core2-harness-20261030-front-range-30503-355m-product_type",
+        "cmvuz5dhz001ilv48fwmhj4xd",
+        "cmvuz5dhc0008lv48rlpqyel7"
+      ],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Manufacturer exact variant identity and dimensions",
+        "REVIEW_REQUIRED: Current care and sizing instructions",
+        "REVIEW_REQUIRED: Sourced limits and independent editorial tradeoff review"
+      ],
+      "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+    },
+    "internal_link_parents": [
+      "hub:demo-harnesses",
+      "pilot-20261030-07",
+      "step6-intent-6c120cf27450f495"
+    ],
+    "internal_link_children": [
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495"
+    ],
+    "sibling_candidates": [
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-03"
+    ],
+    "comparison_candidates": [
+      "pilot-20261030-07"
+    ],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Review"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims",
+      "Review subject identity and substantive sourced review; no invented rating"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": true,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": true,
+      "image_rights_pass": false,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:editorial_tradeoffs_verified",
+      "MISSING:fit_limitations_reviewed",
+      "MISSING:original_library_reconciliation",
+      "IMAGE RIGHTS UNRESOLVED"
+    ],
+    "image_requirement": "IMAGE_REQUIRED",
+    "image_status": "IMAGE RIGHTS UNRESOLVED",
+    "affiliate_status": "AFFILIATE_LINK_NEEDED",
+    "duplicate_risk": "LOW_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "REWORK_EXISTING",
+      "existing_manifest_id": "pilot-20261030-05",
+      "existing_content_id": "harness-draft-20261030-05",
+      "existing_url": "/reviews/ruffwear-front-range-harness",
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/180/proposal/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+    },
+    "value_forecast": {
+      "why_exist": "Evaluate the exact Front Range variant for a walking equipment decision",
+      "question": "ruffwear front range harness review",
+      "distinct_data": "Exact Medium variant sizing, documented attachment configuration and limits; no pulling-effectiveness claim",
+      "next_decision": "Measure dog girth, then compare documented Web Master differences"
+    },
+    "best_for": null,
+    "guide_plan": null,
+    "scope": "PILOT",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "pilot-20261030-06",
+    "page_type": "PRODUCT_REVIEW",
+    "status": "HOLD_DATA",
+    "priority": "P0",
+    "primary_query": "ruffwear web master dog harness with handle review",
+    "secondary_queries": [],
+    "intent_group_id": "intent-5ac7dc97882c79e4",
+    "intent": "VERIFY_PRODUCT",
+    "user_job": "Evaluate this exact Web Master design and verified handle for the reader's walking job",
+    "species": "DOG",
+    "product_family": "DOG_HARNESS",
+    "entity_a": "harness-20261030-web-master-30104-355m",
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+    "parent_page_id": "hub:demo-harnesses",
+    "provisional_slug": "/reviews/ruffwear-web-master-harness",
+    "canonical_owner": "pilot-20261030-06",
+    "canonical_intent_owner": "pilot-20261030-06",
+    "provisional_canonical_query": "ruffwear web master dog harness with handle review",
+    "preferred_page_family": "PRODUCT_REVIEW",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "exact_product_name",
+      "brand",
+      "model",
+      "variant_title",
+      "product_type",
+      "handle",
+      "girth_min",
+      "girth_max",
+      "size_chart_in",
+      "care",
+      "editorial_tradeoffs_verified",
+      "fit_limitations_reviewed",
+      "original_library_reconciliation"
+    ],
+    "available_data": [
+      "exact_product_name",
+      "brand",
+      "model",
+      "variant_title",
+      "product_type",
+      "handle",
+      "girth_min",
+      "girth_max",
+      "size_chart_in",
+      "care"
+    ],
+    "missing_critical_fields": [
+      "editorial_tradeoffs_verified",
+      "fit_limitations_reviewed",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "weight_range"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "COMPARATIVE",
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "web-master-handle-variant-fit",
+        "purpose": "Verified handle, exact Medium variant dimensions and manufacturer between-size instruction; no lift/safety claim",
+        "input_fields": [
+          "exact_product_name",
+          "brand",
+          "model",
+          "variant_title",
+          "product_type",
+          "handle",
+          "girth_min",
+          "girth_max",
+          "size_chart_in",
+          "care",
+          "editorial_tradeoffs_verified",
+          "fit_limitations_reviewed"
+        ],
+        "available_inputs": [
+          "exact_product_name",
+          "brand",
+          "model",
+          "variant_title",
+          "product_type",
+          "handle",
+          "girth_min",
+          "girth_max",
+          "size_chart_in",
+          "care"
+        ],
+        "missing_inputs": [
+          "editorial_tradeoffs_verified",
+          "fit_limitations_reviewed"
+        ]
+      }
+    ],
+    "template_family": "REVIEW_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Manufacturer identity and documented handle",
+      "Current variant sizing and care instructions",
+      "Sourced handling limits; editorial review without inferred lifting capability"
+    ],
+    "source_coverage": {
+      "available_source_ids": [
+        "harness-source-web-json",
+        "harness-source-web-page"
+      ],
+      "available_observation_ids": [
+        "cmvuz5dib001qlv483hlf321y",
+        "cmvuz5dix0032lv48skbs1lnb",
+        "cmvuz5dic001slv48rrybsnqc",
+        "cmvuz5dil002clv486n8gikmc",
+        "cmvuz5dik002alv48wq3x6204",
+        "cmvuz5dj1003alv4831oo9lu8",
+        "cmvuz5did001ulv48dt3dk64q",
+        "core2-harness-20261030-web-master-30104-355m-product_type",
+        "cmvuz5diz0036lv4878a8zi5t",
+        "cmvuz5die001wlv48q14e66od"
+      ],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Manufacturer identity and documented handle",
+        "REVIEW_REQUIRED: Current variant sizing and care instructions",
+        "REVIEW_REQUIRED: Sourced handling limits; editorial review without inferred lifting capability"
+      ],
+      "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+    },
+    "internal_link_parents": [
+      "hub:demo-harnesses",
+      "pilot-20261030-07"
+    ],
+    "internal_link_children": [
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495"
+    ],
+    "sibling_candidates": [
+      "pilot-20261030-05",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-03"
+    ],
+    "comparison_candidates": [
+      "pilot-20261030-07"
+    ],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Review"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims",
+      "Review subject identity and substantive sourced review; no invented rating"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": true,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": true,
+      "image_rights_pass": false,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:editorial_tradeoffs_verified",
+      "MISSING:fit_limitations_reviewed",
+      "MISSING:original_library_reconciliation",
+      "IMAGE RIGHTS UNRESOLVED"
+    ],
+    "image_requirement": "IMAGE_REQUIRED",
+    "image_status": "IMAGE RIGHTS UNRESOLVED",
+    "affiliate_status": "AFFILIATE_LINK_NEEDED",
+    "duplicate_risk": "MEDIUM_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "REWORK_EXISTING",
+      "existing_manifest_id": "pilot-20261030-06",
+      "existing_content_id": "harness-draft-20261030-06",
+      "existing_url": "/reviews/ruffwear-web-master-harness",
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/181/proposal/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/4/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/4/seoAeoGeo/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+    },
+    "value_forecast": {
+      "why_exist": "Evaluate this exact Web Master design and verified handle for the reader's walking job",
+      "question": "ruffwear web master dog harness with handle review",
+      "distinct_data": "Verified handle, exact Medium variant dimensions and manufacturer between-size instruction; no lift/safety claim",
+      "next_decision": "Check measurements and compare Front Range attachment/fit differences"
+    },
+    "best_for": null,
+    "guide_plan": null,
+    "scope": "PILOT",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "pilot-20261030-07",
+    "page_type": "COMPARISON",
+    "status": "HOLD_DATA",
+    "priority": "P0",
+    "primary_query": "ruffwear front range vs web master",
+    "secondary_queries": [],
+    "intent_group_id": "intent-a81df4f499bee650",
+    "intent": "COMPARE_PRODUCTS",
+    "user_job": "Choose between the two exact harness variants for a documented walking job",
+    "species": "DOG",
+    "product_family": "DOG_HARNESS",
+    "entity_a": "harness-20261030-front-range-30503-355m",
+    "entity_b": "harness-20261030-web-master-30104-355m",
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": "cmvuz5dfl0000lv48yp6yv0cq",
+    "parent_page_id": "hub:demo-harnesses",
+    "provisional_slug": "/compare/ruffwear-front-range-vs-web-master",
+    "canonical_owner": "pilot-20261030-07",
+    "canonical_intent_owner": "pilot-20261030-07",
+    "provisional_canonical_query": "ruffwear front range vs web master",
+    "preferred_page_family": "COMPARISON",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "both_exact_entities",
+      "shared_attributes_verified",
+      "meaningful_differences_verified",
+      "who_should_choose_each_reviewed",
+      "comparison_limitations_reviewed",
+      "original_library_reconciliation"
+    ],
+    "available_data": [
+      "both_exact_entities",
+      "shared_attributes_verified",
+      "meaningful_differences_verified"
+    ],
+    "missing_critical_fields": [
+      "who_should_choose_each_reviewed",
+      "comparison_limitations_reviewed",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "front_range_handle"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "COMPARATIVE",
+      "SELECTION"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "current-variant-difference-grid",
+        "purpose": "Source-backed shared dimensions and attachment differences with unknown cells visibly NOT VERIFIED",
+        "input_fields": [
+          "both_exact_entities",
+          "shared_attributes_verified",
+          "meaningful_differences_verified",
+          "who_should_choose_each_reviewed",
+          "comparison_limitations_reviewed"
+        ],
+        "available_inputs": [
+          "both_exact_entities",
+          "shared_attributes_verified",
+          "meaningful_differences_verified"
+        ],
+        "missing_inputs": [
+          "who_should_choose_each_reviewed",
+          "comparison_limitations_reviewed"
+        ]
+      }
+    ],
+    "template_family": "COMPARISON_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Both exact manufacturer identities",
+      "Current normalized shared attributes and sourced differences",
+      "Reviewed same-job tradeoffs and substitution limits"
+    ],
+    "source_coverage": {
+      "available_source_ids": [
+        "harness-source-front-page",
+        "harness-source-front-json",
+        "harness-source-guarantee",
+        "harness-source-web-page",
+        "harness-source-web-json"
+      ],
+      "available_observation_ids": [
+        "cmvuz5dhm000qlv48g1j9pafx",
+        "cmvuz5dhp000ylv481dp178am",
+        "cmvuz5di1001klv48is002n8w",
+        "cmvuz5dh50002lv48dyubj1k7",
+        "cmvuz5dhw001clv48rqzcpj7a",
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5dhg000elv48zg52ekdf",
+        "cmvuz5dhi000ilv484ssv45ge",
+        "cmvuz5dh90004lv48qb1av3ea",
+        "cmvuz5dho000wlv48ir4foxat",
+        "cmvuz5dhn000ulv48umn62kad",
+        "cmvuz5dhl000olv481kxbqcw9",
+        "cmvuz5dhk000mlv48yeleppjn",
+        "cmvuz5dhm000slv48obs6k3rc",
+        "cmvuz5dhr0012lv48k1wokslp",
+        "cmvuz5dhu0018lv481gedrlzj",
+        "cmvuz5dhy001glv485vexhbdm",
+        "cmvuz5dhe000clv480xhv1sl6",
+        "cmvuz5dhj000klv48yumn677b",
+        "cmvuz5dhb0006lv485f6k04zb",
+        "cmvuz5dht0016lv48cutup9su",
+        "core2-harness-20261030-front-range-30503-355m-product_type",
+        "cmvuz5dhq0010lv4859eueykk",
+        "cmvuz5dhs0014lv485e76flhv",
+        "cmvuz5dhh000glv48zs3f7gqw",
+        "cmvuz5dhz001ilv48fwmhj4xd",
+        "cmvuz5dhd000alv48qtcvmu8z",
+        "core2-harness-20261030-front-range-30503-355m-species",
+        "cmvuz5dhc0008lv48rlpqyel7",
+        "cmvuz5di2001mlv48vavcpptk",
+        "cmvuz5dhv001alv483iboyh3u",
+        "cmvuz5dim002elv48odv3uv8a",
+        "cmvuz5diq002mlv48oduwwcum",
+        "cmvuz5dj00038lv48grifrv6w",
+        "cmvuz5dib001qlv483hlf321y",
+        "cmvuz5diw0030lv48ajg42pal",
+        "cmvuz5dix0032lv48skbs1lnb",
+        "cmvuz5dih0022lv480c566kh3",
+        "cmvuz5dij0026lv48tx0x0mgz",
+        "cmvuz5dic001slv48rrybsnqc",
+        "cmvuz5dip002klv48na4fcq9v",
+        "cmvuz5dio002ilv48d2c31xim",
+        "cmvuz5dil002clv486n8gikmc",
+        "cmvuz5dik002alv48wq3x6204",
+        "cmvuz5dj1003alv4831oo9lu8",
+        "cmvuz5din002glv48awifv4kt",
+        "cmvuz5dir002qlv487dmccs34",
+        "cmvuz5div002wlv48lofz60uu",
+        "cmvuz5diy0034lv483qrnpcpw",
+        "cmvuz5dig0020lv48xitj5xlc",
+        "cmvuz5dij0028lv489w7dd7p0",
+        "cmvuz5did001ulv48dt3dk64q",
+        "cmvuz5dj2003clv48eck94yu8",
+        "cmvuz5diu002ulv484et0tmts",
+        "core2-harness-20261030-web-master-30104-355m-product_type",
+        "cmvuz5diq002olv48kdlhuxad",
+        "cmvuz5dis002slv485bea6ymz",
+        "cmvuz5dii0024lv48i6ig432q",
+        "cmvuz5diz0036lv4878a8zi5t",
+        "cmvuz5dif001ylv48bez964fw",
+        "core2-harness-20261030-web-master-30104-355m-species",
+        "cmvuz5die001wlv48q14e66od",
+        "cmvuz5dj3003elv48r1fgyvmu",
+        "cmvuz5div002ylv48d9x6mt9q"
+      ],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Both exact manufacturer identities",
+        "REVIEW_REQUIRED: Current normalized shared attributes and sourced differences",
+        "REVIEW_REQUIRED: Reviewed same-job tradeoffs and substitution limits"
+      ],
+      "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+    },
+    "internal_link_parents": [
+      "hub:demo-harnesses",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-08",
+      "step6-intent-cf4eee299f3fa0da"
+    ],
+    "internal_link_children": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "step6-intent-cf4eee299f3fa0da"
+    ],
+    "sibling_candidates": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-03"
+    ],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Article"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": true,
+      "medical_review_required": false,
+      "comparison_qualified": true,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:who_should_choose_each_reviewed",
+      "MISSING:comparison_limitations_reviewed",
+      "MISSING:original_library_reconciliation"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "AFFILIATE_LINK_NEEDED",
+    "duplicate_risk": "LOW_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "REWORK_EXISTING",
+      "existing_manifest_id": "pilot-20261030-07",
+      "existing_content_id": "harness-draft-20261030-07",
+      "existing_url": "/compare/ruffwear-front-range-vs-web-master",
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/187/proposal/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/5/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/5/seoAeoGeo/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+    },
+    "value_forecast": {
+      "why_exist": "Choose between the two exact harness variants for a documented walking job",
+      "question": "ruffwear front range vs web master",
+      "distinct_data": "Source-backed shared dimensions and attachment differences with unknown cells visibly NOT VERIFIED",
+      "next_decision": "Read the relevant exact review or measure before selecting a size"
+    },
+    "best_for": null,
+    "guide_plan": null,
+    "scope": "PILOT",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "pilot-20261030-08",
+    "page_type": "GUIDE",
+    "status": "HOLD_DATA",
+    "priority": "P0",
+    "primary_query": "how to measure a dog for a harness",
+    "secondary_queries": [],
+    "intent_group_id": "intent-5e2e39c6d14ff87f",
+    "intent": "SIZE_PRODUCT",
+    "user_job": "Learn to measure and interpret a manufacturer chart before choosing size",
+    "species": "DOG",
+    "product_family": "DOG_HARNESS",
+    "entity_a": null,
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": null,
+    "parent_page_id": "hub:demo-harnesses",
+    "provisional_slug": "/guides/how-to-measure-a-dog-for-a-harness",
+    "canonical_owner": "pilot-20261030-08",
+    "canonical_intent_owner": "pilot-20261030-08",
+    "provisional_canonical_query": "how to measure a dog for a harness",
+    "preferred_page_family": "GUIDE",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "manufacturer_measurement_instructions_reviewed",
+      "measurement_landmarks_verified",
+      "between_size_guidance_scoped",
+      "size_chart_in",
+      "original_library_reconciliation"
+    ],
+    "available_data": [
+      "size_chart_in"
+    ],
+    "missing_critical_fields": [
+      "manufacturer_measurement_instructions_reviewed",
+      "measurement_landmarks_verified",
+      "between_size_guidance_scoped",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "original_measurement_diagram"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "measurement-to-variant-checklist",
+        "purpose": "Chest measurement location, explicit units and chart interpretation with boundary uncertainty; no breed-fit inference",
+        "input_fields": [
+          "manufacturer_measurement_instructions_reviewed",
+          "measurement_landmarks_verified",
+          "between_size_guidance_scoped",
+          "size_chart_in"
+        ],
+        "available_inputs": [
+          "size_chart_in"
+        ],
+        "missing_inputs": [
+          "manufacturer_measurement_instructions_reviewed",
+          "measurement_landmarks_verified",
+          "between_size_guidance_scoped"
+        ]
+      }
+    ],
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Authoritative measurement instructions with actual measurement location",
+      "Model-specific chart and between-size instructions",
+      "Editor review of units/boundaries and explanation"
+    ],
+    "source_coverage": {
+      "available_source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "available_observation_ids": [
+        "cmvuz5dhz001ilv48fwmhj4xd",
+        "cmvuz5diz0036lv4878a8zi5t"
+      ],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Authoritative measurement instructions with actual measurement location",
+        "REVIEW_REQUIRED: Model-specific chart and between-size instructions",
+        "REVIEW_REQUIRED: Editor review of units/boundaries and explanation"
+      ],
+      "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+    },
+    "internal_link_parents": [
+      "hub:demo-harnesses",
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-03"
+    ],
+    "internal_link_children": [
+      "pilot-20261030-07"
+    ],
+    "sibling_candidates": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-03"
+    ],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Article"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": true,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:manufacturer_measurement_instructions_reviewed",
+      "MISSING:measurement_landmarks_verified",
+      "MISSING:between_size_guidance_scoped",
+      "MISSING:original_library_reconciliation"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "NO_AFFILIATE_REQUIRED",
+    "duplicate_risk": "LOW_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "REWORK_EXISTING",
+      "existing_manifest_id": "pilot-20261030-08",
+      "existing_content_id": null,
+      "existing_url": "/guides/how-to-measure-a-dog-for-a-harness",
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/3/proposal/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/7/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/7/seoAeoGeo/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+    },
+    "value_forecast": {
+      "why_exist": "Learn to measure and interpret a manufacturer chart before choosing size",
+      "question": "how to measure a dog for a harness",
+      "distinct_data": "Chest measurement location, explicit units and chart interpretation with boundary uncertainty; no breed-fit inference",
+      "next_decision": "Apply measurements to the exact review/comparison, without assuming a breed fit"
+    },
+    "best_for": null,
+    "guide_plan": {
+      "concept": "Measure girth at the specified landmark and consult that exact model's size chart",
+      "supports": [
+        "pilot-20261030-07"
+      ],
+      "reduces_repetition": "Keep this specific explanation in one canonical guide and reference it only when needed by a relevant decision page.",
+      "distinct_intent": "Learn to measure and interpret a manufacturer chart before choosing size"
+    },
+    "scope": "PILOT",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "step6-intent-6c120cf27450f495",
+    "page_type": "GUIDE",
+    "status": "HOLD_DATA",
+    "priority": "P0",
+    "primary_query": "how to clean a dog harness",
+    "secondary_queries": [],
+    "intent_group_id": "intent-6c120cf27450f495",
+    "intent": "MAINTAIN_PRODUCT",
+    "user_job": "Clean equipment according to its actual manufacturer instructions",
+    "species": "DOG",
+    "product_family": "DOG_HARNESS",
+    "entity_a": null,
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": null,
+    "parent_page_id": "hub:demo-harnesses",
+    "provisional_slug": "/guides/how-to-clean-a-dog-harness",
+    "canonical_owner": "step6-intent-6c120cf27450f495",
+    "canonical_intent_owner": "step6-intent-6c120cf27450f495",
+    "provisional_canonical_query": "how to clean a dog harness",
+    "preferred_page_family": "GUIDE",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "care",
+      "care_instruction_scope_reviewed",
+      "hardware_inspection_guidance_sourced",
+      "drying_guidance_sourced",
+      "original_library_reconciliation"
+    ],
+    "available_data": [
+      "care"
+    ],
+    "missing_critical_fields": [
+      "care_instruction_scope_reviewed",
+      "hardware_inspection_guidance_sourced",
+      "drying_guidance_sourced",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "original_care_diagram"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "care-by-material-instruction-matrix",
+        "purpose": "Model-scoped care/drying and hardware checks, with no universal washing assumption",
+        "input_fields": [
+          "care",
+          "care_instruction_scope_reviewed",
+          "hardware_inspection_guidance_sourced",
+          "drying_guidance_sourced"
+        ],
+        "available_inputs": [
+          "care"
+        ],
+        "missing_inputs": [
+          "care_instruction_scope_reviewed",
+          "hardware_inspection_guidance_sourced",
+          "drying_guidance_sourced"
+        ]
+      }
+    ],
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Exact model manufacturer care instructions",
+      "Sourced hardware inspection/replacement guidance",
+      "Review of material differences and warning scope"
+    ],
+    "source_coverage": {
+      "available_source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "available_observation_ids": [
+        "cmvuz5dhx001elv484p8n1nr1",
+        "cmvuz5dix0032lv48skbs1lnb"
+      ],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Exact model manufacturer care instructions",
+        "REVIEW_REQUIRED: Sourced hardware inspection/replacement guidance",
+        "REVIEW_REQUIRED: Review of material differences and warning scope"
+      ],
+      "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+    },
+    "internal_link_parents": [
+      "hub:demo-harnesses",
+      "pilot-20261030-05",
+      "pilot-20261030-06"
+    ],
+    "internal_link_children": [
+      "pilot-20261030-05"
+    ],
+    "sibling_candidates": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-cf4eee299f3fa0da",
+      "pilot-20261030-03"
+    ],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Article"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": true,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:care_instruction_scope_reviewed",
+      "MISSING:hardware_inspection_guidance_sourced",
+      "MISSING:drying_guidance_sourced",
+      "MISSING:original_library_reconciliation"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "NO_AFFILIATE_REQUIRED",
+    "duplicate_risk": "LOW_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "NEW_CANDIDATE",
+      "existing_manifest_id": null,
+      "existing_content_id": null,
+      "existing_url": null,
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/4/proposal/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+    },
+    "value_forecast": {
+      "why_exist": "Clean equipment according to its actual manufacturer instructions",
+      "question": "how to clean a dog harness",
+      "distinct_data": "Model-scoped care/drying and hardware checks, with no universal washing assumption",
+      "next_decision": "Consult the exact review for model instructions; reassess equipment condition"
+    },
+    "best_for": null,
+    "guide_plan": {
+      "concept": "Separate permitted cleaning, drying and inspection instructions by actual model/material",
+      "supports": [
+        "pilot-20261030-05"
+      ],
+      "reduces_repetition": "Keep this specific explanation in one canonical guide and reference it only when needed by a relevant decision page.",
+      "distinct_intent": "Clean equipment according to its actual manufacturer instructions"
+    },
+    "scope": "PILOT",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "step6-intent-cf4eee299f3fa0da",
+    "page_type": "GUIDE",
+    "status": "HOLD_DATA",
+    "priority": "P0",
+    "primary_query": "front clip vs back clip harness",
+    "secondary_queries": [],
+    "intent_group_id": "intent-cf4eee299f3fa0da",
+    "intent": "UNDERSTAND_FEATURE",
+    "user_job": "Understand attachment design before choosing or using a harness",
+    "species": "DOG",
+    "product_family": "DOG_HARNESS",
+    "entity_a": null,
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": null,
+    "parent_page_id": "hub:demo-harnesses",
+    "provisional_slug": "/guides/front-clip-vs-back-clip-harness",
+    "canonical_owner": "step6-intent-cf4eee299f3fa0da",
+    "canonical_intent_owner": "step6-intent-cf4eee299f3fa0da",
+    "provisional_canonical_query": "front clip vs back clip harness",
+    "preferred_page_family": "GUIDE",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "front_attachment_available",
+      "leash_attachment_points",
+      "attachment_definitions_sourced",
+      "mechanics_limits_reviewed",
+      "walking_use_scope_reviewed",
+      "original_library_reconciliation"
+    ],
+    "available_data": [
+      "front_attachment_available",
+      "leash_attachment_points"
+    ],
+    "missing_critical_fields": [
+      "attachment_definitions_sourced",
+      "mechanics_limits_reviewed",
+      "walking_use_scope_reviewed",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "original_attachment_diagram"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "coexisting-attachment-design-map",
+        "purpose": "Explain front/back attachment mechanics and coexisting points, not mutually exclusive product rankings",
+        "input_fields": [
+          "front_attachment_available",
+          "leash_attachment_points",
+          "attachment_definitions_sourced",
+          "mechanics_limits_reviewed",
+          "walking_use_scope_reviewed"
+        ],
+        "available_inputs": [
+          "front_attachment_available",
+          "leash_attachment_points"
+        ],
+        "missing_inputs": [
+          "attachment_definitions_sourced",
+          "mechanics_limits_reviewed",
+          "walking_use_scope_reviewed"
+        ]
+      }
+    ],
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Manufacturer attachment diagrams and instructions",
+      "Reliable educational source on configuration and use limits",
+      "Editorial review separating design facts from untested effectiveness/safety"
+    ],
+    "source_coverage": {
+      "available_source_ids": [
+        "harness-source-front-page",
+        "harness-source-web-page"
+      ],
+      "available_observation_ids": [
+        "cmvuz5dhn000ulv48umn62kad",
+        "cmvuz5dhm000slv48obs6k3rc",
+        "cmvuz5dio002ilv48d2c31xim",
+        "cmvuz5din002glv48awifv4kt"
+      ],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Manufacturer attachment diagrams and instructions",
+        "REVIEW_REQUIRED: Reliable educational source on configuration and use limits",
+        "REVIEW_REQUIRED: Editorial review separating design facts from untested effectiveness/safety"
+      ],
+      "provenance_artifact": "docs/data-governance/2026-10-31/step-6/FACT-INPUTS.json"
+    },
+    "internal_link_parents": [
+      "hub:demo-harnesses",
+      "pilot-20261030-07"
+    ],
+    "internal_link_children": [
+      "pilot-20261030-07"
+    ],
+    "sibling_candidates": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "pilot-20261030-03"
+    ],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Article"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": true,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:attachment_definitions_sourced",
+      "MISSING:mechanics_limits_reviewed",
+      "MISSING:walking_use_scope_reviewed",
+      "MISSING:original_library_reconciliation"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "NO_AFFILIATE_REQUIRED",
+    "duplicate_risk": "MEDIUM_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "NEW_CANDIDATE",
+      "existing_manifest_id": null,
+      "existing_content_id": null,
+      "existing_url": null,
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/2/proposal/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/6/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/6/seoAeoGeo/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+    },
+    "value_forecast": {
+      "why_exist": "Understand attachment design before choosing or using a harness",
+      "question": "front clip vs back clip harness",
+      "distinct_data": "Explain front/back attachment mechanics and coexisting points, not mutually exclusive product rankings",
+      "next_decision": "Compare source-backed configurations in the two review candidates"
+    },
+    "best_for": null,
+    "guide_plan": {
+      "concept": "Front and back attachment positions may coexist on one product; design is not proof of pulling effectiveness",
+      "supports": [
+        "pilot-20261030-07"
+      ],
+      "reduces_repetition": "Keep this specific explanation in one canonical guide and reference it only when needed by a relevant decision page.",
+      "distinct_intent": "Understand attachment design before choosing or using a harness"
+    },
+    "scope": "PILOT",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "pilot-20261030-03",
+    "page_type": "BEST_FOR",
+    "status": "HOLD_DATA",
+    "priority": "P1",
+    "primary_query": "small dog harness",
+    "secondary_queries": [
+      "dog harness for small dogs"
+    ],
+    "intent_group_id": "intent-6112aa018804adc9",
+    "intent": "BUY_NOW",
+    "user_job": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+    "species": "DOG",
+    "product_family": "DOG_HARNESS",
+    "entity_a": null,
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": null,
+    "parent_page_id": "hub:demo-harnesses",
+    "provisional_slug": "/best/dog-harnesses/small-dogs",
+    "canonical_owner": "pilot-20261030-03",
+    "canonical_intent_owner": "pilot-20261030-03",
+    "provisional_canonical_query": "small dog harness",
+    "preferred_page_family": "BEST_FOR",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "small_fit_requirements_defined",
+      "eligible_distinct_product_set",
+      "variant_size_ranges_verified",
+      "bulk_dimensions_verified",
+      "fit_exclusions_verified",
+      "approved_use_case_method",
+      "meaningful_differentiation_verified",
+      "original_library_reconciliation"
+    ],
+    "available_data": [],
+    "missing_critical_fields": [
+      "small_fit_requirements_defined",
+      "eligible_distinct_product_set",
+      "variant_size_ranges_verified",
+      "bulk_dimensions_verified",
+      "fit_exclusions_verified",
+      "approved_use_case_method",
+      "meaningful_differentiation_verified",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "weight_range"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "SELECTION",
+      "CALCULATED",
+      "COMPARATIVE"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "measured-small-body-fit-eligibility",
+        "purpose": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+        "input_fields": [
+          "small_fit_requirements_defined",
+          "eligible_distinct_product_set",
+          "variant_size_ranges_verified",
+          "bulk_dimensions_verified",
+          "fit_exclusions_verified",
+          "approved_use_case_method",
+          "meaningful_differentiation_verified"
+        ],
+        "available_inputs": [],
+        "missing_inputs": [
+          "small_fit_requirements_defined",
+          "eligible_distinct_product_set",
+          "variant_size_ranges_verified",
+          "bulk_dimensions_verified",
+          "fit_exclusions_verified",
+          "approved_use_case_method",
+          "meaningful_differentiation_verified"
+        ]
+      }
+    ],
+    "template_family": "BEST_FOR_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Exact variant sizing/manual sources for a sufficient verified candidate set",
+      "Sourced bulk/fit exclusions",
+      "Explicit owner-reviewed measurable method; no performance or breed inference"
+    ],
+    "source_coverage": {
+      "available_source_ids": [],
+      "available_observation_ids": [],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Exact variant sizing/manual sources for a sufficient verified candidate set",
+        "REVIEW_REQUIRED: Sourced bulk/fit exclusions",
+        "REVIEW_REQUIRED: Explicit owner-reviewed measurable method; no performance or breed inference"
+      ],
+      "provenance_artifact": null
+    },
+    "internal_link_parents": [
+      "hub:demo-harnesses"
+    ],
+    "internal_link_children": [
+      "pilot-20261030-08"
+    ],
+    "sibling_candidates": [
+      "pilot-20261030-05",
+      "pilot-20261030-06",
+      "pilot-20261030-07",
+      "pilot-20261030-08",
+      "step6-intent-6c120cf27450f495",
+      "step6-intent-cf4eee299f3fa0da"
+    ],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "ItemList"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": null,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": null,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:small_fit_requirements_defined",
+      "MISSING:eligible_distinct_product_set",
+      "MISSING:variant_size_ranges_verified",
+      "MISSING:bulk_dimensions_verified",
+      "MISSING:fit_exclusions_verified",
+      "MISSING:approved_use_case_method",
+      "MISSING:meaningful_differentiation_verified",
+      "MISSING:original_library_reconciliation",
+      "NO_READY_SMALL_FIT_METHOD_OR_ELIGIBLE_PRODUCT_SET"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "AFFILIATE_LINK_NEEDED",
+    "duplicate_risk": "LOW_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "REWORK_EXISTING",
+      "existing_manifest_id": "pilot-20261030-03",
+      "existing_content_id": null,
+      "existing_url": "/best/dog-harnesses/small-dogs",
+      "research_references": [],
+      "decision": "HOLD",
+      "rationale": "Continue the existing private canonical owner and retained slug; no duplicate CMS record or body generated. Original-library/semantic reconciliation still required."
+    },
+    "value_forecast": {
+      "why_exist": "Select a harness using a small dog's actual dimensions and relevant fit constraints",
+      "question": "small dog harness",
+      "distinct_data": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+      "next_decision": "Measure first and inspect exact product reviews when sufficient candidates are verified"
+    },
+    "best_for": {
+      "minimum_verified_products": 3,
+      "currently_verified_products": 2,
+      "currently_eligible_products": 0,
+      "minimum_required_fields": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified"
+      ],
+      "field_coverage": null,
+      "use_case_method_status": "NOT_DEFINED_FOR_SMALL_FIT",
+      "eligibility_method_status": "FEATURE_ONLY_PENDING_REVIEW_NOT_SMALL_FIT",
+      "comparison_data_status": "PAIR_INPUTS_ONLY_NOT_SMALL_PRODUCT_SET",
+      "meaningful_differentiation_pass": null,
+      "conflict_pass": null,
+      "trigger": [
+        "At least three genuinely different eligible exact products under a reviewed small-fit definition",
+        "Measured size/bulk/compatibility requirements defined and 100% critical field coverage",
+        "Approved use-case and eligibility methods; no critical source conflicts",
+        "Meaningful small-fit differentiation and current shared comparison attributes",
+        "Source, freshness, duplicate, localized SERP and editorial gates pass"
+      ],
+      "minimum_basis": "Provisional editorial minimum for this multi-product measured-small-fit selection only; requires method review. Not a global product minimum, and the two Medium variants are not verified small-dog candidates."
+    },
+    "guide_plan": null,
+    "scope": "EXPANSION",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "step6-intent-4da355cc66ea5c1d",
+    "page_type": "GUIDE",
+    "status": "HOLD_DATA",
+    "priority": "P1",
+    "primary_query": "how to choose a dog leash",
+    "secondary_queries": [],
+    "intent_group_id": "intent-4da355cc66ea5c1d",
+    "intent": "CHOOSE_PRODUCT",
+    "user_job": "Learn which leash dimensions and connections suit a specified walking setup",
+    "species": "DOG",
+    "product_family": "DOG_LEASH",
+    "entity_a": null,
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": null,
+    "parent_page_id": "hub:demo-leashes",
+    "provisional_slug": "/guides/how-to-choose-a-dog-leash",
+    "canonical_owner": "step6-intent-4da355cc66ea5c1d",
+    "canonical_intent_owner": "step6-intent-4da355cc66ea5c1d",
+    "provisional_canonical_query": "how to choose a dog leash",
+    "preferred_page_family": "GUIDE",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "leash_use_context_reviewed",
+      "length_options_sourced",
+      "hardware_compatibility_sourced",
+      "handling_limits_sourced",
+      "original_library_reconciliation"
+    ],
+    "available_data": [],
+    "missing_critical_fields": [
+      "leash_use_context_reviewed",
+      "length_options_sourced",
+      "hardware_compatibility_sourced",
+      "handling_limits_sourced",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "verified_leash_examples"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "leash-length-hardware-use-checklist",
+        "purpose": "Length, hardware compatibility and handling conditions; no borrowed harness spec requirements",
+        "input_fields": [
+          "leash_use_context_reviewed",
+          "length_options_sourced",
+          "hardware_compatibility_sourced",
+          "handling_limits_sourced"
+        ],
+        "available_inputs": [],
+        "missing_inputs": [
+          "leash_use_context_reviewed",
+          "length_options_sourced",
+          "hardware_compatibility_sourced",
+          "handling_limits_sourced"
+        ]
+      }
+    ],
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Manufacturer leash length and hardware instructions",
+      "Authoritative handling/compatibility guidance",
+      "Source-reviewed limits without strength or safety guarantees"
+    ],
+    "source_coverage": {
+      "available_source_ids": [],
+      "available_observation_ids": [],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Manufacturer leash length and hardware instructions",
+        "REVIEW_REQUIRED: Authoritative handling/compatibility guidance",
+        "REVIEW_REQUIRED: Source-reviewed limits without strength or safety guarantees"
+      ],
+      "provenance_artifact": null
+    },
+    "internal_link_parents": [
+      "hub:demo-leashes"
+    ],
+    "internal_link_children": [],
+    "sibling_candidates": [],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Article"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": null,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:leash_use_context_reviewed",
+      "MISSING:length_options_sourced",
+      "MISSING:hardware_compatibility_sourced",
+      "MISSING:handling_limits_sourced",
+      "MISSING:original_library_reconciliation"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "NO_AFFILIATE_REQUIRED",
+    "duplicate_risk": "MEDIUM_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "NEW_CANDIDATE",
+      "existing_manifest_id": null,
+      "existing_content_id": null,
+      "existing_url": null,
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/8/proposal/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/32/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/32/seoAeoGeo/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+    },
+    "value_forecast": {
+      "why_exist": "Learn which leash dimensions and connections suit a specified walking setup",
+      "question": "how to choose a dog leash",
+      "distinct_data": "Length, hardware compatibility and handling conditions; no borrowed harness spec requirements",
+      "next_decision": "Return to the existing leash hub; product-specific links require future verified entities"
+    },
+    "best_for": null,
+    "guide_plan": {
+      "concept": "Select length, hardware and handling setup from actual use constraints",
+      "supports": [],
+      "reduces_repetition": "Keep this specific explanation in one canonical guide and reference it only when needed by a relevant decision page.",
+      "distinct_intent": "Learn which leash dimensions and connections suit a specified walking setup"
+    },
+    "scope": "EXPANSION",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "step6-intent-6085f1a744639c46",
+    "page_type": "GUIDE",
+    "status": "HOLD_DATA",
+    "priority": "P2",
+    "primary_query": "how to measure dog paws",
+    "secondary_queries": [],
+    "intent_group_id": "intent-6085f1a744639c46",
+    "intent": "SIZE_PRODUCT",
+    "user_job": "Learn the measurements needed by a paw-product size chart",
+    "species": "DOG",
+    "product_family": "PAW_PROTECTION",
+    "entity_a": null,
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": null,
+    "parent_page_id": "hub:demo-paws",
+    "provisional_slug": "/guides/how-to-measure-dog-paws",
+    "canonical_owner": "step6-intent-6085f1a744639c46",
+    "canonical_intent_owner": "step6-intent-6085f1a744639c46",
+    "provisional_canonical_query": "how to measure dog paws",
+    "preferred_page_family": "GUIDE",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "paw_measurement_protocol_sourced",
+      "paw_width_length_landmarks_sourced",
+      "brand_chart_scope_reviewed",
+      "between_size_rules_reviewed",
+      "original_library_reconciliation"
+    ],
+    "available_data": [],
+    "missing_critical_fields": [
+      "paw_measurement_protocol_sourced",
+      "paw_width_length_landmarks_sourced",
+      "brand_chart_scope_reviewed",
+      "between_size_rules_reviewed",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "original_paw_diagram"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "loaded-paw-measurement-protocol",
+        "purpose": "Brand-specific length/width measurement and chart interpretation; no harness girth reuse",
+        "input_fields": [
+          "paw_measurement_protocol_sourced",
+          "paw_width_length_landmarks_sourced",
+          "brand_chart_scope_reviewed",
+          "between_size_rules_reviewed"
+        ],
+        "available_inputs": [],
+        "missing_inputs": [
+          "paw_measurement_protocol_sourced",
+          "paw_width_length_landmarks_sourced",
+          "brand_chart_scope_reviewed",
+          "between_size_rules_reviewed"
+        ]
+      }
+    ],
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Manufacturer paw-product measurement instructions",
+      "Exact length/width chart scope",
+      "Editorial review of weight-bearing measurement and model-specific limits"
+    ],
+    "source_coverage": {
+      "available_source_ids": [],
+      "available_observation_ids": [],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Manufacturer paw-product measurement instructions",
+        "REVIEW_REQUIRED: Exact length/width chart scope",
+        "REVIEW_REQUIRED: Editorial review of weight-bearing measurement and model-specific limits"
+      ],
+      "provenance_artifact": null
+    },
+    "internal_link_parents": [
+      "hub:demo-paws",
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "internal_link_children": [
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "sibling_candidates": [
+      "step6-intent-6bdcc04808d5c3cf"
+    ],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Article"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": null,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:paw_measurement_protocol_sourced",
+      "MISSING:paw_width_length_landmarks_sourced",
+      "MISSING:brand_chart_scope_reviewed",
+      "MISSING:between_size_rules_reviewed",
+      "MISSING:original_library_reconciliation"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "NO_AFFILIATE_REQUIRED",
+    "duplicate_risk": "MEDIUM_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "NEW_CANDIDATE",
+      "existing_manifest_id": null,
+      "existing_content_id": null,
+      "existing_url": null,
+      "research_references": [
+        "docs/research/2026-10-22/research-data.json#/briefPlans/28/proposal/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/26/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/26/seoAeoGeo/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+    },
+    "value_forecast": {
+      "why_exist": "Learn the measurements needed by a paw-product size chart",
+      "question": "how to measure dog paws",
+      "distinct_data": "Brand-specific length/width measurement and chart interpretation; no harness girth reuse",
+      "next_decision": "Use the paw-protection hub; any product advice waits for exact verified paw products"
+    },
+    "best_for": null,
+    "guide_plan": {
+      "concept": "Measure paws according to the selected manufacturer's length/width procedure",
+      "supports": [
+        "step6-intent-6bdcc04808d5c3cf"
+      ],
+      "reduces_repetition": "Keep this specific explanation in one canonical guide and reference it only when needed by a relevant decision page.",
+      "distinct_intent": "Learn the measurements needed by a paw-product size chart"
+    },
+    "scope": "EXPANSION",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  },
+  {
+    "page_id": "step6-intent-6bdcc04808d5c3cf",
+    "page_type": "GUIDE",
+    "status": "HOLD_DATA",
+    "priority": "P2",
+    "primary_query": "how to keep dog socks on",
+    "secondary_queries": [],
+    "intent_group_id": "intent-6bdcc04808d5c3cf",
+    "intent": "SOLVE_FIT_PROBLEM",
+    "user_job": "Resolve sock retention through sourced fit and use instructions",
+    "species": "DOG",
+    "product_family": "PAW_PROTECTION",
+    "entity_a": null,
+    "entity_b": null,
+    "use_case_id": null,
+    "feature_id": null,
+    "brand_id": null,
+    "parent_page_id": "hub:demo-paws",
+    "provisional_slug": "/guides/how-to-keep-dog-socks-on",
+    "canonical_owner": "step6-intent-6bdcc04808d5c3cf",
+    "canonical_intent_owner": "step6-intent-6bdcc04808d5c3cf",
+    "provisional_canonical_query": "how to keep dog socks on",
+    "preferred_page_family": "GUIDE",
+    "index_recommendation": "CONDITIONAL_FUTURE_INDEX",
+    "required_data": [
+      "sock_fit_instructions_sourced",
+      "retention_methods_sourced",
+      "supervision_limits_sourced",
+      "removal_warning_scope_reviewed",
+      "original_library_reconciliation"
+    ],
+    "available_data": [],
+    "missing_critical_fields": [
+      "sock_fit_instructions_sourced",
+      "retention_methods_sourced",
+      "supervision_limits_sourced",
+      "removal_warning_scope_reviewed",
+      "original_library_reconciliation"
+    ],
+    "missing_optional_fields": [
+      "verified_sock_examples"
+    ],
+    "data_readiness": "HOLD_DATA",
+    "unique_value_types": [
+      "ORIGINAL"
+    ],
+    "unique_modules": [
+      {
+        "module_id": "sock-fit-retention-troubleshooting",
+        "purpose": "Sizing and manufacturer-approved retention checks; no invented medical, traction or injury-prevention claims",
+        "input_fields": [
+          "sock_fit_instructions_sourced",
+          "retention_methods_sourced",
+          "supervision_limits_sourced",
+          "removal_warning_scope_reviewed"
+        ],
+        "available_inputs": [],
+        "missing_inputs": [
+          "sock_fit_instructions_sourced",
+          "retention_methods_sourced",
+          "supervision_limits_sourced",
+          "removal_warning_scope_reviewed"
+        ]
+      }
+    ],
+    "template_family": "GUIDE_TEMPLATE",
+    "template_version": "planned-v1",
+    "source_requirements": [
+      "Exact sock manufacturer fit/retention instructions",
+      "Source-backed supervision and removal limitations",
+      "Qualified review if any medical/skin concern is later introduced"
+    ],
+    "source_coverage": {
+      "available_source_ids": [],
+      "available_observation_ids": [],
+      "missing_requirements": [
+        "REVIEW_REQUIRED: Exact sock manufacturer fit/retention instructions",
+        "REVIEW_REQUIRED: Source-backed supervision and removal limitations",
+        "REVIEW_REQUIRED: Qualified review if any medical/skin concern is later introduced"
+      ],
+      "provenance_artifact": null
+    },
+    "internal_link_parents": [
+      "hub:demo-paws",
+      "step6-intent-6085f1a744639c46"
+    ],
+    "internal_link_children": [
+      "step6-intent-6085f1a744639c46"
+    ],
+    "sibling_candidates": [
+      "step6-intent-6085f1a744639c46"
+    ],
+    "comparison_candidates": [],
+    "schema_candidate_types": [
+      "BreadcrumbList",
+      "Article"
+    ],
+    "visible_content_requirements": [
+      "Actual author/reviewer and current source dates",
+      "Module inputs must be visible, sourced and scoped",
+      "No fake testing, prices, ratings, performance or safety claims"
+    ],
+    "quality_gate_state": {
+      "intent_valid": true,
+      "data_sufficient": false,
+      "entity_distinct": true,
+      "serp_supported": null,
+      "unique_value_possible": true,
+      "duplicate_pass": null,
+      "source_coverage_pass": false,
+      "freshness_pass": null,
+      "medical_review_required": false,
+      "comparison_qualified": null,
+      "image_required": false,
+      "image_rights_pass": null,
+      "editorial_review_pass": false,
+      "eligible_for_brief": false
+    },
+    "hold_reasons": [
+      "ORIGINAL_LIBRARY_AND_FULL_BRIEF_RECONCILIATION_REQUIRED",
+      "LOCALIZED_RANKED_SERP_UNCONFIRMED",
+      "SOURCE_SCOPE_AND_EDITORIAL_REVIEW_REQUIRED",
+      "MISSING:sock_fit_instructions_sourced",
+      "MISSING:retention_methods_sourced",
+      "MISSING:supervision_limits_sourced",
+      "MISSING:removal_warning_scope_reviewed",
+      "MISSING:original_library_reconciliation"
+    ],
+    "image_requirement": "NO_PRODUCT_IMAGE_REQUIRED",
+    "image_status": "NO_PRODUCT_IMAGE_REQUIRED; any original diagram remains optional",
+    "affiliate_status": "NO_AFFILIATE_REQUIRED",
+    "duplicate_risk": "LOW_RISK",
+    "medical_review_required": false,
+    "reconciliation": {
+      "action": "NEW_CANDIDATE",
+      "existing_manifest_id": null,
+      "existing_content_id": null,
+      "existing_url": null,
+      "research_references": [
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/27/primaryKeyword",
+        "docs/research/2026-10-22/phase-1-roadmap.json#/articles/27/seoAeoGeo/primaryKeyword"
+      ],
+      "decision": "HOLD",
+      "rationale": "One planning owner for the validated distinct job; extend its existing research references rather than creating a new brief. Original-library/body review remains required."
+    },
+    "value_forecast": {
+      "why_exist": "Resolve sock retention through sourced fit and use instructions",
+      "question": "how to keep dog socks on",
+      "distinct_data": "Sizing and manufacturer-approved retention checks; no invented medical, traction or injury-prevention claims",
+      "next_decision": "Measure paws first; consult the paw hub without implying a verified sock shortlist"
+    },
+    "best_for": null,
+    "guide_plan": {
+      "concept": "Check size and allowed retention steps before adding unapproved improvised fasteners",
+      "supports": [
+        "step6-intent-6085f1a744639c46"
+      ],
+      "reduces_repetition": "Keep this specific explanation in one canonical guide and reference it only when needed by a relevant decision page.",
+      "distinct_intent": "Resolve sock retention through sourced fit and use instructions"
+    },
+    "scope": "EXPANSION",
+    "method_version": "manifest-v1",
+    "created_at": "2026-10-31T15:10:16.189Z",
+    "updated_at": "2026-10-31T15:10:16.189Z",
+    "public_route_created": false,
+    "schema_rendered": false
+  }
+]

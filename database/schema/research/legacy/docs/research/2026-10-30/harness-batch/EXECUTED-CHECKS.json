@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-30",
+  "lint": {
+    "passed": true
+  },
+  "unitTests": {
+    "passed": 57,
+    "failed": 0,
+    "skipped": 0
+  },
+  "databaseTests": {
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "existing isolated database :55433"
+  },
+  "productionBuild": {
+    "passed": true,
+    "prismaGenerate": true,
+    "typescript": true,
+    "deployed": false
+  },
+  "preservation": "BATCH-VALIDATION.json",
+  "reportedIndexReady": 0
+}

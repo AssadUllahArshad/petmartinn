@@ -1,0 +1,102 @@
+[
+  {
+    "grammar": "A",
+    "available": 38,
+    "sampled": 20
+  },
+  {
+    "grammar": "B",
+    "available": 3,
+    "sampled": 3
+  },
+  {
+    "grammar": "C",
+    "available": 15,
+    "sampled": 15
+  },
+  {
+    "grammar": "D",
+    "available": 38,
+    "sampled": 29
+  },
+  {
+    "grammar": "E",
+    "available": 45,
+    "sampled": 21
+  },
+  {
+    "grammar": "F",
+    "available": 36,
+    "sampled": 23
+  },
+  {
+    "grammar": "G",
+    "available": 2,
+    "sampled": 2
+  },
+  {
+    "grammar": "H",
+    "available": 28,
+    "sampled": 25
+  },
+  {
+    "grammar": "I",
+    "available": 45,
+    "sampled": 20
+  },
+  {
+    "grammar": "J",
+    "available": 29,
+    "sampled": 20
+  },
+  {
+    "grammar": "K",
+    "available": 19,
+    "sampled": 19
+  },
+  {
+    "grammar": "L",
+    "available": 11,
+    "sampled": 1
+  },
+  {
+    "grammar": "M",
+    "available": 0,
+    "sampled": 0
+  },
+  {
+    "grammar": "N",
+    "available": 3,
+    "sampled": 3
+  },
+  {
+    "grammar": "O",
+    "available": 3,
+    "sampled": 1
+  },
+  {
+    "grammar": "P",
+    "available": 9,
+    "sampled": 0
+  },
+  {
+    "grammar": "Q",
+    "available": 4,
+    "sampled": 4
+  },
+  {
+    "grammar": "R",
+    "available": 18,
+    "sampled": 12
+  },
+  {
+    "grammar": "S",
+    "available": 212,
+    "sampled": 41
+  },
+  {
+    "grammar": "T",
+    "available": 36,
+    "sampled": 20
+  }
+]

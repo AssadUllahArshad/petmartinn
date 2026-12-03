@@ -1,0 +1,429 @@
+{
+  "page_id": "pilot-20261030-03",
+  "brief_status": "BRIEF_BLOCKED",
+  "page_type": "BEST_FOR",
+  "query": "small dog harness",
+  "intent": "BUY_NOW",
+  "title": "Small-Dog Harness Selection — Blocked Research Plan",
+  "h1": "Small-Dog Harness Selection — Blocked Research Plan",
+  "quick_answer": "UNKNOWN: no approved small-fit method or qualified product set.",
+  "quick_answer_claim_ids": [],
+  "selection_criteria": [],
+  "table_rows": [],
+  "key_differences": [],
+  "who_it_is_for": [],
+  "who_should_avoid": [
+    {
+      "description": "UNKNOWN: no source-reviewed reader exclusion or individual fit verdict supplied",
+      "claim_ids": [],
+      "status": "UNKNOWN"
+    }
+  ],
+  "alternatives": [],
+  "faq": [],
+  "internal_links": [
+    {
+      "target_page_id": "hub:demo-harnesses",
+      "target_status": "EXISTING_DEVELOPMENT_HUB_NOINDEX",
+      "relationship": "PARENT_CONTEXT",
+      "suggested_anchor": "Dog Harnesses",
+      "reason": "Contextual parent identified by existing manifest; no public link emitted",
+      "renderability": "PLANNED_PRIVATE_ONLY"
+    },
+    {
+      "target_page_id": "pilot-20261030-08",
+      "target_status": "HOLD_DATA",
+      "relationship": "SUPPORTING_GUIDE",
+      "suggested_anchor": "our dog harness sizing guide",
+      "reason": "A future small-fit choice depends on actual measurements, never breed",
+      "renderability": "PLANNED_PRIVATE_ONLY"
+    }
+  ],
+  "source_notes": [],
+  "factual_warnings": [
+    "DIAGNOSTIC ONLY: candidate HOLD_DATA; not content approval",
+    "Do not claim hands-on testing or a ranked winner",
+    "Do not infer breed fit, comfort, safety or performance from design attributes",
+    "No qualified small-fit products or approved small-fit method; no selection criteria or ranking generated"
+  ],
+  "unknown_fields": [
+    {
+      "product_id": null,
+      "field": "small_fit_requirements_defined",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "eligible_distinct_product_set",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "variant_size_ranges_verified",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "bulk_dimensions_verified",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "fit_exclusions_verified",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "approved_use_case_method",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "meaningful_differentiation_verified",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    },
+    {
+      "product_id": null,
+      "field": "original_library_reconciliation",
+      "value": null,
+      "status": "UNKNOWN",
+      "reason": "Existing manifest critical requirement remains unresolved",
+      "decision_critical": true
+    }
+  ],
+  "claims_allowed": [],
+  "claims_blocked": [
+    {
+      "claim": "hands-on tested",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "hands_on_test_evidence"
+      ],
+      "required_review_type": "Actual testing evidence and editorial review"
+    },
+    {
+      "claim": "most durable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comparative_durability_testing"
+      ],
+      "required_review_type": "Comparative test methodology review"
+    },
+    {
+      "claim": "safest",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comparative_safety_evidence"
+      ],
+      "required_review_type": "Qualified safety review"
+    },
+    {
+      "claim": "vet recommended",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "named_veterinary_endorsement"
+      ],
+      "required_review_type": "Named qualified veterinary review"
+    },
+    {
+      "claim": "prevents injury",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "injury_prevention_evidence"
+      ],
+      "required_review_type": "Qualified medical/safety review"
+    },
+    {
+      "claim": "best overall",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "approved_overall_ranking_method"
+      ],
+      "required_review_type": "Reviewed explicit overall framework"
+    },
+    {
+      "claim": "comfortable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "comfort_testing_evidence"
+      ],
+      "required_review_type": "Source-backed scoped comfort evaluation"
+    },
+    {
+      "claim": "escape-proof",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "escape_resistance_evidence"
+      ],
+      "required_review_type": "Qualified design and evidence review"
+    },
+    {
+      "claim": "indestructible",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "destructive_testing_evidence"
+      ],
+      "required_review_type": "Source-backed durability review"
+    },
+    {
+      "claim": "waterproof",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "waterproof_performance_evidence"
+      ],
+      "required_review_type": "Scoped technical verification"
+    },
+    {
+      "claim": "machine washable",
+      "reason_blocked": "No current reviewed evidence for this exact claim; source design facts do not establish the asserted outcome",
+      "missing_evidence": [
+        "machine_wash_instructions"
+      ],
+      "required_review_type": "Exact manufacturer care-instruction verification"
+    }
+  ],
+  "evidence_summary": {
+    "verified_fields": 0,
+    "unknown_fields": 8,
+    "conflicts": 0,
+    "last_verified": null,
+    "decision_critical_fields_missing": [
+      "small_fit_requirements_defined",
+      "eligible_distinct_product_set",
+      "variant_size_ranges_verified",
+      "bulk_dimensions_verified",
+      "fit_exclusions_verified",
+      "approved_use_case_method",
+      "meaningful_differentiation_verified",
+      "original_library_reconciliation"
+    ]
+  },
+  "schema_version": "brief-v1",
+  "generator_version": "verified-brief-1.1.0",
+  "generated_at": "2026-10-31T22:53:19.000Z",
+  "method_version": "manifest-v1 / buyer-pair-1.0.0 / brief-policy-1.0.0",
+  "template_family": "BEST_FOR_TEMPLATE",
+  "diagnostic": true,
+  "best_for_readiness": {
+    "minimum_verified_products": 3,
+    "currently_verified_products": 2,
+    "currently_eligible_products": 0,
+    "minimum_required_fields": [
+      "small_fit_requirements_defined",
+      "eligible_distinct_product_set",
+      "variant_size_ranges_verified",
+      "bulk_dimensions_verified",
+      "fit_exclusions_verified",
+      "approved_use_case_method",
+      "meaningful_differentiation_verified"
+    ],
+    "field_coverage": null,
+    "use_case_method_status": "NOT_DEFINED_FOR_SMALL_FIT",
+    "eligibility_method_status": "FEATURE_ONLY_PENDING_REVIEW_NOT_SMALL_FIT",
+    "comparison_data_status": "PAIR_INPUTS_ONLY_NOT_SMALL_PRODUCT_SET",
+    "meaningful_differentiation_pass": null,
+    "conflict_pass": null,
+    "trigger": [
+      "At least three genuinely different eligible exact products under a reviewed small-fit definition",
+      "Measured size/bulk/compatibility requirements defined and 100% critical field coverage",
+      "Approved use-case and eligibility methods; no critical source conflicts",
+      "Meaningful small-fit differentiation and current shared comparison attributes",
+      "Source, freshness, duplicate, localized SERP and editorial gates pass"
+    ],
+    "minimum_basis": "Provisional editorial minimum for this multi-product measured-small-fit selection only; requires method review. Not a global product minimum, and the two Medium variants are not verified small-dog candidates."
+  },
+  "selection_criteria_status": "HOLD_DATA",
+  "unique_value_modules": [
+    {
+      "module_id": "measured-small-body-fit-eligibility",
+      "purpose": "Future measured size/bulk/fit exclusions across genuinely different verified products; no breed stereotype",
+      "input_fields": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified"
+      ],
+      "verified_inputs": [],
+      "missing_inputs": [
+        "small_fit_requirements_defined",
+        "eligible_distinct_product_set",
+        "variant_size_ranges_verified",
+        "bulk_dimensions_verified",
+        "fit_exclusions_verified",
+        "approved_use_case_method",
+        "meaningful_differentiation_verified"
+      ],
+      "status": "UNAVAILABLE"
+    }
+  ],
+  "module_plan": [
+    {
+      "module": "Direct Answer",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Selection Method",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Eligibility Requirements",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Qualified Products",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Excluded Products + Reason",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Comparison Table",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Why Each Qualified Product Fits",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Best by Scenario",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Who This Guide Is Not For",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Alternatives",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "FAQ",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Sources",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    },
+    {
+      "module": "Method Version",
+      "status": "UNAVAILABLE",
+      "claim_ids": [],
+      "reason": "No approved page-specific evidence/interpretation for this module; do not fill with generic prose"
+    }
+  ],
+  "next_evidence_needed": [
+    "small_fit_requirements_defined",
+    "eligible_distinct_product_set",
+    "variant_size_ranges_verified",
+    "bulk_dimensions_verified",
+    "fit_exclusions_verified",
+    "approved_use_case_method",
+    "meaningful_differentiation_verified",
+    "original_library_reconciliation",
+    "Exact variant sizing/manual sources for a sufficient verified candidate set",
+    "Sourced bulk/fit exclusions",
+    "Explicit owner-reviewed measurable method; no performance or breed inference"
+  ],
+  "qa_gates": {
+    "candidate_status_pass": "HOLD",
+    "intent_pass": "PASS",
+    "data_pass": "HOLD",
+    "source_pass": "HOLD",
+    "claim_provenance_pass": "PASS",
+    "unknown_handling_pass": "PASS",
+    "unique_value_pass": "HOLD",
+    "duplicate_risk_pass": "HOLD",
+    "internal_graph_pass": "PASS"
+  },
+  "boilerplate_forecast": {
+    "risk": "HIGH",
+    "compared_with": [],
+    "duplicate_modules": [],
+    "required_data_specific_modules": [
+      "measured-small-body-fit-eligibility"
+    ],
+    "basis": "Forecast only: unavailable unique inputs imply HIGH risk; structural/module reuse requires evidence-specific differentiation, not cosmetic wording"
+  },
+  "handoff": {
+    "content_generation_allowed": false,
+    "editorial_review_required": true,
+    "image_required": false,
+    "affiliate_link_required_for_cta": true,
+    "medical_review_required": false
+  },
+  "audit": {
+    "input_record_ids": [
+      "pilot-20261030-03",
+      "rel7-competitor-9ec29d671bd25334",
+      "rel7-alternative-9ec29d671bd25334",
+      "core5-front-attachment@1.0.0",
+      "core5-pulling-requirements@1.0.0",
+      "core5-variant-girth@1.0.0"
+    ],
+    "source_ids": [],
+    "method_versions": [
+      "manifest-v1",
+      "core5-front-attachment@1.0.0@1.0.0",
+      "core5-pulling-requirements@1.0.0@1.0.0",
+      "core5-variant-girth@1.0.0@1.0.0"
+    ],
+    "input_hash": "47bef2051bc43cdda5db26897b9df982adc92290092a47293bd52e9b7ac9bcee",
+    "candidate_status": "HOLD_DATA",
+    "warnings": [
+      "DIAGNOSTIC ONLY: candidate HOLD_DATA; not content approval",
+      "Do not claim hands-on testing or a ranked winner",
+      "Do not infer breed fit, comfort, safety or performance from design attributes",
+      "No qualified small-fit products or approved small-fit method; no selection criteria or ranking generated"
+    ],
+    "manual_overrides": []
+  }
+}

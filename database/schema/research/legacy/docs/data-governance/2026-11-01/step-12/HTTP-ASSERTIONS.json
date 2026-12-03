@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "surfaces": 65,
+  "candidates404": 10,
+  "unchanged_schema_payloads": true,
+  "indexability_unchanged": true,
+  "robots_bytes_unchanged": true,
+  "sitemap_bytes_unchanged": true,
+  "new_public_schema_activations": 0,
+  "active_public_paid_ctas": 0,
+  "field_visibility_mismatches": 0,
+  "merchant_network_checks_performed": false
+}

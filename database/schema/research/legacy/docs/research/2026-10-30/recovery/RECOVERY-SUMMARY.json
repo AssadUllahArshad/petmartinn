@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-30",
+  "original_database_recovered": "NO",
+  "keyword_source_observations": 2359,
+  "keyword_entities_including_editorial_phrases": 998,
+  "semrush_display_observations": 577,
+  "visually_verified_volume_observations": 571,
+  "product_types": 380,
+  "product_types_expected_approximately": 381,
+  "nominal_missing_product_types": 1,
+  "pilot_decisions": {
+    "KEEP": 20,
+    "MERGE": 11,
+    "REWORK": 9,
+    "NOINDEX": 0,
+    "DO NOT CREATE": 10
+  },
+  "verified_products_field_level": 5,
+  "fully_publication_verified_products": 0,
+  "index_ready_pages": 0,
+  "affiliate_links_needed_products": 5,
+  "articles_otherwise_ready_affiliate_link_needed": 0,
+  "database_writes": 0,
+  "published": 0,
+  "deployed": false,
+  "source_assets_modified": false,
+  "semrush_unique_terms": 480,
+  "all_visible_table_rows_visually_checked": true,
+  "unchecked_table_rows": 0
+}

@@ -1,0 +1,2627 @@
+[
+  {
+    "candidate_id": "pair-eaf50845eb84b236",
+    "query": "ruffwear front range vs web master",
+    "scope": "EXACT_VERIFIED_PRODUCTS",
+    "product_a": "harness-20261030-front-range-30503-355m",
+    "product_b": "harness-20261030-web-master-30104-355m",
+    "decision": "QUALIFIED",
+    "reason": "Verified shared walking job, plausible substitution, current shared required attributes, sourced nontrivial differences and a retained buyer decision path",
+    "scorecard": {
+      "same_job_score": 100,
+      "buyer_substitution_score": 75,
+      "feature_overlap_score": 100,
+      "meaningful_difference_score": 100,
+      "shared_attribute_coverage": 100,
+      "query_evidence_score": 75,
+      "decision_path_score": 100,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "MEDIUM",
+      "weighted_pair_utility": 92.5
+    },
+    "buyer_substitution": "MEDIUM",
+    "shared_attribute_fields": [
+      "adjustment_points",
+      "back_attachment",
+      "between_sizes_instruction",
+      "brand",
+      "buckles",
+      "care",
+      "color",
+      "condition",
+      "exact_product_name",
+      "front_attachment",
+      "front_attachment_available",
+      "girth_max",
+      "girth_min",
+      "leash_attachment_points",
+      "light_attachment_loop",
+      "lining",
+      "manufacturer_positioning",
+      "manufacturer_variant_id",
+      "merchant_url",
+      "model",
+      "padding",
+      "product_type",
+      "reflective_trim",
+      "shell",
+      "size",
+      "size_chart_in",
+      "sku",
+      "species",
+      "variant_title",
+      "warranty_scope",
+      "webbing_material"
+    ],
+    "meaningful_differences": [
+      "between_sizes_instruction",
+      "leash_attachment_points"
+    ],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [
+      "harness-source-front-page",
+      "harness-source-web-page",
+      "harness-source-front-json",
+      "harness-source-web-json",
+      "harness-source-guarantee"
+    ],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-40d9b1fcf2697aa8",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#ruffwear front range vs web master",
+      "STEP-6-PAGE-MANIFEST.json#pilot-20261030-07",
+      "docs/data-governance/2026-10-31/step-5/COMPARISON-INPUTS.json"
+    ],
+    "missing_evidence": [],
+    "manual_review_required": true,
+    "review_triggers": [
+      "PAIR_METHOD_AND_EDITORIAL_REVIEW_PENDING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [
+      "current-exact-variant-shared-spec-grid",
+      "attachment-configuration-decision-matrix",
+      "model-specific-between-size-rule-checklist"
+    ],
+    "module_conditions": [
+      "Actual user measurements and manual instructions still needed",
+      "No overall winner, tested effectiveness or safety claims",
+      "Why choose each requires separate editorial review"
+    ],
+    "result_hash": "8c85def29e1c08010d78fb7e2c9de695394b2444350507d99e609a7f720daddb"
+  },
+  {
+    "candidate_id": "pair-8b341233e4cce11f",
+    "query": "front clip vs back clip harness",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "SUPPRESS",
+    "reason": "Suppress separate exclusive exact-product comparison: existing evidence identifies coexisting feature concepts. Preserve a source-reviewed explanatory guide/module where justified.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-4b179fad436ed6a9",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#front clip vs back clip harness"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "13bc5fbb9474d36c326bfefa4ee5e7449d6283da0b183bf6c6e3b1ef1306f48e"
+  },
+  {
+    "candidate_id": "pair-3cdcedc5770ca211",
+    "query": "rope vs standard dog leash",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-aeeffdfdcbe529d1",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#rope vs standard dog leash"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "ea85b3cace81ba1cef195a84f59ffe4f593ff857675a313bf1a0e4d0e62be4de"
+  },
+  {
+    "candidate_id": "pair-73d5407ecd97b014",
+    "query": "flat vs martingale dog collars",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-f09348a0deb32d70",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#flat vs martingale dog collars"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "de57e856edd9fc2b7e80d0917b6995d75e42dd60e8655f3b756e67ff3a367cca"
+  },
+  {
+    "candidate_id": "pair-3b7fbfc57031510d",
+    "query": "dog seat belt vs car harness",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-935374543164bf2d",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#dog seat belt vs car harness"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "3d08c9e5122131c557d258de171fcadcde22f57b76ba8691fee08c1b490067f1"
+  },
+  {
+    "candidate_id": "pair-d28093ea02717116",
+    "query": "hammock vs bench dog seat covers",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-aca9a73a0589b2c2",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#hammock vs bench dog seat covers"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "be5d7c5b7a58f4466fac92fdc8bbe9f875d8a6e0489ef0f2005301a6f91c524e"
+  },
+  {
+    "candidate_id": "pair-6d775b9a7f0d6fff",
+    "query": "dog socks vs dog boots",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-dedd4a9a1a435bd4",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#dog socks vs dog boots"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "665320495cf3a9a9d49f5f10c68733a14e307a1675df94bd3743963e6b96e083"
+  },
+  {
+    "candidate_id": "pair-010f57351c9ecb99",
+    "query": "solid foam vs egg crate dog beds",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "SUPPRESS",
+    "reason": "Suppress separate exclusive exact-product comparison: existing evidence identifies coexisting feature concepts. Preserve a source-reviewed explanatory guide/module where justified.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-0eeec550b1402f32",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#solid foam vs egg crate dog beds"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "28f4e1ff48a11e6e691484fbc106d68610709e44a714c70f9c7f2600da083eda"
+  },
+  {
+    "candidate_id": "pair-dde476ebe2b4813a",
+    "query": "donut vs bolster dog beds",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-07ef527d66499601",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#donut vs bolster dog beds"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "ffbfca560001bcbd9f25286510852cbab4cc54c654945f4f9aa575ac241ffaf0"
+  },
+  {
+    "candidate_id": "pair-785778dad9b552ae",
+    "query": "elevated vs gel cooling dog beds",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-440f76a46b64c2a7",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#elevated vs gel cooling dog beds"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "f283c421f2eaa52ae3056a1850e789e8392eb59add8b558e347f8389d539254b"
+  },
+  {
+    "candidate_id": "pair-87851c2be5f6537f",
+    "query": "wire vs plastic dog crates",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-651be1c94200cc2e",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#wire vs plastic dog crates"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "a66fdb63e7998ce4da56084df99e9d971e11faa3a560d56863dec7c4304ea749"
+  },
+  {
+    "candidate_id": "pair-722803e7bb0e60fb",
+    "query": "fleece vs waterproof dog blankets",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-7f2363e359624638",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#fleece vs waterproof dog blankets"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "c58c4a180cd6cd2e1a35cb962ec08edb32be714afa4869671630948189db12b9"
+  },
+  {
+    "candidate_id": "pair-fc99cb094ab08bec",
+    "query": "dog fleece vs waterproof jackets",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-b40bbf7e066656b6",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#dog fleece vs waterproof jackets"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "2f9cc1633f1eac97f22263da154c9234edf09e37b7b739786bb8990a0c560648"
+  },
+  {
+    "candidate_id": "pair-b865bbcce879142f",
+    "query": "rubber vs nylon dog chew toys",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-c893b54dea743609",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#rubber vs nylon dog chew toys"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "1ffd2d605c86f9f36d52ade1023decc9f1d91111ec958e114971a88377a506b3"
+  },
+  {
+    "candidate_id": "pair-dfa17b2220160dd3",
+    "query": "dog puzzle boards vs treat dispensers",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-cd0f1762a8c06de6",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#dog puzzle boards vs treat dispensers"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "6f0da6f9839ee85ea024b420d5926a91cb4e10e884da6ee06143c7c30c43ceac"
+  },
+  {
+    "candidate_id": "pair-c22d5fa7df10a5ff",
+    "query": "dog fetch balls vs flying discs",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-e714d18d3dd47be9",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#dog fetch balls vs flying discs"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "a5210d32d64ebd5f310f13cbb50c47958e7bc32b4e6f7224b47e2df01243d5ab"
+  },
+  {
+    "candidate_id": "pair-4f3712783c06faa5",
+    "query": "slicker vs pin dog brushes",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-565ce4926c7ec00f",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#slicker vs pin dog brushes"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "807a09c218e8656f7c4cab7191a3df5113076afe6dcf21e6b8c4ecfbb7d158d2"
+  },
+  {
+    "candidate_id": "pair-424df1f11bd1fec3",
+    "query": "dog nail grinders vs clippers",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-9a298f613d0340fe",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#dog nail grinders vs clippers"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "7e0303720a9af957f708376f51f76ba420a87f2a404a93694788ad47d04c6006"
+  },
+  {
+    "candidate_id": "pair-bad486f98850cd99",
+    "query": "dog shampoo vs waterless dog cleanser",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-727a2209ed592dd8"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "dadf4e581ed778c0b04970c3c41ff11e929c94a68518668ae719c46273068d65"
+  },
+  {
+    "candidate_id": "pair-b00c7f42e9de3afc",
+    "query": "cat caves vs open cat beds",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-7e95e64f80862265"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "b95bbb133663bcdf69ce65fb3e720c5b7b58046c6619e6678716c9ce8ed89ad1"
+  },
+  {
+    "candidate_id": "pair-cb65e5b81ba8b9ec",
+    "query": "floor standing vs wall mounted cat trees",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-0ce2f1c2eb47bada",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#floor standing vs wall mounted cat trees"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "95447878dc51e2de0893623e9cfc762476f7bd6c1a9281052e51f42b38c85a24"
+  },
+  {
+    "candidate_id": "pair-4cf4775a672fd539",
+    "query": "cardboard vs sisal cat scratchers",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-dfd3186cee7a6e90"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "e4e2d8cd5fa12dd753acf3ef7b472493df38b50130ad39a6371a2c757e5a6a42"
+  },
+  {
+    "candidate_id": "pair-0ec3193aaf1cd31d",
+    "query": "soft vs hard cat carriers",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-135ab8f71d540355"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "5bac9db6ed4ff79bb8017f8b4b2dfa60a1de76ed528d988efd0baf42cfbf8a26"
+  },
+  {
+    "candidate_id": "pair-5bb6b2ebb59e5628",
+    "query": "suction vs sill mounted cat perches",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-12088032d765eecc"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "0c6c4b7d7b1bbf51b91afbfc80fb6233b192a9c14fcb2662ea34707663693e29"
+  },
+  {
+    "candidate_id": "pair-4d32c68a13b65e07",
+    "query": "open vs covered cat litter boxes",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-10fb7b836b12f3e7"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "461d798c9cbb8aa6424d22aaf47f1875b3efed8ac62e3e0635bb80bb235b7bf4"
+  },
+  {
+    "candidate_id": "pair-c64e521028b1d692",
+    "query": "cat puzzle feeders vs motion toys",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-64a85225298ca9af"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "f390455cf00c55196a9c35e9daa7d652ee7ca177055a70c00c89e28eac096501"
+  },
+  {
+    "candidate_id": "pair-402eff0b63dbec4f",
+    "query": "feather vs fabric cat wand attachments",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-bd0bad01473f331b"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "c0f897a2f0193694b411cc1d17c194c7a8ff76796ce2fa444609dc43a399f287"
+  },
+  {
+    "candidate_id": "pair-a62cac6d9c4584ce",
+    "query": "refillable vs sealed catnip toys",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-6b33a3a534fd9835"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "ea1a3b93cc3dd6ba215ece3bb609f098f70c4f1b617233f8f820adead4834714"
+  },
+  {
+    "candidate_id": "pair-1e46617c828e7569",
+    "query": "stainless steel vs plastic cat fountains",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-91ddc606aa968ede"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "037a7c217d2c1163b9135c732656c5de4fe7c0f627178b17ef52cc156d811069"
+  },
+  {
+    "candidate_id": "pair-eed38f209cee6ed7",
+    "query": "cat slicker brushes vs grooming combs",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-156c9afc79a19254"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "8b6776eabee96b692d59dfa454cf7cb8c261868491fcfb8a946ce1bf80f332e2"
+  },
+  {
+    "candidate_id": "pair-527ceb3c08e46f5b",
+    "query": "scissor vs guillotine cat nail clippers",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-b6d8dd24f127eb10"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "d7db577a0cabcda324837b4aafd1905d7f43d4e43ca1068ccd1a98c22bcb7775"
+  },
+  {
+    "candidate_id": "pair-1d8fd7c702576866",
+    "query": "slow feeder bowls vs lick mats",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-2f5e033d52f15fdd"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "9c123b20aaf42b2e8a7d75108ea420cc2c29ee9ccdcd1f673a1e38ac8477aed4"
+  },
+  {
+    "candidate_id": "pair-3fe939f9c0b2b5eb",
+    "query": "collapsible vs fabric dog travel bowls",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-3f764c9e4500a27e"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "709a76e8e5ad6bc1bc8b06f905271459c06bea1ea9f6c7cbadcca5621aca7290"
+  },
+  {
+    "candidate_id": "pair-88916743d4a459d9",
+    "query": "timed tray vs hopper pet feeders",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-c5aa5c0afcf93b3a"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "ae11af777d1473d62fa0174ba872431673559b64d275830037a92dcf4283a5bb"
+  },
+  {
+    "candidate_id": "pair-b59d2d428eac701c",
+    "query": "ceramic vs stainless steel cat bowls",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-a337e812b5c781e6"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "7a536199aea5cd767795766caaf437ea5fe5561502ff937e136fb07bda70228a"
+  },
+  {
+    "candidate_id": "pair-c93a272097446f1a",
+    "query": "bag in bin vs decanted pet food storage",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-4d78bf73ff4907bc",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#bag in bin vs decanted pet food storage"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES",
+      "PROFESSIONAL_REVIEW_REQUIRED"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING",
+      "PROFESSIONAL_REVIEW_REQUIRED"
+    ],
+    "professional_review_required": true,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "fa02f1e9303a57e683915d53e4f9fb86d4bb0a2b3034f3914089ebc2d33df5e1"
+  },
+  {
+    "candidate_id": "pair-2e12571867f821dc",
+    "query": "treat dispensing vs monitoring only pet cameras",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-072992697115113f",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#treat dispensing vs monitoring only pet cameras"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "1ed3fcae4de01846c1780ae93f05069ce46944a46d84e73a0d2c05259cfa17b1"
+  },
+  {
+    "candidate_id": "pair-922ea81547933792",
+    "query": "memory foam vs orthopedic dog beds",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-4b2ef3e6a9c4a084"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "3471df255b54e8df723c1fe1ce8a6d8c1667e29877c95582c27010a7c38caa27"
+  },
+  {
+    "candidate_id": "pair-3a0a83ae6dd8d5f6",
+    "query": "elevated vs traditional dog beds",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-a9ae0aefe25d27ac"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "8805a6a0d881ed218bb6dc58838e56c841bdb84b7e892f1c84af2be383aa7900"
+  },
+  {
+    "candidate_id": "pair-3700be3b2ca0b9b1",
+    "query": "dog stairs vs dog ramps",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-b02472ba48245d9f"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "40f238478d731cc50ad4d4559dc231072cfc281312fc0697486c4fdb3767d516"
+  },
+  {
+    "candidate_id": "pair-b2f4f1b0f38e7819",
+    "query": "ceramic vs stainless steel dog bowls",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-79330315131e075d"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "b83d7c2bdc24b99f7704e9466b96d0dd9b30e2db7146f1ebb150160d96da3e54"
+  },
+  {
+    "candidate_id": "pair-664c0e08912703ee",
+    "query": "slow feeder vs regular dog bowl",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-2fc450d300c463bb"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "f605d5e976993085938df7c83925928d7f286e1b829075d7b687ba2294373ae9"
+  },
+  {
+    "candidate_id": "pair-3ceb9ddc5551cf51",
+    "query": "washable vs disposable puppy pads",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-7f7b6610dcad73b8"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "01ab4e4ffbd441135ed90e2f60c7e749e2690f7c8e46d1bb93a87f4a8cd481a5"
+  },
+  {
+    "candidate_id": "pair-b10591d7c03a49b0",
+    "query": "vertical vs horizontal cat scratchers",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-e3a9da60207256a7"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "01a6aa86e76be026ea72681fcbe00696c3fd5d30fd84014a94e32d3395e77cfd"
+  },
+  {
+    "candidate_id": "pair-74caf56f687ff7bd",
+    "query": "automatic vs traditional cat litter boxes",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-07d87f89f829b121"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "d521feff375b85a53be5b47d87415ef3752e26933b022c941043a3529c22d077"
+  },
+  {
+    "candidate_id": "pair-427066b8950db591",
+    "query": "kong classic vs woof pupsicle",
+    "scope": "UNRESOLVED_PRODUCT_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "CONDITIONAL",
+    "reason": "Existing observed exact-model comparison framing; entity IDs, job, variants and shared specifications still require verification. Conditional intent only, not a qualified product relationship.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-fe4e9388ef0b9774",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#kong classic vs woof pupsicle"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [
+      "future-exact-variant-difference-grid",
+      "source-backed-choose-each-conditions"
+    ],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "08c272085d45c3584eed073ac5a4e309cac9c99c50424e721aa4be63ce6821ab"
+  },
+  {
+    "candidate_id": "pair-75107b9d344a91b0",
+    "query": "litter robot 4 vs petsafe smartspin",
+    "scope": "UNRESOLVED_PRODUCT_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "CONDITIONAL",
+    "reason": "Existing observed exact-model comparison framing; entity IDs, job, variants and shared specifications still require verification. Conditional intent only, not a qualified product relationship.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-5a885b9a6ff1a986",
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#litter robot 4 vs petsafe smartspin"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [
+      "future-exact-variant-difference-grid",
+      "source-backed-choose-each-conditions"
+    ],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "74b205cb1114e43f05f56411a86fe7efe002a86babe21ea023f7e673dd8e877a"
+  },
+  {
+    "candidate_id": "pair-b6c6e7f9dfa87b13",
+    "query": "dog socks vs paw wax",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": null,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-3/COMBINATIONS.json#kw-affa0f637167f862"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "d98ad72b8e29a4362adf804df67b8a9e190e2788af7c0060837cfff3143a6ab8"
+  },
+  {
+    "candidate_id": "pair-a476e7f713117055",
+    "query": "harness vs collar",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#harness vs collar"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING"
+    ],
+    "professional_review_required": false,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "77557d8c48df8075089fa1ae39c7d7265271475b041f7ae3699f8df0df6cad1c"
+  },
+  {
+    "candidate_id": "pair-a8be58f4c6a4d974",
+    "query": "wet vs dry dog food",
+    "scope": "TYPE_OR_FEATURE_EXPRESSION",
+    "product_a": null,
+    "product_b": null,
+    "decision": "INSUFFICIENT_DATA",
+    "reason": "No two verified exact entities or adequate source-backed job/shared-field evidence. Keep existing expression for research; do not create products, pair relationships or a page.",
+    "scorecard": {
+      "same_job_score": null,
+      "buyer_substitution_score": null,
+      "feature_overlap_score": null,
+      "meaningful_difference_score": null,
+      "shared_attribute_coverage": null,
+      "query_evidence_score": 75,
+      "decision_path_score": null,
+      "price_proximity_score_or_null": null,
+      "evidence_confidence": "LOW",
+      "weighted_pair_utility": null
+    },
+    "buyer_substitution": null,
+    "shared_attribute_fields": [],
+    "meaningful_differences": [],
+    "search_demand_status": "SEARCH_DEMAND_UNCONFIRMED",
+    "price_proximity": "UNKNOWN",
+    "source_ids": [],
+    "created_from": [
+      "docs/data-governance/2026-10-31/step-4/COMPARISON-QUALIFICATION.json#wet vs dry dog food"
+    ],
+    "missing_evidence": [
+      "TWO_EXACT_CURRENT_REAL_ENTITIES",
+      "SOURCE_BACKED_SHARED_JOB",
+      "BUYER_SUBSTITUTION_EVIDENCE",
+      "SHARED_NORMALIZED_FIELDS",
+      "DECISION_RELEVANT_DIFFERENCES",
+      "PROFESSIONAL_REVIEW_REQUIRED"
+    ],
+    "manual_review_required": true,
+    "review_triggers": [
+      "ENTITY_OR_VARIANT_UNRESOLVED",
+      "IMPORTANT_FIELDS_MISSING",
+      "PROFESSIONAL_REVIEW_REQUIRED"
+    ],
+    "professional_review_required": true,
+    "method_version": "1.0.0",
+    "verified_at": null,
+    "evidence_checked_at": "2026-10-31T16:11:13.576Z",
+    "unique_modules": [],
+    "module_conditions": [
+      "Proposed module only; no verified inputs or page approval"
+    ],
+    "result_hash": "eceb001015d2171d8b533d548ff746c027b6c27cfecfda445cd39fde9f640815"
+  }
+]

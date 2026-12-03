@@ -1,0 +1,73 @@
+{
+  "normalized_keyword_count": 998,
+  "observation_count": 2359,
+  "normalized_type_count": 380,
+  "brief_research_keys": [
+    "date",
+    "stats",
+    "sources",
+    "coverage",
+    "briefPlans",
+    "candidates",
+    "newDrafts",
+    "proposedLinks",
+    "validation",
+    "prioritization",
+    "canonicalPlans"
+  ],
+  "expansion_research_keys": [
+    "evidenceDate",
+    "baseline",
+    "familyMatrix",
+    "typeMatrix",
+    "newClusterIds",
+    "newBriefs",
+    "reusedIntents",
+    "productCandidates",
+    "proposedLinks",
+    "researchTasks",
+    "brandOpportunities",
+    "summary",
+    "semanticConsolidations",
+    "competitorEvidence"
+  ],
+  "available_use_case_records": 16,
+  "current_private_pilot_records": [
+    {
+      "id": "pilot-20261030-05",
+      "entityId": "harness-20261030-front-range-30503-355m",
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-06",
+      "entityId": "harness-20261030-web-master-30104-355m",
+      "comparisonEntityId": null,
+      "indexable": false
+    },
+    {
+      "id": "pilot-20261030-07",
+      "entityId": "harness-20261030-front-range-30503-355m",
+      "comparisonEntityId": "harness-20261030-web-master-30104-355m",
+      "indexable": false
+    }
+  ],
+  "source_policy": "Keyword observation research_id pointers preserve the exact existing brief/roadmap/cluster-plan provenance. No missing library bodies restored or invented.",
+  "canonical_product_truth": [
+    {
+      "product_id": "harness-20261030-front-range-30503-355m",
+      "identity": "VERIFIED",
+      "readiness": "PRODUCT_PARTIAL",
+      "image_pass": false,
+      "affiliate_status": "MISSING"
+    },
+    {
+      "product_id": "harness-20261030-web-master-30104-355m",
+      "identity": "VERIFIED",
+      "readiness": "PRODUCT_PARTIAL",
+      "image_pass": false,
+      "affiliate_status": "MISSING"
+    }
+  ],
+  "affiliate_urls_read_for_modification": false
+}

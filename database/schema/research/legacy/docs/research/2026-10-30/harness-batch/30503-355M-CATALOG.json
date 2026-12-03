@@ -1,0 +1,36 @@
+{
+  "handle": "front-range-everyday-dog-harness",
+  "title": "Front Range® Harness",
+  "productId": 7113590800467,
+  "variant": {
+    "id": 41207349608531,
+    "title": "Medium / River Rock Green (355) / New",
+    "sku": "30503-355M",
+    "apiAvailable": true
+  },
+  "productUrl": "https://ruffwear.com/products/front-range-everyday-dog-harness?variant=41207349608531",
+  "jsonUrl": "https://ruffwear.com/products/front-range-everyday-dog-harness.js",
+  "image": {
+    "url": "https://cdn.shopify.com/s/files/1/1577/4333/files/30503_Front-Range-Harness-River-Rock-Green-Right_SMALL_11a5d119-bdc3-4264-964b-14df6aa2c09d.png?v=1774910472",
+    "alt": "Front Range Harness in River Rock Green (355)",
+    "variant_ids": [
+      41207348658259,
+      41207349149779,
+      41207349379155,
+      41207349608531,
+      41207349837907,
+      44574687592531,
+      44574687658067,
+      44574687690835,
+      44574687789139,
+      44574687854675,
+      44574687952979,
+      44574688018515,
+      44574688084051,
+      44574688182355,
+      44574688313427
+    ],
+    "usageStatus": "IMAGE REQUIRED - reuse license not verified; not copied to public assets",
+    "photographedSize": "UNKNOWN; same manufacturer image shared by several sizes"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-30",
+  "pagesEvaluated": 3,
+  "indexReady": 0,
+  "editorialReview": 3,
+  "blockedBySource": 0,
+  "blockedByImage": 3,
+  "blockerCountsOverlapPrimaryDecision": true,
+  "merged": 0,
+  "doNotCreate": 0,
+  "verifiedExactVariants": 2,
+  "affiliateLinksNeededInSelectedBatch": 2,
+  "existingFiveProductDestinationBacklogRemaining": 5,
+  "productionIntegrationBlockers": 3,
+  "productionIntegrationStatus": "PRODUCTION INTEGRATION PENDING",
+  "originalDatabaseTouched": false,
+  "published": 0,
+  "deployed": false
+}

@@ -1,0 +1,1622 @@
+[
+  {
+    "fn": "resolved",
+    "args": [
+      {}
+    ],
+    "expected": {
+      "demoMode": true,
+      "homepageSections": [
+        {
+          "id": "categories",
+          "title": "What are you looking for?",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ],
+      "brandTagline": "Research-led choices. Practical pet advice.",
+      "searchPlaceholder": "Search reviews, comparisons & pet advice",
+      "trustMessages": [
+        "Independent product research",
+        "Useful comparisons",
+        "Clear affiliate disclosures",
+        "Practical pet advice"
+      ],
+      "defaultCtaText": "Check Price on Amazon",
+      "heroSecondaryText": "Latest Reviews",
+      "heroSecondaryUrl": "/reviews",
+      "methodTitle": "Useful research. Clear tradeoffs. Better choices.",
+      "methodMessage": "Our editorial process considers suitability, features, quality and value. We distinguish verified information from opinion, and research from hands-on testing.",
+      "methodLinkText": "How we choose products",
+      "methodLinkUrl": "/how-we-choose-products",
+      "logo": "",
+      "favicon": "",
+      "defaultSocialImage": "",
+      "defaultAuthorId": "",
+      "siteName": "Petsmartinn",
+      "contactEmail": "",
+      "organizationName": "Petsmartinn",
+      "defaultTitle": "Petsmartinn | Pet reviews, comparisons & buying guides",
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice.",
+      "affiliateDisclosure": "Petsmartinn may earn a commission from qualifying purchases made through affiliate links, at no additional cost to you. Purchases take place on the merchant’s website.",
+      "heroTitle": "Better choices for happier pets.",
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet.",
+      "heroButtonText": "Explore Best Products",
+      "heroButtonUrl": "/best",
+      "heroImage": "/images/hero-dog.svg",
+      "featuredProductIds": [],
+      "featuredCategoryIds": [],
+      "featuredBrandIds": [],
+      "featuredContentIds": [],
+      "sectionOrder": [
+        "best",
+        "comparisons",
+        "reviews",
+        "pets",
+        "guides",
+        "advice",
+        "method",
+        "brands"
+      ],
+      "hiddenSections": [],
+      "footerText": "A little care. A lot of love.",
+      "socialProfiles": {},
+      "googleAnalyticsId": "",
+      "searchConsoleVerification": "",
+      "defaultMedicalDisclaimer": "This information is educational and does not replace individual veterinary advice."
+    }
+  },
+  {
+    "fn": "resolved",
+    "args": [
+      {
+        "sectionOrder": [
+          "pets",
+          "categories",
+          "products",
+          "brands",
+          "guides",
+          "advice",
+          "newsletter"
+        ]
+      }
+    ],
+    "expected": {
+      "demoMode": true,
+      "homepageSections": [
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "categories",
+          "title": "What are you looking for?",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ],
+      "brandTagline": "Research-led choices. Practical pet advice.",
+      "searchPlaceholder": "Search reviews, comparisons & pet advice",
+      "trustMessages": [
+        "Independent product research",
+        "Useful comparisons",
+        "Clear affiliate disclosures",
+        "Practical pet advice"
+      ],
+      "defaultCtaText": "Check Price on Amazon",
+      "heroSecondaryText": "Latest Reviews",
+      "heroSecondaryUrl": "/reviews",
+      "methodTitle": "Useful research. Clear tradeoffs. Better choices.",
+      "methodMessage": "Our editorial process considers suitability, features, quality and value. We distinguish verified information from opinion, and research from hands-on testing.",
+      "methodLinkText": "How we choose products",
+      "methodLinkUrl": "/how-we-choose-products",
+      "logo": "",
+      "favicon": "",
+      "defaultSocialImage": "",
+      "defaultAuthorId": "",
+      "siteName": "Petsmartinn",
+      "contactEmail": "",
+      "organizationName": "Petsmartinn",
+      "defaultTitle": "Petsmartinn | Pet reviews, comparisons & buying guides",
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice.",
+      "affiliateDisclosure": "Petsmartinn may earn a commission from qualifying purchases made through affiliate links, at no additional cost to you. Purchases take place on the merchant’s website.",
+      "heroTitle": "Better choices for happier pets.",
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet.",
+      "heroButtonText": "Explore Best Products",
+      "heroButtonUrl": "/best",
+      "heroImage": "/images/hero-dog.svg",
+      "featuredProductIds": [],
+      "featuredCategoryIds": [],
+      "featuredBrandIds": [],
+      "featuredContentIds": [],
+      "sectionOrder": [
+        "best",
+        "comparisons",
+        "reviews",
+        "pets",
+        "guides",
+        "advice",
+        "method",
+        "brands"
+      ],
+      "hiddenSections": [],
+      "footerText": "A little care. A lot of love.",
+      "socialProfiles": {},
+      "googleAnalyticsId": "",
+      "searchConsoleVerification": "",
+      "defaultMedicalDisclaimer": "This information is educational and does not replace individual veterinary advice."
+    }
+  },
+  {
+    "fn": "resolved",
+    "args": [
+      {
+        "sectionOrder": [
+          "products",
+          "products",
+          "reviews",
+          "unknown"
+        ],
+        "hiddenSections": [
+          "products"
+        ]
+      }
+    ],
+    "expected": {
+      "demoMode": true,
+      "homepageSections": [
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "categories",
+          "title": "What are you looking for?",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ],
+      "brandTagline": "Research-led choices. Practical pet advice.",
+      "searchPlaceholder": "Search reviews, comparisons & pet advice",
+      "trustMessages": [
+        "Independent product research",
+        "Useful comparisons",
+        "Clear affiliate disclosures",
+        "Practical pet advice"
+      ],
+      "defaultCtaText": "Check Price on Amazon",
+      "heroSecondaryText": "Latest Reviews",
+      "heroSecondaryUrl": "/reviews",
+      "methodTitle": "Useful research. Clear tradeoffs. Better choices.",
+      "methodMessage": "Our editorial process considers suitability, features, quality and value. We distinguish verified information from opinion, and research from hands-on testing.",
+      "methodLinkText": "How we choose products",
+      "methodLinkUrl": "/how-we-choose-products",
+      "logo": "",
+      "favicon": "",
+      "defaultSocialImage": "",
+      "defaultAuthorId": "",
+      "siteName": "Petsmartinn",
+      "contactEmail": "",
+      "organizationName": "Petsmartinn",
+      "defaultTitle": "Petsmartinn | Pet reviews, comparisons & buying guides",
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice.",
+      "affiliateDisclosure": "Petsmartinn may earn a commission from qualifying purchases made through affiliate links, at no additional cost to you. Purchases take place on the merchant’s website.",
+      "heroTitle": "Better choices for happier pets.",
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet.",
+      "heroButtonText": "Explore Best Products",
+      "heroButtonUrl": "/best",
+      "heroImage": "/images/hero-dog.svg",
+      "featuredProductIds": [],
+      "featuredCategoryIds": [],
+      "featuredBrandIds": [],
+      "featuredContentIds": [],
+      "sectionOrder": [
+        "products",
+        "products",
+        "reviews",
+        "unknown"
+      ],
+      "hiddenSections": [
+        "products"
+      ],
+      "footerText": "A little care. A lot of love.",
+      "socialProfiles": {},
+      "googleAnalyticsId": "",
+      "searchConsoleVerification": "",
+      "defaultMedicalDisclaimer": "This information is educational and does not replace individual veterinary advice."
+    }
+  },
+  {
+    "fn": "resolved",
+    "args": [
+      {
+        "homepageSections": []
+      }
+    ],
+    "expected": {
+      "demoMode": true,
+      "homepageSections": [
+        {
+          "id": "categories",
+          "title": "What are you looking for?",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ],
+      "brandTagline": "Research-led choices. Practical pet advice.",
+      "searchPlaceholder": "Search reviews, comparisons & pet advice",
+      "trustMessages": [
+        "Independent product research",
+        "Useful comparisons",
+        "Clear affiliate disclosures",
+        "Practical pet advice"
+      ],
+      "defaultCtaText": "Check Price on Amazon",
+      "heroSecondaryText": "Latest Reviews",
+      "heroSecondaryUrl": "/reviews",
+      "methodTitle": "Useful research. Clear tradeoffs. Better choices.",
+      "methodMessage": "Our editorial process considers suitability, features, quality and value. We distinguish verified information from opinion, and research from hands-on testing.",
+      "methodLinkText": "How we choose products",
+      "methodLinkUrl": "/how-we-choose-products",
+      "logo": "",
+      "favicon": "",
+      "defaultSocialImage": "",
+      "defaultAuthorId": "",
+      "siteName": "Petsmartinn",
+      "contactEmail": "",
+      "organizationName": "Petsmartinn",
+      "defaultTitle": "Petsmartinn | Pet reviews, comparisons & buying guides",
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice.",
+      "affiliateDisclosure": "Petsmartinn may earn a commission from qualifying purchases made through affiliate links, at no additional cost to you. Purchases take place on the merchant’s website.",
+      "heroTitle": "Better choices for happier pets.",
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet.",
+      "heroButtonText": "Explore Best Products",
+      "heroButtonUrl": "/best",
+      "heroImage": "/images/hero-dog.svg",
+      "featuredProductIds": [],
+      "featuredCategoryIds": [],
+      "featuredBrandIds": [],
+      "featuredContentIds": [],
+      "sectionOrder": [
+        "best",
+        "comparisons",
+        "reviews",
+        "pets",
+        "guides",
+        "advice",
+        "method",
+        "brands"
+      ],
+      "hiddenSections": [],
+      "footerText": "A little care. A lot of love.",
+      "socialProfiles": {},
+      "googleAnalyticsId": "",
+      "searchConsoleVerification": "",
+      "defaultMedicalDisclaimer": "This information is educational and does not replace individual veterinary advice."
+    }
+  },
+  {
+    "fn": "resolved",
+    "args": [
+      {
+        "homepageSections": [
+          {
+            "id": "categories",
+            "title": "Custom title",
+            "enabled": true,
+            "contentIds": [],
+            "categoryIds": [],
+            "unknown": {
+              "preserve": true
+            }
+          }
+        ]
+      }
+    ],
+    "expected": {
+      "demoMode": true,
+      "homepageSections": [
+        {
+          "id": "categories",
+          "title": "Custom title",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": [],
+          "unknown": {
+            "preserve": true
+          }
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": false,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ],
+      "brandTagline": "Research-led choices. Practical pet advice.",
+      "searchPlaceholder": "Search reviews, comparisons & pet advice",
+      "trustMessages": [
+        "Independent product research",
+        "Useful comparisons",
+        "Clear affiliate disclosures",
+        "Practical pet advice"
+      ],
+      "defaultCtaText": "Check Price on Amazon",
+      "heroSecondaryText": "Latest Reviews",
+      "heroSecondaryUrl": "/reviews",
+      "methodTitle": "Useful research. Clear tradeoffs. Better choices.",
+      "methodMessage": "Our editorial process considers suitability, features, quality and value. We distinguish verified information from opinion, and research from hands-on testing.",
+      "methodLinkText": "How we choose products",
+      "methodLinkUrl": "/how-we-choose-products",
+      "logo": "",
+      "favicon": "",
+      "defaultSocialImage": "",
+      "defaultAuthorId": "",
+      "siteName": "Petsmartinn",
+      "contactEmail": "",
+      "organizationName": "Petsmartinn",
+      "defaultTitle": "Petsmartinn | Pet reviews, comparisons & buying guides",
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice.",
+      "affiliateDisclosure": "Petsmartinn may earn a commission from qualifying purchases made through affiliate links, at no additional cost to you. Purchases take place on the merchant’s website.",
+      "heroTitle": "Better choices for happier pets.",
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet.",
+      "heroButtonText": "Explore Best Products",
+      "heroButtonUrl": "/best",
+      "heroImage": "/images/hero-dog.svg",
+      "featuredProductIds": [],
+      "featuredCategoryIds": [],
+      "featuredBrandIds": [],
+      "featuredContentIds": [],
+      "sectionOrder": [
+        "best",
+        "comparisons",
+        "reviews",
+        "pets",
+        "guides",
+        "advice",
+        "method",
+        "brands"
+      ],
+      "hiddenSections": [],
+      "footerText": "A little care. A lot of love.",
+      "socialProfiles": {},
+      "googleAnalyticsId": "",
+      "searchConsoleVerification": "",
+      "defaultMedicalDisclaimer": "This information is educational and does not replace individual veterinary advice."
+    }
+  },
+  {
+    "fn": "resolved",
+    "args": [
+      {
+        "heroTitle": "Better products for happier pets.",
+        "heroButtonUrl": "/dogs",
+        "custom": {
+          "preserve": "exact"
+        }
+      }
+    ],
+    "expected": {
+      "demoMode": true,
+      "homepageSections": [
+        {
+          "id": "categories",
+          "title": "What are you looking for?",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ],
+      "brandTagline": "Research-led choices. Practical pet advice.",
+      "searchPlaceholder": "Search reviews, comparisons & pet advice",
+      "trustMessages": [
+        "Independent product research",
+        "Useful comparisons",
+        "Clear affiliate disclosures",
+        "Practical pet advice"
+      ],
+      "defaultCtaText": "Check Price on Amazon",
+      "heroSecondaryText": "Latest Reviews",
+      "heroSecondaryUrl": "/reviews",
+      "methodTitle": "Useful research. Clear tradeoffs. Better choices.",
+      "methodMessage": "Our editorial process considers suitability, features, quality and value. We distinguish verified information from opinion, and research from hands-on testing.",
+      "methodLinkText": "How we choose products",
+      "methodLinkUrl": "/how-we-choose-products",
+      "logo": "",
+      "favicon": "",
+      "defaultSocialImage": "",
+      "defaultAuthorId": "",
+      "siteName": "Petsmartinn",
+      "contactEmail": "",
+      "organizationName": "Petsmartinn",
+      "defaultTitle": "Petsmartinn | Pet reviews, comparisons & buying guides",
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice.",
+      "affiliateDisclosure": "Petsmartinn may earn a commission from qualifying purchases made through affiliate links, at no additional cost to you. Purchases take place on the merchant’s website.",
+      "heroTitle": "Better choices for happier pets.",
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet.",
+      "heroButtonText": "Explore Best Products",
+      "heroButtonUrl": "/best",
+      "heroImage": "/images/hero-dog.svg",
+      "featuredProductIds": [],
+      "featuredCategoryIds": [],
+      "featuredBrandIds": [],
+      "featuredContentIds": [],
+      "sectionOrder": [
+        "best",
+        "comparisons",
+        "reviews",
+        "pets",
+        "guides",
+        "advice",
+        "method",
+        "brands"
+      ],
+      "hiddenSections": [],
+      "footerText": "A little care. A lot of love.",
+      "socialProfiles": {},
+      "googleAnalyticsId": "",
+      "searchConsoleVerification": "",
+      "defaultMedicalDisclaimer": "This information is educational and does not replace individual veterinary advice.",
+      "custom": {
+        "preserve": "exact"
+      }
+    }
+  },
+  {
+    "fn": "resolved",
+    "args": [
+      {
+        "heroTitle": "My own heading",
+        "defaultTitle": "Owner supplied SEO",
+        "demoMode": false
+      }
+    ],
+    "expected": {
+      "demoMode": false,
+      "homepageSections": [
+        {
+          "id": "categories",
+          "title": "What are you looking for?",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-products",
+          "title": "Popular Dog Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-products",
+          "title": "Popular Cat Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "editor-picks",
+          "title": "Editor’s Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "best",
+          "title": "Our Best Pet Product Picks",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "reviews",
+          "title": "Popular Reviews",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "comparisons",
+          "title": "Popular Comparisons",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-guides",
+          "title": "Dog Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-guides",
+          "title": "Cat Product Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "health",
+          "title": "Pet Health & Care",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "updated",
+          "title": "Recently Updated Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "journal",
+          "title": "Latest From The Pet Journal",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-food",
+          "title": "Dog Food Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "dog-breeds",
+          "title": "Dog Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "cat-breeds",
+          "title": "Cat Breed Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "advice",
+          "title": "Pet Advice",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "method",
+          "title": "How We Choose Products",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "latest",
+          "title": "Latest Articles",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "guides",
+          "title": "Popular Buying Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "pets",
+          "title": "Dog and Cat Topics",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "brands",
+          "title": "Brands We Cover",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        },
+        {
+          "id": "newsletter",
+          "title": "Explore More Guides",
+          "enabled": true,
+          "contentIds": [],
+          "categoryIds": []
+        }
+      ],
+      "brandTagline": "Research-led choices. Practical pet advice.",
+      "searchPlaceholder": "Search reviews, comparisons & pet advice",
+      "trustMessages": [
+        "Independent product research",
+        "Useful comparisons",
+        "Clear affiliate disclosures",
+        "Practical pet advice"
+      ],
+      "defaultCtaText": "Check Price on Amazon",
+      "heroSecondaryText": "Latest Reviews",
+      "heroSecondaryUrl": "/reviews",
+      "methodTitle": "Useful research. Clear tradeoffs. Better choices.",
+      "methodMessage": "Our editorial process considers suitability, features, quality and value. We distinguish verified information from opinion, and research from hands-on testing.",
+      "methodLinkText": "How we choose products",
+      "methodLinkUrl": "/how-we-choose-products",
+      "logo": "",
+      "favicon": "",
+      "defaultSocialImage": "",
+      "defaultAuthorId": "",
+      "siteName": "Petsmartinn",
+      "contactEmail": "",
+      "organizationName": "Petsmartinn",
+      "defaultTitle": "Owner supplied SEO",
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice.",
+      "affiliateDisclosure": "Petsmartinn may earn a commission from qualifying purchases made through affiliate links, at no additional cost to you. Purchases take place on the merchant’s website.",
+      "heroTitle": "My own heading",
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet.",
+      "heroButtonText": "Explore Best Products",
+      "heroButtonUrl": "/best",
+      "heroImage": "/images/hero-dog.svg",
+      "featuredProductIds": [],
+      "featuredCategoryIds": [],
+      "featuredBrandIds": [],
+      "featuredContentIds": [],
+      "sectionOrder": [
+        "best",
+        "comparisons",
+        "reviews",
+        "pets",
+        "guides",
+        "advice",
+        "method",
+        "brands"
+      ],
+      "hiddenSections": [],
+      "footerText": "A little care. A lot of love.",
+      "socialProfiles": {},
+      "googleAnalyticsId": "",
+      "searchConsoleVerification": "",
+      "defaultMedicalDisclaimer": "This information is educational and does not replace individual veterinary advice."
+    }
+  },
+  {
+    "fn": "publication",
+    "args": [
+      {
+        "heroTitle": "Good things.\nFor your best friend."
+      }
+    ],
+    "expected": {
+      "heroTitle": "Better choices for happier pets."
+    }
+  },
+  {
+    "fn": "publication",
+    "args": [
+      {
+        "heroTitle": "Everything your pet needs, thoughtfully chosen."
+      }
+    ],
+    "expected": {
+      "heroTitle": "Better choices for happier pets."
+    }
+  },
+  {
+    "fn": "publication",
+    "args": [
+      {
+        "heroSubtitle": "Thoughtful essentials, helpful guides, and a little more joy in every day together."
+      }
+    ],
+    "expected": {
+      "heroSubtitle": "We research, compare and review pet products so you can spend less time searching and more time with your pet."
+    }
+  },
+  {
+    "fn": "publication",
+    "args": [
+      {
+        "heroButtonText": "Explore buying guides"
+      }
+    ],
+    "expected": {
+      "heroButtonText": "Explore Best Products"
+    }
+  },
+  {
+    "fn": "publication",
+    "args": [
+      {
+        "defaultTitle": "Petsmartinn | Good things for your best friend"
+      }
+    ],
+    "expected": {
+      "defaultTitle": "Petsmartinn | Pet reviews, comparisons & buying guides"
+    }
+  },
+  {
+    "fn": "publication",
+    "args": [
+      {
+        "defaultDescription": "Discover thoughtful pet essentials, practical buying guides, and advice for happier days together."
+      }
+    ],
+    "expected": {
+      "defaultDescription": "Research, compare and evaluate pet products with useful buying guides and practical pet advice."
+    }
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "method_id": "buyer-pair-qualification",
+  "version": "1.0.0",
+  "name": "Evidence-backed pair decision utility, not product quality",
+  "weights": {
+    "same_job_score": 15,
+    "buyer_substitution_score": 20,
+    "feature_overlap_score": 10,
+    "meaningful_difference_score": 20,
+    "shared_attribute_coverage": 15,
+    "query_evidence_score": 10,
+    "decision_path_score": 10,
+    "price_proximity_score_or_null": 0
+  },
+  "rationale": {
+    "same_job_score": "100 for the same source-backed job; 0 for explicitly different verified jobs; otherwise null",
+    "buyer_substitution_score": "HIGH=100, MEDIUM=75, LOW=25, NONE=0; null when exact entities/decision evidence are absent. MEDIUM uses explicit comparison framing plus a shared verified job, not sales data.",
+    "feature_overlap_score": "Percentage of equal known boolean feature values among shared current verified feature fields. Unknown fields excluded and coverage reported separately; no retailer/popularity signals.",
+    "meaningful_difference_score": "100 when at least one declared decision-relevant field differs with both values verified, 0 if the complete declared set is verified identical, null for an incomplete unassessed set. Colors, packages, retailer labels and raw text variation are not decisive.",
+    "shared_attribute_coverage": "Current verified required shared fields / explicit family-specific required field set × 100; missing values remain NOT VERIFIED. This is evidence coverage, not product merit.",
+    "query_evidence_score": "75 for archived surfaced comparison sources; null if absent. Localized/ranked demand is not confirmed; no volume is fabricated and absence does not veto an internal decision job.",
+    "decision_path_score": "100 when actual retained review→comparison paths exist for both exact entities; null if not assessed. Not inferred from a hypothetical dense graph.",
+    "price_proximity_score_or_null": "Optional diagnostic only: 100 × min/max same-currency verified current prices if both exist; otherwise null. Weight zero, never a qualification or price-tier gate."
+  },
+  "qualify_gates": [
+    "Both exact real non-demo entities, current supported identity and source facts",
+    "Same verified core job and MEDIUM/HIGH buyer substitution",
+    "At least one current declared nontrivial difference",
+    "All required family shared attributes verified, no decisive conflict",
+    "Actual query evidence OR natural retained internal decision path",
+    "At least one independent pair-specific decision module"
+  ],
+  "numeric_policy": "Weighted utility is null unless all seven non-price dimensions are known. No partial reweighting, no hidden AI, no product winner, no score-based ranking of products. Hard gates determine decisions, not the total.",
+  "review_status": "PENDING_METHOD_REVIEW",
+  "change_notes": "Initial private Step 7 model; no publication authority."
+}

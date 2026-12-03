@@ -1,0 +1,9 @@
+{
+  "lib/action-control/policy.ts": "4bcfe51e487c88d68ff0df28841156d130b956c43d6ab0a74ec30dbbe2f58fb5",
+  "tests/action-control.test.ts": "da24c31f0bd2530bd3c77830f81950c4e1b8a5fe447d93665b842f6a421c8c64",
+  "tests/action-control.integration.ts": "88ad942e44ad163a4970b5a2a80248b510e48ad86954d520532832231b3abfc2",
+  "docs/data-governance/2026-11-01/step-15/RUN.json": "eb3a1c3072c2531618c0d90385cfdc4fc0b3a3b3ce70c1f5cda4a386e120c6ba",
+  "docs/data-governance/2026-11-01/step-15/history/2026-11-01T15-22-43-577Z-blocker-repair-1.0.2-851a8f0f969c.json": "851a8f0f969cf1210cd257c9ddae464343e521a3423350d2ae1d428fa7ddccfe",
+  "docs/data-governance/2026-11-01/step-16/ACTION-CONTROL.json": "e4ed105e07cbd270247ce2e09874e2b0046873253dca79381a35370c124d41cd",
+  "docs/data-governance/2026-11-01/step-16/SOURCE-RECHECK.json": "cfb22f987e9d785ca2f1b75cedc0b171a762c5142b7ea574e7723c66f079ff18"
+}

@@ -1,0 +1,3683 @@
+{
+  "schemas": {
+    "aeoSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "definition": {
+          "type": "string"
+        },
+        "shortAnswer": {
+          "type": "string"
+        },
+        "questionVariations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "peopleAlsoAsk": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recommendationSummary": {
+          "type": "string"
+        },
+        "brand": {
+          "type": "string"
+        },
+        "productCategory": {
+          "type": "string"
+        },
+        "targetAudience": {
+          "type": "string"
+        },
+        "useCase": {
+          "type": "string"
+        },
+        "problemSolved": {
+          "type": "string"
+        },
+        "advantages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "disadvantages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "expertReviewer": {
+          "type": "string"
+        },
+        "lastVerified": {
+          "type": "string"
+        },
+        "entity": {
+          "type": "string"
+        },
+        "directAnswer": {
+          "type": "string"
+        },
+        "takeaways": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "semanticTerms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "whoFor": {
+          "type": "string"
+        },
+        "importantFacts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "comparisonSummary": {
+          "type": "string"
+        },
+        "faqs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "question",
+              "answer"
+            ]
+          }
+        }
+      }
+    },
+    "authorSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "slug": {
+          "type": "string",
+          "maxLength": 160,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "bio": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "image": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "jobTitle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "credentials": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "expertise": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "socialLinks": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "maxLength": 4096
+          }
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "Editorial",
+            "Pet Writer",
+            "Veterinary Reviewer",
+            "Contributor"
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "slug",
+        "bio",
+        "image",
+        "jobTitle",
+        "credentials",
+        "expertise",
+        "socialLinks",
+        "type"
+      ]
+    },
+    "brandSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "slug": {
+          "type": "string",
+          "maxLength": 160,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "logo": {
+          "anyOf": [
+            {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string",
+                  "const": ""
+                }
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "body": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "NEEDS_REVIEW",
+            "REVIEWED",
+            "PUBLISHED"
+          ]
+        },
+        "seo": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "h1": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "canonical": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 4096
+                },
+                {
+                  "type": "string",
+                  "const": ""
+                }
+              ]
+            },
+            "noindex": {
+              "type": "boolean"
+            },
+            "nofollow": {
+              "type": "boolean"
+            },
+            "ogTitle": {
+              "type": "string"
+            },
+            "ogDescription": {
+              "type": "string"
+            },
+            "ogImage": {
+              "type": "string"
+            },
+            "supportingKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchVolume": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "keywordDifficulty": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cpc": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "metricSource": {
+              "type": "string"
+            },
+            "keywordCluster": {
+              "type": "string"
+            },
+            "parentTopic": {
+              "type": "string"
+            },
+            "schemaTypes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "primaryKeyword": {
+              "type": "string"
+            },
+            "secondaryKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "supportingQuestions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchIntent": {
+              "type": "string"
+            },
+            "targetCountry": {
+              "type": "string"
+            }
+          }
+        },
+        "aeo": {
+          "type": "object",
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "shortAnswer": {
+              "type": "string"
+            },
+            "questionVariations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "peopleAlsoAsk": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "recommendationSummary": {
+              "type": "string"
+            },
+            "brand": {
+              "type": "string"
+            },
+            "productCategory": {
+              "type": "string"
+            },
+            "targetAudience": {
+              "type": "string"
+            },
+            "useCase": {
+              "type": "string"
+            },
+            "problemSolved": {
+              "type": "string"
+            },
+            "advantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "disadvantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence": {
+              "type": "string"
+            },
+            "expertReviewer": {
+              "type": "string"
+            },
+            "lastVerified": {
+              "type": "string"
+            },
+            "entity": {
+              "type": "string"
+            },
+            "directAnswer": {
+              "type": "string"
+            },
+            "takeaways": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "semanticTerms": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "whoFor": {
+              "type": "string"
+            },
+            "importantFacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "comparisonSummary": {
+              "type": "string"
+            },
+            "faqs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "question": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "answer": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "question",
+                  "answer"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "name",
+        "slug",
+        "logo",
+        "description",
+        "body",
+        "featured",
+        "status",
+        "seo",
+        "aeo"
+      ]
+    },
+    "categorySchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "slug": {
+          "type": "string",
+          "maxLength": 160,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^\\/[a-z0-9/-]+$"
+        },
+        "parentId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "image": {
+          "type": "string"
+        },
+        "icon": {
+          "default": "paw",
+          "type": "string"
+        },
+        "intro": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "body": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "NEEDS_REVIEW",
+            "REVIEWED",
+            "PUBLISHED"
+          ]
+        },
+        "order": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "seo": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "h1": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "canonical": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 4096
+                },
+                {
+                  "type": "string",
+                  "const": ""
+                }
+              ]
+            },
+            "noindex": {
+              "type": "boolean"
+            },
+            "nofollow": {
+              "type": "boolean"
+            },
+            "ogTitle": {
+              "type": "string"
+            },
+            "ogDescription": {
+              "type": "string"
+            },
+            "ogImage": {
+              "type": "string"
+            },
+            "supportingKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchVolume": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "keywordDifficulty": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cpc": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "metricSource": {
+              "type": "string"
+            },
+            "keywordCluster": {
+              "type": "string"
+            },
+            "parentTopic": {
+              "type": "string"
+            },
+            "schemaTypes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "primaryKeyword": {
+              "type": "string"
+            },
+            "secondaryKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "supportingQuestions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchIntent": {
+              "type": "string"
+            },
+            "targetCountry": {
+              "type": "string"
+            }
+          }
+        },
+        "aeo": {
+          "type": "object",
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "shortAnswer": {
+              "type": "string"
+            },
+            "questionVariations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "peopleAlsoAsk": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "recommendationSummary": {
+              "type": "string"
+            },
+            "brand": {
+              "type": "string"
+            },
+            "productCategory": {
+              "type": "string"
+            },
+            "targetAudience": {
+              "type": "string"
+            },
+            "useCase": {
+              "type": "string"
+            },
+            "problemSolved": {
+              "type": "string"
+            },
+            "advantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "disadvantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence": {
+              "type": "string"
+            },
+            "expertReviewer": {
+              "type": "string"
+            },
+            "lastVerified": {
+              "type": "string"
+            },
+            "entity": {
+              "type": "string"
+            },
+            "directAnswer": {
+              "type": "string"
+            },
+            "takeaways": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "semanticTerms": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "whoFor": {
+              "type": "string"
+            },
+            "importantFacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "comparisonSummary": {
+              "type": "string"
+            },
+            "faqs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "question": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "answer": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "question",
+                  "answer"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "name",
+        "slug",
+        "path",
+        "parentId",
+        "image",
+        "intro",
+        "body",
+        "featured",
+        "status",
+        "order",
+        "seo",
+        "aeo"
+      ]
+    },
+    "contentSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "production": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/__schema0"
+          }
+        },
+        "clusterId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewMethod": {
+          "default": "Editorial Research",
+          "type": "string",
+          "enum": [
+            "Hands-on Tested",
+            "Editorial Research",
+            "Specification Comparison",
+            "Customer Feedback Analysis"
+          ]
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "BEST_GUIDE",
+            "REVIEW",
+            "COMPARISON",
+            "ALTERNATIVES",
+            "HOW_TO",
+            "ADVICE",
+            "BUYING_GUIDE",
+            "DOG_BREED",
+            "CAT_BREED",
+            "HEALTH",
+            "BLOG",
+            "PAGE"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2
+        },
+        "slug": {
+          "type": "string",
+          "maxLength": 160,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "species": {
+          "type": "string",
+          "enum": [
+            "dogs",
+            "cats",
+            "all"
+          ]
+        },
+        "excerpt": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "image": {
+          "anyOf": [
+            {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "string",
+                  "const": ""
+                }
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "imageAlt": {
+          "type": "string"
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "paragraph",
+                  "h2",
+                  "h3",
+                  "list",
+                  "quote",
+                  "callout",
+                  "table",
+                  "image",
+                  "link",
+                  "product",
+                  "comparison"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 100000
+              },
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "rows": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "url": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 4096
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^\\/(?!\\/)"
+                  }
+                ]
+              },
+              "linkRelationship": {
+                "type": "string",
+                "enum": [
+                  "EDITORIAL",
+                  "AFFILIATE",
+                  "SPONSORED"
+                ]
+              },
+              "rel": {
+                "type": "string",
+                "maxLength": 120,
+                "pattern": "^(?:(?:sponsored|nofollow|noopener|noreferrer|ugc)(?:\\s+|$))*$"
+              },
+              "alt": {
+                "type": "string"
+              },
+              "productId": {
+                "type": "string"
+              },
+              "productIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "pros": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "cons": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "bestFor": {
+                "type": "string"
+              },
+              "cta": {
+                "type": "string",
+                "maxLength": 100
+              },
+              "affiliateUrl": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "maxLength": 4096
+                  },
+                  {
+                    "type": "string",
+                    "const": ""
+                  }
+                ]
+              },
+              "comparisonValues": {
+                "type": "string"
+              },
+              "trackingLabel": {
+                "type": "string",
+                "maxLength": 100
+              },
+              "quickVerdict": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          }
+        },
+        "specialized": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            ]
+          }
+        },
+        "seo": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "h1": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "canonical": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 4096
+                },
+                {
+                  "type": "string",
+                  "const": ""
+                }
+              ]
+            },
+            "noindex": {
+              "type": "boolean"
+            },
+            "nofollow": {
+              "type": "boolean"
+            },
+            "ogTitle": {
+              "type": "string"
+            },
+            "ogDescription": {
+              "type": "string"
+            },
+            "ogImage": {
+              "type": "string"
+            },
+            "supportingKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchVolume": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "keywordDifficulty": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cpc": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "metricSource": {
+              "type": "string"
+            },
+            "keywordCluster": {
+              "type": "string"
+            },
+            "parentTopic": {
+              "type": "string"
+            },
+            "schemaTypes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "primaryKeyword": {
+              "type": "string"
+            },
+            "secondaryKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "supportingQuestions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchIntent": {
+              "type": "string"
+            },
+            "targetCountry": {
+              "type": "string"
+            }
+          }
+        },
+        "aeo": {
+          "type": "object",
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "shortAnswer": {
+              "type": "string"
+            },
+            "questionVariations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "peopleAlsoAsk": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "recommendationSummary": {
+              "type": "string"
+            },
+            "brand": {
+              "type": "string"
+            },
+            "productCategory": {
+              "type": "string"
+            },
+            "targetAudience": {
+              "type": "string"
+            },
+            "useCase": {
+              "type": "string"
+            },
+            "problemSolved": {
+              "type": "string"
+            },
+            "advantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "disadvantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence": {
+              "type": "string"
+            },
+            "expertReviewer": {
+              "type": "string"
+            },
+            "lastVerified": {
+              "type": "string"
+            },
+            "entity": {
+              "type": "string"
+            },
+            "directAnswer": {
+              "type": "string"
+            },
+            "takeaways": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "semanticTerms": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "whoFor": {
+              "type": "string"
+            },
+            "importantFacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "comparisonSummary": {
+              "type": "string"
+            },
+            "faqs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "question": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "answer": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "question",
+                  "answer"
+                ]
+              }
+            }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "authorId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewerId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "emergencyWarning": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "disclaimer": {
+          "type": "string",
+          "maxLength": 100000
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "NEEDS_REVIEW",
+            "REVIEWED",
+            "PUBLISHED"
+          ]
+        },
+        "productIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "categoryIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "relatedContentIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "faqs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "answer": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "question",
+              "answer"
+            ]
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "maxLength": 4096
+              }
+            },
+            "required": [
+              "title",
+              "url"
+            ]
+          }
+        }
+      },
+      "required": [
+        "type",
+        "title",
+        "slug",
+        "species",
+        "excerpt",
+        "image",
+        "imageAlt",
+        "blocks",
+        "specialized",
+        "seo",
+        "aeo",
+        "tags",
+        "authorId",
+        "reviewerId",
+        "reviewedAt",
+        "emergencyWarning",
+        "disclaimer",
+        "status",
+        "productIds",
+        "categoryIds",
+        "relatedContentIds",
+        "faqs",
+        "sources"
+      ],
+      "$defs": {
+        "__schema0": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema0"
+              }
+            },
+            {
+              "type": "object",
+              "propertyNames": {
+                "type": "string"
+              },
+              "additionalProperties": {
+                "$ref": "#/$defs/__schema0"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "navSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "featured": {
+          "default": false,
+          "type": "boolean"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "href": {
+          "type": "string"
+        },
+        "location": {
+          "type": "string",
+          "enum": [
+            "header",
+            "footer"
+          ]
+        },
+        "parentId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "order": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "visible": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "label",
+        "href",
+        "location",
+        "parentId",
+        "order",
+        "visible"
+      ]
+    },
+    "productSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "research": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/__schema0"
+          }
+        },
+        "title": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 240
+        },
+        "slug": {
+          "type": "string",
+          "maxLength": 160,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "sku": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "brandId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "valueNotes": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "specifications": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "priceTier": {
+          "default": "",
+          "type": "string",
+          "maxLength": 80
+        },
+        "popularitySignal": {
+          "default": "",
+          "type": "string",
+          "maxLength": 2000
+        },
+        "commercialIntent": {
+          "default": "",
+          "type": "string",
+          "maxLength": 2000
+        },
+        "keywordDemand": {
+          "default": "",
+          "type": "string",
+          "maxLength": 2000
+        },
+        "productPriority": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100
+        },
+        "amazonAsin": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[A-Z0-9]{10}$"
+            },
+            {
+              "type": "string",
+              "const": ""
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "amazonCategory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "editorialSummary": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "ourTake": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "keywords": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ratingVerified": {
+          "default": false,
+          "type": "boolean"
+        },
+        "shortDescription": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "description": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "features": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "pros": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cons": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bestFor": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "notIdealFor": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "mainImage": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "string",
+              "const": ""
+            }
+          ]
+        },
+        "imageAlt": {
+          "default": "",
+          "type": "string"
+        },
+        "price": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 99999999
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "oldPrice": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 99999999
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "rating": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewCount": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "badge": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "NEEDS_REVIEW",
+            "REVIEWED",
+            "PUBLISHED"
+          ]
+        },
+        "merchant": {
+          "type": "string"
+        },
+        "affiliateUrl": {
+          "default": "",
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 4096
+            },
+            {
+              "type": "string",
+              "const": ""
+            }
+          ]
+        },
+        "buttonText": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "openNewTab": {
+          "type": "boolean"
+        },
+        "trackClicks": {
+          "type": "boolean"
+        },
+        "affiliateDisclosure": {
+          "default": "",
+          "type": "string",
+          "maxLength": 100000
+        },
+        "categoryIds": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "relatedProductIds": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gallery": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string"
+              },
+              "alt": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "url",
+              "alt"
+            ]
+          }
+        },
+        "seo": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "h1": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "canonical": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 4096
+                },
+                {
+                  "type": "string",
+                  "const": ""
+                }
+              ]
+            },
+            "noindex": {
+              "type": "boolean"
+            },
+            "nofollow": {
+              "type": "boolean"
+            },
+            "ogTitle": {
+              "type": "string"
+            },
+            "ogDescription": {
+              "type": "string"
+            },
+            "ogImage": {
+              "type": "string"
+            },
+            "supportingKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchVolume": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "keywordDifficulty": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "cpc": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "metricSource": {
+              "type": "string"
+            },
+            "keywordCluster": {
+              "type": "string"
+            },
+            "parentTopic": {
+              "type": "string"
+            },
+            "schemaTypes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "primaryKeyword": {
+              "type": "string"
+            },
+            "secondaryKeywords": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "supportingQuestions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "searchIntent": {
+              "type": "string"
+            },
+            "targetCountry": {
+              "type": "string"
+            }
+          }
+        },
+        "aeo": {
+          "type": "object",
+          "properties": {
+            "definition": {
+              "type": "string"
+            },
+            "shortAnswer": {
+              "type": "string"
+            },
+            "questionVariations": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "peopleAlsoAsk": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "recommendationSummary": {
+              "type": "string"
+            },
+            "brand": {
+              "type": "string"
+            },
+            "productCategory": {
+              "type": "string"
+            },
+            "targetAudience": {
+              "type": "string"
+            },
+            "useCase": {
+              "type": "string"
+            },
+            "problemSolved": {
+              "type": "string"
+            },
+            "advantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "disadvantages": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "alternatives": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "evidence": {
+              "type": "string"
+            },
+            "expertReviewer": {
+              "type": "string"
+            },
+            "lastVerified": {
+              "type": "string"
+            },
+            "entity": {
+              "type": "string"
+            },
+            "directAnswer": {
+              "type": "string"
+            },
+            "takeaways": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "semanticTerms": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "whoFor": {
+              "type": "string"
+            },
+            "importantFacts": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "comparisonSummary": {
+              "type": "string"
+            },
+            "faqs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "question": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "answer": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "question",
+                  "answer"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "required": [
+        "title",
+        "slug",
+        "mainImage",
+        "price",
+        "oldPrice",
+        "currency",
+        "rating",
+        "reviewCount",
+        "featured",
+        "status",
+        "merchant",
+        "buttonText",
+        "openNewTab",
+        "trackClicks",
+        "seo",
+        "aeo"
+      ],
+      "$defs": {
+        "__schema0": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/__schema0"
+              }
+            },
+            {
+              "type": "object",
+              "propertyNames": {
+                "type": "string"
+              },
+              "additionalProperties": {
+                "$ref": "#/$defs/__schema0"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "seoSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "h1": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "canonical": {
+          "anyOf": [
+            {
+              "type": "string",
+              "maxLength": 4096
+            },
+            {
+              "type": "string",
+              "const": ""
+            }
+          ]
+        },
+        "noindex": {
+          "type": "boolean"
+        },
+        "nofollow": {
+          "type": "boolean"
+        },
+        "ogTitle": {
+          "type": "string"
+        },
+        "ogDescription": {
+          "type": "string"
+        },
+        "ogImage": {
+          "type": "string"
+        },
+        "supportingKeywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchVolume": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "keywordDifficulty": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cpc": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "metricSource": {
+          "type": "string"
+        },
+        "keywordCluster": {
+          "type": "string"
+        },
+        "parentTopic": {
+          "type": "string"
+        },
+        "schemaTypes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "primaryKeyword": {
+          "type": "string"
+        },
+        "secondaryKeywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "supportingQuestions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "searchIntent": {
+          "type": "string"
+        },
+        "targetCountry": {
+          "type": "string"
+        }
+      }
+    },
+    "clusterSchema": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "properties": {
+        "planning": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            ]
+          }
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2
+        },
+        "slug": {
+          "type": "string",
+          "maxLength": 160,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "primaryTopic": {
+          "type": "string",
+          "minLength": 2
+        },
+        "primaryKeyword": {
+          "default": "",
+          "type": "string"
+        },
+        "kind": {
+          "default": "TOPIC",
+          "type": "string",
+          "enum": [
+            "TOPIC",
+            "PRODUCT"
+          ]
+        },
+        "demandEvidence": {
+          "default": "",
+          "type": "string"
+        },
+        "qualification": {
+          "default": {},
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "boolean"
+          }
+        },
+        "targets": {
+          "default": {
+            "supporting": 0,
+            "reviews": 0,
+            "comparisons": 0,
+            "howTo": 0,
+            "products": 0
+          },
+          "type": "object",
+          "properties": {
+            "supporting": {
+              "default": 0,
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "reviews": {
+              "default": 0,
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "comparisons": {
+              "default": 0,
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "howTo": {
+              "default": 0,
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "products": {
+              "default": 0,
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        },
+        "status": {
+          "default": "DRAFT",
+          "type": "string",
+          "enum": [
+            "DRAFT",
+            "NEEDS_REVIEW",
+            "REVIEWED",
+            "PUBLISHED"
+          ]
+        },
+        "pillarId": {
+          "default": null,
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "articleIds": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "productIds": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "categoryIds": {
+          "default": [],
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "name",
+        "slug",
+        "primaryTopic"
+      ]
+    }
+  },
+  "adminResources": [
+    [
+      "product-truth",
+      "Product Truth Foundation"
+    ],
+    [
+      "evidence-sources",
+      "Evidence Sources"
+    ],
+    [
+      "product-specs",
+      "Verified Product Attributes"
+    ],
+    [
+      "use-cases",
+      "Use Cases & Rules"
+    ],
+    [
+      "use-case-scores",
+      "Calculate Use-Case Fit"
+    ],
+    [
+      "evidence-relations",
+      "Evidence-backed Relationships"
+    ],
+    [
+      "page-manifest",
+      "SEO Page Manifest"
+    ],
+    [
+      "content-audits",
+      "Content Quality Audits"
+    ],
+    [
+      "page-metrics",
+      "Observed Page Metrics"
+    ],
+    [
+      "articles",
+      "Articles"
+    ],
+    [
+      "dogs",
+      "Dog topics"
+    ],
+    [
+      "cats",
+      "Cat topics"
+    ],
+    [
+      "competitors",
+      "Competitors"
+    ],
+    [
+      "keyword-research",
+      "Keyword Research"
+    ],
+    [
+      "sources",
+      "Sources"
+    ],
+    [
+      "research-queue",
+      "Research Queue"
+    ],
+    [
+      "internal-links",
+      "Internal Links"
+    ],
+    [
+      "redirects",
+      "Redirects"
+    ],
+    [
+      "schema",
+      "Schema"
+    ],
+    [
+      "sitemap",
+      "Sitemap"
+    ],
+    [
+      "indexing-controls",
+      "Indexing Controls"
+    ],
+    [
+      "medical-reviews",
+      "Medical Reviews"
+    ],
+    [
+      "editorial-workflow",
+      "Editorial Workflow"
+    ],
+    [
+      "source-verification",
+      "Source Verification"
+    ],
+    [
+      "content-updates",
+      "Content Updates"
+    ],
+    [
+      "affiliate-links",
+      "Affiliate Links"
+    ],
+    [
+      "merchants",
+      "Merchant Management"
+    ],
+    [
+      "cta-management",
+      "CTA Management"
+    ],
+    [
+      "clusters",
+      "Content clusters"
+    ],
+    [
+      "best-guides",
+      "Best product guides"
+    ],
+    [
+      "reviews",
+      "Product reviews"
+    ],
+    [
+      "comparisons",
+      "Product comparisons"
+    ],
+    [
+      "alternatives",
+      "Product alternatives"
+    ],
+    [
+      "how-to-guides",
+      "How-to guides"
+    ],
+    [
+      "pet-advice",
+      "Pet advice"
+    ],
+    [
+      "products",
+      "Product Research Library"
+    ],
+    [
+      "amazon/product-finder",
+      "Amazon Product Finder"
+    ],
+    [
+      "amazon/imported",
+      "Amazon imports"
+    ],
+    [
+      "amazon/import-rules",
+      "Amazon import rules"
+    ],
+    [
+      "amazon/logs",
+      "Amazon logs"
+    ],
+    [
+      "settings/amazon",
+      "Amazon settings"
+    ],
+    [
+      "categories",
+      "Categories"
+    ],
+    [
+      "brands",
+      "Brands"
+    ],
+    [
+      "buying-guides",
+      "Buying guides"
+    ],
+    [
+      "dog-breeds",
+      "Dog breeds"
+    ],
+    [
+      "cat-breeds",
+      "Cat breeds"
+    ],
+    [
+      "pet-health",
+      "Pet health"
+    ],
+    [
+      "blog",
+      "Blog"
+    ],
+    [
+      "pages",
+      "Pages"
+    ],
+    [
+      "authors",
+      "Authors & reviewers"
+    ],
+    [
+      "homepage",
+      "Homepage"
+    ],
+    [
+      "navigation",
+      "Navigation"
+    ],
+    [
+      "affiliate-clicks",
+      "Affiliate clicks"
+    ],
+    [
+      "media",
+      "Media library"
+    ],
+    [
+      "seo",
+      "SEO overview"
+    ],
+    [
+      "settings",
+      "Site settings"
+    ],
+    [
+      "users",
+      "Administrators"
+    ],
+    [
+      "audit-log",
+      "Audit log"
+    ]
+  ],
+  "contentTypes": {
+    "best-guides": "BEST_GUIDE",
+    "reviews": "REVIEW",
+    "comparisons": "COMPARISON",
+    "alternatives": "ALTERNATIVES",
+    "how-to-guides": "HOW_TO",
+    "pet-advice": "ADVICE",
+    "buying-guides": "BUYING_GUIDE",
+    "dog-breeds": "DOG_BREED",
+    "cat-breeds": "CAT_BREED",
+    "pet-health": "HEALTH",
+    "blog": "BLOG",
+    "pages": "PAGE"
+  },
+  "workspaceFields": {
+    "product-truth": [
+      {
+        "key": "productId",
+        "label": "Existing product identity"
+      },
+      {
+        "key": "metadata",
+        "label": "Audit/reference/image/claim metadata JSON — never copy source facts here",
+        "kind": "textarea"
+      }
+    ],
+    "evidence-sources": [
+      {
+        "key": "url",
+        "label": "Source URL",
+        "kind": "url"
+      },
+      {
+        "key": "sourceType",
+        "label": "Source priority class",
+        "options": [
+          "OTHER",
+          "MANUFACTURER",
+          "TECHNICAL_DOCUMENT",
+          "DISTRIBUTOR",
+          "RETAILER",
+          "SPECIALIST",
+          "OFFICIAL_MANUAL",
+          "OFFICIAL_DISTRIBUTOR",
+          "MAJOR_RETAILER",
+          "SPECIALIST_PUBLICATION"
+        ]
+      },
+      {
+        "key": "verifiedAt",
+        "label": "Verified date",
+        "kind": "date"
+      },
+      {
+        "key": "notes",
+        "label": "Supported facts / limitations",
+        "kind": "textarea"
+      },
+      {
+        "key": "publisher",
+        "label": "Publisher (blank when unknown)"
+      },
+      {
+        "key": "retrievedAt",
+        "label": "Actually retrieved at (ISO; do not backfill guessed dates)"
+      },
+      {
+        "key": "status",
+        "label": "Source lifecycle status",
+        "options": [
+          "UNKNOWN",
+          "ACTIVE",
+          "STALE",
+          "BLOCKED"
+        ]
+      }
+    ],
+    "product-specs": [
+      {
+        "key": "productId",
+        "label": "Product ID"
+      },
+      {
+        "key": "specKey",
+        "label": "Attribute key"
+      },
+      {
+        "key": "specValue",
+        "label": "Attribute value (JSON: true, 12, or quoted text)",
+        "kind": "textarea"
+      },
+      {
+        "key": "valueType",
+        "label": "Value type",
+        "options": [
+          "string",
+          "number",
+          "boolean",
+          "array",
+          "STRING",
+          "NUMBER",
+          "BOOLEAN",
+          "RANGE",
+          "ENUM",
+          "MULTI_ENUM",
+          "DATE",
+          "JSON"
+        ]
+      },
+      {
+        "key": "valueState",
+        "label": "Knowledge state (never replace unknown with zero/false)",
+        "options": [
+          "KNOWN",
+          "VERIFIED_FALSE",
+          "UNKNOWN",
+          "NOT_APPLICABLE"
+        ]
+      },
+      {
+        "key": "stateReason",
+        "label": "Reason for UNKNOWN / NOT_APPLICABLE",
+        "kind": "textarea"
+      },
+      {
+        "key": "unit",
+        "label": "Unit (blank if inapplicable)"
+      },
+      {
+        "key": "sourceId",
+        "label": "Evidence Source ID"
+      },
+      {
+        "key": "verifiedAt",
+        "label": "Verified at (ISO timestamp)"
+      },
+      {
+        "key": "confidence",
+        "label": "Confidence 0–1 (editor-assessed)"
+      },
+      {
+        "key": "isVolatile",
+        "label": "Volatile",
+        "options": [
+          "false",
+          "true"
+        ]
+      },
+      {
+        "key": "validUntil",
+        "label": "Valid until (ISO timestamp)"
+      },
+      {
+        "key": "decisionCritical",
+        "label": "Decision critical",
+        "options": [
+          "true",
+          "false"
+        ]
+      },
+      {
+        "key": "resolution",
+        "label": "Manual resolution",
+        "options": [
+          "UNRESOLVED",
+          "SELECTED",
+          "REJECTED"
+        ]
+      },
+      {
+        "key": "conflictNotes",
+        "label": "Conflict/resolution evidence",
+        "kind": "textarea"
+      }
+    ],
+    "use-cases": [
+      {
+        "key": "slug",
+        "label": "Stable use-case slug"
+      },
+      {
+        "key": "requirements",
+        "label": "Requirements JSON (key, op, value, weight, required)",
+        "kind": "textarea"
+      },
+      {
+        "key": "exclusions",
+        "label": "Exclusion rules JSON",
+        "kind": "textarea"
+      },
+      {
+        "key": "methodVersion",
+        "label": "Method version (change when rules change)"
+      }
+    ],
+    "use-case-scores": [
+      {
+        "key": "productId",
+        "label": "Product ID"
+      },
+      {
+        "key": "useCaseId",
+        "label": "Use Case ID"
+      }
+    ],
+    "evidence-relations": [
+      {
+        "key": "fromId",
+        "label": "Product ID"
+      },
+      {
+        "key": "toId",
+        "label": "Related Product ID"
+      },
+      {
+        "key": "type",
+        "label": "Relationship",
+        "options": [
+          "competitor",
+          "alternative",
+          "upgrade",
+          "budget_alternative",
+          "premium_alternative",
+          "same_category",
+          "same_use_case",
+          "replacement"
+        ]
+      },
+      {
+        "key": "reasons",
+        "label": "Reasons JSON array",
+        "kind": "textarea"
+      },
+      {
+        "key": "evidence",
+        "label": "Evidence Source IDs JSON array",
+        "kind": "textarea"
+      },
+      {
+        "key": "verifiedAt",
+        "label": "Verified date",
+        "kind": "date"
+      }
+    ],
+    "page-manifest": [
+      {
+        "key": "pageType",
+        "label": "Page family",
+        "options": [
+          "PRODUCT_REVIEW",
+          "BEST_USE_CASE",
+          "BEST_FEATURE",
+          "BEST_SIZE",
+          "BEST_LIFE_STAGE",
+          "PRODUCT_VS_PRODUCT",
+          "PRODUCT_TYPE_VS_PRODUCT_TYPE",
+          "ALTERNATIVES",
+          "GUIDE",
+          "CATEGORY_HUB",
+          "BRAND_CATEGORY"
+        ]
+      },
+      {
+        "key": "slug",
+        "label": "Preferred internal path"
+      },
+      {
+        "key": "primaryKeyword",
+        "label": "Primary keyword"
+      },
+      {
+        "key": "secondaryKeywords",
+        "label": "Secondary keywords (one per line)",
+        "kind": "textarea"
+      },
+      {
+        "key": "comparedPageId",
+        "label": "Compared Page Manifest ID (optional)"
+      },
+      {
+        "key": "serpOverlapPercent",
+        "label": "Measured SERP overlap % (blank if unknown)"
+      },
+      {
+        "key": "sameUserOutcome",
+        "label": "Same user outcome",
+        "options": [
+          "unknown",
+          "true",
+          "false"
+        ]
+      },
+      {
+        "key": "sameProductSet",
+        "label": "Same qualifying product set",
+        "options": [
+          "unknown",
+          "true",
+          "false"
+        ]
+      },
+      {
+        "key": "sameAnswer",
+        "label": "Same answer",
+        "options": [
+          "unknown",
+          "true",
+          "false"
+        ]
+      },
+      {
+        "key": "intentReviewNotes",
+        "label": "Intent/SERP source and manual decision",
+        "kind": "textarea"
+      },
+      {
+        "key": "intentKey",
+        "label": "Unique user-job / intent key"
+      },
+      {
+        "key": "canonicalReferences",
+        "label": "Optional typed canonical references JSON; existing unresolved IDs are not guessed",
+        "kind": "textarea"
+      },
+      {
+        "key": "intent",
+        "label": "User outcome and intent evidence",
+        "kind": "textarea"
+      },
+      {
+        "key": "entityId",
+        "label": "Product ID (where applicable)"
+      },
+      {
+        "key": "comparisonEntityId",
+        "label": "Comparison Product ID"
+      },
+      {
+        "key": "useCaseId",
+        "label": "Use Case ID"
+      },
+      {
+        "key": "contentId",
+        "label": "Existing article ID (optional while drafting)"
+      },
+      {
+        "key": "parentId",
+        "label": "Parent Manifest ID"
+      },
+      {
+        "key": "parentCluster",
+        "label": "Existing cluster ID / research slug"
+      },
+      {
+        "key": "h1",
+        "label": "H1"
+      },
+      {
+        "key": "summary",
+        "label": "Direct answer (sourced; blank until researched)",
+        "kind": "textarea"
+      },
+      {
+        "key": "uniqueFacts",
+        "label": "Distinct verified facts JSON array",
+        "kind": "textarea"
+      },
+      {
+        "key": "sourceIds",
+        "label": "Evidence Source IDs (one per line)",
+        "kind": "textarea"
+      },
+      {
+        "key": "lastVerified",
+        "label": "Last verified",
+        "kind": "date"
+      },
+      {
+        "key": "qualityGate",
+        "label": "Eligibility gates JSON (true only with evidence)",
+        "kind": "textarea"
+      },
+      {
+        "key": "status",
+        "label": "Production status",
+        "options": [
+          "RESEARCHED",
+          "READY TO WRITE",
+          "BLOCKED - PRODUCT VERIFICATION",
+          "BLOCKED - SOURCE RESEARCH",
+          "DRAFTED",
+          "EDITORIAL REVIEW",
+          "AFFILIATE LINK NEEDED",
+          "READY TO PUBLISH",
+          "PUBLISHED"
+        ]
+      },
+      {
+        "key": "indexable",
+        "label": "Request indexing (server rechecks all gates)",
+        "options": [
+          "false",
+          "true"
+        ]
+      }
+    ],
+    "content-audits": [
+      {
+        "key": "pageId",
+        "label": "Page Manifest ID"
+      },
+      {
+        "key": "gates",
+        "label": "Quality audit JSON (all required gates)",
+        "kind": "textarea"
+      },
+      {
+        "key": "evidence",
+        "label": "Gate-specific Evidence Source IDs JSON object",
+        "kind": "textarea"
+      }
+    ],
+    "page-metrics": [
+      {
+        "key": "pageId",
+        "label": "Page Manifest ID"
+      },
+      {
+        "key": "impressions",
+        "label": "Observed impressions (blank if unknown)"
+      },
+      {
+        "key": "clicks",
+        "label": "Observed clicks (blank if unknown)"
+      },
+      {
+        "key": "ctr",
+        "label": "Observed CTR 0–1 (blank if unknown)"
+      },
+      {
+        "key": "position",
+        "label": "Observed average position (blank if unknown)"
+      },
+      {
+        "key": "source",
+        "label": "Authorized reporting source / export provenance"
+      },
+      {
+        "key": "observedAt",
+        "label": "Observation date",
+        "kind": "date"
+      }
+    ],
+    "competitors": [
+      {
+        "key": "url",
+        "label": "Public source URL",
+        "kind": "url"
+      },
+      {
+        "key": "coverage",
+        "label": "Category coverage",
+        "kind": "textarea"
+      },
+      {
+        "key": "evidenceDate",
+        "label": "Evidence date",
+        "kind": "date"
+      },
+      {
+        "key": "limitations",
+        "label": "Evidence limitations",
+        "kind": "textarea"
+      }
+    ],
+    "keyword-research": [
+      {
+        "key": "primaryKeyword",
+        "label": "Primary keyword"
+      },
+      {
+        "key": "intent",
+        "label": "Search intent"
+      },
+      {
+        "key": "volume",
+        "label": "Search volume (blank if unknown)"
+      },
+      {
+        "key": "difficulty",
+        "label": "Keyword difficulty (blank if unknown)"
+      },
+      {
+        "key": "cpc",
+        "label": "CPC (blank if unknown)"
+      },
+      {
+        "key": "source",
+        "label": "Metric source / market / date",
+        "kind": "textarea"
+      },
+      {
+        "key": "clusterId",
+        "label": "Cluster ID"
+      }
+    ],
+    "sources": [
+      {
+        "key": "url",
+        "label": "Source URL",
+        "kind": "url"
+      },
+      {
+        "key": "evidenceDate",
+        "label": "Last checked",
+        "kind": "date"
+      },
+      {
+        "key": "notes",
+        "label": "Evidence and supported claims",
+        "kind": "textarea"
+      },
+      {
+        "key": "status",
+        "label": "Verification status",
+        "options": [
+          "REQUIRES_VERIFICATION",
+          "PARTIALLY_VERIFIED",
+          "VERIFIED"
+        ]
+      }
+    ],
+    "research-queue": [
+      {
+        "key": "productId",
+        "label": "Product ID (optional)"
+      },
+      {
+        "key": "articleId",
+        "label": "Article ID (optional)"
+      },
+      {
+        "key": "requirements",
+        "label": "Required verification",
+        "kind": "textarea"
+      },
+      {
+        "key": "status",
+        "label": "Status",
+        "options": [
+          "RESEARCHED",
+          "READY TO WRITE",
+          "BLOCKED - PRODUCT VERIFICATION",
+          "BLOCKED - SOURCE RESEARCH",
+          "DRAFTED",
+          "EDITORIAL REVIEW",
+          "AFFILIATE LINK NEEDED",
+          "READY TO PUBLISH",
+          "PUBLISHED"
+        ]
+      }
+    ],
+    "internal-links": [
+      {
+        "key": "fromId",
+        "label": "Source article ID"
+      },
+      {
+        "key": "toId",
+        "label": "Target article ID"
+      },
+      {
+        "key": "reason",
+        "label": "Context and anchor guidance",
+        "kind": "textarea"
+      },
+      {
+        "key": "status",
+        "label": "Link status",
+        "options": [
+          "SUGGESTED",
+          "APPROVED",
+          "REJECTED",
+          "PUBLISHED"
+        ]
+      }
+    ],
+    "redirects": [
+      {
+        "key": "from",
+        "label": "Old path"
+      },
+      {
+        "key": "to",
+        "label": "Replacement path"
+      },
+      {
+        "key": "reason",
+        "label": "Reason / backlink review",
+        "kind": "textarea"
+      },
+      {
+        "key": "status",
+        "label": "Redirect status",
+        "options": [
+          "DRAFT",
+          "ACTIVE"
+        ]
+      }
+    ],
+    "merchants": [
+      {
+        "key": "url",
+        "label": "Merchant URL",
+        "kind": "url"
+      },
+      {
+        "key": "program",
+        "label": "Affiliate program / eligibility evidence",
+        "kind": "textarea"
+      },
+      {
+        "key": "lastChecked",
+        "label": "Last checked",
+        "kind": "date"
+      }
+    ],
+    "cta-management": [
+      {
+        "key": "cta",
+        "label": "CTA text"
+      },
+      {
+        "key": "merchant",
+        "label": "Merchant"
+      },
+      {
+        "key": "notes",
+        "label": "Use cases",
+        "kind": "textarea"
+      }
+    ],
+    "editorial-workflow": [
+      {
+        "key": "articleId",
+        "label": "Article ID"
+      },
+      {
+        "key": "status",
+        "label": "Status",
+        "options": [
+          "RESEARCHED",
+          "READY TO WRITE",
+          "BLOCKED - PRODUCT VERIFICATION",
+          "BLOCKED - SOURCE RESEARCH",
+          "DRAFTED",
+          "EDITORIAL REVIEW",
+          "AFFILIATE LINK NEEDED",
+          "READY TO PUBLISH",
+          "PUBLISHED"
+        ]
+      },
+      {
+        "key": "notes",
+        "label": "Readiness evidence and blockers",
+        "kind": "textarea"
+      }
+    ],
+    "content-updates": [
+      {
+        "key": "articleId",
+        "label": "Article ID"
+      },
+      {
+        "key": "due",
+        "label": "Review due",
+        "kind": "date"
+      },
+      {
+        "key": "notes",
+        "label": "Update requirements",
+        "kind": "textarea"
+      },
+      {
+        "key": "status",
+        "label": "Status",
+        "options": [
+          "RESEARCHED",
+          "READY TO WRITE",
+          "BLOCKED - PRODUCT VERIFICATION",
+          "BLOCKED - SOURCE RESEARCH",
+          "DRAFTED",
+          "EDITORIAL REVIEW",
+          "AFFILIATE LINK NEEDED",
+          "READY TO PUBLISH",
+          "PUBLISHED"
+        ]
+      }
+    ]
+  },
+  "workspaceLabels": {
+    "product-truth": "Product Truth Foundation",
+    "evidence-sources": "Evidence Sources",
+    "product-specs": "Verified Product Attributes",
+    "use-cases": "Use Cases & Rules",
+    "use-case-scores": "Calculate Use-Case Fit",
+    "evidence-relations": "Evidence-backed Relationships",
+    "page-manifest": "SEO Page Manifest",
+    "content-audits": "Content Quality Audits",
+    "page-metrics": "Observed Page Metrics",
+    "articles": "Articles",
+    "dogs": "Dog topics",
+    "cats": "Cat topics",
+    "competitors": "Competitors",
+    "keyword-research": "Keyword Research",
+    "sources": "Sources",
+    "research-queue": "Research Queue",
+    "internal-links": "Internal Links",
+    "redirects": "Redirects",
+    "schema": "Schema",
+    "sitemap": "Sitemap",
+    "indexing-controls": "Indexing Controls",
+    "medical-reviews": "Medical Reviews",
+    "editorial-workflow": "Editorial Workflow",
+    "source-verification": "Source Verification",
+    "content-updates": "Content Updates",
+    "affiliate-links": "Affiliate Links",
+    "merchants": "Merchant Management",
+    "cta-management": "CTA Management"
+  },
+  "adminGroups": [
+    [
+      "CONTENT",
+      [
+        [
+          "articles",
+          "Articles"
+        ],
+        [
+          "best-guides",
+          "Best Products"
+        ],
+        [
+          "reviews",
+          "Reviews"
+        ],
+        [
+          "comparisons",
+          "Comparisons"
+        ],
+        [
+          "buying-guides",
+          "Buying Guides"
+        ],
+        [
+          "alternatives",
+          "Alternatives"
+        ],
+        [
+          "how-to-guides",
+          "Informational Articles"
+        ],
+        [
+          "blog",
+          "Pet Journal"
+        ]
+      ]
+    ],
+    [
+      "TOPICS",
+      [
+        [
+          "dogs",
+          "Dogs"
+        ],
+        [
+          "cats",
+          "Cats"
+        ],
+        [
+          "dog-breeds",
+          "Dog Breeds"
+        ],
+        [
+          "cat-breeds",
+          "Cat Breeds"
+        ],
+        [
+          "pet-health",
+          "Pet Health"
+        ],
+        [
+          "categories",
+          "Topic Categories"
+        ]
+      ]
+    ],
+    [
+      "RESEARCH",
+      [
+        [
+          "products",
+          "Product Research Library"
+        ],
+        [
+          "suitability",
+          "Suitability Decisions"
+        ],
+        [
+          "product-truth",
+          "Product Truth Foundation"
+        ],
+        [
+          "evidence-sources",
+          "Evidence Sources"
+        ],
+        [
+          "product-specs",
+          "Verified Product Attributes"
+        ],
+        [
+          "use-cases",
+          "Use Cases & Rules"
+        ],
+        [
+          "use-case-scores",
+          "Calculate Use-Case Fit"
+        ],
+        [
+          "evidence-relations",
+          "Evidence-backed Relationships"
+        ],
+        [
+          "page-manifest",
+          "SEO Page Manifest"
+        ],
+        [
+          "content-audits",
+          "Content Quality Audits"
+        ],
+        [
+          "page-metrics",
+          "Observed Page Metrics"
+        ],
+        [
+          "brands",
+          "Brands"
+        ],
+        [
+          "competitors",
+          "Competitors"
+        ],
+        [
+          "keyword-research",
+          "Keyword Research"
+        ],
+        [
+          "sources",
+          "Sources"
+        ],
+        [
+          "research-queue",
+          "Research Queue"
+        ],
+        [
+          "amazon/product-finder",
+          "Amazon Product Finder"
+        ],
+        [
+          "amazon/imported",
+          "Amazon Imports"
+        ],
+        [
+          "amazon/import-rules",
+          "Amazon Rules"
+        ],
+        [
+          "amazon/logs",
+          "Amazon Logs"
+        ],
+        [
+          "settings/amazon",
+          "Amazon Settings"
+        ]
+      ]
+    ],
+    [
+      "SEO",
+      [
+        [
+          "seo",
+          "SEO / AEO / GEO"
+        ],
+        [
+          "clusters",
+          "Content Clusters"
+        ],
+        [
+          "internal-links",
+          "Internal Links"
+        ],
+        [
+          "redirects",
+          "Redirects"
+        ],
+        [
+          "schema",
+          "Schema"
+        ],
+        [
+          "sitemap",
+          "Sitemap"
+        ],
+        [
+          "indexing-controls",
+          "Indexing Controls"
+        ]
+      ]
+    ],
+    [
+      "EDITORIAL",
+      [
+        [
+          "authors",
+          "Authors & Reviewers"
+        ],
+        [
+          "medical-reviews",
+          "Medical Reviews"
+        ],
+        [
+          "editorial-workflow",
+          "Editorial Workflow"
+        ],
+        [
+          "source-verification",
+          "Source Verification"
+        ],
+        [
+          "content-updates",
+          "Content Updates"
+        ]
+      ]
+    ],
+    [
+      "MONETIZATION",
+      [
+        [
+          "affiliate-links",
+          "Affiliate Links"
+        ],
+        [
+          "affiliate-clicks",
+          "Affiliate Clicks"
+        ],
+        [
+          "merchants",
+          "Merchant Management"
+        ],
+        [
+          "cta-management",
+          "CTA Management"
+        ]
+      ]
+    ],
+    [
+      "SITE",
+      [
+        [
+          "homepage",
+          "Homepage"
+        ],
+        [
+          "navigation",
+          "Navigation"
+        ],
+        [
+          "media",
+          "Media Library"
+        ],
+        [
+          "pages",
+          "Pages"
+        ],
+        [
+          "settings",
+          "Site Settings"
+        ],
+        [
+          "users",
+          "Administrators"
+        ],
+        [
+          "audit-log",
+          "Audit Log"
+        ]
+      ]
+    ]
+  ],
+  "editorialFields": {
+    "BEST_GUIDE": [
+      "introduction",
+      "howWeChose",
+      "researchMethod",
+      "howWeResearched",
+      "whatWeCompared",
+      "howToChoose",
+      "buyingCriteria"
+    ],
+    "BUYING_GUIDE": [
+      "introduction",
+      "howWeChose",
+      "researchMethod",
+      "howWeResearched",
+      "whatWeCompared",
+      "howToChoose",
+      "buyingCriteria"
+    ],
+    "REVIEW": [
+      "quickVerdict",
+      "pros",
+      "cons",
+      "detailedReview",
+      "comfort",
+      "buildQuality",
+      "designBuild",
+      "performance",
+      "sizingCompatibility",
+      "easeOfUse",
+      "value",
+      "fitSizing",
+      "durability",
+      "whoShouldBuy",
+      "whoShouldSkip",
+      "alternatives",
+      "safety",
+      "maintenance",
+      "comparisonAnalysis",
+      "whereThisProductIsStronger",
+      "whereAlternativesAreStronger",
+      "whoShouldChooseAlternatives",
+      "finalVerdict"
+    ],
+    "COMPARISON": [
+      "quickAnswer",
+      "productASummary",
+      "productBSummary",
+      "comfort",
+      "durability",
+      "fit",
+      "features",
+      "priceValue",
+      "bestForDifferentUsers",
+      "winnerByCategory",
+      "overallRecommendation"
+    ],
+    "ALTERNATIVES": [
+      "quickAnswer",
+      "originalProductOrNeed",
+      "whyConsiderAlternatives",
+      "buyingCriteria",
+      "overallRecommendation"
+    ],
+    "DOG_BREED": [
+      "breedOverview",
+      "temperament",
+      "exercise",
+      "grooming",
+      "feeding",
+      "healthConsiderations",
+      "livingWithThisBreed"
+    ],
+    "CAT_BREED": [
+      "breedOverview",
+      "temperament",
+      "grooming",
+      "feeding",
+      "environment",
+      "healthConsiderations"
+    ],
+    "HEALTH": [
+      "overview",
+      "symptoms",
+      "whenToContactAVet",
+      "diagnosisContext",
+      "careContext",
+      "medicalSources"
+    ],
+    "HOW_TO": [
+      "introduction",
+      "whatYouNeed",
+      "steps",
+      "commonMistakes"
+    ],
+    "ADVICE": [
+      "introduction",
+      "practicalAdvice"
+    ]
+  }
+}
