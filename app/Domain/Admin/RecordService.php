@@ -5,6 +5,7 @@ namespace App\Domain\Admin;
 use App\Domain\Editorial\ContentBlocks;
 use App\Domain\Editorial\PublicationGuard;
 use App\Domain\Evidence\EvidenceService;
+use App\Domain\Database\MySqlNamedLock;
 use App\Domain\Seo\ContentPath;
 use App\Domain\Seo\RedirectPolicy;
 use App\Models\AdminUser;
@@ -22,13 +23,13 @@ use Illuminate\Validation\ValidationException;
 
 class RecordService
 {
-    public function __construct(private ResourceRegistry $registry, private ResourceValidator $validator, private RecordSnapshot $snapshots, private PublicationGuard $publication, private ContentBlocks $blocks) {}
+    public function __construct(private ResourceRegistry $registry, private ResourceValidator $validator, private RecordSnapshot $snapshots, private PublicationGuard $publication, private ContentBlocks $blocks, private MySqlNamedLock $locks) {}
 
     public function save(string $resource, ?string $id, array $patch): LegacyModel
     {
         $this->registry->authorize($resource);
 
-        return DB::transaction(function () use ($resource, $id, $patch) {
+        $save = fn (): LegacyModel => DB::transaction(function () use ($resource, $id, $patch) {
             $record = $id ? $this->registry->query($resource)->lockForUpdate()->findOrFail($id) : $this->registry->model($resource);
             $actor = AdminUser::findOrFail(Auth::id());
             Gate::forUser($actor)->authorize(in_array($resource, ['users', 'settings', 'homepage', 'redirects'], true) ? 'owner' : 'editor');
@@ -107,17 +108,29 @@ class RecordService
 
             return $record->fresh();
         }, 3);
+
+        return $resource === 'redirects'
+            ? $this->locks->synchronized('seo:redirect-governance', $save)
+            : $save();
     }
 
     public function delete(string $resource, string $id): void
     {
         $this->registry->authorize($resource);
         abort_if(in_array($resource, ['users', 'settings', 'homepage', ...ResourceRegistry::WORKSPACES, ...array_keys(ResourceRegistry::EVIDENCE)], true), 405);
-        DB::transaction(function () use ($resource, $id) {
+        $delete = fn () => DB::transaction(function () use ($resource, $id) {
             $record = $this->registry->query($resource)->lockForUpdate()->findOrFail($id);
             $record->delete();
             $this->audit(AdminUser::findOrFail(Auth::id()), 'deleted', $resource, $id);
         }, 3);
+
+        if ($resource === 'redirects') {
+            $this->locks->synchronized('seo:redirect-governance', $delete);
+
+            return;
+        }
+
+        $delete();
     }
 
     private function versionMatches(mixed $expected, LegacyModel $record): bool

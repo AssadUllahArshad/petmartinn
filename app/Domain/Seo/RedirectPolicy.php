@@ -5,7 +5,6 @@ namespace App\Domain\Seo;
 use App\Domain\Frontend\PublishedCatalog;
 use App\Models\EditorialRecord;
 use App\Models\PageManifest;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 
 class RedirectPolicy
@@ -19,7 +18,6 @@ class RedirectPolicy
 
     public function validate(array $data, ?string $id): void
     {
-        DB::select('SELECT pg_advisory_xact_lock(hashtext(?))', ['laravel.redirect-governance']);
         $from = $data['from'] ?? '';
         $to = $data['to'] ?? '';
         if (! $this->safe($from) || ! $this->safe($to)) {

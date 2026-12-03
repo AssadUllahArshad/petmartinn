@@ -26,7 +26,15 @@ class AppServiceProvider extends ServiceProvider
             if (in_array($event->command, ['migrate:fresh', 'migrate:refresh', 'migrate:reset', 'migrate:rollback', 'db:wipe'], true)) {
                 throw new RuntimeException('Destructive database commands are disabled during migration. Use a new isolated database.');
             }
-            if (in_array($event->command, ['migrate', 'migrate:install', 'db:seed'], true)) {
+            if (in_array($event->command, ['migrate', 'migrate:install'], true)) {
+                app(TargetGuard::class)->assertMigrationTarget(
+                    DB::connection(),
+                    app()->isProduction(),
+                    (bool) config('migration.allow_production_migrations'),
+                    config('migration.production_database'),
+                );
+            }
+            if ($event->command === 'db:seed') {
                 app(TargetGuard::class)->assertIsolated(DB::connection());
             }
         });

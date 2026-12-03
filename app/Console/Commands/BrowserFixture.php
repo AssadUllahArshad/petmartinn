@@ -16,7 +16,7 @@ class BrowserFixture extends Command
     public function handle(TargetGuard $guard): int
     {
         $guard->assertIsolated(DB::connection());
-        if (DB::selectOne('SELECT current_database() AS name')->name !== 'petsmartinn_laravel_test_browser') {
+        if (DB::selectOne('SELECT DATABASE() AS name')->name !== 'petsmartinn_laravel_test_browser') {
             throw new \RuntimeException('Browser fixtures require petsmartinn_laravel_test_browser.');
         }
         $id = 'migration-browser-owner';

@@ -2,6 +2,7 @@
 
 namespace App\Domain\Amazon;
 
+use App\Domain\Database\MySqlNamedLock;
 use App\Domain\Editorial\ContentBlocks;
 use App\Exceptions\AmazonApiException;
 use App\Models\AdminUser;
@@ -22,7 +23,7 @@ use Illuminate\Validation\ValidationException;
 
 class CatalogService
 {
-    public function __construct(private RulePolicy $policy, private CreatorsClient $client, private Ranking $ranking) {}
+    public function __construct(private RulePolicy $policy, private CreatorsClient $client, private Ranking $ranking, private MySqlNamedLock $locks) {}
 
     private function actor(bool $owner = false): AdminUser
     {
@@ -131,10 +132,7 @@ class CatalogService
     {
         $actor = $this->actor();
 
-        return DB::transaction(function () use ($input, $actor) {
-            // Different authorized batches can contain the same ASIN. Serialize the
-            // bounded write phase so the second import observes the committed row.
-            DB::select('SELECT pg_advisory_xact_lock(hashtextextended(?, 0))', ['petsmartinn:amazon:import']);
+        return $this->locks->synchronized('amazon:import', fn (): array => DB::transaction(function () use ($input, $actor): array {
             [$batch,$rows] = $this->selection($input, $actor);
             $imported = [];
             $duplicates = [];
@@ -165,7 +163,7 @@ class CatalogService
             }
 
             return compact('imported', 'duplicates');
-        });
+        }));
     }
 
     public function exclude(array $input): array
@@ -264,7 +262,6 @@ class CatalogService
         if (! $name) {
             return null;
         }$slug = $this->slug($name) ?: 'amazon-brand';
-        DB::select('SELECT pg_advisory_xact_lock(hashtextextended(?, 0))', ['petsmartinn:amazon:brand:'.$slug]);
         $record = Brand::where('slug', $slug)->first();
         if (! $record) {
             $record = new Brand;

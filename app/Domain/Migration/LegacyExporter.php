@@ -33,11 +33,12 @@ class LegacyExporter
         mkdir($directory.'/database-tables', 0700);
         $written = [];
         try {
+            $connection->statement('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ');
+
             return $connection->transaction(function () use ($connection, $directory, &$written) {
-                $connection->statement('SET TRANSACTION ISOLATION LEVEL REPEATABLE READ READ ONLY');
-                $connection->statement("SET LOCAL TIME ZONE 'UTC'");
+                $connection->statement("SET time_zone = '+00:00'");
                 $tables = [...array_keys(json_decode(file_get_contents(database_path('schema/model-map.json')), true, 512, JSON_THROW_ON_ERROR)), '_prisma_migrations'];
-                $columns = $connection->select("SELECT table_name,column_name,data_type,udt_name,ordinal_position FROM information_schema.columns WHERE table_schema='public' ORDER BY table_name,ordinal_position");
+                $columns = $connection->select("SELECT table_name,column_name,data_type,column_type AS udt_name,ordinal_position FROM information_schema.columns WHERE table_schema=DATABASE() ORDER BY table_name,ordinal_position");
                 $columns = array_values(array_filter($columns, fn ($column) => in_array($column->table_name, $tables, true)));
                 $counts = [];
                 $checksums = [];
@@ -52,7 +53,7 @@ class LegacyExporter
                     if (! $names) {
                         throw new RuntimeException('A reviewed legacy table is missing.');
                     }
-                    $select = implode(', ', array_map(fn ($name) => $this->quote($name).'::text AS '.$this->quote($name), $names));
+                    $select = implode(', ', array_map(fn ($name) => 'CAST('.$this->quote($name).' AS CHAR) AS '.$this->quote($name), $names));
                     $rows = $connection->select('SELECT '.$select.' FROM '.$this->quote($table));
                     $counts[$table] = count($rows);
                     $write('database-tables/'.$table.'.json', $rows);
@@ -82,6 +83,6 @@ class LegacyExporter
 
     private function quote(string $name): string
     {
-        return '"'.str_replace('"', '""', $name).'"';
+        return '`'.str_replace('`', '``', $name).'`';
     }
 }

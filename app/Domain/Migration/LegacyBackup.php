@@ -65,7 +65,7 @@ class LegacyBackup
             }
             foreach ($row as $value) {
                 if ($value !== null && ! is_string($value)) {
-                    throw new RuntimeException('Backup values must be PostgreSQL text or SQL NULL.');
+                    throw new RuntimeException('Backup values must be database text or SQL NULL.');
                 }
             }
         }

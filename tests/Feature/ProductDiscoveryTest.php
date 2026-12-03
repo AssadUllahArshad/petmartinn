@@ -57,14 +57,14 @@ class ProductDiscoveryTest extends TestCase
         $this->travelTo(CarbonImmutable::parse($fixture['asOf']));
         $before = [];
         foreach (['Product', 'Content', 'AffiliateClick', 'AuditLog', 'AmazonSearchBatch'] as $table) {
-            $before[$table] = DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY to_jsonb(t)::text)) AS hash FROM "'.$table.'" t')->hash;
+            $before[$table] = $this->tableHash($table);
         }
         foreach ($fixture['rows'] as $index => $row) {
             $actual = array_map(fn ($r) => ['id' => $r['product']['id'], 'reviewId' => data_get($r['review'], 'id'), 'settings' => $r['settings'], 'affiliateUrl' => $r['product']['affiliateUrl']], app(ProductDiscovery::class)->find($row['options']));
             $this->assertEquals($row['expected'], $actual, 'Discovery source case '.$index);
         }
         foreach ($before as $table => $hash) {
-            $this->assertSame($hash, DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY to_jsonb(t)::text)) AS hash FROM "'.$table.'" t')->hash);
+            $this->assertSame($hash, $this->tableHash($table));
         }
     }
 }

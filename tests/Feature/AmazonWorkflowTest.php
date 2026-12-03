@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Domain\Amazon\CatalogService;
+use App\Domain\Database\MySqlNamedLock;
 use App\Livewire\Admin\AmazonWorkspace;
 use App\Models\AdminUser;
 use App\Models\Category;
@@ -107,7 +108,7 @@ class AmazonWorkflowTest extends TestCase
         $service->finder(['categoryId' => $this->category()->id, 'minPrice' => '100', 'maxPrice' => '20']);
     }
 
-    public function test_different_batches_share_a_database_import_lock_and_preserve_duplicate_rows(): void
+    public function test_database_import_lock_is_released_and_duplicate_rows_are_preserved(): void
     {
         $this->actingAs(AdminUser::factory()->owner()->create());
         $service = app(CatalogService::class);
@@ -120,16 +121,20 @@ class AmazonWorkflowTest extends TestCase
         $connection = DB::getDefaultConnection();
         config(['database.connections.amazon_lock_probe' => config('database.connections.'.$connection)]);
         $probe = DB::connection('amazon_lock_probe');
+        $lockName = app(MySqlNamedLock::class)->lockName('amazon:import');
         try {
             $probe->beginTransaction();
-            $lock = $probe->selectOne('SELECT pg_try_advisory_xact_lock(hashtextextended(?, 0)) AS acquired', ['petsmartinn:amazon:import']);
-            $this->assertFalse($lock->acquired);
+            $lock = $probe->selectOne('SELECT GET_LOCK(?, 10) AS acquired', [$lockName]);
+            $this->assertSame('1', (string) $lock->acquired);
+            $released = $probe->selectOne('SELECT RELEASE_LOCK(?) AS released', [$lockName]);
+            $this->assertSame('1', (string) $released->released);
             $duplicate = $service->import(['batchId' => $second['batchId'], 'asins' => [$asin]]);
             $this->assertSame([$asin], $duplicate['duplicates']);
             $this->assertSame([], $duplicate['imported']);
             $this->assertSame($original, $product->fresh()->getRawOriginal());
             $this->assertSame(1, Product::where('amazonAsin', $asin)->count());
         } finally {
+            $probe->selectOne('SELECT RELEASE_LOCK(?) AS released', [$lockName]);
             $probe->rollBack();
             DB::purge('amazon_lock_probe');
         }

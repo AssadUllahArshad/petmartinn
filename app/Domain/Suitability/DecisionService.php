@@ -2,6 +2,7 @@
 
 namespace App\Domain\Suitability;
 
+use App\Domain\Database\MySqlNamedLock;
 use App\Domain\Evidence\CanonicalProductTruth;
 use App\Domain\Evidence\TruthPolicy;
 use App\Models\AdminUser;
@@ -18,7 +19,7 @@ use Illuminate\Validation\ValidationException;
 
 class DecisionService
 {
-    public function __construct(private DecisionEngine $engine, private Contracts $contracts) {}
+    public function __construct(private DecisionEngine $engine, private Contracts $contracts, private MySqlNamedLock $locks) {}
 
     private function actor(bool $owner = false): AdminUser
     {
@@ -75,8 +76,7 @@ class DecisionService
         $key = $definition['method_id'].'@'.$definition['version'];
         $hash = $this->engine->fingerprint($definition);
 
-        return DB::transaction(function () use ($actor, $definition, $key, $hash) {
-            DB::select('SELECT pg_advisory_xact_lock(hashtext(?))', ['suitability:'.$key]);
+        return $this->locks->synchronized('suitability:'.$key, fn (): UseCaseMethod => DB::transaction(function () use ($actor, $definition, $key, $hash): UseCaseMethod {
             $use = UseCase::findOrFail($definition['use_case_id']);
             $model = $this->contracts->parse('useCase', $use->decisionModel);
             if ($model['classification'] !== 'REQUIREMENTS_DEFINABLE' || $model['product_family'] !== $definition['product_family'] || $model['species'] !== $definition['species']) {
@@ -95,7 +95,7 @@ class DecisionService
             $this->audit($actor, 'decision-method-registered', 'UseCaseMethod', $row->id, $hash);
 
             return $row;
-        }, 3);
+        }, 3));
     }
 
     public function review(string $methodId, string $decision, string $reason): EditorialRecord

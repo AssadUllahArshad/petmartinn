@@ -18,7 +18,7 @@ class CtaRenderingAuditTest extends TestCase
 
     public function test_all_110_existing_redirects_match_current_policy_and_preserve_exact_tags_and_history(): void
     {
-        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select current_database() as name')->name);
+        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select DATABASE() as name')->name);
         $products = Product::where('isDemo', false)->where('source', '<>', 'AMAZON_MOCK')->where('status', 'PUBLISHED')->get();
         $this->assertCount(110, $products);
         $before = AffiliateClick::count();

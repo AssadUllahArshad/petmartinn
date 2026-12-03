@@ -24,7 +24,7 @@ class R4ConsistencyTest extends TestCase
 
     private function aligned(): AdminUser
     {
-        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select current_database() as name')->name);
+        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select DATABASE() as name')->name);
         $this->actingAs($owner = AdminUser::factory()->owner()->create());
         app(OwnerAlignment::class)->apply($owner);
 

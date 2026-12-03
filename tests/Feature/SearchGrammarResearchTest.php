@@ -17,7 +17,7 @@ class SearchGrammarResearchTest extends TestCase
     {
         $hashes = [];
         foreach (['Product', 'Content', 'AffiliateClick', 'AuditLog'] as $table) {
-            $hashes[$table] = DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY id)) AS hash FROM "'.$table.'" t')->hash;
+            $hashes[$table] = $this->tableHash($table);
         }
 
         return $hashes;

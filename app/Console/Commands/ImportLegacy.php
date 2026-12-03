@@ -10,9 +10,9 @@ use Illuminate\Support\Facades\DB;
 
 class ImportLegacy extends Command
 {
-    protected $signature = 'legacy:import {directory : Verified private backup directory} {--apply : Import into an empty isolated target}';
+    protected $signature = 'legacy:import {directory : Verified private backup directory} {--apply : Import into an empty target permitted by the migration target guard}';
 
-    protected $description = 'Validate a legacy backup; apply only to an empty isolated PostgreSQL target';
+    protected $description = 'Validate a legacy backup; apply only to an empty guarded MySQL target';
 
     public function handle(LegacyImporter $importer): int
     {

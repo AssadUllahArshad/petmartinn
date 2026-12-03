@@ -15,7 +15,7 @@ class DistributionResearchTest extends TestCase
     {
         $before = [];
         foreach (['Content', 'Product', 'AffiliateClick', 'ProductSpec', 'EditorialRecord', 'AuditLog'] as $table) {
-            $before[$table] = DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY to_jsonb(t)::text)) AS hash FROM "'.$table.'" t')->hash;
+            $before[$table] = $this->tableHash($table);
         }
         foreach (['p1', 'p2', 'p25', 'p26', 'p27'] as $phase) {
             $result = app(ResearchService::class)->build($phase, '2026-11-28T12:00:00.000Z', $phase === 'p1');
@@ -25,7 +25,7 @@ class DistributionResearchTest extends TestCase
             $this->assertSame(0, $result['accounts_created']);
         }
         foreach ($before as $table => $hash) {
-            $this->assertSame($hash, DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY to_jsonb(t)::text)) AS hash FROM "'.$table.'" t')->hash);
+            $this->assertSame($hash, $this->tableHash($table));
         }
     }
 

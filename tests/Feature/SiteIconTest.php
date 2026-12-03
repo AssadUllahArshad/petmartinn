@@ -22,7 +22,7 @@ class SiteIconTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select current_database() as name')->name);
+        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select DATABASE() as name')->name);
     }
 
     public function test_original_artwork_and_all_sizes_are_present_and_publicly_crawlable(): void

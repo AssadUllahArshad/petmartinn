@@ -2,6 +2,7 @@
 
 namespace App\Domain\Affiliate;
 
+use App\Domain\Database\MySqlNamedLock;
 use App\Domain\Admin\RecordSnapshot;
 use App\Domain\Seo\ContentPath;
 use App\Domain\Seo\RedirectPolicy;
@@ -21,6 +22,8 @@ use Illuminate\Support\Str;
 
 class OwnerAlignment
 {
+    public function __construct(private MySqlNamedLock $locks) {}
+
     public function plan(): array
     {
         return json_decode(file_get_contents(database_path('schema/affiliate-owner-alignment.json')), true, 512, JSON_THROW_ON_ERROR);
@@ -32,8 +35,7 @@ class OwnerAlignment
         abort_unless($owner->active && $owner->role === 'OWNER' && auth()->id() === $owner->id, 403);
         $plan = $this->plan();
 
-        return DB::transaction(function () use ($owner, $plan): array {
-            DB::select('SELECT pg_advisory_xact_lock(hashtext(?))', ['affiliate.owner-alignment']);
+        return $this->locks->synchronized('affiliate:owner-alignment', fn (): array => DB::transaction(function () use ($owner, $plan): array {
             $products = Product::where('isDemo', false)->where('source', '<>', 'AMAZON_MOCK')->orderBy('id')->lockForUpdate()->get();
             if ($products->count() !== 110 || $products->pluck('id')->sort()->values()->all() !== collect(array_keys($plan['expectedUrls']))->sort()->values()->all()) {
                 throw new \RuntimeException('The authorized 110-product inventory changed. No records were written.');
@@ -79,7 +81,7 @@ class OwnerAlignment
             }
             if ($changed) {
                 $this->correctArticles($changed, $owner);
-                $this->consolidateDuplicateReviews($plan['duplicates'], $owner);
+                $this->locks->synchronized('seo:redirect-governance', fn () => $this->consolidateDuplicateReviews($plan['duplicates'], $owner));
             }
             $this->repairReferenceReasons($plan, $owner);
             $this->synchronizeEvidenceDates($plan, $owner);
@@ -87,7 +89,7 @@ class OwnerAlignment
             $active = $current->filter(fn ($product) => app(AffiliatePolicy::class)->purchase($product, $current->all())['active'])->count();
 
             return ['processed' => $current->count(), 'activeCtas' => $active, 'identitiesCorrected' => count($changed), 'unresolved' => array_keys($plan['unresolved']), 'urlsChanged' => 0, 'batch' => $plan['batch']];
-        }, 3);
+        }, 3));
     }
 
     public function repairConsistency(AdminUser $owner): array

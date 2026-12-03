@@ -11,6 +11,11 @@ class PostgresTextArray implements CastsAttributes
 {
     public function get(Model $model, string $key, mixed $value, array $attributes): ?array
     {
+        return $this->decode($value);
+    }
+
+    public function decode(mixed $value): ?array
+    {
         if ($value === null) {
             return null;
         }
@@ -66,7 +71,7 @@ class PostgresTextArray implements CastsAttributes
             }
         }
         if ($quoted || $escaped) {
-            throw new InvalidArgumentException('Unterminated PostgreSQL array value.');
+            throw new InvalidArgumentException('Unterminated text array value.');
         }
         $values[] = ! $wasQuoted && strtoupper($token) === 'NULL' ? null : $token;
 

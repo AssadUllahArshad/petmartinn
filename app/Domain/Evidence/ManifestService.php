@@ -2,6 +2,7 @@
 
 namespace App\Domain\Evidence;
 
+use App\Domain\Database\MySqlNamedLock;
 use App\Domain\Seo\RedirectPolicy;
 use App\Http\Controllers\PublicController;
 use App\Models\AdminUser;
@@ -10,16 +11,19 @@ use App\Models\EditorialRecord;
 use App\Models\PageManifest;
 use App\Models\Product;
 use App\Models\UseCase;
-use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 
 class ManifestService
 {
-    public function __construct(private ManifestPolicy $policy, private FoundationMetadata $metadata) {}
+    public function __construct(private ManifestPolicy $policy, private FoundationMetadata $metadata, private MySqlNamedLock $locks) {}
 
     public function save(PageManifest $record, array $d, string $title, AdminUser $actor): PageManifest
     {
-        DB::select('SELECT pg_advisory_xact_lock(hashtext(?))', ['laravel.manifest-intent']);
+        return $this->locks->synchronized('evidence:manifest-intent', fn (): PageManifest => $this->saveLocked($record, $d, $title, $actor));
+    }
+
+    private function saveLocked(PageManifest $record, array $d, string $title, AdminUser $actor): PageManifest
+    {
         $type = $d['pageType'] ?? '';
         $slug = $d['slug'] ?? '';
         if (! isset(ManifestPolicy::TYPES[$type]) || ! $this->policy->stable($slug)) {

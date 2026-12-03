@@ -13,7 +13,7 @@ class DataPreservationTest extends TestCase
 {
     use DatabaseTransactions;
 
-    public function test_root_json_null_and_sql_null_remain_distinct_in_postgresql(): void
+    public function test_root_json_null_and_sql_null_remain_distinct_in_mysql(): void
     {
         $case = UseCase::factory()->create(['decisionModel' => new JsonNull]);
 
@@ -31,7 +31,7 @@ class DataPreservationTest extends TestCase
         $this->travelTo(new \DateTimeImmutable('2026-11-28T12:34:56.789Z'));
         $author = EvidenceSource::factory()->create();
 
-        $this->assertSame('2026-11-28 12:34:56.789', DB::table('EvidenceSource')->where('id', $author->id)->selectRaw('"createdAt"::text AS value')->value('value'));
+        $this->assertSame('2026-11-28 12:34:56.789', DB::table('EvidenceSource')->where('id', $author->id)->selectRaw('CAST(`createdAt` AS CHAR) AS value')->value('value'));
         $this->travelBack();
     }
 }

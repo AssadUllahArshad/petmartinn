@@ -55,7 +55,7 @@ class PrivateArticlePreviewTest extends TestCase
         $this->actingAs($actor);
         $before = [];
         foreach (['Content', 'Product', 'AffiliateClick', 'UseCaseEvaluation', 'AuditLog'] as $table) {
-            $before[$table] = DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY to_jsonb(t)::text)) AS hash FROM "'.$table.'" t')->hash;
+            $before[$table] = $this->tableHash($table);
         }
         foreach ($fixture->expected as $row) {
             $actual = $service->find($row->id);
@@ -72,7 +72,7 @@ class PrivateArticlePreviewTest extends TestCase
 
         }
         foreach ($before as $table => $hash) {
-            $this->assertSame($hash, DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY to_jsonb(t)::text)) AS hash FROM "'.$table.'" t')->hash);
+            $this->assertSame($hash, $this->tableHash($table));
         }
         $actor->forceFill(['active' => false])->save();
         $this->assertNull($service->find('harness-draft-20261030-05'));

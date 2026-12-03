@@ -1,13 +1,22 @@
 <?php
 
+use App\Domain\Migration\TargetGuard;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
     public function up(): void
     {
+        app(TargetGuard::class)->assertMigrationTarget(
+            DB::connection(),
+            app()->isProduction(),
+            (bool) config('migration.allow_production_migrations'),
+            config('migration.production_database'),
+        );
+
         Schema::create('laravel_sessions', function (Blueprint $table) {
             $table->string('id')->primary();
             $table->string('user_id')->nullable()->index();

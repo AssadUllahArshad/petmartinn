@@ -23,7 +23,7 @@ class ConflictPurchasingSafetyTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select current_database() as name')->name);
+        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select DATABASE() as name')->name);
     }
 
     private function payload(Product $product): array

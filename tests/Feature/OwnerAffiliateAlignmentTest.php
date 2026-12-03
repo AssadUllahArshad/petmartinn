@@ -24,7 +24,7 @@ class OwnerAffiliateAlignmentTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select current_database() as name')->name);
+        $this->assertSame('petsmartinn_laravel_test', DB::selectOne('select DATABASE() as name')->name);
     }
 
     public function test_authorized_batch_aligns_content_preserves_urls_clicks_states_and_is_idempotent(): void

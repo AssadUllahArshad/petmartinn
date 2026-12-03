@@ -19,7 +19,7 @@ class BlockerRepairServiceTest extends TestCase
     {
         $hashes = [];
         foreach (['Product', 'Content', 'PageManifest', 'RelatedContent', 'AffiliateClick', 'UseCaseMethod', 'UseCaseEvaluation', 'AuditLog'] as $table) {
-            $hashes[$table] = DB::selectOne('SELECT md5(string_agg(to_jsonb(t)::text, \'\' ORDER BY to_jsonb(t)::text)) AS hash FROM "'.$table.'" t')->hash;
+            $hashes[$table] = $this->tableHash($table);
         }
 
         return $hashes;
